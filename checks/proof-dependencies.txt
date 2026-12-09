@@ -141,3 +141,16 @@
 'Rules.PacificCrossover.professional_ceiling_and_zero' does not depend on any axioms
 'Rules.PacificCrossover.wa_fqhc_coinsurance' does not depend on any axioms
 'Rules.InpatientRehab.rural_missouri_correction_witness' does not depend on any axioms
+'Rules.LungScreening.expanded_threshold_witness' does not depend on any axioms
+'Rules.LungScreening.annual_screen_month_boundary' does not depend on any axioms
+'Rules.LungScreening.expansion_and_implementation_have_distinct_dates' does not depend on any axioms
+'Rules.HomeHealth.capDay_total_le' depends on axioms: [propext, Quot.sound]
+'Rules.HomeHealth.exact_outlier_pool_is_payable' does not depend on any axioms
+'Rules.HomeHealth.manual_step_four_reverses_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules.InpatientRehab.reconciliation_threshold_boundaries' does not depend on any axioms
+'Rules.InpatientRehab.unchanged_outlier_principal' depends on axioms: [propext]
+'Rules.InpatientRehab.near_threshold_cent_witness' does not depend on any axioms
+'Rules.AdditionalCrossover.minnesota_credential_changes_state_share' does not depend on any axioms
+'Rules.AdditionalCrossover.minnesota_manual_example' does not depend on any axioms
+'Rules.AdditionalCrossover.alabama_hospital_percentage' does not depend on any axioms
+'Rules.AdditionalCrossover.ohio_third_party_and_discretion' does not depend on any axioms

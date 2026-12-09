@@ -44,3 +44,5 @@ import Rules.SouthernCrossover
 import Rules.HomeHealth
 import Rules.InpatientRehab
 import Rules.PacificCrossover
+import Rules.LungScreening
+import Rules.AdditionalCrossover

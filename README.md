@@ -2,7 +2,7 @@
 
 This repository implements selected payment rules across eight U.S. public coverage and care families in Lean 4.19.0, with a broader Medicare and Medicaid research inventory. It pairs the executable definitions with a larger collection of public source documents covering the federal programs and all 50 states. The source snapshot was assembled December 9, 2026. Each historical rule and table retains its own edition.
 
-The registry has **61 executable Medicare and Medicaid methods** and **68 across the eight program families**. The dated cases include Medicare home health and inpatient rehabilitation, and QMB crossovers in California, Florida, Iowa, New York, Texas and Washington. The federal text inventory covers both full Social Security Act title compilations and the 2025 annual edition of 42 CFR parts 400–456. The workflow guide records which provisions yield a decision, which inputs a reviewer must establish, and where the current implementation stops. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal inventory by edition](docs/FEDERAL-CORPUS.md) · [Four-layer coverage audit](docs/PAYMENT-SOURCE-COVERAGE.md)
+The registry has **70 executable Medicare and Medicaid methods** and **77 across the eight program families**. The dated cases include Medicare home health and inpatient rehabilitation, and QMB crossovers in California, Florida, Iowa, New York, Texas and Washington. The federal text inventory covers both full Social Security Act title compilations and the 2025 annual edition of 42 CFR parts 400–456. The workflow guide records which provisions yield a decision, which inputs a reviewer must establish, and where the current implementation stops. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal inventory by edition](docs/FEDERAL-CORPUS.md) · [Four-layer coverage audit](docs/PAYMENT-SOURCE-COVERAGE.md)
 
 ## Start here
 
@@ -19,6 +19,8 @@ For a rural Missouri rehabilitation stay, a corrected CMS wage table changes the
 ## Payment review
 
 Texas added counselors and marriage and family therapists to its full Medicare cost-sharing instruction in the March 2024 provider manual. The review traces the earlier approved plan pages and shows the payment difference on a claim while the provider-specific approval remains unresolved. [Texas authority trace and replay](docs/TEXAS-COUNSELOR-CROSSOVER.md)
+
+A covered January 2025 Iowa office lung screening with a $150 charge has a $125.75 gross Medicare payment and $0 patient cost sharing. This path checks the national screening criteria and selects the official locality fee. [Screening and pricing](docs/payment-models/lung-screening.md)
 
 The January 2025 schedule lookup covers 1,910 Iowa physician codes with positive state fees, including 1,872 that match a supported Medicare setting. For a qualifying $80 office charge for 99214, Medicare pays $64 gross, Iowa pays $2.80 and the patient owes $0. The provider absorbs the remaining $13.20. [Reproduce the crossover from both official schedules](docs/payment-models/state-fees.md)
 
@@ -42,7 +44,7 @@ Amounts supplied to the crossover command are in whole cents. Omit `--medicaid-f
 | Program family | Payment methods implemented in this review |
 |---|---|
 | Medicare | Inpatient rehabilitation, home health, acute inpatient, outpatient, hospice and adult dialysis payment, physician fees, national lab schedules, specimen collection and travel, coverage editions, Part A cost sharing, and selected MA and Part D plan payments. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
-| Medicaid | Selected QMB crossovers in six states, Mississippi third-party billing, Massachusetts EPSDT screening and federal follow-up duties, South Carolina inpatient and California pharmacy payments, federal matching, rebates, managed care, SPA review and a California §1115 expenditure window. [Workflow assumptions and examples](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
+| Medicaid | Selected QMB crossovers in nine states, Mississippi third-party billing, Massachusetts EPSDT screening and federal follow-up duties, South Carolina inpatient and California pharmacy payments, federal matching, rebates, managed care, SPA review and a California §1115 expenditure window. [Workflow assumptions and examples](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
 | CHIP | Additional permissible whole-cent family charge under the separate CHIP cumulative cap. [CHIP method](docs/payment-models/state-programs.md) |
 | Basic Health Program | Federal enrollee-month rate component in 2015 and funding at the poverty threshold for a specified 2026 cohort. [BHP methods](docs/payment-models/state-programs.md) |
 | Military Health System and TRICARE | TRICARE secondary benefit for an ordinary purchased service covered by both Medicare and TRICARE. [Coordination method](docs/payment-models/federal-care.md) |

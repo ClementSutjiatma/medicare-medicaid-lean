@@ -49,7 +49,7 @@
       "edition": "CMS-1804-F, 89 FR 64276 (August 6, 2024)",
       "issuer": "CMS",
       "role": "annual final rule",
-      "pinpoint": "Sections IV and VI, including final CMG relative weights and ALOS, wage areas, labor share, transition and the $18,907 conversion factor (Table 10).",
+      "pinpoint": "Sections IV and VI, including final CMG relative weights and ALOS, wage areas, labor share, transition and the $18,907 conversion factor (Table 10). Outlier provisions at 89 FR 64308–10, $12,043 fixed loss, CCR ceiling 1.50, urban/rural defaults 0.405/0.485.",
       "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-06/pdf/2024-16911.pdf",
       "sha256": "73ce4e9eb4b2015b3e2444d908377784186f675ab4f19fa8a445e7afcf9f54c8",
       "effective_from": "2024-10-01",
@@ -225,7 +225,7 @@
       "edition": "IRF Pricer 2027.0 v2.10.1 Java source, selected FY 2025.0 branch",
       "issuer": "CMS",
       "role": "implementation source",
-      "pinpoint": "Irf2025PricerContext, Irf2020CalculateStandardPayment, Irf2025ApplySupplementalWageIndex, Irf2025DetermineRuralAdjustment, CalculateFederalPaymentAmount, CalculateLowIncomePaymentPercent, CalculateTeachPercent and payment components.",
+      "pinpoint": "Irf2025PricerContext, Irf2020CalculateStandardPayment, Irf2025ApplySupplementalWageIndex, Irf2025DetermineRuralAdjustment, CalculateFederalPaymentAmount, CalculateLowIncomePaymentPercent, CalculateTeachPercent and payment components. Outlier calculations in DefaultOutlierCalculation and FinalizeOutlierPayment, including six-decimal threshold and final cent rounding.",
       "url": "https://www.cms.gov/files/zip/irf-pricer-2027-0-v2-10-1-java-source-code.zip",
       "sha256": "8e60687be0749404ce6524201d05532c045939d6e496c4f76068d39a6575c04c",
       "effective_from": null,
@@ -284,6 +284,54 @@
       "reviewer_by": {
         "date": "2026-12-09",
         "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-recon-cr7192",
+      "edition": "Pub. 100-04, Rev. 2111, CR 7192",
+      "issuer": "CMS",
+      "role": "claims_manual_transmittal",
+      "pinpoint": "Ch. 3 §§140.2.7–140.2.9. National default or alternative, reporting-period standard, worked ten-percentage-point and weighted historical examples, discretion and time value.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/downloads/R2111CP.pdf",
+      "sha256": "1b2ad3ebbcd3c5e734cba6bf0cfd8be2cbf33e53166e0728f175ff4d41a14e6d",
+      "issued_on": "2010-12-03",
+      "effective_from": "2011-04-01",
+      "implementation_on": "2011-04-04",
+      "effective_until": null,
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Reconciliation action in July through September 2025. Claim discharge is a separately dated event and can precede this procedural edition.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this exact archived transmittal on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact file was verified on the public CMS endpoint by this date. The issue date alone does not establish prior access to these bytes."
+      }
+    },
+    {
+      "id": "irf-recon-r13050",
+      "edition": "Pub. 100-04, Rev. 13050",
+      "issuer": "CMS",
+      "role": "claims_manual_transmittal",
+      "pinpoint": "Ch. 3 §140.2.10, steps 1–12. CMS approval, historical PSF update of CCR only, paid uncancelled 11X claim, original and revised value code 17, signed principal and separate time value.",
+      "url": "https://www.cms.gov/files/document/r13050cp.pdf",
+      "sha256": "26981b835676b576bb3635e12c5d0cebc9f6cd165f22b2cf15b5f6c594d03810",
+      "issued_on": "2025-01-16",
+      "effective_from": "2025-07-01",
+      "implementation_on": "2025-07-07",
+      "effective_until": null,
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Reconciliation action in July through September 2025. Claim discharge is a separately dated event and can precede this procedural edition.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this exact archived transmittal on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact file was verified on the public CMS endpoint by this date. The issue date alone does not establish prior access to these bytes."
       }
     }
   ],
@@ -365,6 +413,188 @@
         "irf-fy25-correction-inspection"
       ],
       "scope": "FY 2025 Original Medicare IRF PPS, full federal rate, established eligibility, initial assessment and covered days, no payment-day penalties. Standard discharge, short qualifying transfer, short nontransfer, special death CMGs, and one same-facility interruption. Includes QRP rate, provider wage protection, rural transition, low-income and teaching components; excludes outliers, pass-throughs, edits and remittance. scripts/inpatient_rehab.py verifies a CMS CMG row, a corrected area wage and a dated historical provider record; direct arithmetic is conditional on supplied factors."
+    },
+    {
+      "id": "medicare-irf-outlier-fy2025",
+      "families": [
+        "Medicare"
+      ],
+      "title": "FY 2025 IRF claim-specific high-cost outlier and gross prospective payment",
+      "lean": "Rules.InpatientRehab.outlierPayment",
+      "lean_date_arguments": [
+        "discharge"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "admission",
+        "disposition",
+        "interruption",
+        "cmg",
+        "weight_10000",
+        "alos",
+        "quality",
+        "wage_10000",
+        "rural_10000",
+        "lip_10000",
+        "teaching_10000",
+        "facts_record",
+        "ordinary_facts",
+        "covered_charges_cents",
+        "ccr_1000",
+        "ccr_basis",
+        "outlier_indicator"
+      ],
+      "requirements": [
+        {
+          "source": "irf-ssa1886j-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-412p-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-final",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-correction",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-cmg",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-corrected-wages",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-oct2025",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-guide",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cr13699",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cp-2673",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pricer-source-fy25",
+          "event": "discharge"
+        }
+      ],
+      "validation_sources": [
+        "irf-pricer-binary-fy25",
+        "irf-fy25-correction-inspection"
+      ],
+      "scope": "Same FY 2025, established Original Medicare IRF classification, all covered days, full federal ordinary facility premises as the prospective component. Applies documented allowable covered charges and approved/provider/default CCR in thousandths; special-payment indicators 0 and 1 only. For national-default the claim record verifies new IRF/no first report, above-ceiling, or unavailable accurate data with no approved alternative. Includes the case outlier before benefit cost sharing, late assessment, sequestration, other payers, and cost reporting settlement."
+    },
+    {
+      "id": "medicare-irf-outlier-reconciliation-fy2025",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Approved IRF outlier case repricing at cost report reconciliation",
+      "lean": "Rules.InpatientRehab.reconciliationPrincipal",
+      "lean_date_arguments": [
+        "discharge",
+        "reconciliation"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "admission",
+        "disposition",
+        "interruption",
+        "cmg",
+        "weight_10000",
+        "alos",
+        "quality",
+        "wage_10000",
+        "rural_10000",
+        "lip_10000",
+        "teaching_10000",
+        "facts_record",
+        "ordinary_facts",
+        "covered_charges_cents",
+        "ccr_1000",
+        "ccr_basis",
+        "outlier_indicator",
+        "period_from",
+        "period_through",
+        "weighted_prior_ccr_1000",
+        "settled_ccr_1000",
+        "period_outliers_cents",
+        "paid_outlier_cents",
+        "approval",
+        "paid_claim",
+        "settlement_record"
+      ],
+      "requirements": [
+        {
+          "source": "irf-ssa1886j-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-412p-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-final",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-correction",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-cmg",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-corrected-wages",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-oct2025",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-guide",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cr13699",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cp-2673",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pricer-source-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-recon-cr7192",
+          "event": "reconciliation"
+        },
+        {
+          "source": "irf-recon-r13050",
+          "event": "reconciliation"
+        }
+      ],
+      "validation_sources": [
+        "irf-pricer-binary-fy25",
+        "irf-fy25-correction-inspection"
+      ],
+      "scope": "FY 2025 discharge with a July–September 2025 reconciliation action. Requires an evidenced completed report period containing the discharge, total facility outliers, single or verified day-weighted original period CCR, actual settled CCR, documented approval as applicable, a paid FISS 11X claim with blank cancellation date, and paid value code 17 matching the original replay. Ordinary approved referral requires at least ten percentage points in either direction and more than $500,000; discretion-approved requires documented CMS approvals for discretionary reconciliation. Computes the signed pre-interest one-claim adjustment only. Excludes reopened cost reports and aggregate settlement including time value of money."
     }
   ]
 }

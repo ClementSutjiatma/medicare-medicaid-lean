@@ -49,7 +49,7 @@
       "edition": "CMS-1803-F, 89 FR 88354, November 7, 2024",
       "issuer": "CMS",
       "role": "annual final rule",
-      "pinpoint": "CY 2025 HH PPS payment update, section II.C, case mix, threshold, final county wage changes, national rates and first-visit LUPA factors. Section IV addresses the expanded HHVBP model.",
+      "pinpoint": "CY 2025 HH PPS payment update, section II.C, case mix, threshold, final county wage changes, national rates and first-visit LUPA factors. Section IV addresses the expanded HHVBP model. 89 FR 88428–30, sets the CY 2025 fixed-dollar loss ratio at 0.35.",
       "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-07/pdf/2024-25441.pdf",
       "sha256": "0a7d27e79983cdf62dfd5599d4c06833497e8b76ec44883489f6db62b3852e55",
       "effective_from": "2025-01-01",
@@ -71,7 +71,7 @@
       "edition": "Pub. 100-04, CR 13838, Transmittal 12911",
       "issuer": "CMS",
       "role": "annual claims processing instruction",
-      "pinpoint": "Requirements 13838.1–.2 select annual rates by statement Through date. Tables 1–4 and 7 supply base/per-visit rates and initial-LUPA factors. Issued October 24, 2024, implementation January 6, 2025.",
+      "pinpoint": "Requirements 13838.1–.2 select annual rates by statement Through date. Tables 1–4 and 7 supply base/per-visit rates and initial-LUPA factors. Issued October 24, 2024, implementation January 6, 2025. For outliers consult the CY 2025 text and Table 5 CY 2025 rate columns despite the CY 2024 caption.",
       "url": "https://www.cms.gov/files/document/r12911cp.pdf",
       "sha256": "53574a8b503392ff3a1e3953a343d95993c6af2f7c8e78925ba60fdbd69d9853",
       "effective_from": "2025-01-01",
@@ -137,7 +137,7 @@
       "edition": "HHA Pricer v2.6.0 source archive, CY 2025 branch",
       "issuer": "CMS",
       "role": "payment software implementation",
-      "pinpoint": "Hha2025RulePricer, Hha2025PricerContext, HhaPricerContext, CalculatePartialEpisodePayment, CalculateAddOnVisit2022, CheckLupaPaymentValues, CalculateLupaPayment and AdjustLupaPayment. See hrg-2025.csv and rev-2025.csv.",
+      "pinpoint": "Hha2025RulePricer, Hha2025PricerContext, HhaPricerContext, CalculatePartialEpisodePayment, CalculateAddOnVisit2022, CheckLupaPaymentValues, CalculateLupaPayment and AdjustLupaPayment. See hrg-2025.csv and rev-2025.csv. For outliers inspect rev-2025.csv, Hha2025PricerContext and CalculatePartialEpisodePayment in the application archive.",
       "url": "https://www.cms.gov/files/zip/hha-pricer-20251-v250-java-source-code.zip",
       "sha256": "da4bea1b6b6ddd62d886ca03f4ed338298d1c9ec10ce172159fbeab727487f03",
       "effective_from": null,
@@ -159,7 +159,7 @@
       "edition": "Medicare Claims Processing Manual, Pub. 100-04 ch. 10, Rev. 13089, Feb 21 2025",
       "issuer": "CMS",
       "role": "claims processing manual",
-      "pinpoint": "§§10.1.13–17, .19 and 40.2. Sequence and first skilled visit, recognized transfers and readmissions, inclusive payable span, HIPPS/OASIS processing and end-of-period service locality.",
+      "pinpoint": "§§10.1.13–17, .19 and 40.2. Sequence and first skilled visit, recognized transfers and readmissions, inclusive payable span, HIPPS/OASIS processing and end-of-period service locality. §10.1.21 requires daily aggregation, the 32-unit cap by discipline cost and an agency-level all-or-nothing outlier limit with later quarterly reconciliation.",
       "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/clm104c10.pdf",
       "sha256": "9fac4786be8af36ba5fb6a26f4f3c86092b6166737ff0e203e207619d34ebc6c",
       "effective_from": null,
@@ -181,7 +181,7 @@
       "edition": "Medicare Benefit Policy Manual, Pub. 100-02 ch. 7, Dec 2023 compiled edition",
       "issuer": "CMS",
       "role": "benefit and cost-sharing manual",
-      "pinpoint": "§§20–40, qualified coverage, and §60.4 (effective January 1, 2017), no beneficiary cost sharing for covered HHA visits. Device and drug exceptions are excluded.",
+      "pinpoint": "§§20–40, qualified coverage, and §60.4 (effective January 1, 2017), no beneficiary cost sharing for covered HHA visits. Device and drug exceptions are excluded. §10.8, especially its fourth numbered step, gives a reversed subtraction relative to the same section’s narrative.",
       "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/bp102c07.pdf",
       "sha256": "a0777bd2428a9a1140b89ae3c2264260696dd07fa38c1a3f8c514d3a7297177f",
       "effective_from": null,
@@ -218,6 +218,143 @@
       "reviewer_by": {
         "date": "2026-12-09",
         "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-r298hha-outlier-history",
+      "edition": "CMS Home Health Agency Manual transmittal 298",
+      "issuer": "CMS",
+      "role": "historical manual transmittal",
+      "pinpoint": "§201.10, PDF p. 16. The 60-day episode instructions reverse cost and threshold in the fourth step. The cover dates the transmittal, distinguishes previously issued policy and identifies the effective date of the revised manual.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/downloads/R298HHA.pdf",
+      "sha256": "c58633b85598ac0c88a88f28c1da666da81f2fb39ef9f440bbe9746b860cfb18",
+      "effective_from": "2002-01-22",
+      "effective_until": null,
+      "reviewed_from": "2026-12-09",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Historical corroboration only. The effective date applies to the manual revision. It does not date the first drafting of the subtraction language. No service window for pricing is established by this record.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public bytes were retrieved and verified on this date. The issue date on the document alone does not establish access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project verified the official source and inspected the cited calculation."
+      },
+      "issued_on": "2001-12-17",
+      "reported_history": {
+        "discrepancy": "Numbered step 4 subtracts costs from threshold. The same section describes payment for excess cost over threshold.",
+        "confirmed_claim_error": null,
+        "initial_drafting_date": null
+      }
+    },
+    {
+      "id": "hh-r139bp-outlier-history",
+      "edition": "CMS Benefit Policy Manual transmittal 139",
+      "issuer": "CMS",
+      "role": "historical manual transmittal",
+      "pinpoint": "Chapter 7 §10.9, PDF p. 9, episode outlier calculation step 4 and accompanying narrative.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/transmittals/downloads/R139BP.pdf",
+      "sha256": "35e8247b412075db3fe273eb9a705d23cf2dfa202d23eba8493d2ba9eb2d6a8a",
+      "effective_from": "2011-01-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-09",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Historical corroboration only. The effective date applies to the manual revision. It does not date the first drafting of the subtraction language. No service window for pricing is established by this record.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public bytes were retrieved and verified on this date. The issue date on the document alone does not establish access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project verified the official source and inspected the cited calculation."
+      },
+      "issued_on": "2011-02-16",
+      "reported_history": {
+        "discrepancy": "Numbered step 4 subtracts costs from threshold. The same section describes payment for excess cost over threshold.",
+        "confirmed_claim_error": null,
+        "initial_drafting_date": null
+      },
+      "implementation_on": "2011-03-10"
+    },
+    {
+      "id": "hh-r233bp-outlier-history",
+      "edition": "CMS Benefit Policy Manual transmittal 233",
+      "issuer": "CMS",
+      "role": "historical manual transmittal",
+      "pinpoint": "Chapter 7 §10.9, PDF pp. 7–8. The 15-minute cost unit replaces per-visit imputation. Step 4 retains the reversed subtraction for the 60-day episode.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/transmittals/2017downloads/r233bp.pdf",
+      "sha256": "d9c7f822d5dbd0f4735b47b268e502b8b19740495ee9f64e5954469b82cd1c3a",
+      "effective_from": "2017-01-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-09",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Historical corroboration only. The effective date applies to the manual revision. It does not date the first drafting of the subtraction language. No service window for pricing is established by this record.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public bytes were retrieved and verified on this date. The issue date on the document alone does not establish access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project verified the official source and inspected the cited calculation."
+      },
+      "issued_on": "2017-02-24",
+      "reported_history": {
+        "discrepancy": "Numbered step 4 subtracts costs from threshold. The same section describes payment for excess cost over threshold.",
+        "confirmed_claim_error": null,
+        "initial_drafting_date": null
+      },
+      "implementation_on": "2017-03-27"
+    },
+    {
+      "id": "hh-r265bp-outlier-history",
+      "edition": "CMS Benefit Policy Manual transmittal 265",
+      "issuer": "CMS",
+      "role": "historical manual transmittal",
+      "pinpoint": "Chapter 7 §10.8, PDF pp. 12–13. The new 30-day period uses costs above threshold. Numbered step 4 reverses the subtraction.",
+      "url": "https://www.cms.gov/files/document/r265bp.pdf",
+      "sha256": "f75a6e71910395e3af38904fbb92df440743c01504e9f242f5dbd8bb5fe35a21",
+      "effective_from": "2020-01-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-09",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Historical corroboration only. The effective date applies to the manual revision. It does not date the first drafting of the subtraction language. No service window for pricing is established by this record.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public bytes were retrieved and verified on this date. The issue date on the document alone does not establish access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project verified the official source and inspected the cited calculation."
+      },
+      "issued_on": "2020-01-10",
+      "reported_history": {
+        "discrepancy": "Numbered step 4 subtracts costs from threshold. The same section describes payment for excess cost over threshold.",
+        "confirmed_claim_error": null,
+        "initial_drafting_date": null
+      },
+      "implementation_on": "2020-02-11"
+    },
+    {
+      "id": "hh-pricer-executable-260",
+      "edition": "CMS HHA Pricer 2.6.0 executable, calculation version 2025.1",
+      "issuer": "CMS",
+      "role": "independent executable validation",
+      "pinpoint": "ZIP member hha-pricer-application-2.6.0.jar, HHA POST /v2/price-claim for CY2025. Verify full, partial, daily capped unit, quality and agency-cap cases. For version 2.6.0 the 2025 logic is labeled 2025.1.",
+      "url": "https://www.cms.gov/files/zip/hha-pricer-2026-0-v2-6-0-executable-jar.zip",
+      "sha256": "b7bfe8e2ab8a61bb41f4cd47496d36a82faf7bd347dfbd43dd31e1b11d6e9890",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The payment rules for the tested service periods are dated independently of the software release and its verification.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "CMS links this exact release on the public Pricer source code and software page. This review verified the ZIP on the observation date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer verified the official ZIP, started the contained CMS executable on loopback and compared five synthetic 2025 claims."
       }
     }
   ],
@@ -286,6 +423,80 @@
         "span_days"
       ],
       "scope": "Original Medicare certified HHA covered visits, reconciled HIPPS/OASIS, FIPS of final site, QRP reporting classification. Includes per-discipline LUPA, eligible first skilled visit and recognized partial-period payment. Requires timely or excused NOA, a verified neutral HHVBP adjustment and absence of outliers, separate items and other adjustments. Outputs gross agency payment before sequestration and covered visit cost sharing."
+    },
+    {
+      "id": "medicare-home-health-outlier-2025",
+      "title": "CY 2025 Medicare home health high-cost outlier and agency cap",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HomeHealth.priceOutlier",
+      "requirements": [
+        {
+          "source": "hh-ssa1895-2024",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-cfr484-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-fr1803f-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-cr13838",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-pdgm-weights-2025",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-wage-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-pricer-260-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-iom104ch10",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-iom102ch7",
+          "event": "period_end"
+        }
+      ],
+      "validation_sources": [
+        "hh-r298hha-outlier-history",
+        "hh-r139bp-outlier-history",
+        "hh-r233bp-outlier-history",
+        "hh-r265bp-outlier-history",
+        "hh-pricer-executable-260"
+      ],
+      "lean_date_arguments": [
+        "period_start",
+        "period_end"
+      ],
+      "inputs": [
+        "eligibility",
+        "quality",
+        "weight_10000",
+        "lupa_threshold",
+        "wage_10000",
+        "visit_lines",
+        "first_visit",
+        "period_class",
+        "span_days",
+        "claim_record",
+        "agency_record",
+        "prior_payments",
+        "prior_outliers"
+      ],
+      "scope": "Original Medicare primary certified HHA period in CY 2025. Requires adjudicated coverage, assigned HIPPS and final site wage, a dated claim record, one line per covered visit with verified 15-minute units, a timely or excused notice of admission, and neutral HHVBP and other adjustments. Computes ordinary, partial or LUPA base, caps daily utilization across disciplines and calculates the claim-level outlier. A dated agency snapshot determines the all-or-nothing initial cap decision. The output retains the calculated amount if the agency record or a zero-field cap result is unresolved. Later reconciliation and actual remittance require separate records.",
+      "lean_access_cutoff_argument": true
     }
   ]
 }

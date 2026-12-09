@@ -1,3 +1,5 @@
+import Rules.AdditionalCrossoverCLI
+import Rules.LungScreeningCLI
 import Rules.PacificCrossoverCLI
 import Rules.InpatientRehabCLI
 import Rules.HomeHealthCLI
@@ -72,9 +74,11 @@ private def resources : String → IO FederalCare.AlternateResources
 
 private def calculate (args : List String) : IO Unit := do
   match args with
+  | "al-qmb-part-b-crossover" :: _ | "mn-qmb-part-b-crossover" :: _ | "oh-qmb-part-b-hospital-crossover" :: _ => runAdditionalCrossover args
+  | "medicare-ldct-screening" :: _ | "medicare-ldct-global-price-2025-jan" :: _ | "medicare-ldct-transition-review" :: _ => runLungScreening args
   | "ca-qmb-part-b-crossover" :: _ | "wa-qmb-part-b-crossover" :: _ => runPacificCrossover args
-  | "medicare-irf-pps-fy2025" :: _ => runInpatientRehab args
-  | "medicare-home-health-pdgm-2025" :: _ => runHomeHealth args
+  | "medicare-irf-pps-fy2025" :: _ | "medicare-irf-outlier-fy2025" :: _ | "medicare-irf-outlier-reconciliation-fy2025" :: _ => runInpatientRehab args
+  | "medicare-home-health-outlier-2025" :: _ | "medicare-home-health-pdgm-2025" :: _ => runHomeHealth args
   | "tx-qmb-inpatient-crossover" :: _ | "tx-qmb-part-b-crossover" :: _ | "fl-qmb-part-b-crossover" :: _ => runSouthernCrossover args
   | "ma-medicaid-epsdt-screen" :: _ | "medicaid-epsdt-followup" :: _ => runEPSDT args
   | "medicare-esrd-pps-2025" :: _ | "medicare-esrd-post-tdapa-comparison" :: _ => runDialysis args

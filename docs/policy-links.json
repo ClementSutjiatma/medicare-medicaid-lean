@@ -76,6 +76,18 @@
       {
         "method": "wa-qmb-part-b-crossover",
         "scope": "QMB protection and the state-specific Part B liability for a supported service."
+      },
+      {
+        "method": "al-qmb-part-b-crossover",
+        "scope": "§1902(n) payment-in-full protection for the represented full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "mn-qmb-part-b-crossover",
+        "scope": "§1902(n) payment-in-full protection for the represented full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "oh-qmb-part-b-hospital-crossover",
+        "scope": "§1902(n) payment-in-full protection for the represented full-benefit QMB Part B crossover."
       }
     ],
     "SSA § 1848": [
@@ -86,6 +98,10 @@
       {
         "method": "medicare-pfs-published-2025-jan",
         "scope": "January 2025 published participating physician price for an unmodified line."
+      },
+      {
+        "method": "medicare-ldct-global-price-2025-jan",
+        "scope": "Participating physician global line subject to the January 2025 office fee limit."
       }
     ],
     "42 CFR 410.152": [
@@ -96,6 +112,10 @@
       {
         "method": "medicare-pfs-published-2025-jan",
         "scope": "Ordinary assigned professional line after the deductible is met."
+      },
+      {
+        "method": "medicare-ldct-global-price-2025-jan",
+        "scope": "100% preventive-service payment under the cost-sharing waiver in NCD 210.14."
       }
     ],
     "SSA § 1886": [
@@ -110,6 +130,14 @@
       {
         "method": "medicare-irf-pps-fy2025",
         "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      },
+      {
+        "method": "medicare-irf-outlier-fy2025",
+        "scope": "FY 2025 high-cost IRF PPS outlier including documented CCR and facility threshold adjustments."
+      },
+      {
+        "method": "medicare-irf-outlier-reconciliation-fy2025",
+        "scope": "FY 2025 approved IRF outlier principal repricing at settlement under the historical CCR rules."
       }
     ],
     "42 CFR 412.64": [
@@ -236,6 +264,10 @@
       {
         "method": "medicare-snf-ordinary-transfer",
         "scope": "Subsection (i), ordinary post-hospital extended-care timing."
+      },
+      {
+        "method": "medicare-ldct-screening",
+        "scope": "Subsection (ddd) additional preventive services through the two editions of NCD 210.14."
       }
     ],
     "42 CFR 409.30": [
@@ -542,6 +574,10 @@
       {
         "method": "medicare-home-health-pdgm-2025",
         "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      },
+      {
+        "method": "medicare-home-health-outlier-2025",
+        "scope": "§1895(b)(5) high-cost outliers, agency cap and CY2025 review."
       }
     ],
     "42 CFR 484.205": [
@@ -590,6 +626,20 @@
       {
         "method": "medicare-irf-pps-fy2025",
         "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      },
+      {
+        "method": "medicare-irf-outlier-fy2025",
+        "scope": "FY 2025 high-cost IRF PPS outlier including documented CCR and facility threshold adjustments."
+      },
+      {
+        "method": "medicare-irf-outlier-reconciliation-fy2025",
+        "scope": "FY 2025 approved IRF outlier principal repricing at settlement under the historical CCR rules."
+      }
+    ],
+    "42 CFR 484.240": [
+      {
+        "method": "medicare-home-health-outlier-2025",
+        "scope": "§484.240(b)–(d), non-LUPA imputed costs above the case-mix or partial-period threshold."
       }
     ]
   },
@@ -614,7 +664,10 @@
     "tx-qmb-part-b-crossover": "Texas",
     "fl-qmb-part-b-crossover": "Florida",
     "ca-qmb-part-b-crossover": "California",
-    "wa-qmb-part-b-crossover": "Washington"
+    "wa-qmb-part-b-crossover": "Washington",
+    "al-qmb-part-b-crossover": "Alabama",
+    "mn-qmb-part-b-crossover": "Minnesota",
+    "oh-qmb-part-b-hospital-crossover": "Ohio"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -852,7 +905,33 @@
     "tx-spa-12-022-pages": "state-materials",
     "tx-spa-13-039-primary-fees": "state-materials",
     "tx-compiled-plan-crossover-202610": "state-materials",
-    "tx-state-plan-custodian-202610": "state-materials"
+    "tx-state-plan-custodian-202610": "state-materials",
+    "ldct-cr9246-ncd": "operational",
+    "ldct-cr9246-claims": "operational",
+    "ldct-cr12691-ncd": "operational",
+    "ldct-cr12691-claims": "operational",
+    "ldct-mm12691": "operational",
+    "hh-r298hha-outlier-history": "operational",
+    "hh-r139bp-outlier-history": "operational",
+    "hh-r233bp-outlier-history": "operational",
+    "hh-r265bp-outlier-history": "operational",
+    "irf-recon-cr7192": "operational",
+    "irf-recon-r13050": "operational",
+    "qmb-3-state-1902n-202612": "statutes",
+    "al-spa-10-002-crossover": "state-materials",
+    "al-rule-560-x-1-14": "state-materials",
+    "al-rule-560-x-7-26": "state-materials",
+    "al-spa-10-002-letter": "state-materials",
+    "al-spa-10-002-179": "state-materials",
+    "al-spa-10-002-directory": "state-materials",
+    "mn-spa-supp1-419b-2026": "state-materials",
+    "mn-statute-256b0625-2026": "state-materials",
+    "mn-mhcp-medicare-crossover": "state-materials",
+    "oh-spa-22-0020-part-b": "state-materials",
+    "oh-oac-5160-2-25-202307": "state-materials",
+    "hh-pricer-executable-260": "operational",
+    "mn-spa-20-0016-cms-directory": "state-materials",
+    "mn-spa-20-0016-cms-linked-file": "state-materials"
   },
   "topics": {
     "qmb_crossover": [
@@ -865,7 +944,10 @@
       "wa-qmb-part-b-crossover",
       "tx-qmb-inpatient-crossover",
       "tx-qmb-part-b-crossover",
-      "fl-qmb-part-b-crossover"
+      "fl-qmb-part-b-crossover",
+      "al-qmb-part-b-crossover",
+      "mn-qmb-part-b-crossover",
+      "oh-qmb-part-b-hospital-crossover"
     ]
   }
 }

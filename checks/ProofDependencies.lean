@@ -142,3 +142,16 @@ import Rules
 #print axioms Rules.PacificCrossover.professional_ceiling_and_zero
 #print axioms Rules.PacificCrossover.wa_fqhc_coinsurance
 #print axioms Rules.InpatientRehab.rural_missouri_correction_witness
+#print axioms Rules.LungScreening.expanded_threshold_witness
+#print axioms Rules.LungScreening.annual_screen_month_boundary
+#print axioms Rules.LungScreening.expansion_and_implementation_have_distinct_dates
+#print axioms Rules.HomeHealth.capDay_total_le
+#print axioms Rules.HomeHealth.exact_outlier_pool_is_payable
+#print axioms Rules.HomeHealth.manual_step_four_reverses_sign
+#print axioms Rules.InpatientRehab.reconciliation_threshold_boundaries
+#print axioms Rules.InpatientRehab.unchanged_outlier_principal
+#print axioms Rules.InpatientRehab.near_threshold_cent_witness
+#print axioms Rules.AdditionalCrossover.minnesota_credential_changes_state_share
+#print axioms Rules.AdditionalCrossover.minnesota_manual_example
+#print axioms Rules.AdditionalCrossover.alabama_hospital_percentage
+#print axioms Rules.AdditionalCrossover.ohio_third_party_and_discretion

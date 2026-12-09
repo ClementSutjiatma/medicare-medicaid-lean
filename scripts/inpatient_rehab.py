@@ -14,6 +14,8 @@ from payment_review import ROOT, civil_day, read_registry, select
 from published_fee import verified_member
 
 METHOD = "medicare-irf-pps-fy2025"
+OUTLIER_METHOD = "medicare-irf-outlier-fy2025"
+RECONCILIATION_METHOD = "medicare-irf-outlier-reconciliation-fy2025"
 CMG = ("irf-fy25-cmg", "508_Compliant_Files/FY25_FR_CMG_ALOS_STDEV_508.csv")
 PSF = ("irf-psf-oct2025", "IPSF_IRF_2025-10-01.csv")
 WAGE = "irf-fy25-corrected-wages"
@@ -147,7 +149,8 @@ def official_facts(cache, sources, discharge, ccn, cmg, tier):
                  export=provider["exportDate"], supplemental_indicator=provider["supplementalWageIndexIndicator"],
                  supplemental_wage=provider["supplementalWageIndex"],
                  ssi=provider["supplementalSecurityIncomeRatio"], medicaid=provider["medicaidRatio"],
-                 teaching_ratio=provider["capitalIndirectMedicalEducationRatio"], quality=provider["hospitalQualityIndicator"])
+                 teaching_ratio=provider["capitalIndirectMedicalEducationRatio"],
+                 operating_ccr=provider["operatingCostToChargeRatio"], quality=provider["hospitalQualityIndicator"])
     w_ref.update(record=w, area=cbsa, uncapped_wage=str(wage))
     c_ref.update(record=c["source_record"], tier=tier, cmg=cmg)
     return {"cmg": cmg, "weight_10000": c["weight_10000"], "alos": c["alos"], **factors}, [c_ref, p_ref, w_ref]
@@ -162,10 +165,32 @@ def main():
     parser.add_argument("--disposition", choices=("home","transfer","expired","unknown"), required=True)
     parser.add_argument("--ordinary-facts", choices=("yes","other","unknown"), required=True)
     parser.add_argument("--audience", choices=("reviewer","public"), default="reviewer")
+    parser.add_argument("--covered-charges-cents", help="Run the outlier calculation using documented covered charges.")
+    parser.add_argument("--ccr-basis", choices=("provider", "national-default", "approved-alternative", "unknown"))
+    parser.add_argument("--approved-ccr-1000", help="Documented CMS-authorized alternative CCR in thousandths.")
+    parser.add_argument("--outlier-indicator", help="CMS claim outlier special payment indicator.")
+    parser.add_argument("--reconciliation", help="Date of the separate cost-report reconciliation action.")
+    for key in ("period-from", "period-through", "weighted-prior-ccr-1000", "settled-ccr-1000",
+                "period-outliers-cents", "paid-outlier-cents", "approval", "paid-claim", "settlement-record"):
+        parser.add_argument("--" + key)
     a = parser.parse_args()
     sources, methods = read_registry()
     events = {"discharge": a.discharge}
-    packet = select(methods[METHOD], sources, events, a.as_of, a.audience)
+    method = METHOD
+    settlement_inputs = ("period_from", "period_through", "weighted_prior_ccr_1000", "settled_ccr_1000",
+                         "period_outliers_cents", "paid_outlier_cents", "approval", "paid_claim", "settlement_record")
+    if any(getattr(a, k) is not None for k in settlement_inputs) and not a.reconciliation:
+        parser.error("Reconciliation facts require --reconciliation.")
+    if a.covered_charges_cents is not None or a.reconciliation:
+        method = OUTLIER_METHOD
+        if a.reconciliation:
+            events["reconciliation"] = a.reconciliation
+            method = RECONCILIATION_METHOD
+    elif a.outlier_indicator or a.ccr_basis or a.approved_ccr_1000:
+        parser.error("Outlier facts require --covered-charges-cents.")
+    if a.approved_ccr_1000 and a.ccr_basis != "approved-alternative":
+        parser.error("--approved-ccr-1000 requires --ccr-basis approved-alternative.")
+    packet = select(methods[method], sources, events, a.as_of, a.audience)
     if packet["status"] != "sources_selected":
         print(json.dumps(packet, indent=2))
         return 3
@@ -175,14 +200,32 @@ def main():
         packet.update(calculation_status="unresolved", reason=str(exc))
         print(json.dumps(packet, indent=2))
         return 3
-    facts = vars(a) | official
-    cmd = [sys.executable, str(ROOT / "scripts/payment_review.py"), "calculate", METHOD,
-           "--event", "discharge=" + a.discharge, "--as-of", a.as_of, "--audience", a.audience]
-    for key in methods[METHOD]["inputs"]:
+    facts = {k: ("unknown" if v is None else v) for k,v in vars(a).items()} | official
+    if method != METHOD:
+        if a.ccr_basis == "provider":
+            ratio = provenance[1]["operating_ccr"]
+            if re.fullmatch(r"[0-9](?:\.[0-9]{1,3})?", ratio):
+                facts["ccr_1000"] = int(decimal_value(ratio) * 1000)
+            else:
+                facts["ccr_1000"] = "unknown"
+        elif a.ccr_basis == "approved-alternative":
+            facts["ccr_1000"] = facts["approved_ccr_1000"]
+        else:
+            facts["ccr_1000"] = "unknown"
+    cmd = [sys.executable, str(ROOT / "scripts/payment_review.py"), "calculate", method,
+           "--as-of", a.as_of, "--audience", a.audience]
+    for event, day in events.items():
+        cmd.extend(["--event", f"{event}={day}"])
+    for key in methods[method]["inputs"]:
         cmd.extend(["--input", f"{key}={facts[key]}"])
     result = json.loads(subprocess.check_output(cmd, cwd=ROOT, text=True))
     result["source_rows"] = provenance
-    unresolved = result["calculations"][0]["lean_output"].startswith("Unresolved")
+    output = result["calculations"][0]["lean_output"]
+    unresolved = output.startswith("Unresolved")
+    if method != METHOD and not unresolved:
+        ledger = json.loads(output)
+        result["irf_payment"] = ledger
+        unresolved = ledger["status"] != "conditional_on_verified_claim"
     result["calculation_status"] = "unresolved" if unresolved else "conditional_component"
     print(json.dumps(result, indent=2))
     return 3 if unresolved else 0

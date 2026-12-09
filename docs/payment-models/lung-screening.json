@@ -1,0 +1,297 @@
+{
+  "sources": [
+    {
+      "id": "ldct-cr9246-ncd",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/transmittals/downloads/r185ncd.pdf",
+      "edition": "Pub. 100-03, Transmittal 185, CR 9246",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "national coverage determination",
+      "pinpoint": "NCD 210.14 original eligibility, order, shared decision making, reading radiologist, facility and waiver terms, final section of transmittal.",
+      "sha256": "b5f7be81a07251da7d482d88a919df4b515cf76cc4eac5709424b85fc117b050",
+      "effective_from": "2015-02-05",
+      "effective_until": "2022-02-10",
+      "reviewed_from": "2015-02-05",
+      "reviewed_until": "2022-02-10",
+      "window_note": "Reviewed service interval. Source release, CMS implementation, amendment of particular requirements, and reviewer access are distinct.",
+      "issued_on": "2015-08-21",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official source was publicly retrievable on inspection. Its issue date alone does not date access to the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved the publisher file and checked its SHA-256 on December 9, 2026."
+      },
+      "implementation_on": "2016-01-04",
+      "recommunicated_on": "2015-11-02"
+    },
+    {
+      "id": "ldct-cr9246-claims",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/downloads/R3374CP.pdf",
+      "edition": "Pub. 100-04, Transmittal 3374, CR 9246",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "claims processing instruction",
+      "pinpoint": "Chapter 18 §220 and annual-frequency edit. Used for the generic frequency rule in the original NCD period. Billing code changes need their own edition.",
+      "sha256": "f98799a4cd20447b76781a0dcebf65882fbd988dfb221f408b49bda58ba50b5a",
+      "effective_from": "2015-02-05",
+      "effective_until": null,
+      "reviewed_from": "2015-02-05",
+      "reviewed_until": "2022-02-10",
+      "window_note": "Reviewed service interval. Source release, CMS implementation, amendment of particular requirements, and reviewer access are distinct.",
+      "issued_on": "2015-10-15",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official source was publicly retrievable on inspection. Its issue date alone does not date access to the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved the publisher file and checked its SHA-256 on December 9, 2026."
+      },
+      "implementation_on": "2016-01-04",
+      "recommunicated_on": "2015-11-02"
+    },
+    {
+      "id": "ldct-cr12691-ncd",
+      "url": "https://www.cms.gov/files/document/r11388ncd.pdf",
+      "edition": "Pub. 100-03, Transmittal 11388, CR 12691",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "national coverage determination",
+      "pinpoint": "NCD 210.14, revised beneficiary, counseling, radiologist and facility criteria, cost-sharing waiver. MCD record 364 v2 also lists February 10, 2022.",
+      "sha256": "f3b7dd94d02d3f2493f915de18d030ed6941342a6e3f14a5b167ea78cf938fd1",
+      "effective_from": "2022-02-10",
+      "effective_until": null,
+      "reviewed_from": "2022-02-10",
+      "reviewed_until": "2026-11-30",
+      "window_note": "Reviewed service interval. Source release, CMS implementation, amendment of particular requirements, and reviewer access are distinct.",
+      "issued_on": "2022-04-29",
+      "public_by": {
+        "date": "2022-05-03",
+        "evidence": "The May 3, 2022 initial MLN article links the two CMS transmittals and supplies their identifiers and release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved the publisher file and checked its SHA-256 on December 9, 2026."
+      },
+      "implementation_on": "2022-10-03"
+    },
+    {
+      "id": "ldct-cr12691-claims",
+      "url": "https://www.cms.gov/files/document/r11388cp.pdf",
+      "edition": "Pub. 100-04, Transmittal 11388, CR 12691",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "claims processing instruction",
+      "pinpoint": "BR 12691-04.3 (PDF p. 3) and Chapter 18 §220.1.2-220.1.3, including annual claims-history edit and override.",
+      "sha256": "5a03a34831573f2f38b71e79c8a22fdbcd26c98bd285b0ecef068ed8aca0555d",
+      "effective_from": "2022-02-10",
+      "effective_until": null,
+      "reviewed_from": "2022-02-10",
+      "reviewed_until": "2026-11-30",
+      "window_note": "Reviewed service interval. Source release, CMS implementation, amendment of particular requirements, and reviewer access are distinct.",
+      "issued_on": "2022-04-29",
+      "public_by": {
+        "date": "2022-05-03",
+        "evidence": "The May 3, 2022 initial MLN article links the two CMS transmittals and supplies their identifiers and release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved the publisher file and checked its SHA-256 on December 9, 2026."
+      },
+      "implementation_on": "2022-10-03",
+      "reported_history": {
+        "transition_services_from": "2022-02-10",
+        "transition_services_through": "2022-10-03",
+        "contractor_search": "shall not search",
+        "contractor_adjustment_if_referred": "may adjust",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "ldct-mm12691",
+      "url": "https://www.cms.gov/files/document/mm12691-national-coverage-determination-ncd-21014-reconsideration-screening-lung-cancer-low-dose.pdf",
+      "edition": "MLN Matters MM12691, initial release",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "provider education",
+      "pinpoint": "PDF p. 2, contractor handling of transition claims brought to its attention and initial article release history.",
+      "sha256": "c3d07b66ad2a07e482715805b05a664aa5ebd9dfdfd2835685ce1631c15264ee",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2022-02-10",
+      "reviewed_until": "2022-10-04",
+      "window_note": "The service interval describes the article’s discussion of retroactive claims. The article is educational and has no independent rule-effective date.",
+      "issued_on": "2022-05-03",
+      "public_by": {
+        "date": "2022-05-03",
+        "evidence": "The document history explicitly identifies the initial public article release on May 3, 2022."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved the publisher file and checked its SHA-256 on December 9, 2026."
+      },
+      "implementation_on": "2022-10-03",
+      "reported_history": {
+        "provider_guidance_if_referred": "will adjust",
+        "individual_claim_identified": false
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-ldct-screening",
+      "title": "National Part B lung cancer screening across both NCD 210.14 editions",
+      "lean": "Rules.LungScreening.evaluate",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "facts_record",
+        "original_part_b",
+        "age",
+        "whole_pack_years",
+        "asymptomatic",
+        "smoking",
+        "ldct_order",
+        "screen",
+        "documented_sdm",
+        "decision_aid",
+        "adherence_and_treatment",
+        "tobacco_counseling",
+        "board_certified_or_eligible",
+        "standardized_reporting",
+        "original_written_order_elements",
+        "original_qualified_practitioner",
+        "original_counseling_elements",
+        "radiology_and_safety_training",
+        "chest_cts_in_three_years",
+        "current_cme",
+        "facility_dose_protocol",
+        "cessation_available",
+        "registry_submission",
+        "prior_paid_ldct"
+      ],
+      "requirements": [],
+      "scope": "Original Medicare annual LDCT screening scan. Tests eligibility, order, counseling, radiologist, facility, annual frequency and the Part B cost-sharing waiver. Historical source windows and dated verified facts apply. A counseling-only, symptomatic diagnostic or separately payable service needs its own rule.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "source_series": [
+        {
+          "name": "national_coverage",
+          "event": "service",
+          "editions": [
+            "ldct-cr9246-ncd",
+            "ldct-cr12691-ncd"
+          ]
+        },
+        {
+          "name": "claims_frequency",
+          "event": "service",
+          "editions": [
+            "ldct-cr9246-claims",
+            "ldct-cr12691-claims"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "mcd-20261129-ncd",
+        "ldct-mm12691"
+      ]
+    },
+    {
+      "id": "medicare-ldct-global-price-2025-jan",
+      "title": "Assigned global office lung screening from clinical criteria to the January 2025 locality fee",
+      "lean": "Rules.LungScreening.evaluate",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "facts_record",
+        "original_part_b",
+        "age",
+        "whole_pack_years",
+        "asymptomatic",
+        "smoking",
+        "ldct_order",
+        "screen",
+        "documented_sdm",
+        "decision_aid",
+        "adherence_and_treatment",
+        "tobacco_counseling",
+        "board_certified_or_eligible",
+        "standardized_reporting",
+        "original_written_order_elements",
+        "original_qualified_practitioner",
+        "original_counseling_elements",
+        "radiology_and_safety_training",
+        "chest_cts_in_three_years",
+        "current_cme",
+        "facility_dose_protocol",
+        "cessation_available",
+        "registry_submission",
+        "prior_paid_ldct",
+        "carrier",
+        "locality",
+        "charge_cents",
+        "assigned_global_office_line"
+      ],
+      "requirements": [
+        {
+          "source": "ldct-cr12691-ncd",
+          "event": "service"
+        },
+        {
+          "source": "ldct-cr12691-claims",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-2025-jan-prices",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-2025-jan-rvu",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-basis-usc-2024",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-partb-410152-2024",
+          "event": "service"
+        }
+      ],
+      "scope": "Original Medicare primary, screened under NCD 210.14, one assigned unmodified global 71271 office line by the enrolled participating physician entity furnishing both components. Select the listed carrier/locality for the office. The ordinary-line evidence excludes bundling, other payers, multiple-procedure reductions and special adjustments. Reports gross allowable before sequestration or subsequent remittance adjustments.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "medicare-ldct-transition-review",
+      "title": "CMS handling of screening claims referred during the 2022 policy transition",
+      "lean": "Rules.LungScreening.inTransition",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "facts_record",
+        "referral"
+      ],
+      "requirements": [
+        {
+          "source": "ldct-cr12691-claims",
+          "event": "service"
+        },
+        {
+          "source": "ldct-mm12691",
+          "event": "service"
+        }
+      ],
+      "scope": "Retrospective comparison of the contractor and provider instructions for LDCT claims with service dates February 10 through October 3, 2022 (inclusive). Referral evidence is independent of actual adjudication. The date of a referral need not fall within the service-date window.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    }
+  ]
+}

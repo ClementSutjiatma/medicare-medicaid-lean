@@ -1,4 +1,4 @@
-import Rules.Enrollment
+import Rules.SourceTime
 
 namespace Rules.HomeHealth
 
@@ -119,5 +119,120 @@ theorem missing_first_discipline : autauga .met 3 .ot .standard none = none := b
 theorem invalid_period_withholds :
     price 2025 2 29 2025 3 1 true .met (some 10912) (some 4) (some 8475)
       (some ⟨0,0,0,0,4,0⟩) .subsequent .standard none = none := by decide
+
+inductive Discipline where | aide | mss | ot | pt | sn | slp deriving Repr, DecidableEq
+
+/-- One distinct covered visit with its already adjudicated number of 15-minute units. -/
+structure OutlierVisit where
+  serviceDate : Nat
+  discipline : Discipline
+  units : Nat
+  deriving Repr, DecidableEq
+
+private def Visits.add (a b : Visits) : Visits :=
+  ⟨a.aide+b.aide, a.mss+b.mss, a.ot+b.ot, a.pt+b.pt, a.sn+b.sn, a.slp+b.slp⟩
+
+private def sumVisits (lines : List OutlierVisit) (amount : OutlierVisit → Nat) : Visits :=
+  lines.foldl (fun v l =>
+    let n := amount l
+    match l.discipline with
+    | .aide => {v with aide := v.aide + n} | .mss => {v with mss := v.mss + n}
+    | .ot => {v with ot := v.ot + n} | .pt => {v with pt := v.pt + n}
+    | .sn => {v with sn := v.sn + n} | .slp => {v with slp := v.slp + n}) ⟨0,0,0,0,0,0⟩
+
+/-- Claims manual §10.1.21. Both 2025 rate schedules rank MSS, SLP, PT, OT, SN, aide
+in that order. Keep up to 32 units each date, starting with the most expensive. -/
+def capDay (v : Visits) : Visits :=
+  let m := min v.mss 32
+  let s := min v.slp (32 - m)
+  let p := min v.pt (32 - m - s)
+  let o := min v.ot (32 - m - s - p)
+  let n := min v.sn (32 - m - s - p - o)
+  ⟨min v.aide (32 - m - s - p - o - n),m,o,p,n,s⟩
+
+theorem capDay_total_le (v : Visits) : (capDay v).total ≤ 32 := by
+  simp only [capDay, Visits.total]
+  omega
+
+private def periodUnits (lines : List OutlierVisit) : Visits :=
+  (lines.map OutlierVisit.serviceDate).eraseDups.foldl (fun total day =>
+    total.add (capDay (sumVisits (lines.filter (·.serviceDate == day)) OutlierVisit.units)))
+    ⟨0,0,0,0,0,0⟩
+
+private def unitRates : Quality → Option Visits
+  | .met => some ⟨1862,7350,6054,6077,5783,6400⟩
+  | .missed => some ⟨1826,7207,5936,5958,5671,6275⟩
+  | .unknown => none
+
+/-- Agency's two prior-payment fields on the claim at this processing event. -/
+structure AgencyTotals where
+  knownOn : Nat
+  payments : Nat
+  outliers : Nat
+  deriving Repr
+
+private def applyAgencyCap (amount cutoff : Nat) (prior : Option AgencyTotals) : Option Nat := do
+  if amount == 0 then return 0
+  let a ← prior
+  guard (a.knownOn ≤ cutoff && a.outliers ≤ a.payments)
+  -- CMS Pricer bypasses the cap check when either prior field is zero. The general manual
+  -- describes an annual ceiling. Leave that case for reconciliation when the readings diverge.
+  if a.outliers + amount ≤ halfUp a.payments 10 then return amount
+  if a.outliers == 0 then none else return 0
+
+structure OutlierPayment where
+  base : Payment
+  submittedUnits : Nat
+  includedUnits : Nat
+  imputedCost : Nat
+  fixedLoss : Nat
+  threshold : Nat
+  calculatedOutlier : Nat
+  payableOutlier : Option Nat
+  deriving Repr
+
+/-- Covered claim-level outlier, conditional on eligibility and dated records. A missing agency
+snapshot can withhold the capped amount without losing the claim-level calculation. -/
+def priceOutlier (sy sm sd ey em ed cutoff : Nat) (recordDate : Option Nat) (verified : Bool)
+    (quality : Quality) (weight threshold wage : Option Nat) (lines : List OutlierVisit)
+    (first : FirstVisit) (period : PeriodClass) (span : Option Nat)
+    (prior : Option AgencyTotals) : Option OutlierPayment := do
+  let beginDay := sy*10000 + sm*100 + sd
+  let throughDay := ey*10000 + em*100 + ed
+  let known ← recordDate
+  guard (throughDay ≤ known && known ≤ cutoff)
+  guard (lines.all (fun l => beginDay ≤ l.serviceDate && l.serviceDate ≤ throughDay &&
+    Rules.Enrollment.validDate (l.serviceDate / 10000) (l.serviceDate / 100 % 100)
+      (l.serviceDate % 100) && l.units > 0))
+  let visits := sumVisits lines (fun _ => 1)
+  let base ← price sy sm sd ey em ed verified quality weight threshold wage (some visits) first period span
+  -- For a PEP the input span is the first through last billable service date, inclusive.
+  if period == .transfer || period == .sameHhaReadmit then
+    let days ← span
+    let dates := lines.map (fun l => day2025 (l.serviceDate / 100 % 100) (l.serviceDate % 100))
+    let firstDay ← dates.min?
+    let lastDay ← dates.max?
+    guard (days == lastDay - firstDay + 1)
+  let (standardRate, _) ← rates quality
+  let r ← unitRates quality
+  let w ← wage
+  let v := periodUnits lines
+  let cost := geographic (v.aide*r.aide) w + geographic (v.mss*r.mss) w +
+    geographic (v.ot*r.ot) w + geographic (v.pt*r.pt) w +
+    geographic (v.sn*r.sn) w + geographic (v.slp*r.slp) w
+  let loss := geographic (halfUp (standardRate*35) 100) w
+  let limit := base.grossCents + loss
+  let amount := if base.branch == .lupa then 0 else halfUp ((cost - limit)*80) 100
+  return ⟨base, (lines.map OutlierVisit.units).sum, v.total, cost, loss, limit, amount,
+    applyAgencyCap amount cutoff prior⟩
+
+theorem exact_outlier_pool_is_payable :
+    applyAgencyCap 52160 20261209 (some ⟨20250601,1000000,47840⟩) = some 52160 ∧
+    applyAgencyCap 52160 20261209 (some ⟨20250601,1000000,47841⟩) = some 0 := by decide
+
+/-- Benefit Policy Manual step 4 reverses subtraction relative to §484.240(c). For costs
+over the threshold its signed difference is negative, while the regulatory excess is positive. -/
+theorem manual_step_four_reverses_sign (cost threshold : Int) (h : threshold < cost) :
+    threshold - cost < 0 ∧ 0 < cost - threshold := by omega
 
 end Rules.HomeHealth

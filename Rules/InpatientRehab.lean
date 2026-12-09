@@ -94,6 +94,61 @@ def calculate (days : Nat) (disposition : Disposition) (submitted : Cmg) (f : Fa
   return ⟨c, transfer, standard, federal, nearest (federal * f.lowIncome10000) 10000,
     nearest (federal * f.teaching10000) 10000⟩
 
+/-- The Pricer keeps the adjusted fixed loss in millionths of a dollar until after
+    it compares facility costs with the complete threshold. Its displayed threshold
+    truncates to cents. Early cent rounding can change the result. -/
+def outlierThresholdMicros (a : Amount) (f : Facility) : Nat :=
+  let labor := nearest (12043 * 744 * f.wage10000) 10
+  let nonLabor := 12043 * 256000
+  let fixedLoss := nearest ((labor + nonLabor) * f.rural10000 *
+    (10000 + f.lowIncome10000 + f.teaching10000)) 100000000
+  a.totalCents * 10000 + fixedLoss
+
+structure Outlier where
+  estimatedCostCents : Nat
+  thresholdMicros : Nat
+  outlierCents : Nat
+  prospectiveCents : Nat
+  deriving Repr, DecidableEq
+
+/-- Marginal payment at 80 percent of positive excess cost; Pricer indicator 1
+    suppresses this add-on. Indicator 0 pays the ordinary calculated amount. -/
+def outlierPayment (a : Amount) (f : Facility) (chargesCents ccr1000 : Nat)
+    (suppressed : Bool) : Except String Outlier := do
+  if ccr1000 == 0 || ccr1000 > 9999 || chargesCents > 999999999 then
+    throw "Covered charges and the effective IRF cost-to-charge ratio must fit the CMS claim fields."
+  let estimated := nearest (chargesCents * ccr1000) 1000
+  let threshold := outlierThresholdMicros a f
+  let extra := if suppressed then 0 else nearest (4 * (estimated * 10000 - threshold)) 50000
+  return ⟨estimated, threshold, extra, a.totalCents + extra⟩
+
+/-- A single or verified day-weighted historical CCR is compared with the
+    actual period CCR. The $500,000 test is strict and the 10-point test inclusive. -/
+def routineReconciliation (weightedPrior actual periodPaymentsCents : Nat) : Bool :=
+  decide (50000000 < periodPaymentsCents ∧
+    (weightedPrior + 100 ≤ actual ∨ actual + 100 ≤ weightedPrior))
+
+theorem reconciliation_threshold_boundaries :
+    routineReconciliation 400 500 50000000 = false ∧
+    routineReconciliation 400 500 50000001 = true ∧
+    routineReconciliation 400 301 50000001 = false ∧
+    routineReconciliation 400 300 50000001 = true := by decide +kernel
+
+/-- Amount credited to (positive) or debited from (negative) the provider before
+    the cost-report-wide time-value adjustment. The old value is from the paid claim. -/
+def reconciliationPrincipal (observed revised : Nat) : Int :=
+  (revised : Int) - (observed : Int)
+
+theorem unchanged_outlier_principal (paid : Nat) : reconciliationPrincipal paid paid = 0 := by
+  simp [reconciliationPrincipal]
+
+theorem near_threshold_cent_witness :
+    let a : Amount := ⟨⟨"0101", 7394, 8⟩, false, 1397983, 1192563, 76801, 0⟩
+    let f : Facility := ⟨true, 8025, 10000, 644, 0⟩
+    (outlierPayment a f 3991326 592 false).toOption.map Outlier.outlierCents = some 0 ∧
+    (outlierPayment a f 3991327 592 false).toOption.map Outlier.outlierCents = some 1 := by
+  decide +kernel
+
 example : (lengthOfStay 0 10 (.sameFacility 4 6)).toOption = some 8 := by decide +kernel
 example : (pricedCmg .expired 13 ⟨"0801", 18000, 12⟩).code = "5101" := by decide +kernel
 example : (pricedCmg .expired 16 ⟨"0101", 7394, 8⟩).code = "5104" := by decide +kernel

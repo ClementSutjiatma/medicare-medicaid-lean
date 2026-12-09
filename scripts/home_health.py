@@ -13,6 +13,7 @@ from zipfile import BadZipFile, ZipFile
 from payment_review import ROOT, read_registry, select
 
 METHOD = "medicare-home-health-pdgm-2025"
+OUTLIER = "medicare-home-health-outlier-2025"
 WEIGHTS = "hh-pdgm-weights-2025"
 WAGES = "hh-wage-2025"
 GROUP_MEMBER = "508 VERSION CY 2025 FINAL CASE-MIX WEIGHTS AND LUPA THRESHOLDS.csv"
@@ -81,17 +82,27 @@ def verified_lookup(cache, source, lookup, key):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--method", choices=[METHOD, OUTLIER], default=METHOD)
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--audience", choices=["reviewer", "public"], default="reviewer")
     for key in ("period-start", "period-end", "as-of", "hipps", "fips", "eligibility", "quality",
-                "visits", "first-visit", "period-class", "span-days"):
+                "first-visit", "period-class", "span-days"):
         parser.add_argument("--" + key, required=True)
+    for key in ("visits", "visit-lines", "claim-record", "agency-record", "prior-payments", "prior-outliers"):
+        parser.add_argument("--" + key)
     args = parser.parse_args(argv)
+    extras = ("visit_lines", "claim_record", "agency_record", "prior_payments", "prior_outliers")
+    if args.method == OUTLIER:
+        if args.visits is not None or any(getattr(args, k) is None for k in extras):
+            parser.error("For outliers supply visit lines, claim and agency records and both prior totals. "
+                         "Use unknown for missing evidence. Each line already represents one visit.")
+    elif args.visits is None or any(getattr(args, k) is not None for k in extras):
+        parser.error("For base payments supply --visits. Use the outlier method for dated visit lines.")
     if not re.fullmatch(r"[0-9A-Z]{5}", args.hipps) or not re.fullmatch(r"[0-9]{5}", args.fips):
         parser.error("Supply the assigned five-character HIPPS and five-digit end-of-period service FIPS.")
     events = {"period_start": args.period_start, "period_end": args.period_end}
     sources, methods = read_registry()
-    packet = select(methods[METHOD], sources, events, args.as_of, args.audience)
+    packet = select(methods[args.method], sources, events, args.as_of, args.audience)
     if packet["status"] != "sources_selected":
         print(json.dumps(packet, indent=2))
         return 3
@@ -107,9 +118,11 @@ def main(argv=None):
         print(json.dumps(packet | provenance | {"calculation_status": "unresolved",
                          "reason": "Late period classification conflicts with an initial/only period."}, indent=2))
         return 3
-    facts = {k: getattr(args, k) for k in ("eligibility", "quality", "visits", "first_visit", "period_class", "span_days")}
+    field_names = ("eligibility", "quality", "first_visit", "period_class", "span_days")
+    field_names += extras if args.method == OUTLIER else ("visits",)
+    facts = {k: getattr(args, k) for k in field_names}
     facts.update(weight_10000=g["weight_10000"], lupa_threshold=g["lupa_threshold"], wage_10000=w["wage_10000"])
-    command = [sys.executable, str(ROOT / "scripts/payment_review.py"), "calculate", METHOD,
+    command = [sys.executable, str(ROOT / "scripts/payment_review.py"), "calculate", args.method,
                "--as-of", args.as_of, "--audience", args.audience]
     for key, value in events.items():
         command.extend(["--event", f"{key}={value}"])

@@ -83,7 +83,7 @@ def read_registry(directory=REGISTRY):
             key = method["id"]
             if key in methods or not method["families"] or not set(method["families"]) <= FAMILIES:
                 raise ValueError(f"{key}: duplicate method or invalid program family")
-            if not method["requirements"] or not method["scope"] or not method["lean"]:
+            if not (method["requirements"] or method.get("source_series")) or not method["scope"] or not method["lean"]:
                 raise ValueError(f"{key}: missing method scope or dependencies")
             methods[key] = method
     for method in methods.values():
@@ -314,7 +314,7 @@ def main():
             if set(fields) != set(facts):
                 raise ValueError("Supply exactly these inputs: " + ", ".join(fields))
             context = json.dumps({"as_of": args.as_of, "events": events, "audience": args.audience})
-            cmd = ["lake", "env", "lean", "--run", "PaymentMain.lean", "review-context", context, name]
+            cmd = ["lake", "--quiet", "exe", "payments", "review-context", context, name]
             cmd.extend(str(facts[field]) for field in fields)
             run = subprocess.run(cmd, cwd=ROOT, stdout=subprocess.PIPE, text=True, check=True)
             result["calculations"].append({"case": label, "inputs": facts, "lean_output": run.stdout.strip()})

@@ -154,3 +154,17 @@
 'Rules.AdditionalCrossover.minnesota_manual_example' does not depend on any axioms
 'Rules.AdditionalCrossover.alabama_hospital_percentage' does not depend on any axioms
 'Rules.AdditionalCrossover.ohio_third_party_and_discretion' does not depend on any axioms
+'Rules.PreventableConditions.postdischarge_treatment_has_ordinary_review' does not depend on any axioms
+'Rules.PreventableConditions.preexisting_never_reduces_this_provider' does not depend on any axioms
+'Rules.PreventableConditions.review_flag_is_separate_from_payment' does not depend on any axioms
+'Rules.SnfPDPM.daily_factor_boundaries' does not depend on any axioms
+'Rules.SnfPDPM.b20_group_cases' does not depend on any axioms
+'Rules.SnfPDPM.urban_day_three_witness' does not depend on any axioms
+'Rules.SnfPDPM.missouri_wage_correction_witness' does not depend on any axioms
+'Rules.EasternCrossover.uncovered_service_uses_eighty_percent' does not depend on any axioms
+'Rules.EasternCrossover.nj_insurer_limits_remaining_share' does not depend on any axioms
+'Rules.EasternCrossover.ma_january_transport_and_cutoff' does not depend on any axioms
+'Rules.EasternCrossover.illinois_allowed_in_paid_field_witness' does not depend on any axioms
+'Rules.HomeHealthValue.neutral_preserves_cents' depends on axioms: [propext, Quot.sound]
+'Rules.HomeHealthValue.disagreeing_factors_withhold' depends on axioms: [propext]
+'Rules.HomeHealthValue.separate_rounding_changes_payment' does not depend on any axioms

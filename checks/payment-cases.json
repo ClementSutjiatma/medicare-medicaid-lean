@@ -2258,5 +2258,486 @@
         "outpatient_percentage_bps": "unknown"
       }
     }
+  },
+  "medicare-surgical-error-lines": {
+    "events": {
+      "incident": "2025-10-10",
+      "service": "2025-10-11"
+    },
+    "examples": {
+      "related care during same hospitalization": {
+        "facts_record": "2025-10-11/synthetic-clinical-record",
+        "original_medicare": "yes",
+        "event": "wrong-body-part",
+        "invasive": "yes",
+        "consent_mismatch": "yes",
+        "procedure_not_needed": "unknown",
+        "exception": "none",
+        "line_relation": "related-same-stay",
+        "valid_liability_notice": "no"
+      },
+      "ordinary review after discharge": {
+        "facts_record": "2025-10-11/synthetic-clinical-record",
+        "original_medicare": "yes",
+        "event": "wrong-body-part",
+        "invasive": "yes",
+        "consent_mismatch": "yes",
+        "procedure_not_needed": "unknown",
+        "exception": "none",
+        "line_relation": "after-discharge",
+        "valid_liability_notice": "no"
+      },
+      "qualifying operative change": {
+        "facts_record": "2025-10-11/synthetic-clinical-record",
+        "original_medicare": "yes",
+        "event": "wrong-body-part",
+        "invasive": "yes",
+        "consent_mismatch": "yes",
+        "procedure_not_needed": "unknown",
+        "exception": "qualifying-operative-change",
+        "line_relation": "related-same-stay",
+        "valid_liability_notice": "no"
+      }
+    }
+  },
+  "medicaid-ppc-federal": {
+    "events": {
+      "service": "2025-10-10"
+    },
+    "examples": {
+      "listed inpatient HAC": {
+        "facts_record": "2025-10-11/synthetic-review",
+        "condition": "hospital-acquired",
+        "preexisting_for_this_provider": "no",
+        "state_plan_match": "yes",
+        "inpatient": "yes",
+        "medicare_selected_hac": "yes",
+        "pediatric_or_obstetric_joint_replacement_dvt_pe": "no",
+        "other_state_criteria": "unknown"
+      },
+      "pediatric joint replacement DVT or PE": {
+        "facts_record": "2025-10-11/synthetic-review",
+        "condition": "hospital-acquired",
+        "preexisting_for_this_provider": "no",
+        "state_plan_match": "yes",
+        "inpatient": "yes",
+        "medicare_selected_hac": "yes",
+        "pediatric_or_obstetric_joint_replacement_dvt_pe": "yes",
+        "other_state_criteria": "unknown"
+      },
+      "condition predated this provider": {
+        "facts_record": "2025-10-11/synthetic-review",
+        "condition": "hospital-acquired",
+        "preexisting_for_this_provider": "yes",
+        "state_plan_match": "yes",
+        "inpatient": "yes",
+        "medicare_selected_hac": "yes",
+        "pediatric_or_obstetric_joint_replacement_dvt_pe": "no",
+        "other_state_criteria": "unknown"
+      }
+    }
+  },
+  "fl-medicaid-outpatient-ppc-201207": {
+    "events": {
+      "service": "2012-07-15"
+    },
+    "examples": {
+      "isolated increase with N indicator": {
+        "facts_record": "2012-07-16/synthetic-review",
+        "condition": "wrong-body-part",
+        "preexisting_for_this_provider": "no",
+        "state_plan_match": "yes",
+        "florida_outpatient_ffs": "yes",
+        "poa": "N",
+        "otherwise_payable_cents": 15000,
+        "without_condition_cents": 10000,
+        "directly_attributable_cents": 3000
+      },
+      "documented preexisting and Y indicator": {
+        "facts_record": "2012-07-16/synthetic-review",
+        "condition": "wrong-body-part",
+        "preexisting_for_this_provider": "yes",
+        "state_plan_match": "yes",
+        "florida_outpatient_ffs": "yes",
+        "poa": "Y",
+        "otherwise_payable_cents": 15000,
+        "without_condition_cents": 10000,
+        "directly_attributable_cents": 3000
+      },
+      "U indicator with unresolved onset": {
+        "facts_record": "2012-07-16/synthetic-review",
+        "condition": "wrong-body-part",
+        "preexisting_for_this_provider": "unknown",
+        "state_plan_match": "yes",
+        "florida_outpatient_ffs": "yes",
+        "poa": "U",
+        "otherwise_payable_cents": 15000,
+        "without_condition_cents": 10000,
+        "directly_attributable_cents": 3000
+      }
+    }
+  },
+  "medicare-snf-pdpm-fy2025": {
+    "events": {
+      "through": "2025-01-15"
+    },
+    "examples": {
+      "urban3": {
+        "from_day": "2025-01-15",
+        "hipps": "AAAD1",
+        "prior_days": 2,
+        "units": 1,
+        "location": "urban",
+        "quality": "full",
+        "b20": "absent",
+        "wage_10000": 8025,
+        "vbp_100b": 100000000000,
+        "facts_record": "2025-01-15/synthetic-covered-line",
+        "ordinary_facts": "yes"
+      },
+      "urban4": {
+        "from_day": "2025-01-15",
+        "hipps": "AAAD1",
+        "prior_days": 3,
+        "units": 1,
+        "location": "urban",
+        "quality": "full",
+        "b20": "absent",
+        "wage_10000": 8025,
+        "vbp_100b": 100000000000,
+        "facts_record": "2025-01-15/synthetic-covered-line",
+        "ordinary_facts": "yes"
+      },
+      "urban21": {
+        "from_day": "2025-01-15",
+        "hipps": "AAAD1",
+        "prior_days": 20,
+        "units": 1,
+        "location": "urban",
+        "quality": "full",
+        "b20": "absent",
+        "wage_10000": 8025,
+        "vbp_100b": 100000000000,
+        "facts_record": "2025-01-15/synthetic-covered-line",
+        "ordinary_facts": "yes"
+      },
+      "lastday": {
+        "from_day": "2025-01-13",
+        "hipps": "AAAD1",
+        "prior_days": 99,
+        "units": 3,
+        "location": "urban",
+        "quality": "full",
+        "b20": "absent",
+        "wage_10000": 8025,
+        "vbp_100b": 100000000000,
+        "facts_record": "2025-01-15/synthetic-covered-line",
+        "ordinary_facts": "yes"
+      },
+      "aids": {
+        "from_day": "2025-01-15",
+        "hipps": "AAAD1",
+        "prior_days": 2,
+        "units": 1,
+        "location": "urban",
+        "quality": "full",
+        "b20": "present",
+        "wage_10000": 8025,
+        "vbp_100b": 100000000000,
+        "facts_record": "2025-01-15/synthetic-covered-line",
+        "ordinary_facts": "yes"
+      },
+      "rural": {
+        "from_day": "2025-01-08",
+        "hipps": "DCHF0",
+        "prior_days": 20,
+        "units": 8,
+        "location": "rural",
+        "quality": "full",
+        "b20": "absent",
+        "wage_10000": 6471,
+        "vbp_100b": 98025648420,
+        "facts_record": "2025-01-15/synthetic-covered-line",
+        "ordinary_facts": "yes"
+      },
+      "qrp-aids": {
+        "from_day": "2025-01-15",
+        "hipps": "AAAE0",
+        "prior_days": 20,
+        "units": 1,
+        "location": "urban",
+        "quality": "reduced",
+        "b20": "present",
+        "wage_10000": 8025,
+        "vbp_100b": 100000000000,
+        "facts_record": "2025-01-15/synthetic-covered-line",
+        "ordinary_facts": "yes"
+      }
+    }
+  },
+  "il-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "covered professional": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "il-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9500"
+      },
+      "Medicare-only ceiling": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "il-qmb-plus",
+        "service_class": "verified-medicare-only",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "2000",
+        "coinsurance": "1600",
+        "medicare_for_state": "6400",
+        "medicare_cash": "6400",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      },
+      "verified listed pharmacy product": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "il-qmb-plus",
+        "service_class": "verified-listed-pharmacy-or-dme",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "ma-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "covered professional": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ma-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9500"
+      },
+      "ground ambulance": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ma-qmb-plus",
+        "service_class": "ground-ambulance",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "ma-qmb-ground-ambulance-2024": {
+    "events": {
+      "service": "2024-01-12"
+    },
+    "examples": {
+      "ground ambulance after effective date": {
+        "coverage_from": "2024-01-01",
+        "coverage_through": "2024-12-31",
+        "program": "ma-qmb-plus",
+        "service_class": "ground-ambulance",
+        "ordinary_facts": "yes",
+        "facts_record": "2024-02-05/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "nj-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "physician after other insurer": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "nj-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "600",
+        "medicaid_fee": "9500"
+      },
+      "ground ambulance": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "nj-qmb-plus",
+        "service_class": "ground-ambulance",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "pa-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "covered professional": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "pa-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9500"
+      },
+      "Medicare-only ceiling": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "pa-qmb-plus",
+        "service_class": "verified-medicare-only",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "2000",
+        "coinsurance": "1600",
+        "medicare_for_state": "6400",
+        "medicare_cash": "6400",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "medicare-home-health-value-2025": {
+    "events": {
+      "period_start": "2025-05-01",
+      "period_end": "2025-05-30"
+    },
+    "examples": {
+      "published agency reduction": {
+        "claim_ccn": "017000",
+        "public_ccn": "017000",
+        "psf_ccn": "017000",
+        "adjustment_status": "numeric",
+        "public_factor_100000": "99771",
+        "psf_factor_100000": "99771",
+        "performance_year": "2023",
+        "payment_year": "2025",
+        "factor_known": "2026-12-09",
+        "eligibility": "verified",
+        "quality": "met",
+        "weight_10000": "10912",
+        "lupa_threshold": "4",
+        "wage_10000": "8475",
+        "visit_lines": "2025-05-01/sn/16,2025-05-05/sn/16,2025-05-12/sn/16,2025-05-19/sn/16",
+        "first_visit": "subsequent",
+        "period_class": "standard",
+        "span_days": "30",
+        "claim_record": "2025-06-01/example-hh",
+        "agency_record": "2025-06-01/example-ledger",
+        "prior_payments": "1000000",
+        "prior_outliers": "47840"
+      },
+      "contradictory agency sources": {
+        "claim_ccn": "027006",
+        "public_ccn": "027006",
+        "psf_ccn": "027006",
+        "adjustment_status": "numeric",
+        "public_factor_100000": "101655",
+        "psf_factor_100000": "101654",
+        "performance_year": "2023",
+        "payment_year": "2025",
+        "factor_known": "2026-12-09",
+        "eligibility": "verified",
+        "quality": "met",
+        "weight_10000": "10912",
+        "lupa_threshold": "4",
+        "wage_10000": "8475",
+        "visit_lines": "2025-05-01/sn/16,2025-05-05/sn/16,2025-05-12/sn/16,2025-05-19/sn/16",
+        "first_visit": "subsequent",
+        "period_class": "standard",
+        "span_days": "30",
+        "claim_record": "2025-06-01/example-hh",
+        "agency_record": "2025-06-01/example-ledger",
+        "prior_payments": "1000000",
+        "prior_outliers": "47840"
+      },
+      "no agency factor evidence": {
+        "claim_ccn": "017000",
+        "public_ccn": "017000",
+        "psf_ccn": "017000",
+        "adjustment_status": "numeric",
+        "public_factor_100000": "99771",
+        "psf_factor_100000": "99771",
+        "performance_year": "2023",
+        "payment_year": "2025",
+        "factor_known": "unknown",
+        "eligibility": "verified",
+        "quality": "met",
+        "weight_10000": "10912",
+        "lupa_threshold": "4",
+        "wage_10000": "8475",
+        "visit_lines": "2025-05-01/sn/16,2025-05-05/sn/16,2025-05-12/sn/16,2025-05-19/sn/16",
+        "first_visit": "subsequent",
+        "period_class": "standard",
+        "span_days": "30",
+        "claim_record": "2025-06-01/example-hh",
+        "agency_record": "2025-06-01/example-ledger",
+        "prior_payments": "1000000",
+        "prior_outliers": "47840"
+      }
+    }
   }
 }

@@ -155,3 +155,17 @@ import Rules
 #print axioms Rules.AdditionalCrossover.minnesota_manual_example
 #print axioms Rules.AdditionalCrossover.alabama_hospital_percentage
 #print axioms Rules.AdditionalCrossover.ohio_third_party_and_discretion
+#print axioms Rules.PreventableConditions.postdischarge_treatment_has_ordinary_review
+#print axioms Rules.PreventableConditions.preexisting_never_reduces_this_provider
+#print axioms Rules.PreventableConditions.review_flag_is_separate_from_payment
+#print axioms Rules.SnfPDPM.daily_factor_boundaries
+#print axioms Rules.SnfPDPM.b20_group_cases
+#print axioms Rules.SnfPDPM.urban_day_three_witness
+#print axioms Rules.SnfPDPM.missouri_wage_correction_witness
+#print axioms Rules.EasternCrossover.uncovered_service_uses_eighty_percent
+#print axioms Rules.EasternCrossover.nj_insurer_limits_remaining_share
+#print axioms Rules.EasternCrossover.ma_january_transport_and_cutoff
+#print axioms Rules.EasternCrossover.illinois_allowed_in_paid_field_witness
+#print axioms Rules.HomeHealthValue.neutral_preserves_cents
+#print axioms Rules.HomeHealthValue.disagreeing_factors_withhold
+#print axioms Rules.HomeHealthValue.separate_rounding_changes_payment

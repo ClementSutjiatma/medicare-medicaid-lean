@@ -1,3 +1,7 @@
+import Rules.HomeHealthValueCLI
+import Rules.EasternCrossoverCLI
+import Rules.SnfPDPMCLI
+import Rules.PreventableConditionsCLI
 import Rules.AdditionalCrossoverCLI
 import Rules.LungScreeningCLI
 import Rules.PacificCrossoverCLI
@@ -74,6 +78,10 @@ private def resources : String → IO FederalCare.AlternateResources
 
 private def calculate (args : List String) : IO Unit := do
   match args with
+  | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
+  | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args
+  | "medicare-home-health-value-2025" :: _ => runHomeHealthValue args
+  | "medicare-surgical-error-lines" :: _ | "medicaid-ppc-federal" :: _ | "fl-medicaid-outpatient-ppc-201207" :: _ => runPreventableConditions args
   | "al-qmb-part-b-crossover" :: _ | "mn-qmb-part-b-crossover" :: _ | "oh-qmb-part-b-hospital-crossover" :: _ => runAdditionalCrossover args
   | "medicare-ldct-screening" :: _ | "medicare-ldct-global-price-2025-jan" :: _ | "medicare-ldct-transition-review" :: _ => runLungScreening args
   | "ca-qmb-part-b-crossover" :: _ | "wa-qmb-part-b-crossover" :: _ => runPacificCrossover args

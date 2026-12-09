@@ -11,6 +11,7 @@ from pathlib import Path
 from zipfile import BadZipFile, ZipFile
 
 from payment_review import ROOT, read_registry, select
+from home_health_factors import METHOD as VALUE, PDC, PSF, verified_rows
 
 METHOD = "medicare-home-health-pdgm-2025"
 OUTLIER = "medicare-home-health-outlier-2025"
@@ -82,17 +83,23 @@ def verified_lookup(cache, source, lookup, key):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--method", choices=[METHOD, OUTLIER], default=METHOD)
+    parser.add_argument("--method", choices=[METHOD, OUTLIER, VALUE], default=METHOD)
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--audience", choices=["reviewer", "public"], default="reviewer")
     for key in ("period-start", "period-end", "as-of", "hipps", "fips", "eligibility", "quality",
                 "first-visit", "period-class", "span-days"):
         parser.add_argument("--" + key, required=True)
+    parser.add_argument("--ccn", help="Six-digit agency CCN, required for the HHVBP method.")
     for key in ("visits", "visit-lines", "claim-record", "agency-record", "prior-payments", "prior-outliers"):
         parser.add_argument("--" + key)
     args = parser.parse_args(argv)
     extras = ("visit_lines", "claim_record", "agency_record", "prior_payments", "prior_outliers")
-    if args.method == OUTLIER:
+    if args.method == VALUE:
+        if not re.fullmatch(r"[0-9]{6}", args.ccn or ""):
+            parser.error("For HHVBP supply the six-digit agency CCN.")
+    elif args.ccn is not None:
+        parser.error("--ccn applies to the HHVBP method.")
+    if args.method in {OUTLIER, VALUE}:
         if args.visits is not None or any(getattr(args, k) is None for k in extras):
             parser.error("For outliers supply visit lines, claim and agency records and both prior totals. "
                          "Use unknown for missing evidence. Each line already represents one visit.")
@@ -119,9 +126,20 @@ def main(argv=None):
                          "reason": "Late period classification conflicts with an initial/only period."}, indent=2))
         return 3
     field_names = ("eligibility", "quality", "first_visit", "period_class", "span_days")
-    field_names += extras if args.method == OUTLIER else ("visits",)
+    field_names += extras if args.method in {OUTLIER, VALUE} else ("visits",)
     facts = {k: getattr(args, k) for k in field_names}
     facts.update(weight_10000=g["weight_10000"], lupa_threshold=g["lupa_threshold"], wage_10000=w["wage_10000"])
+    if args.method == VALUE:
+        factor = verified_rows(args.cache, selected, args.period_end, args.ccn)[args.ccn]
+        provenance["official_provider_factor"] = factor
+        if factor["status"] != "matched":
+            print(json.dumps(packet | provenance | {"calculation_status": "agency_factor_unresolved"}, indent=2))
+            return 3
+        public = factor["publication"]
+        facts.update(claim_ccn=args.ccn, public_ccn=public["ccn"], psf_ccn=args.ccn, adjustment_status=public["status"],
+                     public_factor_100000=public["factor_100000"], psf_factor_100000=factor["psf_factor_100000"],
+                     performance_year=2023, payment_year=2025,
+                     factor_known=max(selected[k]["available_by"]["date"] for k in [PDC, PSF, "hh-value-psf-field30"]))
     command = [sys.executable, str(ROOT / "scripts/payment_review.py"), "calculate", args.method,
                "--as-of", args.as_of, "--audience", args.audience]
     for key, value in events.items():

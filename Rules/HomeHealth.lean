@@ -37,6 +37,11 @@ private def halfUp (n d : Nat) : Nat := (2 * n + d) / (2 * d)
 private def geographic (cents wage : Nat) : Nat :=
   halfUp (cents * 749 * wage) 10000000 + halfUp (cents * 251) 1000
 
+private def lupaLines (v r : Visits) (wage : Nat) : List Nat :=
+  [geographic (v.aide * r.aide) wage, geographic (v.mss * r.mss) wage,
+   geographic (v.ot * r.ot) wage, geographic (v.pt * r.pt) wage,
+   geographic (v.sn * r.sn) wage, geographic (v.slp * r.slp) wage]
+
 private def lupa (v r : Visits) (first : FirstVisit) (wage : Nat) : Option Payment := do
   let premiumBase ← match first with
     | .subsequent => some 0
@@ -46,10 +51,7 @@ private def lupa (v r : Visits) (first : FirstVisit) (wage : Nat) : Option Payme
     | .slp => if v.slp > 0 then some (halfUp (r.slp * 6696) 10000) else none
     | .unknown => none
   let premium := geographic premiumBase wage
-  let byLine := geographic (v.aide * r.aide) wage + geographic (v.mss * r.mss) wage
-    + geographic (v.ot * r.ot) wage + geographic (v.pt * r.pt) wage
-    + geographic (v.sn * r.sn) wage + geographic (v.slp * r.slp) wage
-  return ⟨.lupa, byLine + premium, premium⟩
+  return ⟨.lupa, (lupaLines v r wage).sum + premium, premium⟩
 
 /-- Called only after both dates have been validated as dates in CY 2025, which has 365 days. -/
 private def day2025 (month day : Nat) : Nat :=
@@ -182,6 +184,7 @@ private def applyAgencyCap (amount cutoff : Nat) (prior : Option AgencyTotals) :
 
 structure OutlierPayment where
   base : Payment
+  regularLupaLines : List Nat
   submittedUnits : Nat
   includedUnits : Nat
   imputedCost : Nat
@@ -213,7 +216,7 @@ def priceOutlier (sy sm sd ey em ed cutoff : Nat) (recordDate : Option Nat) (ver
     let firstDay ← dates.min?
     let lastDay ← dates.max?
     guard (days == lastDay - firstDay + 1)
-  let (standardRate, _) ← rates quality
+  let (standardRate, visitRates) ← rates quality
   let r ← unitRates quality
   let w ← wage
   let v := periodUnits lines
@@ -223,7 +226,8 @@ def priceOutlier (sy sm sd ey em ed cutoff : Nat) (recordDate : Option Nat) (ver
   let loss := geographic (halfUp (standardRate*35) 100) w
   let limit := base.grossCents + loss
   let amount := if base.branch == .lupa then 0 else halfUp ((cost - limit)*80) 100
-  return ⟨base, (lines.map OutlierVisit.units).sum, v.total, cost, loss, limit, amount,
+  let regular := if base.branch == .lupa then lupaLines visits visitRates w else []
+  return ⟨base, regular, (lines.map OutlierVisit.units).sum, v.total, cost, loss, limit, amount,
     applyAgencyCap amount cutoff prior⟩
 
 theorem exact_outlier_pool_is_payable :

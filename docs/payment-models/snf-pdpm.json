@@ -1,0 +1,393 @@
+{
+  "sources": [
+    {
+      "id": "snf-ssa1888-2024",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395yy.pdf",
+      "edition": "42 USC 1395yy, 2024 US Code",
+      "issuer": "United States Congress / GPO",
+      "role": "statute",
+      "pinpoint": "§1888(e) federal per diem, classifications, geographic wages and quality reporting; §1888(h) value-based purchasing.",
+      "sha256": "fac5d29a656b5dd10df7c25692f5475f338631dbe4cff9ff420f0ef9a2197b6b",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-413j-2024",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-part413-subpartJ.pdf",
+      "edition": "42 CFR part 413 subpart J, October 1, 2024 annual edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "§§413.333, 413.337, 413.338, 413.343 and 413.360. Rates, case mix, geographically adjusted payment and VBP.",
+      "sha256": "63bc2c345a4ba7a7f59632bec2c7354adf7316ee1a86d1f9ecd53bf6852899e2",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-fy2025-fr",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-06/pdf/2024-16907.pdf",
+      "edition": "CMS-1802-F, 89 FR 64048, August 6, 2024",
+      "issuer": "CMS / GPO",
+      "role": "final_rule",
+      "pinpoint": "Tables 3–6 and §III.D–E; FY 2025 urban/rural component rates, group tables, wage adjustment and 72.0% labor share.",
+      "sha256": "1a80813c3f8cf173baa3c90433c4adccc3c32fa399beb77ec5679e22525d4eab",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2024-08-06",
+        "evidence": "Published Federal Register issue."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-fy2025-cn",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-02/pdf/2024-22504.pdf",
+      "edition": "CMS-1802-CN, 89 FR 80132, October 2, 2024",
+      "issuer": "CMS / GPO",
+      "role": "correction",
+      "pinpoint": "SNF correction, discussion of omitted rural Missouri hospital wage data; unchanged federal per diem rates. The SNF notice begins on the first PDF page after the preceding IRF notice.",
+      "sha256": "7dbc4d57eb3d329156215bd2ebeb1530864e8c9b5eed9cd533b43e2a3670c713",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2024-10-02",
+        "evidence": "Published Federal Register issue."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-cn-inspection",
+      "url": "https://public-inspection.federalregister.gov/2024-22504.pdf",
+      "edition": "CMS-1802-CN public inspection copy, FR Doc. 2024-22504",
+      "issuer": "CMS / GPO",
+      "role": "public_inspection",
+      "pinpoint": "OFR filing stamp on p. 7, September 27, 2024, 4:15 p.m. The corrected rule applies October 1 and the publication date is October 2.",
+      "sha256": "32d00aa245ff2d8754a6da23dee3f172cd39700349d083ca98710431d5238c63",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2024-09-27",
+        "evidence": "OFR date stamp on the public inspection copy: filed 9/27/2024 at 4:15 p.m., publication 10/2/2024."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-component-rates-fy2025",
+      "url": "https://www.cms.gov/files/zip/fy-2025-pdpm-case-mix-adjusted-federal-rates-and-associated-indexes.zip",
+      "edition": "FY 2025 SNF Tables 5 and 6",
+      "issuer": "CMS",
+      "role": "rate_table",
+      "pinpoint": "Urban and Rural 508 CSVs. PT/OT share first HIPPS letter; SLP, nursing and NTA use distinct letters and component rates.",
+      "sha256": "dbc5129d91f46009c262ff1f929fe154d425a365d0ec722f58f8faf517e7fe19",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-wages-fy2025-cn",
+      "url": "https://www.cms.gov/files/zip/cms-1802-cn-wage-index-tables-fy-2025-correction-notice.zip",
+      "edition": "FY 2025 SNF wage files, correction notice",
+      "issuer": "CMS",
+      "role": "rate_table",
+      "pinpoint": "CMS-1802-CN, Tables A and B in 508 Compliant Files, unique area rows and rural Missouri (26).",
+      "sha256": "c8d21ce608a1a4f71626572b378cf3b40924ecdf8df65e171c971e5173da1d2e",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-wages-fy2025-original",
+      "url": "https://www.cms.gov/files/zip/cms-1802-f-wage-index-tables-fy-2025-final-revised-9/28/24.zip",
+      "edition": "CMS-1802-F wage archive labeled revised September 28, 2024",
+      "issuer": "CMS",
+      "role": "rate_table",
+      "pinpoint": "Table B has 0.7887 for rural Missouri; compared with the correction-notice archive at 0.7941. This is a historical comparison only.",
+      "sha256": "367f265b19bc9e23e4d201aacd3f32834cf20592fccdaff325ce803c0cb690e5",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-psf-oct2025",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/prospmedicarefeesvcpmtgen/downloads/snf-psf-text.zip",
+      "edition": "Historical inpatient Provider Specific File for SNFs, October 1, 2025 export",
+      "issuer": "CMS",
+      "role": "provider_file",
+      "pinpoint": "IPSF_SNF_2025-10-01.csv, dated provider row, CCN, actual CBSA, PPS blend, VBP adjustment, supplemental wage flag/prior value, special wage and termination.",
+      "sha256": "53f57283d2ffc2e83dac3d1d2e52fd83c762cba30de4f8e75b3f52049ea4c13f",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-cr4409",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/2019Downloads/R4409CP.pdf",
+      "edition": "Pub. 100-04, Rev. 4409, CR 11454",
+      "issuer": "CMS",
+      "role": "manual",
+      "pinpoint": "Ch. 6 §30.4.1 and §30.4.3(B), SNF Pricer inputs, five-character HIPPS, default, PDPM count and diagnosis-driven HIV/AIDS nursing and NTA reassignment.",
+      "sha256": "9f06830153916e36bd10dec0768b19c8ad5e2c3cea5ec279026058d204054047",
+      "effective_from": "2019-11-05",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      },
+      "issued_on": "2019-10-04",
+      "implementation_on": "2019-11-05"
+    },
+    {
+      "id": "snf-pdpm-vpd-worksheet",
+      "url": "https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/SNFPPS/Downloads/SNF_PDPM_Classification_Walkthrough_v2.pdf",
+      "edition": "CMS PDPM calculation worksheet",
+      "issuer": "CMS",
+      "role": "guidance",
+      "pinpoint": "Tables 15 and 16 (p. 37), PT/OT and NTA variable per diem; p. 38 component combination.",
+      "sha256": "1df82c55e087c764acd4e9359d9acdcfc183ccabf869e2c31d2f4992cf42d9ed",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-vbp-fy2025",
+      "url": "https://www.cms.gov/files/document/fy-2025-snf-vbp-program-fact-sheet.pdf",
+      "edition": "CMS SNF VBP FY 2025 fact sheet",
+      "issuer": "CMS",
+      "role": "guidance",
+      "pinpoint": "P. 2, application of provider incentive multiplier to wage-adjusted per diem.",
+      "sha256": "d73f9b2c2dbd06298d8e95e5ecce4da704cfbf445a9188df66d8a85f7c0114e4",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-pricer-source-fy2025",
+      "url": "https://www.cms.gov/files/zip/snf-pricer-2027-0-v2-7-1-java-source-code.zip",
+      "edition": "SNF Java Pricer 2027.0 v2.7.1, FY 2025 path",
+      "issuer": "CMS",
+      "role": "implementation",
+      "pinpoint": "Snf2025PricerContext, rate selection, CalculateUtilizationDays, CalculateTotalPaymentRate and ApplyValueBasedPurchasingMultiplier. Four FY 2025 component rate CSVs supply full/reduced and B20 permutations.",
+      "sha256": "49830de84630004e4c379200eba1808101ff58b1e9eb553c2c31163d5c6f3e1d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "snf-pricer-binary-fy2025",
+      "url": "https://www.cms.gov/files/zip/snf-pricer-2027-0-v2-7-1-executable-jar.zip",
+      "edition": "CMS SNF executable 2027.0 v2.7.1, calculation version 2025.0",
+      "issuer": "CMS",
+      "role": "implementation_validation",
+      "pinpoint": "/v2/price-claim checked on 11 synthetic paid cases using historical October 1, 2025 PSF export and a controlled correction comparison.",
+      "sha256": "bd40da4e677aabd8c97f1671f74b7fc80dbd25ef0e2fbf9fce7c55e66b2f864a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The final day of the covered claim segment must be in FY 2025; the whole segment must fall within that FY and the effective provider record. The legal review window is independent of access to the file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact archive retrieved from the public issuer on December 9, 2026. Earlier access to these bytes unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed this precise source on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-snf-pdpm-fy2025",
+      "title": "FY 2025 SNF Patient Driven Payment Model covered facility line",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.SnfPDPM.price",
+      "lean_date_arguments": [
+        "through"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "from_day",
+        "hipps",
+        "prior_days",
+        "units",
+        "location",
+        "quality",
+        "b20",
+        "wage_10000",
+        "vbp_100b",
+        "facts_record",
+        "ordinary_facts"
+      ],
+      "requirements": [
+        {
+          "source": "snf-ssa1888-2024",
+          "event": "through"
+        },
+        {
+          "source": "snf-413j-2024",
+          "event": "through"
+        },
+        {
+          "source": "snf-fy2025-fr",
+          "event": "through"
+        },
+        {
+          "source": "snf-fy2025-cn",
+          "event": "through"
+        },
+        {
+          "source": "snf-component-rates-fy2025",
+          "event": "through"
+        },
+        {
+          "source": "snf-wages-fy2025-cn",
+          "event": "through"
+        },
+        {
+          "source": "snf-psf-oct2025",
+          "event": "through"
+        },
+        {
+          "source": "snf-cr4409",
+          "event": "through"
+        },
+        {
+          "source": "snf-pdpm-vpd-worksheet",
+          "event": "through"
+        },
+        {
+          "source": "snf-vbp-fy2025",
+          "event": "through"
+        },
+        {
+          "source": "snf-pricer-source-fy2025",
+          "event": "through"
+        }
+      ],
+      "validation_sources": [
+        "snf-pricer-binary-fy2025",
+        "snf-wages-fy2025-original",
+        "snf-cn-inspection"
+      ],
+      "scope": "One ordinary fee-for-service Original Medicare SNF Part A line (revenue 0022), verified case-mix groups in the submitted HIPPS, prior PDPM days and covered units, reviewed FY2025 throughout. Includes 5 paid components, non-case-mix, days 1–100, applicable B20 nursing and NTA adjustments, QRP-adjusted dollars, geography with the 5% cap, provider VBP. The facility lookup covers non-waiver type-38 SNFs, a single fiscal-year PSF row across the segment. Requires established qualifying SNF care, documented admission and interruption/restart decision, Medicare coverage/benefit days, an appropriate default code if submitted, and a complete dated record. Gross PPS line only. Remaining settlements including coinsurance, sequestration, Medicare Secondary Payer and separate billing require additional facts."
+    }
+  ]
+}

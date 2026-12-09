@@ -88,6 +88,26 @@
       {
         "method": "oh-qmb-part-b-hospital-crossover",
         "scope": "§1902(n) payment-in-full protection for the represented full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "il-qmb-part-b-crossover",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "ma-qmb-part-b-crossover",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "ma-qmb-ground-ambulance-2024",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "nj-qmb-part-b-crossover",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "pa-qmb-part-b-crossover",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
       }
     ],
     "SSA § 1848": [
@@ -578,6 +598,10 @@
       {
         "method": "medicare-home-health-outlier-2025",
         "scope": "§1895(b)(5) high-cost outliers, agency cap and CY2025 review."
+      },
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "§1895 payment forms the base of the expanded HHVBP adjustment."
       }
     ],
     "42 CFR 484.205": [
@@ -641,6 +665,64 @@
         "method": "medicare-home-health-outlier-2025",
         "scope": "§484.240(b)–(d), non-LUPA imputed costs above the case-mix or partial-period threshold."
       }
+    ],
+    "42 CFR 447.26": [
+      {
+        "method": "medicaid-ppc-federal",
+        "scope": "Federal PPC definitions, preexisting condition rule and FFP."
+      },
+      {
+        "method": "fl-medicaid-outpatient-ppc-201207",
+        "scope": "Florida approved outpatient PPC payment provision and selection indicator."
+      }
+    ],
+    "SSA § 1862": [
+      {
+        "method": "medicare-surgical-error-lines",
+        "scope": "NCDs 140.6 through 140.8 as applications of §1862(a)(1)(A), and related services."
+      }
+    ],
+    "SSA § 1888": [
+      {
+        "method": "medicare-snf-pdpm-fy2025",
+        "scope": "FY 2025 SNF PDPM gross covered-segment pricing, case mix, facility factors and separate access gate."
+      }
+    ],
+    "42 CFR 413.337": [
+      {
+        "method": "medicare-snf-pdpm-fy2025",
+        "scope": "FY 2025 SNF PDPM gross covered-segment pricing, case mix, facility factors and separate access gate."
+      }
+    ],
+    "42 CFR 413.338": [
+      {
+        "method": "medicare-snf-pdpm-fy2025",
+        "scope": "FY 2025 SNF PDPM gross covered-segment pricing, case mix, facility factors and separate access gate."
+      }
+    ],
+    "42 CFR 484.345": [
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "Definitions, applicable percentage, performance and payment years."
+      }
+    ],
+    "42 CFR 484.350": [
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "Participation of Medicare-certified agencies and the new-agency rule."
+      }
+    ],
+    "42 CFR 484.365": [
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "CMS-issued adjustment within the applicable percentage, from the agency performance cohort."
+      }
+    ],
+    "42 CFR 484.370": [
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "Multiply the otherwise payable final claim by the annual percentage. Report the signed difference."
+      }
     ]
   },
   "jurisdictions": {
@@ -667,7 +749,13 @@
     "wa-qmb-part-b-crossover": "Washington",
     "al-qmb-part-b-crossover": "Alabama",
     "mn-qmb-part-b-crossover": "Minnesota",
-    "oh-qmb-part-b-hospital-crossover": "Ohio"
+    "oh-qmb-part-b-hospital-crossover": "Ohio",
+    "fl-medicaid-outpatient-ppc-201207": "Florida",
+    "il-qmb-part-b-crossover": "Illinois",
+    "ma-qmb-part-b-crossover": "Massachusetts",
+    "ma-qmb-ground-ambulance-2024": "Massachusetts",
+    "nj-qmb-part-b-crossover": "New Jersey",
+    "pa-qmb-part-b-crossover": "Pennsylvania"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -931,7 +1019,53 @@
     "oh-oac-5160-2-25-202307": "state-materials",
     "hh-pricer-executable-260": "operational",
     "mn-spa-20-0016-cms-directory": "state-materials",
-    "mn-spa-20-0016-cms-linked-file": "state-materials"
+    "mn-spa-20-0016-cms-linked-file": "state-materials",
+    "never-r102ncd": "operational",
+    "never-r1819cp": "operational",
+    "never-cpm32-20260327": "operational",
+    "never-r189bp": "operational",
+    "ppc-fr2011": "federal-rules",
+    "ppc-44726-2025": "federal-rules",
+    "fl-spa-12-017-ppc": "state-materials",
+    "ppc-oig-a091802004": "operational",
+    "snf-ssa1888-2024": "statutes",
+    "snf-413j-2024": "federal-rules",
+    "snf-fy2025-fr": "federal-rules",
+    "snf-fy2025-cn": "federal-rules",
+    "snf-cn-inspection": "federal-rules",
+    "snf-component-rates-fy2025": "federal-rules",
+    "snf-wages-fy2025-cn": "federal-rules",
+    "snf-wages-fy2025-original": "federal-rules",
+    "snf-psf-oct2025": "operational",
+    "snf-cr4409": "operational",
+    "snf-pdpm-vpd-worksheet": "operational",
+    "snf-vbp-fy2025": "operational",
+    "snf-pricer-source-fy2025": "operational",
+    "snf-pricer-binary-fy2025": "operational",
+    "ma-qmb-1396an-2023": "statutes",
+    "ma-all-provider-bulletin-114": "state-materials",
+    "ma-acts-2023-ch54": "state-materials",
+    "ma-bulletin-387-ground-ambulance": "state-materials",
+    "ma-spa-24-0010-ground": "state-materials",
+    "ma-130-cmr-450-318": "state-materials",
+    "ma-spa-24-0042-ground": "state-materials",
+    "il-spa-15-0011-qmb": "state-materials",
+    "il-ch100-medicare-crossover": "state-materials",
+    "il-medi-crossover-field-error": "state-materials",
+    "pa-spa-97-08-cost-sharing": "state-materials",
+    "pa-code-1101-64-tpr": "state-materials",
+    "pa-mab-99-99-06-qmb": "state-materials",
+    "nj-supp1-419b-crossover": "state-materials",
+    "njac-10-54-4-1": "state-materials",
+    "nj-readoption-10-54-2026": "state-materials",
+    "hh-value-ssa1115a": "statutes",
+    "hh-value-fr1747f": "federal-rules",
+    "hh-value-pdc-apr-20250423": "operational",
+    "hh-value-historical-psf-20261209": "operational",
+    "hh-value-psf-field30": "operational",
+    "hh-value-2024-apr-guide": "operational",
+    "hh-value-psf-october2025": "operational",
+    "hh-value-faq-202612": "operational"
   },
   "topics": {
     "qmb_crossover": [
@@ -947,7 +1081,12 @@
       "fl-qmb-part-b-crossover",
       "al-qmb-part-b-crossover",
       "mn-qmb-part-b-crossover",
-      "oh-qmb-part-b-hospital-crossover"
+      "oh-qmb-part-b-hospital-crossover",
+      "il-qmb-part-b-crossover",
+      "ma-qmb-part-b-crossover",
+      "ma-qmb-ground-ambulance-2024",
+      "nj-qmb-part-b-crossover",
+      "pa-qmb-part-b-crossover"
     ]
   }
 }

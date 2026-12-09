@@ -48,7 +48,7 @@ private def recordDate (s : String) : IO (Option Nat) := do
   let some date := Rules.SourceTime.parseDate day | throw <| IO.userError "Invalid evidence date."
   return some date
 
-private def outlierOutput (args : List String) : IO Unit := do
+def evaluateHomeHealthOutlierArgs (args : List String) : IO (Option OutlierPayment) := do
   let [sy,sm,sd,ey,em,ed,cutoff,elig,q,wt,t,w,visitList,f,p,days,claim,agency,paid,outliers] := args
     | throw <| IO.userError "Unexpected home health outlier arguments."
   let some asOf := Rules.SourceTime.parseDate cutoff | throw <| IO.userError "Invalid review cutoff."
@@ -64,7 +64,10 @@ private def outlierOutput (args : List String) : IO Unit := do
     (← whole ed) asOf (← recordDate claim) (elig == "verified") (← quality q) (← optionalWhole wt)
     (← optionalWhole t) (← optionalWhole w) lines (← firstVisit f) (← periodClass p)
     (← optionalWhole days) prior
-  match result with
+  return result
+
+private def outlierOutput (args : List String) : IO Unit := do
+  match ← evaluateHomeHealthOutlierArgs args with
   | none => IO.println <| Lean.Json.compress <| Lean.Json.mkObj [("status", "unresolved")]
   | some r =>
     let branch := match r.base.branch with | .full => "pdgm" | .shortened => "partial-period" | .lupa => "lupa"

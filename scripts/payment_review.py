@@ -252,7 +252,7 @@ def main():
         if command != "crossover":
             p.add_argument("method")
         if command == "calculate":
-            p.add_argument("--input", action="append", required=True, help="NAME=VALUE (repeatable)")
+            p.add_argument("--input", action="append", default=[], help="NAME=VALUE for each input in the method (repeatable)")
         if command in ("review", "calculate", "editions"):
             p.add_argument("--event", action="append", required=True, help="EVENT=YYYY-MM-DD (repeatable)")
         if command == "crossover":

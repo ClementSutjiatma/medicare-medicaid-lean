@@ -1,0 +1,429 @@
+{
+  "sources": [
+    {
+      "id": "ipf-ssa1886s",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395ww.pdf",
+      "edition": "42 USC 1395ww(s), 2024 US Code",
+      "issuer": "US Congress / GPO",
+      "role": "statute",
+      "pinpoint": "SSA §1886(s), statutory annual updates, IPFQR and FY2025 patient-level payment refinement.",
+      "sha256": "96b9336c48cfe5ca32a66455de49aee3ccd4dd5ab56d1b66f5a659546c8ce3b7",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-412n-2024",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-part412-subpartN.pdf",
+      "edition": "42 CFR part 412, subpart N, Oct 1 2024 edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "§§412.402, .404, .422 and .424. IPFs, interrupted stay, rates, patient and facility adjustments, ECT and outliers.",
+      "sha256": "a07b7f20472be7865fac04b1891ff68655f7bf024b26d6406573eedc7819f3f9",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-fy25-final",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-07/pdf/2024-16909.pdf",
+      "edition": "CMS-1806-F, 89 FR 64582 (Aug 7, 2024)",
+      "issuer": "CMS / GPO",
+      "role": "final rule",
+      "pinpoint": "FY2025 patient and facility adjustments, age at admission, ECT, outlier threshold and CCR limits.",
+      "sha256": "a83c4aeca331ac5463f65a3e93490bbb462a58d529104e06807de1ea52e6589c",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2024-08-07",
+        "evidence": "Date of published Federal Register issue."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-fy25-cn",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-02/pdf/2024-22496.pdf",
+      "edition": "CMS-1806-CN, 89 FR 80095 (Oct 2, 2024)",
+      "issuer": "CMS / GPO",
+      "role": "correction",
+      "pinpoint": "FY2025 rural Missouri wage data corrected after omitted hospital wages; effective as if included in original rule.",
+      "sha256": "da32a408f4b5abd178b46658b9064df8d292558e79f4014059477e3dbef5a062",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2024-10-02",
+        "evidence": "Date of published Federal Register correction issue."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-cn-inspection",
+      "url": "https://public-inspection.federalregister.gov/2024-22496.pdf",
+      "edition": "FR Doc 2024-22496 prepublication inspection copy",
+      "issuer": "CMS",
+      "role": "public inspection",
+      "pinpoint": "Final-page filing stamp Sept 27, 2024 4:15 p.m., Oct 2 journal publication; effective Oct 1.",
+      "sha256": "ca423531cddb1a7a88cec3b1a88d50011c837efb8d72da44192381ea66e7ebda",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2024-09-27",
+        "evidence": "Filing time stamped on the OFR public inspection copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-cr13766",
+      "url": "https://www.cms.gov/files/document/r12830cp.pdf",
+      "edition": "Pub 100-04 Rev. 12830 (CR 13766)",
+      "issuer": "CMS",
+      "role": "operational instruction",
+      "pinpoint": "Attachment 1 and ch. 3 §§190.5–190.6. Age at admission, ED same-hospital exception, comorbidities, ECT revenue 0901 units, fiscal-year payments. Replaces Rev. 12809 to correct age table.",
+      "sha256": "efb44c52cf0dfdac5fb6afde06cb1f6304ea74b69ffc555dada9befa07b6322e",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      },
+      "issued_on": "2024-09-09",
+      "implementation_on": "2024-10-07"
+    },
+    {
+      "id": "ipf-prior-age-transmittal",
+      "url": "https://www.cms.gov/files/document/r12809cp.pdf",
+      "edition": "Pub 100-04 Rev. 12809 rescission notice",
+      "issuer": "CMS",
+      "role": "rescinded manual record",
+      "pinpoint": "Issuer now serves a rescission notice confirming an age-table typo. The replaced table value is unavailable from this file.",
+      "sha256": "ce283bed96c76ccd91da4829aa343b4423ec4d845d6e98c2f9cf74ae3629eff4",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      },
+      "issued_on": "2024-08-21"
+    },
+    {
+      "id": "ipf-fy25-a",
+      "url": "https://www.cms.gov/files/document/fy-2025-addendum-ipf-pps-final-payment-updates.pdf",
+      "edition": "FY2025 IPF PPS Addendum A",
+      "issuer": "CMS",
+      "role": "national rates",
+      "pinpoint": "Full and reduced national base and ECT, DRGs, 15 comorbidities, age bands, day adjustments, COLA, national CCR medians and ceilings.",
+      "sha256": "8dc1214971bc8d8cc446dc56483a89a505eafa6c4fc78463390c06f4e7688144",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-fy25-b1",
+      "url": "https://www.cms.gov/files/zip/fy-2025-addendum-b-1-ipf-pps-final-electroconvulsive-therapy.zip",
+      "edition": "FY2025 Addendum B-1 ECT procedure codes",
+      "issuer": "CMS",
+      "role": "code table",
+      "pinpoint": "Three ICD-10-PCS ECT procedure codes, cross-checked against claim treatment units.",
+      "sha256": "c47652b65e82469c66c70a1fc4036cecaea98418c2dc3eed8f8d4c4f3fdda715",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-fy25-b2",
+      "url": "https://www.cms.gov/files/zip/fy-2025-addendum-b-2-final-ipf-code-first-table.zip",
+      "edition": "FY2025 Addendum B-2 code-first table",
+      "issuer": "CMS",
+      "role": "code table",
+      "pinpoint": "CSV associates the secondary psychiatric manifestation with its underlying principal diagnosis, MS-DRG and factor.",
+      "sha256": "cb35b57a5991b3556f204185a4335b8b70b28d2ac5d0860cd54b04dfae0ce590",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-fy25-b3",
+      "url": "https://www.cms.gov/files/zip/fy-2025-addendum-b-3-final-icd-10-ipf-comorbidity-codes-adjustment-factor.zip",
+      "edition": "FY2025 Addendum B-3 comorbidity categories",
+      "issuer": "CMS",
+      "role": "code table",
+      "pinpoint": "17 diagnosis/procedure CSVs giving category codes, start dates, 15 adjustment factors. Oncology requires both a diagnosis and qualifying procedure; two procedures start April 1, 2025.",
+      "sha256": "d5c757c13073955246b4b6a817685244e03d6d044c4100c3a109b076961b4277",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-wages-20241108",
+      "url": "https://www.cms.gov/files/zip/final-fy-2025-ipf-wage-index-cms-1806-f-updated-11/08/2024.zip",
+      "edition": "Final FY2025 IPF wage index updated Nov 8, 2024",
+      "issuer": "CMS",
+      "role": "rate table",
+      "pinpoint": "Table C - No counties.csv, area codes, corrected rural Missouri and wage indexes. The facility may qualify for a provider-specific cap or special wage.",
+      "sha256": "e40c9cda1221ea9bccaf951d8fe3ca3e3743debc761ec460dcf98413cf195c8e",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2024-11-08",
+        "evidence": "CMS IPF Wage Index page labels this exact download updated 11/08/2024."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-psf-20251001",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/prospmedicarefeesvcpmtgen/downloads/ipf-psf.zip",
+      "edition": "Historical IPF PSF, Oct 1 2025 export",
+      "issuer": "CMS",
+      "role": "provider data",
+      "pinpoint": "IPSF_IPF_2025-10-01.csv, provider CCN, effective date, IPFQR, ED, CCR, prior wage, urban/rural, COLA and teaching.",
+      "sha256": "46f492f1a7b18b536ff9323a6d3cc322557dd6879bd57933235c0f9c581f311e",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-pricer-source-fy25",
+      "url": "https://www.cms.gov/files/zip/ipf-pricer-2027-0-v2-9-0-java-source-code.zip",
+      "edition": "CMS IPF Pricer 2027.0 v2.9.0, FY2025.1 implementation",
+      "issuer": "CMS",
+      "role": "implementation",
+      "pinpoint": "Ipf2025PricerContext; cap, category, facility, split teaching portion, day-specific rounds and outlier rates.",
+      "sha256": "1658b5716555e949388e7128e0cc8dcf698fdeb74e6e7d3c1b1f75e1bbb40408",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "ipf-pricer-binary-fy25",
+      "url": "https://www.cms.gov/files/zip/ipf-pricer-2027-0-v2-9-0-executable-jar.zip",
+      "edition": "CMS IPF Pricer 2027.0 v2.9.0, executable JAR",
+      "issuer": "CMS",
+      "role": "validation",
+      "pinpoint": "/v2/price-claim, calculationVersion 2025.1; independent synthetic cases and eligibility boundary witnesses.",
+      "sha256": "395a45468ee73a69725aa54e1597fe70f5ce420f2abf8ab5ce403ec0573ff943",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge window; component codes and PSF rows have their own dates. A later export or Pricer distribution serves retrospective review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved and hashed on December 9, 2026. Earlier availability of the same bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and rehashed this exact edition on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-ipf-pps-fy2025",
+      "title": "FY 2025 inpatient psychiatric facility final PPS claim",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.InpatientPsychiatry.price",
+      "lean_date_arguments": [
+        "discharge"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "admission",
+        "days",
+        "prior",
+        "age",
+        "drg",
+        "fallback_100",
+        "groups",
+        "ed",
+        "source",
+        "quality",
+        "ect",
+        "wage_10000",
+        "cola_1000",
+        "rural_1000",
+        "teaching_100",
+        "ccr_1000",
+        "ccr_basis",
+        "charges_cents",
+        "facts_record",
+        "ordinary_facts"
+      ],
+      "requirements": [
+        {
+          "source": "ipf-ssa1886s",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-412n-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-fy25-final",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-fy25-cn",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-cr13766",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-fy25-a",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-fy25-b1",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-fy25-b2",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-fy25-b3",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-wages-20241108",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-psf-20251001",
+          "event": "discharge"
+        },
+        {
+          "source": "ipf-pricer-source-fy25",
+          "event": "discharge"
+        }
+      ],
+      "validation_sources": [
+        "ipf-pricer-binary-fy25",
+        "ipf-prior-age-transmittal",
+        "ipf-cn-inspection"
+      ],
+      "scope": "Ordinary final covered FFS IPF bill in FY2025 for a verified psychiatric hospital or distinct part unit, with documented grouped DRG, principal/ordered secondary diagnosis and procedure codes, age at admission, eligible covered days, prior-day continuity, ED and source D, ECT units, claim charges and applicable PSF CCR. Prices base, teaching, ECT and high-cost outlier. The provider file route supports types 03 and 49, one discharge-date FY row; excludes waiver facilities, interim bills, claims certification and cost-report settlement; includes national median CCRs for an above-ceiling PSF ratio, documented new IPF without its first report, or documented inaccurate/incomplete MAC data. Other approved alternative ratios, clinical coding and eligibility require separate review."
+    }
+  ]
+}

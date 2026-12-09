@@ -185,3 +185,20 @@
 'Rules.HomeHealthGroup.behavioral_threshold' does not depend on any axioms
 'Rules.HomeHealthGroup.score_uses_first_seven_risks' does not depend on any axioms
 'Rules.HomeHealthGroup.same_subchapter_no_comorbidity' depends on axioms: [propext, Quot.sound]
+'Rules.HomeHealthTiming.sixty_day_neighbor' does not depend on any axioms
+'Rules.HomeHealthTiming.same_day_and_day_fourteen' does not depend on any axioms
+'Rules.HomeHealthTiming.later_cancel_changes_view' does not depend on any axioms
+'Rules.InpatientPsychiatry.day_one_ed_only' does not depend on any axioms
+'Rules.InpatientPsychiatry.admission_age_boundaries' does not depend on any axioms
+'Rules.InpatientPsychiatry.duplicate_condition_once' depends on axioms: [propext]
+'Rules.InpatientPsychiatry.urban_case_witness' depends on axioms: [propext]
+'Rules.InterstateCrossover.oklahoma_dialysis_superseded' does not depend on any axioms
+'Rules.InterstateCrossover.oklahoma_eligible_transport_receives_full_sharing' does not depend on any axioms
+'Rules.InterstateCrossover.oregon_pure_deductible' does not depend on any axioms
+'Rules.InterstateCrossover.north_carolina_unknown_comparator' does not depend on any axioms
+'Rules.InterstateCrossover.tennessee_professional_ceiling_after_other_payment' does not depend on any axioms
+'Rules.HistoricalCost.ninthAnnualDay' does not depend on any axioms
+'Rules.HistoricalCost.maximumAnnualSNF' does not depend on any axioms
+'Rules.HistoricalCost.reserveHistoryPreserved' does not depend on any axioms
+'Rules.HistoricalCost.thirtyDayBreak' does not depend on any axioms
+'Rules.HistoricalCost.januaryDecemberProtection' does not depend on any axioms

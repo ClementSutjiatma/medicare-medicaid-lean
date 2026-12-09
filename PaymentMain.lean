@@ -1,3 +1,7 @@
+import Rules.InterstateCrossoverCLI
+import Rules.HistoricalCostCLI
+import Rules.InpatientPsychiatryCLI
+import Rules.HomeHealthTimingCLI
 import Rules.HomeHealthGroupCLI
 import Rules.RegionalCrossoverCLI
 import Rules.HospiceCapsCLI
@@ -85,6 +89,10 @@ private def calculate (args : List String) : IO Unit := do
   | "medicare-hospice-inpatient-cap-fy2025" :: _ | "medicare-hospice-cgs-self-cap-fy2025" :: _ | "medicare-hospice-beneficiary-share-fy2025" :: _ | "medicare-hospice-cap-example-2018" :: _ => runHospiceCaps args
   | "ar-qmb-part-b-crossover" :: _ | "ar-qmb-hospital-outpatient-2013" :: _ | "ar-qmb-hospital-outpatient-2014" :: _ | "md-qmb-part-b-crossover" :: _ | "mt-qmb-part-b-crossover" :: _ | "ut-qmb-part-b-crossover" :: _ | "ut-qmb-anesthesia-units" :: _ | "va-qmb-part-b-crossover" :: _ => runRegionalCrossover args
   | "medicare-home-health-group-2025" :: _ => runHomeHealthGroup args
+  | "medicare-home-health-history-2025" :: _ => runHomeHealthTiming args
+  | "medicare-ab-historical-cost-parameters" :: _ | "medicare-snf-cost-sharing-1989" :: _ | "medicare-acute-cost-sharing-1989" :: _ | "medicare-1990-opening-benefits" :: _ | "medicare-1990-transition-deductible" :: _ => runHistoricalCost args
+  | "medicare-ipf-pps-fy2025" :: _ => runInpatientPsychiatry args
+  | "ky-qmb-part-b-crossover" :: _ | "nc-qmb-part-b-crossover" :: _ | "ok-qmb-part-b-crossover" :: _ | "ok-qmb-dialysis-2016" :: _ | "or-qmb-part-b-crossover" :: _ | "tn-qmb-professional-2015" :: _ => runInterstateCrossover args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
   | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args

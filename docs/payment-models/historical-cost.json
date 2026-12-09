@@ -1,0 +1,317 @@
+{
+  "sources": [
+    {
+      "id": "cost-hcfa1992-supp",
+      "edition": "Health Care Financing Review, 1992 Annual Supplement, chapter 3",
+      "issuer": "HCFA",
+      "role": "agency tables and research narrative",
+      "pinpoint": "Table 3.14, printed p.39 (PDF 17), July 1966 and historical 1989 row. Narrative printed p.41 (PDF 19) incorrectly says $564 and describes the first eight days during a stay.",
+      "url": "https://www.cms.gov/files/document/1992-supp-03pdf",
+      "sha256": "554fe3540a328cfa5c7e55313b07a5b6f3917b980101d91e4274128bb88fde37",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1966-07-01",
+      "reviewed_until": "1967-01-01",
+      "window_note": "The interval bounds the parameter or decision checked for this method. A historical report can document a rate for an earlier date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This project retrieved the exact edition from the publisher on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the specific source edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "cost-oact2026-expanded",
+      "edition": "2026 Medicare Trustees expanded supplementary tables, full HI and SMI CSV years",
+      "issuer": "CMS Office of the Actuary / Boards of Trustees",
+      "role": "annual published tables",
+      "pinpoint": "CSV/Hospital Insurance Cost-sharing and Premium Amounts.csv and CSV/SMI Cost-sharing and Premium Amounts.csv. Use calendar-year deductible and coinsurance columns; exclude monthly premium columns and projections.",
+      "url": "https://www.cms.gov/files/zip/2026-expanded-supplementary-tables-figures.zip",
+      "sha256": "67675b3375a4db8f678d67ef078dca15cfe43831600fd499e1bec2651f2ed15b",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1967-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The interval bounds the parameter or decision checked for this method. A historical report can document a rate for an earlier date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This project retrieved the exact edition from the publisher on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the specific source edition on December 9, 2026."
+      },
+      "report_issued_on": "2026-06-09"
+    },
+    {
+      "id": "cost-cms26-final",
+      "edition": "Final 2026 Medicare Parts A and B premiums and deductibles, November 14, 2025",
+      "issuer": "CMS",
+      "role": "annual final parameters",
+      "pinpoint": "Part B deductible $283; Part A inpatient deductible $1,736, tier amounts $434, $868 and $217.",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
+      "sha256": "0c8a33cec3d5b8acde5f47d98dce2c3d166356ac1fc33f0f0c4f21d5889ea3aa",
+      "effective_from": "2026-01-01",
+      "effective_until": "2027-01-01",
+      "reviewed_from": "2026-01-01",
+      "reviewed_until": "2027-01-01",
+      "window_note": "The interval bounds the parameter or decision checked for this method. A historical report can document a rate for an earlier date.",
+      "public_by": {
+        "date": "2025-11-14",
+        "evidence": "CMS dates this public Newsroom release November 14, 2025."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the specific source edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "cost-mcca1988",
+      "edition": "Public Law 100-360, Medicare Catastrophic Coverage Act of 1988",
+      "issuer": "Congress",
+      "role": "historical statute",
+      "pinpoint": "§§101–104, 102 Stat. 684–688. Calendar-year inpatient deductible, unlimited nonpsychiatric hospital days, 150 extended-care days and first eight annual coinsurance days. §104 contains transition and hold-harmless provisions.",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg683.pdf",
+      "sha256": "35d7844e03d20846aaf414b6ecdc415e0a63f1a0a68acd06b20b619e55d3bad7",
+      "effective_from": "1989-01-01",
+      "effective_until": "1990-01-01",
+      "reviewed_from": "1989-01-01",
+      "reviewed_until": "1990-01-01",
+      "window_note": "The interval bounds the parameter or decision checked for this method. A historical report can document a rate for an earlier date.",
+      "public_by": {
+        "date": "1988-07-01",
+        "evidence": "Enacted July 1, 1988. The Statutes at Large fixes the legal text."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the specific source edition on December 9, 2026."
+      },
+      "enacted_on": "1988-07-01"
+    },
+    {
+      "id": "cost-repeal1989",
+      "edition": "Public Law 101-234, Medicare Catastrophic Coverage Repeal Act of 1989",
+      "issuer": "Congress",
+      "role": "historical statute",
+      "pinpoint": "§101(b)(1)(A)–(D) and (d), 103 Stat. 1979–80. New 1990 counts, preserved pre-1989 reserve use, continuous SNF exception with 30-day stopping rule and specified deductible exceptions.",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-103/pdf/STATUTE-103-Pg1979.pdf",
+      "sha256": "282170e603d7dbee1f5b032b07051c84b7b54f8bf2a725ba107fdd4815cb53d5",
+      "effective_from": "1990-01-01",
+      "effective_until": null,
+      "reviewed_from": "1990-01-01",
+      "reviewed_until": "1991-01-01",
+      "window_note": "The interval bounds the parameter or decision checked for this method. A historical report can document a rate for an earlier date.",
+      "public_by": {
+        "date": "1989-12-13",
+        "evidence": "Enacted December 13, 1989. The Statutes at Large fixes the legal text."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the specific source edition on December 9, 2026."
+      },
+      "enacted_on": "1989-12-13"
+    },
+    {
+      "id": "cost-trustee1989",
+      "edition": "1989 Hospital Insurance Trustees Report, House Doc. 101-134",
+      "issuer": "Board of Trustees / U.S. House of Representatives",
+      "role": "annual notice extracts",
+      "pinpoint": "Appendix B (PDF 56) reproduces the 1989 deductible notice; Appendix C (PDF 62–63) reproduces the SNF coinsurance notice. $560 and $25.50.",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-13986_00_00-013-0134-0000/pdf/SERIALSET-13986_00_00-013-0134-0000.pdf",
+      "sha256": "d6e418b1ad5846697d7d53811fd24a508520fd16c7caae055d8c97b9292dbef5",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1989-01-01",
+      "reviewed_until": "1990-01-01",
+      "window_note": "The interval bounds the parameter or decision checked for this method. A historical report can document a rate for an earlier date.",
+      "public_by": {
+        "date": "1990-01-23",
+        "evidence": "The congressional cover records January 23, 1990 referral and order to print this retrospective edition. The original notices predate it."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the specific source edition on December 9, 2026."
+      },
+      "ordered_printed_on": "1990-01-23"
+    },
+    {
+      "id": "cost-oig9101590",
+      "edition": "Influences on Medicare’s Skilled Nursing Facility Benefit, OEI-05-89-01590",
+      "issuer": "HHS Office of Inspector General",
+      "role": "implementation study",
+      "pinpoint": "Report June 1991, PDF 11. Describes the 1989 first eight days of coverage and the $204 maximum financial liability for covered SNF days. It does not document a mischarge on the synthetic readmission.",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HE-PURL-gpo75607/pdf/GOVPUB-HE-PURL-gpo75607.pdf",
+      "sha256": "f065a569a5040bc9eb63bbed28ccae186e6b3095839f5b5850c2c6e0eb811006",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1989-01-01",
+      "reviewed_until": "1990-01-01",
+      "window_note": "The interval bounds the parameter or decision checked for this method. A historical report can document a rate for an earlier date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This project retrieved the exact edition from the publisher on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the specific source edition on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-ab-historical-cost-parameters",
+      "title": "Original Medicare historical cost-sharing parameter lookup, July 1966–2026",
+      "lean": "Rules.HistoricalCost.annual",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [],
+      "requirements": [],
+      "scope": "Historical nominal hospital, reserve, SNF daily amounts and annual Part B deductible. Distinguishes nonexistent tiers and the special 1989 rule. No premiums, benefit determination, spell reconstruction or charge allocation.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [],
+      "source_series": [
+        {
+          "name": "historical_rate_table",
+          "event": "service",
+          "editions": [
+            "cost-hcfa1992-supp",
+            "cost-oact2026-expanded",
+            "cost-cms26-final"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicare-snf-cost-sharing-1989",
+      "title": "1989 annual SNF days and coinsurance across admissions",
+      "lean": "Rules.HistoricalCost.snf1989",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "claim_record",
+        "admission_scope",
+        "prior_covered_days_in_year"
+      ],
+      "requirements": [
+        {
+          "source": "cost-mcca1988",
+          "event": "first"
+        },
+        {
+          "source": "cost-mcca1988",
+          "event": "last"
+        },
+        {
+          "source": "cost-trustee1989",
+          "event": "first"
+        },
+        {
+          "source": "cost-trustee1989",
+          "event": "last"
+        }
+      ],
+      "scope": "Ordinary new 1989 admission without carry-in/hold-harmless exceptions; an otherwise covered contiguous block with complete prior calendar-year covered days and charges sufficient for the scheduled coinsurance. Returns days beyond 150 separately from coinsurance; no price for uncovered services.",
+      "lean_date_arguments": [
+        "first",
+        "last"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "cost-hcfa1992-supp",
+        "cost-oig9101590"
+      ]
+    },
+    {
+      "id": "medicare-acute-cost-sharing-1989",
+      "title": "1989 acute hospital deductible and regular daily cost sharing",
+      "lean": "Rules.HistoricalCost.inpatient1989",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "claim_record",
+        "acute_scope",
+        "annual_deductible_position",
+        "charges_imposed_cents",
+        "customary_charges_cents"
+      ],
+      "requirements": [
+        {
+          "source": "cost-mcca1988",
+          "event": "admission"
+        },
+        {
+          "source": "cost-trustee1989",
+          "event": "admission"
+        }
+      ],
+      "scope": "Ordinary nonpsychiatric inpatient hospitalization beginning in 1989. Complete transfer chain and verified annual deductible disposition; excludes January carryover, statutory hold harmless, HMO-contract termination and incomplete charge records.",
+      "lean_date_arguments": [
+        "admission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "cost-hcfa1992-supp"
+      ]
+    },
+    {
+      "id": "medicare-1990-opening-benefits",
+      "title": "1990 opening Medicare benefit counters and transitional SNF hospitalization waiver",
+      "lean": "Rules.HistoricalCost.opening1990",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "claim_record",
+        "pre1989_reserve_days_used",
+        "covered_snf_over_new_year",
+        "longest_break_without_hospital_or_snf_days"
+      ],
+      "requirements": [
+        {
+          "source": "cost-repeal1989",
+          "event": "service"
+        }
+      ],
+      "scope": "Reports the January 1 opening counters, regardless of a later service in 1990, and the continued posthospitalization exception for a confirmed continuous covered SNF period. Other current-day coverage and deductible exceptions require separate review.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": []
+    },
+    {
+      "id": "medicare-1990-transition-deductible",
+      "title": "1990 hospital deductible protection after repeal of the 1989 rules",
+      "lean": "Rules.HistoricalCost.deductibleWaiver1990",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "claim_record",
+        "established_spell_start",
+        "continuous_hospitalization_over_new_year",
+        "prior_deductible_hospitalization"
+      ],
+      "requirements": [
+        {
+          "source": "cost-repeal1989",
+          "event": "service"
+        }
+      ],
+      "scope": "1990 acute inpatient services, with the spell start and prior deductible independently evidenced. §101(b)(1)(D) specifies three transitional exemptions. If none applies, the ordinary deductible still requires separate assessment.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": []
+    }
+  ]
+}

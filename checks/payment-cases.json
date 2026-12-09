@@ -3275,5 +3275,574 @@
         "bill_type": "0329"
       }
     }
+  },
+  "medicare-home-health-history-2025": {
+    "events": {
+      "period_start": "2025-05-01",
+      "period_end": "2025-05-30",
+      "processing": "2025-06-05"
+    },
+    "examples": {
+      "adjacent covered period and day-fourteen discharge": {
+        "admission": "2025-05-01",
+        "claim_record": "2025-06-01/synthetic-final",
+        "hh_snapshot": "2025-02-01/2025-05-01/2025-06-05/2025-06-06/ffs-history",
+        "stay_snapshot": "2025-04-17/2025-05-01/2025-06-05/2025-06-06/ip-history",
+        "hh_history": "a/ffs-partial/2025-02-05/2025-03-02/2025-04-01/2025-04-01/active",
+        "stay_history": "b/acute/2025-04-15/2025-04-17/2025-05-01/2025-05-01/active",
+        "occurrences": "none"
+      },
+      "cancellation known at processing": {
+        "admission": "2025-05-01",
+        "claim_record": "2025-06-01/synthetic-final",
+        "hh_snapshot": "2025-02-01/2025-05-01/2025-06-05/2025-06-06/ffs-history",
+        "stay_snapshot": "2025-04-17/2025-05-01/2025-06-05/2025-06-06/ip-history",
+        "hh_history": "a/ffs-partial/2025-02-05/2025-03-02/2025-04-01/2025-04-01/active,a/ffs-partial/2025-02-05/2025-03-02/2025-06-03/2025-06-04/cancelled",
+        "stay_history": "b/acute/2025-04-15/2025-04-17/2025-05-01/2025-05-01/active",
+        "occurrences": "none"
+      },
+      "incomplete admission history": {
+        "admission": "2025-05-01",
+        "claim_record": "2025-06-01/synthetic-final",
+        "hh_snapshot": "2025-02-01/2025-05-01/2025-06-05/2025-06-06/ffs-history",
+        "stay_snapshot": "unknown",
+        "hh_history": "a/ffs-partial/2025-02-05/2025-03-02/2025-04-01/2025-04-01/active",
+        "stay_history": "unknown",
+        "occurrences": "none"
+      }
+    }
+  },
+  "medicare-ipf-pps-fy2025": {
+    "events": {
+      "discharge": "2025-01-15"
+    },
+    "examples": {
+      "base": {
+        "admission": "2025-01-11",
+        "days": 4,
+        "prior": 0,
+        "age": 60,
+        "drg": "885",
+        "fallback_100": 100,
+        "groups": "none",
+        "ed": "yes",
+        "source": "other",
+        "quality": "full",
+        "ect": 0,
+        "wage_10000": 8025,
+        "cola_1000": 1000,
+        "rural_1000": 1000,
+        "teaching_100": 100,
+        "ccr_1000": 208,
+        "ccr_basis": "provider",
+        "charges_cents": 200000,
+        "facts_record": "2025-01-15/synthetic-audited-final-bill",
+        "ordinary_facts": "yes"
+      },
+      "transferD": {
+        "admission": "2025-01-11",
+        "days": 4,
+        "prior": 0,
+        "age": 60,
+        "drg": "885",
+        "fallback_100": 100,
+        "groups": "none",
+        "ed": "yes",
+        "source": "D",
+        "quality": "full",
+        "ect": 0,
+        "wage_10000": 8025,
+        "cola_1000": 1000,
+        "rural_1000": 1000,
+        "teaching_100": 100,
+        "ccr_1000": 208,
+        "ccr_basis": "provider",
+        "charges_cents": 200000,
+        "facts_record": "2025-01-15/synthetic-audited-final-bill",
+        "ordinary_facts": "yes"
+      },
+      "teaching": {
+        "admission": "2025-01-09",
+        "days": 6,
+        "prior": 0,
+        "age": 72,
+        "drg": "885",
+        "fallback_100": 100,
+        "groups": "15,4",
+        "ed": "yes",
+        "source": "other",
+        "quality": "full",
+        "ect": 0,
+        "wage_10000": 10443,
+        "cola_1000": 1000,
+        "rural_1000": 1000,
+        "teaching_100": 111,
+        "ccr_1000": 245,
+        "ccr_basis": "provider",
+        "charges_cents": 1500000,
+        "facts_record": "2025-01-15/synthetic-audited-final-bill",
+        "ordinary_facts": "yes"
+      },
+      "prior-highcost": {
+        "admission": "2025-01-09",
+        "days": 6,
+        "prior": 7,
+        "age": 82,
+        "drg": "883",
+        "fallback_100": 100,
+        "groups": "4",
+        "ed": "no",
+        "source": "other",
+        "quality": "full",
+        "ect": 0,
+        "wage_10000": 6471,
+        "cola_1000": 1000,
+        "rural_1000": 1170,
+        "teaching_100": 100,
+        "ccr_1000": 596,
+        "ccr_basis": "provider",
+        "charges_cents": 45000000,
+        "facts_record": "2025-01-15/synthetic-audited-final-bill",
+        "ordinary_facts": "yes"
+      },
+      "ect": {
+        "admission": "2025-01-07",
+        "days": 8,
+        "prior": 0,
+        "age": 56,
+        "drg": "885",
+        "fallback_100": 100,
+        "groups": "none",
+        "ed": "yes",
+        "source": "other",
+        "quality": "full",
+        "ect": 2,
+        "wage_10000": 8025,
+        "cola_1000": 1000,
+        "rural_1000": 1000,
+        "teaching_100": 100,
+        "ccr_1000": 208,
+        "ccr_basis": "provider",
+        "charges_cents": 300000,
+        "facts_record": "2025-01-15/synthetic-audited-final-bill",
+        "ordinary_facts": "yes"
+      },
+      "qrp": {
+        "admission": "2025-01-11",
+        "days": 4,
+        "prior": 0,
+        "age": 65,
+        "drg": "884",
+        "fallback_100": 100,
+        "groups": "none",
+        "ed": "no",
+        "source": "other",
+        "quality": "reduced",
+        "ect": 0,
+        "wage_10000": 9644,
+        "cola_1000": 1000,
+        "rural_1000": 1000,
+        "teaching_100": 100,
+        "ccr_1000": 420,
+        "ccr_basis": "provider",
+        "charges_cents": 200000,
+        "facts_record": "2025-01-15/synthetic-audited-final-bill",
+        "ordinary_facts": "yes"
+      },
+      "code-first": {
+        "admission": "2025-01-12",
+        "days": 3,
+        "prior": 0,
+        "age": 77,
+        "drg": "470",
+        "fallback_100": 108,
+        "groups": "none",
+        "ed": "no",
+        "source": "other",
+        "quality": "full",
+        "ect": 0,
+        "wage_10000": 7941,
+        "cola_1000": 1000,
+        "rural_1000": 1170,
+        "teaching_100": 100,
+        "ccr_1000": 975,
+        "ccr_basis": "provider",
+        "charges_cents": 200000,
+        "facts_record": "2025-01-15/synthetic-audited-final-bill",
+        "ordinary_facts": "yes"
+      }
+    }
+  },
+  "ky-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "capped physician": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ky-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9500",
+        "billed_charge": "11000"
+      },
+      "capped transportation at ceiling": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ky-qmb-plus",
+        "service_class": "transportation",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "8000",
+        "billed_charge": "11000"
+      },
+      "outside all thirteen categories": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ky-qmb-plus",
+        "service_class": "verified-outside-ky-listed-categories",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown",
+        "billed_charge": "11000"
+      }
+    }
+  },
+  "nc-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "ordinary physician": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "nc-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9500",
+        "billed_charge": "11000"
+      },
+      "Medicare-only unresolved": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "nc-qmb-plus",
+        "service_class": "verified-medicare-only",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown",
+        "billed_charge": "11000"
+      }
+    }
+  },
+  "ok-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "dialysis after successor": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ok-qmb-plus",
+        "service_class": "dialysis",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown",
+        "billed_charge": "11000"
+      },
+      "eligible transportation": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ok-qmb-plus",
+        "service_class": "transportation",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown",
+        "billed_charge": "11000"
+      },
+      "eligible IHS clinic": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ok-qmb-plus",
+        "service_class": "ihs-clinic",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown",
+        "billed_charge": "11000"
+      }
+    }
+  },
+  "ok-qmb-dialysis-2016": {
+    "events": {
+      "service": "2016-01-12"
+    },
+    "examples": {
+      "twenty dollar coinsurance": {
+        "coverage_from": "2016-01-01",
+        "coverage_through": "2016-12-31",
+        "program": "ok-qmb-plus",
+        "service_class": "dialysis",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "8000",
+        "billed_charge": "11000"
+      },
+      "state floor binds": {
+        "coverage_from": "2016-01-01",
+        "coverage_through": "2016-12-31",
+        "program": "ok-qmb-plus",
+        "service_class": "dialysis",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9200",
+        "billed_charge": "11000"
+      }
+    }
+  },
+  "or-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "ordinary physician": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "or-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9500",
+        "billed_charge": "11000"
+      },
+      "fully deductible Medicare-only service": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "or-qmb-plus",
+        "service_class": "verified-medicare-only",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "10000",
+        "coinsurance": "0",
+        "medicare_for_state": "0",
+        "medicare_cash": "0",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown",
+        "billed_charge": "11000"
+      }
+    }
+  },
+  "tn-qmb-professional-2015": {
+    "events": {
+      "service": "2015-01-15"
+    },
+    "examples": {
+      "professional second ceiling and third-party cash": {
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2015-12-31",
+        "program": "tn-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "100",
+        "medicaid_fee": "9500",
+        "billed_charge": "11000"
+      },
+      "lower TennCare maximum": {
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2015-12-31",
+        "program": "tn-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "8200",
+        "billed_charge": "11000"
+      },
+      "full-benefit pharmacy": {
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2015-12-31",
+        "program": "tn-qmb-plus",
+        "service_class": "fbde-part-b-pharmacy",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-claim",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown",
+        "billed_charge": "11000"
+      }
+    }
+  },
+  "medicare-ab-historical-cost-parameters": {
+    "events": {
+      "service": "1966-07-01"
+    },
+    "examples": {
+      "opening benefit rates": {}
+    }
+  },
+  "medicare-snf-cost-sharing-1989": {
+    "events": {
+      "first": "1989-08-10",
+      "last": "1989-08-11"
+    },
+    "examples": {
+      "annual days eight and nine": {
+        "claim_record": "1989-08-31/synthetic-SNF",
+        "admission_scope": "verified-new-1989-admission",
+        "prior_covered_days_in_year": "7"
+      },
+      "two later covered days": {
+        "claim_record": "1989-08-31/synthetic-SNF",
+        "admission_scope": "verified-new-1989-admission",
+        "prior_covered_days_in_year": "8"
+      },
+      "exhaustion on second day": {
+        "claim_record": "1989-08-31/synthetic-SNF",
+        "admission_scope": "verified-new-1989-admission",
+        "prior_covered_days_in_year": "149"
+      }
+    }
+  },
+  "medicare-acute-cost-sharing-1989": {
+    "events": {
+      "admission": "1989-05-05"
+    },
+    "examples": {
+      "first annual deductible": {
+        "claim_record": "1989-05-31/acute",
+        "acute_scope": "verified-acute-no-transition-exception",
+        "annual_deductible_position": "first-subject-period",
+        "charges_imposed_cents": "200000",
+        "customary_charges_cents": "200000"
+      },
+      "subsequent ordinary hospitalization": {
+        "claim_record": "1989-05-31/second",
+        "acute_scope": "verified-acute-no-transition-exception",
+        "annual_deductible_position": "already-imposed-this-year",
+        "charges_imposed_cents": "200000",
+        "customary_charges_cents": "200000"
+      }
+    }
+  },
+  "medicare-1990-opening-benefits": {
+    "events": {
+      "service": "1990-03-02"
+    },
+    "examples": {
+      "twenty nine day break": {
+        "claim_record": "1990-03-03/facility",
+        "pre1989_reserve_days_used": "38",
+        "covered_snf_over_new_year": "yes",
+        "longest_break_without_hospital_or_snf_days": "29"
+      },
+      "thirty day break": {
+        "claim_record": "1990-03-03/facility",
+        "pre1989_reserve_days_used": "38",
+        "covered_snf_over_new_year": "yes",
+        "longest_break_without_hospital_or_snf_days": "30"
+      }
+    }
+  },
+  "medicare-1990-transition-deductible": {
+    "events": {
+      "service": "1990-02-10"
+    },
+    "examples": {
+      "January spell after December deduction": {
+        "claim_record": "1990-02-11/record",
+        "established_spell_start": "1990-01-31",
+        "continuous_hospitalization_over_new_year": "no",
+        "prior_deductible_hospitalization": "period-began-december"
+      },
+      "new February spell": {
+        "claim_record": "1990-02-11/record",
+        "established_spell_start": "1990-02-01",
+        "continuous_hospitalization_over_new_year": "no",
+        "prior_deductible_hospitalization": "period-began-december"
+      }
+    }
   }
 }

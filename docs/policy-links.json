@@ -140,6 +140,30 @@
       {
         "method": "va-qmb-part-b-crossover",
         "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ky-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "nc-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ok-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ok-qmb-dialysis-2016",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "or-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "tn-qmb-professional-2015",
+        "scope": "§1902(n), selected state Part B crossover."
       }
     ],
     "SSA § 1848": [
@@ -190,6 +214,10 @@
       {
         "method": "medicare-irf-outlier-reconciliation-fy2025",
         "scope": "FY 2025 approved IRF outlier principal repricing at settlement under the historical CCR rules."
+      },
+      {
+        "method": "medicare-ipf-pps-fy2025",
+        "scope": "FY 2025 final IPF PPS claim including clinical and facility adjustments and high-cost outlier."
       }
     ],
     "42 CFR 412.64": [
@@ -280,6 +308,10 @@
       {
         "method": "medicare-clfs-specimen-travel",
         "scope": "Separately payable specimen collection and eligible prorated travel in CY2024 and CY2025."
+      },
+      {
+        "method": "medicare-ab-historical-cost-parameters",
+        "scope": "Historical nominal hospital, reserve, SNF daily amounts and annual Part B deductible. Distinguishes nonexistent tiers and the special 1989 rule. No premiums, benefit determination, spell reconstruction or charge allocation."
       }
     ],
     "SSA § 1834": [
@@ -450,6 +482,22 @@
       {
         "method": "medicare-part-a-cost-2026",
         "scope": "2026 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-acute-cost-sharing-1989",
+        "scope": "Ordinary nonpsychiatric inpatient hospitalization beginning in 1989. Complete transfer chain and verified annual deductible disposition; excludes January carryover, statutory hold harmless, HMO-contract termination and incomplete charge records."
+      },
+      {
+        "method": "medicare-snf-cost-sharing-1989",
+        "scope": "Ordinary new 1989 admission without carry-in/hold-harmless exceptions; an otherwise covered contiguous block with complete prior calendar-year covered days. Returns days beyond 150 separately from coinsurance; no price for uncovered services."
+      },
+      {
+        "method": "medicare-1990-opening-benefits",
+        "scope": "Reports the January 1 opening counters, regardless of a later service in 1990, and the continued posthospitalization exception for a confirmed continuous covered SNF period. Other current-day coverage and deductible exceptions require separate review."
+      },
+      {
+        "method": "medicare-1990-transition-deductible",
+        "scope": "1990 acute inpatient services, with the spell start and prior deductible independently evidenced. §101(b)(1)(D) specifies three transitional exemptions. If none applies, the ordinary deductible still requires separate assessment."
       }
     ],
     "42 CFR 447.203": [
@@ -662,6 +710,10 @@
       {
         "method": "medicare-home-health-group-2025",
         "scope": "Case-mix classification for home health 30-day periods."
+      },
+      {
+        "method": "medicare-home-health-history-2025",
+        "scope": "Case-mix payment based on sequence of covered periods and eligible preceding inpatient discharges."
       }
     ],
     "42 CFR 484.205": [
@@ -672,6 +724,10 @@
       {
         "method": "medicare-home-health-group-2025",
         "scope": "PDGM classification of the covered home health 30-day claim."
+      },
+      {
+        "method": "medicare-home-health-history-2025",
+        "scope": "Home health PDGM timing and admission source for a covered period."
       }
     ],
     "42 CFR 484.215": [
@@ -840,6 +896,26 @@
       {
         "method": "medicare-home-health-group-2025",
         "scope": "Calculation of the case-mix adjusted payment for the covered home health period."
+      },
+      {
+        "method": "medicare-home-health-history-2025",
+        "scope": "The dated claim history supplies the first HIPPS character used in case-mix classification."
+      }
+    ],
+    "42 CFR 412.424": [
+      {
+        "method": "medicare-ipf-pps-fy2025",
+        "scope": "FY 2025 final IPF PPS claim including clinical and facility adjustments and high-cost outlier."
+      }
+    ],
+    "SSA § 1812": [
+      {
+        "method": "medicare-snf-cost-sharing-1989",
+        "scope": "Ordinary new 1989 admission without carry-in/hold-harmless exceptions; an otherwise covered contiguous block with complete prior calendar-year covered days. Returns days beyond 150 separately from coinsurance; no price for uncovered services."
+      },
+      {
+        "method": "medicare-1990-opening-benefits",
+        "scope": "Reports the January 1 opening counters, regardless of a later service in 1990, and the continued posthospitalization exception for a confirmed continuous covered SNF period. Other current-day coverage and deductible exceptions require separate review."
       }
     ]
   },
@@ -881,7 +957,13 @@
     "mt-qmb-part-b-crossover": "Montana",
     "ut-qmb-part-b-crossover": "Utah",
     "ut-qmb-anesthesia-units": "Utah",
-    "va-qmb-part-b-crossover": "Virginia"
+    "va-qmb-part-b-crossover": "Virginia",
+    "ky-qmb-part-b-crossover": "Kentucky",
+    "nc-qmb-part-b-crossover": "North Carolina",
+    "ok-qmb-part-b-crossover": "Oklahoma",
+    "ok-qmb-dialysis-2016": "Oklahoma",
+    "or-qmb-part-b-crossover": "Oregon",
+    "tn-qmb-professional-2015": "Tennessee"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -1243,7 +1325,51 @@
     "hh-group-cr13730": "operational",
     "hh-group-cr14067": "operational",
     "hh-group-cr13892-original": "operational",
-    "hh-group-cr13892-rescinded": "operational"
+    "hh-group-cr13892-rescinded": "operational",
+    "hh-history-cr11721": "operational",
+    "hh-history-cr12085": "operational",
+    "hh-history-cr12657": "operational",
+    "hh-history-se19028": "operational",
+    "hh-history-mln12085": "operational",
+    "ipf-ssa1886s": "statutes",
+    "ipf-412n-2024": "federal-rules",
+    "ipf-fy25-final": "federal-rules",
+    "ipf-fy25-cn": "federal-rules",
+    "ipf-cn-inspection": "federal-rules",
+    "ipf-cr13766": "operational",
+    "ipf-prior-age-transmittal": "operational",
+    "ipf-fy25-a": "federal-rules",
+    "ipf-fy25-b1": "operational",
+    "ipf-fy25-b2": "operational",
+    "ipf-fy25-b3": "operational",
+    "ipf-wages-20241108": "federal-rules",
+    "ipf-psf-20251001": "operational",
+    "ipf-pricer-source-fy25": "operational",
+    "ipf-pricer-binary-fy25": "operational",
+    "tn-crossover-usc-2014-html": "statutes",
+    "ok-crossover-usc-2015": "statutes",
+    "ky-907-kar-1-006": "state-materials",
+    "ky-spa-23-0019-nominal": "state-materials",
+    "ky-register-feb2004-crossover": "state-materials",
+    "nc-spa-01-22-crossover": "state-materials",
+    "nc-tpl-202206-crossover": "state-materials",
+    "ok-spa-16-13-crossover": "state-materials",
+    "ok-spa-19-0002-crossover": "state-materials",
+    "ok-spa-19-0002-directory": "state-materials",
+    "ok-march-2019-crossover-notice": "state-materials",
+    "macpac-2025-ok-physician-crossover": "operational",
+    "or-spa-91-25-crossover": "state-materials",
+    "or-410-120-1340-crossover": "state-materials",
+    "tn-1200-13-17-201311": "state-materials",
+    "tn-compiled-202208-crossover": "state-materials",
+    "tn-crossover-reprocess-2021": "state-materials",
+    "cost-hcfa1992-supp": "operational",
+    "cost-oact2026-expanded": "federal-rules",
+    "cost-cms26-final": "federal-rules",
+    "cost-mcca1988": "statutes",
+    "cost-repeal1989": "statutes",
+    "cost-trustee1989": "federal-rules",
+    "cost-oig9101590": "operational"
   },
   "topics": {
     "qmb_crossover": [
@@ -1272,7 +1398,13 @@
       "mt-qmb-part-b-crossover",
       "ut-qmb-part-b-crossover",
       "ut-qmb-anesthesia-units",
-      "va-qmb-part-b-crossover"
+      "va-qmb-part-b-crossover",
+      "ky-qmb-part-b-crossover",
+      "nc-qmb-part-b-crossover",
+      "ok-qmb-part-b-crossover",
+      "ok-qmb-dialysis-2016",
+      "or-qmb-part-b-crossover",
+      "tn-qmb-professional-2015"
     ]
   }
 }

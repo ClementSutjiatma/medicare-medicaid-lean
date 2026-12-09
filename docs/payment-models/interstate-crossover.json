@@ -1,0 +1,691 @@
+{
+  "sources": [
+    {
+      "id": "tn-crossover-usc-2014-html",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2014-title42/html/USCODE-2014-title42-chap7-subchapXIX-sec1396a.htm",
+      "sha256": "48eadb62cf471db6363719c0de78b9466d8a40e7c9dddca4e6a35de28abf1279",
+      "edition": "2014 U.S. Code (HTML), 42 USC §1396a(n)",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "42 USC §1396a(n)(1)–(3). Authority to limit primary sharing, acceptance in full for QMBs.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2015-01-01",
+      "reviewed_until": "2015-02-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "ok-crossover-usc-2015",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2015-title42/pdf/USCODE-2015-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "f67d1056f03b26486e3c659399169ca1bfaa424ed3d702846509f1ad05c123a3",
+      "edition": "2015 U.S. Code, 42 USC §1396a(n)",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "42 USC §1396a(n)(1)–(3). State cost-sharing limitations and QMB protection.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2016-01-01",
+      "reviewed_until": "2016-02-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "ky-907-kar-1-006",
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/907/001/006/",
+      "sha256": "c94cbaf0eeaaa14d22bafd1d85f7ba78eaba4813f363a1e61c9d796c9dd58966",
+      "edition": "907 KAR 1:006, current regulatory text",
+      "issuer": "Kentucky Legislative Research Commission",
+      "role": "state_regulation",
+      "pinpoint": "Section 3(1), (3)–(5) and history. Thirteen categories in paragraph 4, including professional physician and transportation, receive the lesser-of. Other qualifying Part B categories receive full sharing. Section 3 agrees on both parallel displays of the regulation. September 24, 2026 certification is not the date the cap began.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "ky-spa-23-0019-nominal",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/KY-23-0019.pdf",
+      "sha256": "22c64e8db557fa7fee47e69d5094abe197a79e2ac36761e2b4af71260f648dc6",
+      "edition": "KY 23-0019, removal of state cost sharing",
+      "issuer": "Kentucky Cabinet for Health and Family Services / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "CMS letter p. 2 confirms the amendment to remove state cost-sharing requirements, effective April 1, 2023. Applies to scope condition on nominal charges. The operative crossover pricing source is separately registered 907 KAR 1:006.",
+      "effective_from": "2023-04-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2023-08-02"
+    },
+    {
+      "id": "ky-register-feb2004-crossover",
+      "url": "https://apps.legislature.ky.gov/law/kar/registers/30KyR_2003-04/08_feb.pdf",
+      "sha256": "89017354613a83610919c4477db2962e44f6d4f10622e1b432813618968e14fc",
+      "edition": "Kentucky Administrative Register, vol. 30 no. 8, February 2004",
+      "issuer": "Kentucky Legislative Research Commission",
+      "role": "state_rulemaking_record",
+      "pinpoint": "907 KAR 1:006, register p. 1937 and following pages. Historical administrative text documents the category exceptions and anti-balance-billing provision. Current legal force checked against codified rule.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "nc-spa-01-22-crossover",
+      "url": "https://medicaid.ncdhhs.gov/media/11300/download?attachment=",
+      "sha256": "ec8b04145680aa958cde6fdfb6cb2dbe16cc829a6402577ae67cd3cab6941ebf",
+      "edition": "North Carolina Medicaid plan, Attachment 4.19-B section 24",
+      "issuer": "North Carolina Division of Health Benefits / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF p. 1134, section 24 p. 1, item VII. The marked QMB-plus Part B rows limit both charges to state-plan rates. The footnote says state rates for Medicare-only services are described in 4.19-B Item(s) and leaves the item number blank. Adjacent p. 1135 is a separate psychiatric-reduction item.",
+      "effective_from": "2001-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2002-03-21",
+      "reported_history": {
+        "page": 1134,
+        "state_plan_item": "Attachment 4.19-B, section 24, item VII",
+        "medicare_only_cross_reference": "4.19-B, Item(s)",
+        "item_number": null,
+        "first_publication_with_blank": null
+      }
+    },
+    {
+      "id": "nc-tpl-202206-crossover",
+      "url": "https://www.nctracks.nc.gov/content/dam/jcr:8d16a44b-4b85-49cd-ac9b-ba4ef2b76e7d/TPL%20Billing%20Guide%20061522.2022-06-22-12-08-04.pdf",
+      "sha256": "b19f493a71731b02f46e64dd1bdf5ec74e4a8ea59cd7930af59cf9f821c9492f",
+      "edition": "TPL Medicaid and NCHC Billing Guide, June 15, 2022",
+      "issuer": "NC Medicaid / NCTracks",
+      "role": "state_provider_instruction",
+      "pinpoint": "PDF p. 3. The lower of primary cost sharing and the difference between primary payment and Medicaid state-plan rate for a service covered by both programs. Provider obtains the primary remittance before billing.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "ok-spa-16-13-crossover",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/OK/OK-16-13.pdf",
+      "sha256": "213b1504a622161d640b29f9db52d6717bfd3fcae87b36b797f687d6cd04e5b1",
+      "edition": "OK 16-13, supplement 1 to Attachment 4.19-B",
+      "issuer": "Oklahoma Health Care Authority / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Approved p. 3 (PDF p. 4) specifies 75% deductible and 25% coinsurance for specific Part B medical/dialysis services with a minimum combined payment at the Medicaid rate. Differing rules for other services are not modeled historically. Successor 19-0002 expressly supersedes this page.",
+      "effective_from": "2016-01-01",
+      "effective_until": "2019-04-01",
+      "reviewed_from": "2016-01-01",
+      "reviewed_until": "2016-02-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2016-04-20"
+    },
+    {
+      "id": "ok-spa-19-0002-crossover",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/OK/OK-19-0002.pdf",
+      "sha256": "142e54b1b30b459d0ac0c71c04cbc24484f148e9f3a726940d5284d6aab1d573",
+      "edition": "OK 19-0002, supplement 1 to Attachment 4.19-B",
+      "issuer": "Oklahoma Health Care Authority / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF p. 4, item 2. Specified Part B medical and dialysis services: 100% deductible and 46.25% coinsurance. IHS clinics and transportation pay 100% of both. Supersedes TN 16-13. Distinguish separately specified services and Part A. CMS-179 received May 1.",
+      "effective_from": "2019-04-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2019-07-16",
+      "submitted_on": "2019-05-01"
+    },
+    {
+      "id": "ok-spa-19-0002-directory",
+      "url": "https://www.medicaid.gov/medicaid-spa/2019-12-08/5691",
+      "sha256": "3d354665707cdbe0f8625ad1a0d96f4a880066adf5586414ca6c3ffec44301e5",
+      "edition": "CMS listing for Oklahoma 19-0002",
+      "issuer": "CMS",
+      "role": "federal_state_plan_index",
+      "pinpoint": "CMS describes an amendment updating the percentages to reflect current practice, not the first use of the formula in the claims system.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "current_practice_already_described": true,
+        "first_implemented_on": null
+      }
+    },
+    {
+      "id": "ok-march-2019-crossover-notice",
+      "url": "https://oklahoma.gov/content/dam/ok/en/okhca/documents/a0401/23263.pdf",
+      "sha256": "513f6ec8bd54535c112b269268c0667bf70dcbfbaea3854678a3e71006e15a78",
+      "edition": "Revised public notice, March 2019, crossover claims",
+      "issuer": "Oklahoma Health Care Authority",
+      "role": "state_rulemaking_record",
+      "pinpoint": "PDF p. 2, crossover paragraph. Expressly describes proposed April 1, 2019 proportions and says proposal is budget neutral because it aligns with then-current practice. Records March 20, 2019 committee presentation. Establishes no first paid date.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "proposed_effective": "2019-04-01",
+        "committee_meeting": "2019-03-20",
+        "first_implemented_on": null
+      }
+    },
+    {
+      "id": "macpac-2025-ok-physician-crossover",
+      "url": "https://www.macpac.gov/wp-content/uploads/2025/08/State-Medicaid-Payment-Policies-for-Medicare-Cost-Sharing.xlsx",
+      "sha256": "c9159f6a989bfb5ec82b6ceefcd656a892440c222176ffec0b19c28919fff15e",
+      "edition": "August 2025 compendium, Oklahoma physician-services row",
+      "issuer": "Medicaid and CHIP Payment and Access Commission",
+      "role": "federal_policy_compendium",
+      "pinpoint": "Physician Services worksheet. The Oklahoma row cites TN 16-13 and quotes the prior 75%/25% treatment for specified services. Current approved TN 19-0002 (effective April 1, 2019) supersedes it. This source is for corroboration and historical reference only.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "worksheet": "Physician Services",
+        "state": "Oklahoma",
+        "compendium_month": "2025-08",
+        "older_source": "ok-spa-16-13-crossover",
+        "superseding_source": "ok-spa-19-0002-crossover",
+        "superseding_effective": "2019-04-01",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "or-spa-91-25-crossover",
+      "url": "https://www.oregon.gov/oha/HSD/Medicaid-Policy/StatePlans/Medicaid-State-Plan.pdf",
+      "sha256": "b569136f4363873fa4f4c0eccbe4af5507a983bf0b4da937e88efc47748fa07f",
+      "edition": "Oregon state plan, supplement 1 to Attachment 4.19-B, TN 91-25",
+      "issuer": "Oregon Health Authority / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 998–1000 of these exact bytes. QMB-plus state-plan rate, item A specifies 51% of Medicare’s rate for Medicare-only non-institutional services. The calculation for this branch is limited to an entirely deductible service so the supplied line owes no Medicare payment.",
+      "effective_from": "1991-11-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "1992-01-23"
+    },
+    {
+      "id": "or-410-120-1340-crossover",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=1708",
+      "sha256": "152383171829933d5ca61a85c14dcba82f0fb2b46bf7b0aa224555df2918df32",
+      "edition": "OAR 410-120-1340, division 120 payment rules",
+      "issuer": "Oregon Secretary of State / Oregon Health Authority",
+      "role": "state_regulation",
+      "pinpoint": "410-120-1340(14) in the retrieved division, payment for clients with Medicare and full Medicaid. Uses state allowance minus Medicare payment up to remaining sharing. Other benefit packages and MCEs have separate provisions.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "tn-1200-13-17-201311",
+      "url": "https://s3.amazonaws.com/publications.tnsosfiles.com/rules/1200/1200-13/1200-13-17.20131113.pdf",
+      "sha256": "60c166c5442b36253662ddad9be83c614e3cc8671abd815c45bcfc6b69bff349",
+      "edition": "Chapter 1200-13-17, revised November 2013",
+      "issuer": "Tennessee Department of Finance and Administration, Bureau of TennCare / Secretary of State",
+      "role": "state_regulation",
+      "pinpoint": "Rules .01(24) and (26)–(28), .03 and .04(1), (3), (6). Professional allowable uses the lower of state maximum and 85% of Medicare allowed. FBDE Part B pharmacy allowable is 100%. Apply prior third parties, billed charge ceiling and remaining liability. Seasonal primary care/vaccine enhancements expire December 31, 2014.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2015-01-01",
+      "reviewed_until": "2015-02-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "tn-compiled-202208-crossover",
+      "url": "https://s3.amazonaws.com/publications.tnsosfiles.com/rules/1200/1200-13/CurrentTennCareEffectiveRules_20220811.pdf",
+      "sha256": "b748e4346cccc553c9d9ca188c80955e5f00a34088b0dec2f8039a4dc2515b5d",
+      "edition": "TennCare effective rules compilation, August 2022",
+      "issuer": "Tennessee Department of Finance and Administration, Bureau of TennCare / Secretary of State",
+      "role": "state_regulation_compilation",
+      "pinpoint": "Ch. 1200-13-17, pp. 691ff contains the rules used for this historical reconstruction, including definition of TennCare allowable, fee basis, pharmacy rules and dated primary care enhancements.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2015-01-01",
+      "reviewed_until": "2015-02-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "tn-crossover-reprocess-2021",
+      "url": "https://tcmisweb.tenncare.tn.gov/tcmis/tennessee/security/logon.asp",
+      "sha256": "da5648b23cd68eb9360c04fd23b01e069aa7278f26cda5b0471d294025331c5d",
+      "edition": "TennCare crossover reprocessing guidance on provider portal",
+      "issuer": "Division of TennCare",
+      "role": "state_provider_instruction",
+      "pinpoint": "Portal notice distinguishes amounts affected by TennCare keying or system issues, and provider billing errors. July 12, 2021 dates the procedure; the page gives no count or evidence about an individual claim.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2015-01-01",
+      "reviewed_until": "2015-02-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "reprocessing_procedure_from": "2021-07-12",
+        "individual_claim_identified": false
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ky-qmb-part-b-crossover",
+      "title": "Kentucky QMB Part B listed and unlisted services",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.InterstateCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ky-907-kar-1-006",
+          "event": "service"
+        },
+        {
+          "source": "ky-spa-23-0019-nominal",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee",
+        "billed_charge"
+      ],
+      "scope": "December 1–9, 2026. Directly administered state crossover for a full-benefit QMB. Assigned Original Medicare Part B. Verify enrollment, provider and service class, remittance, charges at least as high as Medicare allowed and valid state pricing facts. Excludes spenddown, nominal state copays, disputed balances, institutional settlements, other coverage except where expressly admitted, and other state or federal adjustments. Physician and transportation routes are in the section 3(4) list, so capped. Separate verified services outside all thirteen categories use full cost sharing. Full-sharing classification requires a dated provider and services determination.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "ky-register-feb2004-crossover"
+      ]
+    },
+    {
+      "id": "nc-qmb-part-b-crossover",
+      "title": "North Carolina ordinary physician crossover and missing comparator",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.InterstateCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "nc-spa-01-22-crossover",
+          "event": "service"
+        },
+        {
+          "source": "nc-tpl-202206-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee",
+        "billed_charge"
+      ],
+      "scope": "December 1–9, 2026. Directly administered state crossover for a full-benefit QMB. Assigned Original Medicare Part B. Verify enrollment, provider and service class, remittance, charges at least as high as Medicare allowed and valid state pricing facts. Excludes spenddown, nominal state copays, disputed balances, institutional settlements, other coverage except where expressly admitted, and other state or federal adjustments. Ordinary professional service covered by both payers. The plan footnote for Medicare-only services omits the referenced item number; this route returns unresolved for that category.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "nc-spa-01-22-crossover"
+      ]
+    },
+    {
+      "id": "ok-qmb-part-b-crossover",
+      "title": "Oklahoma specified Part B services, IHS and transportation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.InterstateCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ok-spa-19-0002-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee",
+        "billed_charge"
+      ],
+      "scope": "December 1–9, 2026. Directly administered state crossover for a full-benefit QMB. Assigned Original Medicare Part B. Verify enrollment, provider and service class, remittance, charges at least as high as Medicare allowed and valid state pricing facts. Excludes spenddown, nominal state copays, disputed balances, institutional settlements, other coverage except where expressly admitted, and other state or federal adjustments. Specified medical and dialysis services with no separate state pricing exception; verified IHS clinic and transportation classes. Exact-cent results only, pending evidence of the rounding rule.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "ok-spa-16-13-crossover",
+        "ok-march-2019-crossover-notice",
+        "ok-spa-19-0002-directory",
+        "macpac-2025-ok-physician-crossover"
+      ]
+    },
+    {
+      "id": "ok-qmb-dialysis-2016",
+      "title": "Oklahoma January 2016 dialysis crossover",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.InterstateCrossover.settle",
+      "requirements": [
+        {
+          "source": "ok-crossover-usc-2015",
+          "event": "service"
+        },
+        {
+          "source": "ok-spa-16-13-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee",
+        "billed_charge"
+      ],
+      "scope": "January 2016. Directly administered state crossover for a full-benefit QMB. Assigned Original Medicare Part B. Verify enrollment, provider and service class, remittance, charges at least as high as Medicare allowed and valid state pricing facts. Excludes spenddown, nominal state copays, disputed balances, institutional settlements, other coverage except where expressly admitted, and other state or federal adjustments. Specific Part B dialysis service paid under the approved 2016 formula. State fee must be verified. The minimum combined payment is applied only where it does not require more than the Medicare sharing.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "ok-spa-19-0002-crossover",
+        "ok-march-2019-crossover-notice",
+        "macpac-2025-ok-physician-crossover"
+      ]
+    },
+    {
+      "id": "or-qmb-part-b-crossover",
+      "title": "Oregon ordinary physician and noninstitutional Medicare-only deductible",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.InterstateCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "or-spa-91-25-crossover",
+          "event": "service"
+        },
+        {
+          "source": "or-410-120-1340-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee",
+        "billed_charge"
+      ],
+      "scope": "December 1–9, 2026. Directly administered state crossover for a full-benefit QMB. Assigned Original Medicare Part B. Verify enrollment, provider and service class, remittance, charges at least as high as Medicare allowed and valid state pricing facts. Excludes spenddown, nominal state copays, disputed balances, institutional settlements, other coverage except where expressly admitted, and other state or federal adjustments. Covered physician service and a separate verified noninstitutional Medicare-only claim with the entire Medicare price assigned to deductible. The latter applies 51% of the Medicare rate. Other Medicare-only payment mixes require additional operational authority.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "tn-qmb-professional-2015",
+      "title": "TennCare January 2015 directly administered Part B professional and pharmacy crossovers",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.InterstateCrossover.settle",
+      "requirements": [
+        {
+          "source": "tn-crossover-usc-2014-html",
+          "event": "service"
+        },
+        {
+          "source": "tn-1200-13-17-201311",
+          "event": "service"
+        },
+        {
+          "source": "tn-compiled-202208-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee",
+        "billed_charge"
+      ],
+      "scope": "January 2015. Directly administered state crossover for a full-benefit QMB. Assigned Original Medicare Part B. Verify enrollment, provider and service class, remittance, charges at least as high as Medicare allowed and valid state pricing facts. Excludes spenddown, nominal state copays, disputed balances, institutional settlements, other coverage except where expressly admitted, and other state or federal adjustments. TennCare Bureau-administered QMB FBDE crossover for a qualifying professional or enrolled Part B pharmacy provider. For professional claims supply the verified TennCare maximum (the historical fee reference or applicable new-service fee). The 2013–14 primary care enhancements have expired for this review month. This method does not cover current MCO adjudication.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "tn-crossover-reprocess-2021"
+      ]
+    }
+  ]
+}

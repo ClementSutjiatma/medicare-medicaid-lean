@@ -2739,5 +2739,541 @@
         "prior_outliers": "47840"
       }
     }
+  },
+  "medicare-hospice-inpatient-cap-fy2025": {
+    "events": {
+      "cap_end": "2025-09-30"
+    },
+    "examples": {
+      "over inpatient cap": {
+        "period_start": "2024-10-01",
+        "provider_ccn": "991500",
+        "ordinary_facts": "yes",
+        "paid_through": "2025-12-31",
+        "psr_record": "2026-02-02/synthetic-cap-worksheet",
+        "total_days": 1000,
+        "gip_days": 180,
+        "respite_days": 70,
+        "inpatient_paid_cents": 20000000,
+        "approved_rhc_cents": 22462
+      },
+      "at twenty percent": {
+        "period_start": "2024-10-01",
+        "provider_ccn": "991500",
+        "ordinary_facts": "yes",
+        "paid_through": "2025-12-31",
+        "psr_record": "2026-02-02/synthetic-cap-worksheet",
+        "total_days": 1000,
+        "gip_days": 130,
+        "respite_days": 70,
+        "inpatient_paid_cents": 20000000,
+        "approved_rhc_cents": "unknown"
+      }
+    }
+  },
+  "medicare-hospice-cgs-self-cap-fy2025": {
+    "events": {
+      "cap_end": "2025-09-30"
+    },
+    "examples": {
+      "CGS self determination": {
+        "period_start": "2024-10-01",
+        "provider_ccn": "991500",
+        "ordinary_facts": "yes",
+        "paid_through": "2025-12-31",
+        "psr_record": "2026-02-02/synthetic-cap-worksheet",
+        "mac": "CGS",
+        "count_method": "proportional",
+        "count_10000": 102500,
+        "net_reimbursement_cents": 36000000,
+        "post_sequester_demo_cents": 100000
+      },
+      "under cap": {
+        "period_start": "2024-10-01",
+        "provider_ccn": "991500",
+        "ordinary_facts": "yes",
+        "paid_through": "2025-12-31",
+        "psr_record": "2026-02-02/synthetic-cap-worksheet",
+        "mac": "CGS",
+        "count_method": "proportional",
+        "count_10000": 102500,
+        "net_reimbursement_cents": 35000000,
+        "post_sequester_demo_cents": 0
+      }
+    }
+  },
+  "medicare-hospice-beneficiary-share-fy2025": {
+    "events": {
+      "cap_end": "2025-09-30"
+    },
+    "examples": {
+      "first snapshot": {
+        "period_start": "2024-10-01",
+        "provider_ccn": "991500",
+        "ordinary_facts": "yes",
+        "paid_through": "2025-12-31",
+        "psr_record": "2026-02-02/synthetic-cap-worksheet",
+        "count_method": "proportional",
+        "hospices": "single",
+        "elected_in_period": "yes",
+        "counted_before": "no",
+        "provider_year_days": 76,
+        "all_hospice_days": 123
+      },
+      "later snapshot": {
+        "period_start": "2024-10-01",
+        "provider_ccn": "991500",
+        "ordinary_facts": "yes",
+        "paid_through": "2026-09-30",
+        "psr_record": "2026-11-01/later-synthetic-psr",
+        "count_method": "proportional",
+        "hospices": "single",
+        "elected_in_period": "yes",
+        "counted_before": "no",
+        "provider_year_days": 76,
+        "all_hospice_days": 360
+      }
+    }
+  },
+  "medicare-hospice-cap-example-2018": {
+    "events": {
+      "cap_end": "2018-09-30",
+      "example_effective": "2018-12-17"
+    },
+    "examples": {
+      "published rate and ordinary-rate sensitivity": {
+        "comparison": "published-versus-ordinary"
+      }
+    }
+  },
+  "medicare-partd-lis-financial-tests": {
+    "events": {
+      "determination": "2024-01-15"
+    },
+    "examples": {
+      "corrected 2024 asset boundary": {
+        "financial_record": "2024-01-15/application",
+        "route": "application",
+        "household": "single",
+        "countable_annual_income_cents": "1400000",
+        "annual_poverty_line_cents": "1000000",
+        "countable_resources_cents": "1560000"
+      },
+      "statutory income equality": {
+        "financial_record": "2024-01-15/application",
+        "route": "application",
+        "household": "single",
+        "countable_annual_income_cents": "1500000",
+        "annual_poverty_line_cents": "1000000",
+        "countable_resources_cents": "1560000"
+      }
+    }
+  },
+  "medicare-partd-lis-copayment": {
+    "events": {
+      "service": "2025-10-18"
+    },
+    "examples": {
+      "lower copayment": {
+        "claim_record": "2025-10-18/dispense",
+        "subsidy_record": "2025-10-01/award",
+        "subsidy_month": "202510",
+        "covered_fill": "covered-single-phase",
+        "beneficiary_tier": "full-dual-at-or-below-100",
+        "drug_class": "generic",
+        "phase": "below",
+        "ordinary_plan_liability_cents": "2000"
+      },
+      "institutional Medicaid": {
+        "claim_record": "2025-10-18/dispense",
+        "subsidy_record": "2025-10-01/award",
+        "subsidy_month": "202510",
+        "covered_fill": "covered-single-phase",
+        "beneficiary_tier": "full-dual-institutional",
+        "drug_class": "generic",
+        "phase": "below",
+        "ordinary_plan_liability_cents": "2000"
+      },
+      "QMB-only with lower plan liability": {
+        "claim_record": "2025-10-18/dispense",
+        "subsidy_record": "2025-10-01/award",
+        "subsidy_month": "202510",
+        "covered_fill": "covered-single-phase",
+        "beneficiary_tier": "qmb-only",
+        "drug_class": "generic",
+        "phase": "below",
+        "ordinary_plan_liability_cents": "110"
+      },
+      "above the threshold": {
+        "claim_record": "2025-10-18/dispense",
+        "subsidy_record": "2025-10-01/award",
+        "subsidy_month": "202510",
+        "covered_fill": "covered-single-phase",
+        "beneficiary_tier": "full-dual-at-or-below-100",
+        "drug_class": "generic",
+        "phase": "catastrophic",
+        "ordinary_plan_liability_cents": "0"
+      }
+    }
+  },
+  "medicare-partd-lis-2027-table-comparison": {
+    "events": {
+      "plan_date": "2027-01-15"
+    },
+    "examples": {
+      "one applicant between the two published limits": {
+        "household": "single",
+        "resources_before_burial_exclusion_cents": "1840000"
+      }
+    }
+  },
+  "ar-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "hospital after restoration": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ar-qmb-plus",
+        "service_class": "ordinary-hospital-outpatient",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9000"
+      },
+      "professional at state ceiling": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ar-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "8000"
+      }
+    }
+  },
+  "ar-qmb-hospital-outpatient-2013": {
+    "events": {
+      "service": "2013-07-15"
+    },
+    "examples": {
+      "ordinary outpatient claim": {
+        "coverage_from": "2013-01-01",
+        "coverage_through": "2013-12-31",
+        "program": "ar-qmb-plus",
+        "service_class": "ordinary-hospital-outpatient",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9000"
+      }
+    }
+  },
+  "ar-qmb-hospital-outpatient-2014": {
+    "events": {
+      "service": "2014-10-15"
+    },
+    "examples": {
+      "same service after plan change": {
+        "coverage_from": "2014-01-01",
+        "coverage_through": "2014-12-31",
+        "program": "ar-qmb-plus",
+        "service_class": "ordinary-hospital-outpatient",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9000"
+      }
+    }
+  },
+  "md-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "published state-plan example": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "md-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9000"
+      },
+      "deductible exceeds state room": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "md-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "2000",
+        "coinsurance": "0",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "8000"
+      },
+      "verified anesthesia exception": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "md-qmb-plus",
+        "service_class": "verified-maryland-exception",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "mt-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "ordinary physician": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "mt-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9000"
+      },
+      "outpatient facility": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "mt-qmb-plus",
+        "service_class": "ordinary-hospital-outpatient",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      },
+      "published dialysis amounts with other insurer": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "mt-qmb-plus",
+        "service_class": "hospital-outpatient-dialysis",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "51000",
+        "deductible": "18500",
+        "coinsurance": "6500",
+        "medicare_for_state": "26000",
+        "medicare_cash": "26000",
+        "other_insurer_cash": "22500",
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "ut-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "physician after other insurance": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ut-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "600",
+        "medicaid_fee": "9000"
+      },
+      "verified code without price": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ut-qmb-plus",
+        "service_class": "verified-utah-unpriced-code",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "2000",
+        "coinsurance": "1600",
+        "medicare_for_state": "6400",
+        "medicare_cash": "6400",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      },
+      "whole nursing facility claim fallback": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "ut-qmb-plus",
+        "service_class": "utah-nf-incomplete-hcpcs",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "2000",
+        "coinsurance": "1600",
+        "medicare_for_state": "6400",
+        "medicare_cash": "6400",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "ut-qmb-anesthesia-units": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "four whole units": {
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "verified_units": "yes",
+        "medicare_units_numerator": "4",
+        "medicare_units_denominator": "1"
+      },
+      "five whole units": {
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "verified_units": "yes",
+        "medicare_units_numerator": "5",
+        "medicare_units_denominator": "1"
+      },
+      "one and a half units": {
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "verified_units": "yes",
+        "medicare_units_numerator": "3",
+        "medicare_units_denominator": "2"
+      }
+    }
+  },
+  "va-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-04"
+    },
+    "examples": {
+      "ordinary physician": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "va-qmb-plus",
+        "service_class": "ordinary-professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "medicare_for_state": "8000",
+        "medicare_cash": "8000",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "9000"
+      },
+      "Medicare-only service": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "va-qmb-plus",
+        "service_class": "verified-medicare-only",
+        "ordinary_facts": "yes",
+        "facts_record": "2026-12-09/synthetic-remittance",
+        "medicare_allowed": "10000",
+        "deductible": "2000",
+        "coinsurance": "1600",
+        "medicare_for_state": "6400",
+        "medicare_cash": "6400",
+        "other_insurer_cash": "0",
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "medicare-home-health-group-2025": {
+    "events": {
+      "period_start": "2025-05-01",
+      "period_end": "2025-05-30"
+    },
+    "examples": {
+      "behavioral 44-point threshold": {
+        "edition": "06025",
+        "claim_record": "2025-06-01/synthetic-claim",
+        "assessment_record": "2025-05-01/matched-oasis",
+        "timing_record": "2025-06-01/fiss",
+        "timing": "early",
+        "referral": "community",
+        "risk": "0000000001",
+        "adls": "0/0/2/5/2/0/4",
+        "pdx_profile": "F/F30-F39/Behavioral_2/0/0/1",
+        "sdx_profiles": "none",
+        "interaction_pairs": "none",
+        "bill_type": "0329"
+      },
+      "behavioral 45-point threshold": {
+        "edition": "06025",
+        "claim_record": "2025-06-01/synthetic-claim",
+        "assessment_record": "2025-05-01/matched-oasis",
+        "timing_record": "2025-06-01/fiss",
+        "timing": "early",
+        "referral": "community",
+        "risk": "0000000001",
+        "adls": "0/0/0/5/2/2/4",
+        "pdx_profile": "F/F30-F39/Behavioral_2/0/0/1",
+        "sdx_profiles": "none",
+        "interaction_pairs": "none",
+        "bill_type": "0329"
+      },
+      "unavailable assessment": {
+        "edition": "06025",
+        "claim_record": "2025-06-01/synthetic-claim",
+        "assessment_record": "unknown",
+        "timing_record": "2025-06-01/fiss",
+        "timing": "early",
+        "referral": "community",
+        "risk": "0000000001",
+        "adls": "0/0/2/5/2/0/4",
+        "pdx_profile": "F/F30-F39/Behavioral_2/0/0/1",
+        "sdx_profiles": "none",
+        "interaction_pairs": "none",
+        "bill_type": "0329"
+      }
+    }
   }
 }

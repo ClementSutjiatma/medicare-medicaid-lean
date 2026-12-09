@@ -168,3 +168,20 @@
 'Rules.HomeHealthValue.neutral_preserves_cents' depends on axioms: [propext, Quot.sound]
 'Rules.HomeHealthValue.disagreeing_factors_withhold' depends on axioms: [propext]
 'Rules.HomeHealthValue.separate_rounding_changes_payment' does not depend on any axioms
+'Rules.HospiceCaps.exact_twenty_percent' does not depend on any axioms
+'Rules.HospiceCaps.redding_2012_control' does not depend on any axioms
+'Rules.HospiceCaps.redding_2018_sensitivity' does not depend on any axioms
+'Rules.HospiceCaps.fractional_share_changes_with_later_data' does not depend on any axioms
+'Rules.HospiceCaps.aggregate_equality_has_no_excess' does not depend on any axioms
+'Rules.PartDLowIncome.reconciles' depends on axioms: [propext, Quot.sound]
+'Rules.PartDLowIncome.noInstitutionalCopayment' depends on axioms: [propext]
+'Rules.PartDLowIncome.corrected2024Resource' does not depend on any axioms
+'Rules.PartDLowIncome.twoTable2Readings' does not depend on any axioms
+'Rules.RegionalCrossover.arkansas_part_b_hospital_reversion' does not depend on any axioms
+'Rules.RegionalCrossover.maryland_deductible_survives_no_fee_room' does not depend on any axioms
+'Rules.RegionalCrossover.montana_published_dialysis_example' does not depend on any axioms
+'Rules.RegionalCrossover.utah_and_virginia_fallbacks' does not depend on any axioms
+'Rules.RegionalCrossover.utah_four_and_five_medicare_units' does not depend on any axioms
+'Rules.HomeHealthGroup.behavioral_threshold' does not depend on any axioms
+'Rules.HomeHealthGroup.score_uses_first_seven_risks' does not depend on any axioms
+'Rules.HomeHealthGroup.same_subchapter_no_comorbidity' depends on axioms: [propext, Quot.sound]

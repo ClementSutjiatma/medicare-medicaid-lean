@@ -1,0 +1,909 @@
+{
+  "sources": [
+    {
+      "id": "regional-crossover-usc-2012",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2012-title42/pdf/USCODE-2012-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "98595b766251db186feb41063b4d4afc420685f855f6083ad3b4ea88ce3e57bb",
+      "edition": "2012 U.S. Code, 42 USC §1396a(n)",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "Paragraphs (n)(1)–(3). Original Medicare sharing and payment in full for QMBs.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2013-07-01",
+      "reviewed_until": "2013-08-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "regional-crossover-usc-2014",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2014-title42/pdf/USCODE-2014-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "df2104595037c587ce2d87dbcfee7376e63ab8dc2c089fad2206b86fb394add0",
+      "edition": "2014 U.S. Code, 42 USC §1396a(n)",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "Paragraphs (n)(1)–(3). Original Medicare sharing and payment in full for QMBs.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2014-10-01",
+      "reviewed_until": "2014-11-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "ar-spa-13-004-hospital",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/AR/AR-13-004-Att.pdf",
+      "sha256": "d11250b88c9908adb741667b51643435694b195ba0a6ca9b1c464b839e0d07da",
+      "edition": "AR 13-004 approved supplement",
+      "issuer": "Arkansas DHS / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF p. 1 items 1–2. For inpatient/outpatient hospital services, Part A/B payments limited by Medicaid rate less Medicare, at most the deductible and coinsurance. Page 2 gives the QMB-plus table.",
+      "effective_from": "2013-07-01",
+      "effective_until": "2014-10-01",
+      "reviewed_from": "2013-07-01",
+      "reviewed_until": "2013-08-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2013-05-16"
+    },
+    {
+      "id": "ar-spa-13-004-letter",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/AR/AR-13-004-Ltr.pdf",
+      "sha256": "ef5d018e0d5478cd07c502e5465328a0dd1624d19c9ab59af9e6541f6e5d7ebe",
+      "edition": "CMS approval of Arkansas 13-004",
+      "issuer": "CMS",
+      "role": "approval_letter",
+      "pinpoint": "Letter p. 1 specifies both inpatient and outpatient, Part A/B, dates of service from July 1. Credit at or above the state fee results in zero.",
+      "effective_from": "2013-07-01",
+      "effective_until": null,
+      "reviewed_from": "2013-07-01",
+      "reviewed_until": "2013-08-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2013-05-16"
+    },
+    {
+      "id": "ar-spa-14-017-hospital",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/AR/AR-14-017.pdf",
+      "sha256": "3e98b218eeb1b8f2fe11f49d2b92b869263dc982cefbd663829ff4238769f53a",
+      "edition": "AR 14-017 approved supplement, form and letter",
+      "issuer": "Arkansas DHS / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF p. 2 letter prints January 23, 2014 yet describes December 18, 2014 submission. PDF p. 3 CMS-179 boxes 17 and 19 give receipt and effective dates, box 18 is blank. P. 4 QMB-plus switches to MR for both parts. Later AR 15-0008 CMS-179 box 9 reports predecessor approved January 23, 2015.",
+      "effective_from": "2014-10-01",
+      "effective_until": "2016-01-01",
+      "reviewed_from": "2014-10-01",
+      "reviewed_until": "2014-11-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "submitted_on": "2014-12-18",
+      "approved_on": "2015-01-23",
+      "reported_history": {
+        "approval_letter_heading": "2014-01-23",
+        "submission_in_letter": "2014-12-18",
+        "form_box_17_received": "2014-12-18",
+        "form_box_18_approval": null,
+        "form_box_19_service_effective": "2014-10-01",
+        "successor_form_box_9_predecessor_approval": "2015-01-23",
+        "successor_source": "ar-spa-15-0008-crossover",
+        "directory_reports": "2014-01-23",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "ar-spa-14-017-directory",
+      "url": "https://www.medicaid.gov/medicaid-spa/2019-12-09/29296",
+      "sha256": "d2315bd442d2a7a905a552eaa342a94a9c8208a7f014915628ae3ac2bc1afcac",
+      "edition": "CMS state plan directory entry AR-14-017",
+      "issuer": "CMS",
+      "role": "federal_state_plan_index",
+      "pinpoint": "Approval date field January 23, 2014 and effective date October 1, 2014. Compare dates in approval and successor forms.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2014-10-01",
+      "reviewed_until": "2014-11-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "approval_letter_heading": "2014-01-23",
+        "submission_in_letter": "2014-12-18",
+        "form_box_17_received": "2014-12-18",
+        "form_box_18_approval": null,
+        "form_box_19_service_effective": "2014-10-01",
+        "successor_form_box_9_predecessor_approval": "2015-01-23",
+        "successor_source": "ar-spa-15-0008-crossover",
+        "directory_reports": "2014-01-23",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "ar-spa-15-0008-crossover",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/AR/AR-15-0008.pdf",
+      "sha256": "96cfe2e8cefa83d33351935dc60ec2d1e52a9dcfa08b8fea81d39105aec06eda",
+      "edition": "AR 15-0008, approved 2016 crossover methods",
+      "issuer": "Arkansas DHS / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 3–5 CMS-179 and supplement pp. 2–3. Box 9 dates 14-17 approval Jan 23, 2015. Printed table pays full Part B sharing for QMB-plus. Changes only Part A inpatient hospital to state plan rates.",
+      "effective_from": "2016-01-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2015-11-20",
+      "reported_history": {
+        "prior_tn": "14-17",
+        "prior_approval": "2015-01-23",
+        "prior_source": "ar-spa-14-017-hospital"
+      }
+    },
+    {
+      "id": "ar-medx-2024-09-crossover",
+      "url": "https://humanservices.arkansas.gov/wp-content/uploads/Update-to-Medicare-and-Medicaid-Crossover-Billing-Rules.pdf",
+      "sha256": "11cbb00dc338e554fd2976892ce96f25643ca342e7dd11ef58158b4c8f357f96",
+      "edition": "Medicare/Medicaid crossover billing, September 1, 2024",
+      "issuer": "Arkansas DHS",
+      "role": "state_provider_instruction",
+      "pinpoint": "Sections 211.000, 332.100 and 340.100 distinguish benefit groups, itemized sharing and Medicare Part B-only inpatient ancillary billing. This route excludes those inpatient cases.",
+      "effective_from": "2024-09-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "ar-sustainability-2024-crossover",
+      "url": "https://humanservices.arkansas.gov/wp-content/uploads/AR-Medicaid-Sustainability-Review_Final-Report-Draft-3.26.24.pdf",
+      "sha256": "ef632ad894451f92b79101a5a1652ea2b9ce2d6ac2680222580fb9164d25bd13",
+      "edition": "March 2024 Medicaid Sustainability Review, section 13",
+      "issuer": "Arkansas DHS / commissioned assessment",
+      "role": "state_commissioned_report",
+      "pinpoint": "PDF pp. 126–128. Describes full outpatient and physician payment. Option 13.1 evaluates replacing it with a lesser-of formula; the figures are modeled savings and the option itself establishes no policy change.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "report_month": "2024-03",
+        "finding": "Full Part B outpatient and physician payment; comparison to a proposed alternative.",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "md-spa-10-11-crossover",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MD/MD-10-11-Att.pdf",
+      "sha256": "ca2ea800c8456dcec436485dc2a4b52528aa70de9fb9a2669ceba70a51e7cc45",
+      "edition": "MD 10-11 approved supplement, items 1–3",
+      "issuer": "Maryland Department of Health / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 1–2 (printed pp. 3–4). Item 3 caps ordinary coinsurance, lists exceptions and gives the $100/$80/$90 example. Applies to QMB-only and full duals; psychiatric exclusion in item 1 differs by group.",
+      "effective_from": "2010-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2010-12-13"
+    },
+    {
+      "id": "md-spa-10-11-approval",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MD/MD-10-11-Ltr.pdf",
+      "sha256": "dcadf21240eb034f0f72eae9d48473b8dfa87f3a358107273008600c783106d2",
+      "edition": "CMS letter approving MD 10-11",
+      "issuer": "CMS",
+      "role": "approval_letter",
+      "pinpoint": "Letter dated Dec 13, 2010 records the SPA-effective date as July 1. The state regulation separately sets August 1 as its coinsurance service-date trigger.",
+      "effective_from": "2010-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2010-12-13",
+      "reported_history": {
+        "spa_effective": "2010-07-01",
+        "regulation_service_from": "2010-08-01"
+      }
+    },
+    {
+      "id": "md-comar-10-09-02-07",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/10.09.02.07",
+      "sha256": "d6a9c3722217b652b0c8af495f9d7ae83e806e978d18049c7c0e1cdc245907a1",
+      "edition": "COMAR 10.09.02.07, physician services payment",
+      "issuer": "Maryland Division of State Documents",
+      "role": "state_regulation",
+      "pinpoint": "§H(1)–(2), including budget qualification. Full deductibles; ordinary coinsurance lesser of coinsurance and Medicaid rate less Medicare. Five named exception groups. §I conditions include assignment and direct payment. The reviewed service excludes a separate institutional settlement.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "service_from": "2010-08-01",
+        "qualified_by": "State budget limitations."
+      }
+    },
+    {
+      "id": "mt-spa-22-0007-crossover",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/MT-22-0007.pdf",
+      "sha256": "511f2bde5df3a37b1a8b5e75aa9e9283f9d7ca3d06fb3bba4c700d95cedc41c7",
+      "edition": "MT 22-0007 approved supplement",
+      "issuer": "Montana DPHHS / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 4–6. QMB-plus Part B uses state rates subject to specific facility exceptions. P. 6 D provides full cost sharing for outpatient hospital claims. The RHC, Tribal/IHS, FQHC, inpatient ancillary and provider-based carve-outs require separate classification.",
+      "effective_from": "2022-04-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2022-06-07"
+    },
+    {
+      "id": "mt-physician-manual-crossover",
+      "url": "https://medicaidprovider.mt.gov/manuals/physicianrelatedservicesmanual",
+      "sha256": "a6e3e8bf74923025c555dda4d830a95489fcd93f5afe22222010e28a4c676fef",
+      "edition": "Physician-Related Services Manual",
+      "issuer": "Montana DPHHS",
+      "role": "state_provider_instruction",
+      "pinpoint": "How payment is calculated on Medicare crossover claims. Ordinary professional services are priced at the lesser of Medicare sharing or state fee less Medicare payment.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "mt-dialysis-manual-crossover",
+      "url": "https://medicaidprovider.mt.gov/manuals/dialysisclinicservicesmanual",
+      "sha256": "5c7627055e3771baa8bcbf77c0e995840ad99890f7de8bd98c85d86ae7b7f8c3",
+      "edition": "Dialysis Clinic Services Manual",
+      "issuer": "Montana DPHHS",
+      "role": "state_provider_instruction",
+      "pinpoint": "Billing procedures (UB-04), How Payment Is Calculated on Medicare Crossover Claims, Payment Examples. $65 coinsurance plus $185 deductible establishes $250 before TPL. $225 TPL leaves $25 payable. No incurment in modeled route.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "ut-spa-13-023-crossover",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/UT/UT-13-023.pdf",
+      "sha256": "1aa63a9fecf1729186237c74cffea4a54acf676ad43853db2972af00ef7abf6d",
+      "edition": "Utah SPA 13-023",
+      "issuer": "Utah DHHS / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF p. 5. Crossover state fee minus Medicare and other payers, capped at sharing. Codes with no price use 80% of Medicare price. Non-room-and-board nursing facility claims missing required line HCPCS use 80% of total Medicare allowance. Anesthesia units convert by multiplying by 1.25 and rounding up.",
+      "effective_from": "2013-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2013-07-16"
+    },
+    {
+      "id": "ut-419b-approved-crossover",
+      "url": "https://medicaid.utah.gov/stateplan/spa/A_4-19-B.pdf",
+      "sha256": "bae9207fa0d1681c4716ab73ce1cbf864ed655bf61ef1f113f2f4ca25891a59e",
+      "edition": "State plan consolidated Attachment 4.19-B",
+      "issuer": "Utah DHHS",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 pp. 1–3: program group flags and special methods. QMB-plus Part B uses the reviewed state rate and special rules.",
+      "effective_from": "2013-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2013-07-16"
+    },
+    {
+      "id": "ut-general-provider-manual-202609",
+      "url": "https://medicaid-documents.dhhs.utah.gov/Documents/manuals/pdfs/Medicaid%20Provider%20Manuals/All%20Providers%20General%20Information%20Section%20I/AllProvidersGeneralInfo_Section_1.pdf",
+      "sha256": "cf019f6f5ab90d421d65ba928429dd5a78e04679118a00e521d2843ecf7eb867",
+      "edition": "General provider manual, September 2026",
+      "issuer": "Utah DHHS",
+      "role": "state_provider_instruction",
+      "pinpoint": "Sections on QMB payment in full and third party coverage, 11-5.1, Medicare crossover billing, including provider assignment and EOMB. Manual issue month does not establish its first access.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "va-spa-98-07-crossover",
+      "url": "https://www.dmas.virginia.gov/media/3381/419b-s2-payment-rates-other-types-of-care-medicare-part-a-b-deductible-coinsurance.pdf",
+      "sha256": "3c707630e841fba3051a065f4a35bcac3a7b42c9e45c3526c5aaacbd1fa995f6",
+      "edition": "VA Supplement 2 to Attachment 4.19-B, TN 98-07",
+      "issuer": "Virginia DMAS / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 1–2, checked option for no special Medicare-only rates, state plan amount for QMB-plus Part B, stamps effective July 1, 1998 and approved September 30. The manual and administrative code cross-reference the current rule.",
+      "effective_from": "1998-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "1998-09-30"
+    },
+    {
+      "id": "va-12vac30-80-170",
+      "url": "https://law.lis.virginia.gov/admincode/title12/agency30/chapter80/section170/",
+      "sha256": "72e3206e70af65139a6222f3c7bea3b1befeac7a7f8c9b631847a9ecc05c134e",
+      "edition": "12VAC30-80-170, Medicare cost sharing",
+      "issuer": "Virginia General Assembly",
+      "role": "state_regulation",
+      "pinpoint": "Items 1–4 and QMB-plus grid. State-plan-covered services use the Medicaid method. Otherwise Medicare-covered services use Medicare rates; code expressly records no special methods for those services. Last stated amendment effective July 1, 1999.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "va-12vac30-10-320",
+      "url": "https://law.lis.virginia.gov/admincode/title12/agency30/chapter10/section320/",
+      "sha256": "5c85c05f32d604c3095f9f00dd13a53a581a6837d12f3515fb5e162097ca62a1",
+      "edition": "12VAC30-10-320, coordination with Medicare",
+      "issuer": "Virginia General Assembly",
+      "role": "state_regulation",
+      "pinpoint": "§A(3), full dual coverage including Medicare-covered services. Cross-references 12VAC30-80-170 for pricing.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "va-practitioner-part-b-crossover",
+      "url": "https://vamedicaid.dmas.virginia.gov/sites/default/files/2023-02/Physician-Practitioner%20Chapter%205%20%28updated%207.13.22%29_Final.pdf",
+      "sha256": "633b424be85a58cc69b9adc77d9fba8ee6b0b091d2f6727e15222140bdc04f9e",
+      "edition": "Physician/practitioner billing, chapter 5",
+      "issuer": "Virginia DMAS",
+      "role": "state_provider_instruction",
+      "pinpoint": "Professional crossover claims, pp. 8 and 25–32. Dated billing, assignment, creditor and remittance fields; use the separate Medicare-covered/Medicaid-covered fact to select the price.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ar-qmb-part-b-crossover",
+      "title": "Arkansas QMB Part B after restoration of full sharing",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.RegionalCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ar-spa-15-0008-crossover",
+          "event": "service"
+        },
+        {
+          "source": "ar-medx-2024-09-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "December 1–9, 2026. Assigned Original Medicare Part B, verified enrolled providers, state FFS and full-benefit QMB. No nominal copay, spenddown, separate supplemental payment, encounter reconciliation, managed care, unreviewed payer or denied/noncovered claim amounts. Dated evidence must reconcile Medicare credited versus cash, scope and rates. Ordinary assigned physician and outpatient hospital claim. Part A inpatient and FQHC encounters are outside scope.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "ar-sustainability-2024-crossover",
+        "ar-spa-14-017-hospital",
+        "ar-spa-14-017-directory"
+      ]
+    },
+    {
+      "id": "ar-qmb-hospital-outpatient-2013",
+      "title": "Arkansas July 2013 hospital outpatient crossover",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.RegionalCrossover.settle",
+      "requirements": [
+        {
+          "source": "regional-crossover-usc-2012",
+          "event": "service"
+        },
+        {
+          "source": "ar-spa-13-004-hospital",
+          "event": "service"
+        },
+        {
+          "source": "ar-spa-13-004-letter",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "July 2013. Assigned Original Medicare Part B, verified enrolled providers, state FFS and full-benefit QMB. No nominal copay, spenddown, separate supplemental payment, encounter reconciliation, managed care, unreviewed payer or denied/noncovered claim amounts. Dated evidence must reconcile Medicare credited versus cash, scope and rates. Separate outpatient hospital claim in July 2013. The approved cap applies to these service and adjustment dates.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "ar-spa-14-017-hospital"
+      ]
+    },
+    {
+      "id": "ar-qmb-hospital-outpatient-2014",
+      "title": "Arkansas October 2014 hospital outpatient crossover",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.RegionalCrossover.settle",
+      "requirements": [
+        {
+          "source": "regional-crossover-usc-2014",
+          "event": "service"
+        },
+        {
+          "source": "ar-spa-14-017-hospital",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "October 2014. Assigned Original Medicare Part B, verified enrolled providers, state FFS and full-benefit QMB. No nominal copay, spenddown, separate supplemental payment, encounter reconciliation, managed care, unreviewed payer or denied/noncovered claim amounts. Dated evidence must reconcile Medicare credited versus cash, scope and rates. Ordinary outpatient hospital claim in October 2014 under the retrospectively evidenced approval. Source contains inconsistent dates. Later approval references corroborate timing.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "ar-spa-14-017-directory",
+        "ar-spa-15-0008-crossover",
+        "ar-spa-13-004-letter"
+      ]
+    },
+    {
+      "id": "md-qmb-part-b-crossover",
+      "title": "Maryland physician deductible, ordinary coinsurance and exceptions",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.RegionalCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "md-spa-10-11-crossover",
+          "event": "service"
+        },
+        {
+          "source": "md-comar-10-09-02-07",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "December 1–9, 2026. Assigned Original Medicare Part B, verified enrolled providers, state FFS and full-benefit QMB. No nominal copay, spenddown, separate supplemental payment, encounter reconciliation, managed care, unreviewed payer or denied/noncovered claim amounts. Dated evidence must reconcile Medicare credited versus cash, scope and rates. Single-component ordinary physician line, verified budget and coverage; full deductible even without state fee room. Exception is a separately verified mental health service, by-report physician code, anesthesia service or HCPCS A–W in both authorities. FQHC settlements, unusual modifiers, Medicare-only services and mixed ordinary lines remain open.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "md-spa-10-11-approval",
+        "md-comar-10-09-02-07"
+      ]
+    },
+    {
+      "id": "mt-qmb-part-b-crossover",
+      "title": "Montana physician and outpatient institutional crossover",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.RegionalCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "mt-spa-22-0007-crossover",
+          "event": "service"
+        },
+        {
+          "source": "mt-physician-manual-crossover",
+          "event": "service"
+        },
+        {
+          "source": "mt-dialysis-manual-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "December 1–9, 2026. Assigned Original Medicare Part B, verified enrolled providers, state FFS and full-benefit QMB. No nominal copay, spenddown, separate supplemental payment, encounter reconciliation, managed care, unreviewed payer or denied/noncovered claim amounts. Dated evidence must reconcile Medicare credited versus cash, scope and rates. Ordinary physician, ordinary outpatient hospital institution, or a dialysis service qualifying as both a hospital outpatient institutional claim and the dialysis manual’s example. Dialysis permits separately verified third-party payment. Other cost sharing, incurment and programs remain outside scope.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "ut-qmb-part-b-crossover",
+      "title": "Utah QMB priced code, missing price and nursing facility fallback",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.RegionalCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ut-spa-13-023-crossover",
+          "event": "service"
+        },
+        {
+          "source": "ut-419b-approved-crossover",
+          "event": "service"
+        },
+        {
+          "source": "ut-general-provider-manual-202609",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "December 1–9, 2026. Assigned Original Medicare Part B, verified enrolled providers, state FFS and full-benefit QMB. No nominal copay, spenddown, separate supplemental payment, encounter reconciliation, managed care, unreviewed payer or denied/noncovered claim amounts. Dated evidence must reconcile Medicare credited versus cash, scope and rates. Verified identical ordinary fee or a code affirmatively absent from the fee schedule. Nursing facility fallback requires a complete Medicare claim allowance, missing HCPCS on at least one required claim line, with room-and-board codes excluded. An unavailable lookup does not establish an unpriced code. A different insurer can reduce both remaining sharing and state ceiling.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "ut-qmb-anesthesia-units",
+      "title": "Utah Medicare anesthesia unit conversion",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.RegionalCrossover.convertUtah",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ut-spa-13-023-crossover",
+          "event": "service"
+        },
+        {
+          "source": "ut-419b-approved-crossover",
+          "event": "service"
+        },
+        {
+          "source": "ut-general-provider-manual-202609",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "facts_record",
+        "verified_units",
+        "medicare_units_numerator",
+        "medicare_units_denominator"
+      ],
+      "scope": "December 1–9, 2026. Assigned Original Medicare Part B, verified enrolled providers, state FFS and full-benefit QMB. No nominal copay, spenddown, separate supplemental payment, encounter reconciliation, managed care, unreviewed payer or denied/noncovered claim amounts. Dated evidence must reconcile Medicare credited versus cash, scope and rates. Converts a verified number of Medicare anesthesia units to whole Utah units. Accepts exact positive fractions. Dollar payment requires the state base and time rules and fee, which are outside this conversion.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "va-qmb-part-b-crossover",
+      "title": "Virginia QMB state-covered and Medicare-only services",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.RegionalCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "va-spa-98-07-crossover",
+          "event": "service"
+        },
+        {
+          "source": "va-12vac30-80-170",
+          "event": "service"
+        },
+        {
+          "source": "va-12vac30-10-320",
+          "event": "service"
+        },
+        {
+          "source": "va-practitioner-part-b-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "December 1–9, 2026. Assigned Original Medicare Part B, verified enrolled providers, state FFS and full-benefit QMB. No nominal copay, spenddown, separate supplemental payment, encounter reconciliation, managed care, unreviewed payer or denied/noncovered claim amounts. Dated evidence must reconcile Medicare credited versus cash, scope and rates. Ordinary Medicaid-covered professional service capped at state fee, or certified Medicare-only professional service with no separate state rate or special method. State plan and code select the Medicare rate in the latter case.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    }
+  ]
+}

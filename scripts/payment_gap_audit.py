@@ -15,10 +15,14 @@ def audit(sources, methods, cases, cutoff):
             continue
         events = cases[key]["events"]
         last_event = max(events.values())
-        row = {"method": key, "events": events, "latest_event": last_event,
+        timing = "prospective" if last_event > cutoff else "on_or_before_cutoff"
+        row = {"method": key, "events": events, "latest_event": last_event, "event_timing": timing,
                "examples": len(cases[key]["examples"]), "views": {}}
         for audience in ("reviewer", "public"):
             for label, day in (("at_latest_event", last_event), ("at_cutoff", cutoff)):
+                if label == "at_latest_event" and timing == "prospective":
+                    row["views"][f"{audience}_{label}"] = {"cutoff": None, "status": "event_after_review_cutoff"}
+                    continue
                 packet = select(method, sources, events, day, audience)
                 row["views"][f"{audience}_{label}"] = {
                     "cutoff": day, "status": packet["status"],
@@ -32,6 +36,7 @@ def audit(sources, methods, cases, cutoff):
         for view, result in row["views"].items():
             statuses.setdefault(view, Counter())[result["status"]] += 1
     return {"review_cutoff": cutoff, "methods": len(rows), "examples": sum(r["examples"] for r in rows),
+            "methods_by_event_timing": Counter(r["event_timing"] for r in rows),
             "source_packet_counts": statuses, "method_details": rows}
 
 

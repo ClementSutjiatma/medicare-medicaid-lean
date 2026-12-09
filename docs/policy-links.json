@@ -108,6 +108,38 @@
       {
         "method": "pa-qmb-part-b-crossover",
         "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "ar-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ar-qmb-hospital-outpatient-2013",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ar-qmb-hospital-outpatient-2014",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "md-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "mt-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ut-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ut-qmb-anesthesia-units",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "va-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
       }
     ],
     "SSA § 1848": [
@@ -520,12 +552,36 @@
       {
         "method": "medicare-hospice-day-fy2025",
         "scope": "FY2025 hospice per-diem, level of care, wage adjustment and service intensity supplement under verified benefit and patient facts."
+      },
+      {
+        "method": "medicare-hospice-inpatient-cap-fy2025",
+        "scope": "FY 2025 hospice annual inpatient cap."
+      },
+      {
+        "method": "medicare-hospice-cgs-self-cap-fy2025",
+        "scope": "CGS FY 2025 hospice self-determined aggregate cap."
+      },
+      {
+        "method": "medicare-hospice-beneficiary-share-fy2025",
+        "scope": "FY 2025 hospice beneficiary fraction for aggregate cap."
+      },
+      {
+        "method": "medicare-hospice-cap-example-2018",
+        "scope": "FY 2018 hospice cap worked-example comparison."
       }
     ],
     "42 CFR 418.302": [
       {
         "method": "medicare-hospice-day-fy2025",
         "scope": "FY2025 hospice per-diem, level of care, wage adjustment and service intensity supplement under verified benefit and patient facts."
+      },
+      {
+        "method": "medicare-hospice-inpatient-cap-fy2025",
+        "scope": "FY 2025 hospice annual inpatient cap."
+      },
+      {
+        "method": "medicare-hospice-cap-example-2018",
+        "scope": "FY 2018 hospice cap worked-example comparison."
       }
     ],
     "SSA § 1881": [
@@ -602,12 +658,20 @@
       {
         "method": "medicare-home-health-value-2025",
         "scope": "§1895 payment forms the base of the expanded HHVBP adjustment."
+      },
+      {
+        "method": "medicare-home-health-group-2025",
+        "scope": "Case-mix classification for home health 30-day periods."
       }
     ],
     "42 CFR 484.205": [
       {
         "method": "medicare-home-health-pdgm-2025",
         "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      },
+      {
+        "method": "medicare-home-health-group-2025",
+        "scope": "PDGM classification of the covered home health 30-day claim."
       }
     ],
     "42 CFR 484.215": [
@@ -723,6 +787,60 @@
         "method": "medicare-home-health-value-2025",
         "scope": "Multiply the otherwise payable final claim by the annual percentage. Report the signed difference."
       }
+    ],
+    "42 CFR 418.308": [
+      {
+        "method": "medicare-hospice-cgs-self-cap-fy2025",
+        "scope": "CGS FY 2025 hospice self-determined aggregate cap."
+      }
+    ],
+    "42 CFR 418.309": [
+      {
+        "method": "medicare-hospice-cgs-self-cap-fy2025",
+        "scope": "CGS FY 2025 hospice self-determined aggregate cap."
+      },
+      {
+        "method": "medicare-hospice-beneficiary-share-fy2025",
+        "scope": "FY 2025 hospice beneficiary fraction for aggregate cap."
+      }
+    ],
+    "SSA § 1860D-14": [
+      {
+        "method": "medicare-partd-lis-financial-tests",
+        "scope": "Application route on legally determined countable income, household FPL and countable resources after exclusions. Satisfaction of both tests does not determine enrollment or final eligibility."
+      },
+      {
+        "method": "medicare-partd-lis-copayment",
+        "scope": "Covered single-phase dispensing event in an evidenced LIS month. Computes member and low-income subsidy portions after verified plan benefits. Straddle claims, retroactive reconciliation and individual drug coverage remain outside."
+      },
+      {
+        "method": "medicare-partd-lis-2027-table-comparison",
+        "scope": "Textual, prospective comparison of the two published Table 2 resource rows for single/married applicants with the indicated burial expense allowance. No actual beneficiary facts or eligibility determination."
+      }
+    ],
+    "42 CFR 423.773": [
+      {
+        "method": "medicare-partd-lis-financial-tests",
+        "scope": "Application route on legally determined countable income, household FPL and countable resources after exclusions. Satisfaction of both tests does not determine enrollment or final eligibility."
+      }
+    ],
+    "42 CFR 423.782": [
+      {
+        "method": "medicare-partd-lis-copayment",
+        "scope": "Covered single-phase dispensing event in an evidenced LIS month. Computes member and low-income subsidy portions after verified plan benefits. Straddle claims, retroactive reconciliation and individual drug coverage remain outside."
+      }
+    ],
+    "42 CFR 423.772": [
+      {
+        "method": "medicare-partd-lis-copayment",
+        "scope": "Covered single-phase dispensing event in an evidenced LIS month. Computes member and low-income subsidy portions after verified plan benefits. Straddle claims, retroactive reconciliation and individual drug coverage remain outside."
+      }
+    ],
+    "42 CFR 484.220": [
+      {
+        "method": "medicare-home-health-group-2025",
+        "scope": "Calculation of the case-mix adjusted payment for the covered home health period."
+      }
     ]
   },
   "jurisdictions": {
@@ -755,7 +873,15 @@
     "ma-qmb-part-b-crossover": "Massachusetts",
     "ma-qmb-ground-ambulance-2024": "Massachusetts",
     "nj-qmb-part-b-crossover": "New Jersey",
-    "pa-qmb-part-b-crossover": "Pennsylvania"
+    "pa-qmb-part-b-crossover": "Pennsylvania",
+    "ar-qmb-part-b-crossover": "Arkansas",
+    "ar-qmb-hospital-outpatient-2013": "Arkansas",
+    "ar-qmb-hospital-outpatient-2014": "Arkansas",
+    "md-qmb-part-b-crossover": "Maryland",
+    "mt-qmb-part-b-crossover": "Montana",
+    "ut-qmb-part-b-crossover": "Utah",
+    "ut-qmb-anesthesia-units": "Utah",
+    "va-qmb-part-b-crossover": "Virginia"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -1065,7 +1191,59 @@
     "hh-value-psf-field30": "operational",
     "hh-value-2024-apr-guide": "operational",
     "hh-value-psf-october2025": "operational",
-    "hh-value-faq-202612": "operational"
+    "hh-value-faq-202612": "operational",
+    "hcaps-cfr2024": "federal-rules",
+    "hcaps-rev246": "operational",
+    "hcaps-cgs-filing": "operational",
+    "hcaps-cgs-workbook": "operational",
+    "hcaps-fy18-final": "federal-rules",
+    "hcaps-fy18-cfr": "federal-rules",
+    "hcaps-fy18-rates": "operational",
+    "hcaps-fy18-wages": "federal-rules",
+    "hcaps-rev156": "operational",
+    "hcaps-fy12-rates": "operational",
+    "lis-ssa1860d14": "statutes",
+    "lis-ira11404-and-11201": "statutes",
+    "lis-423773-2025": "federal-rules",
+    "lis-423782-2025": "federal-rules",
+    "lis-423772-2025": "federal-rules",
+    "lis-manual-ch13": "operational",
+    "lis-fr4215-2026": "federal-rules",
+    "lis-cy24-oct31": "operational",
+    "lis-cy24-nov14": "operational",
+    "lis-cy24-nov30": "operational",
+    "lis-cy25-limits": "operational",
+    "lis-cy26-limits": "operational",
+    "lis-cy27-at-2026-url": "operational",
+    "lis-cy27-limits": "operational",
+    "regional-crossover-usc-2012": "statutes",
+    "regional-crossover-usc-2014": "statutes",
+    "ar-spa-13-004-hospital": "state-materials",
+    "ar-spa-13-004-letter": "state-materials",
+    "ar-spa-14-017-hospital": "state-materials",
+    "ar-spa-14-017-directory": "state-materials",
+    "ar-spa-15-0008-crossover": "state-materials",
+    "ar-medx-2024-09-crossover": "state-materials",
+    "ar-sustainability-2024-crossover": "state-materials",
+    "md-spa-10-11-crossover": "state-materials",
+    "md-spa-10-11-approval": "state-materials",
+    "md-comar-10-09-02-07": "state-materials",
+    "mt-spa-22-0007-crossover": "state-materials",
+    "mt-physician-manual-crossover": "state-materials",
+    "mt-dialysis-manual-crossover": "state-materials",
+    "ut-spa-13-023-crossover": "state-materials",
+    "ut-419b-approved-crossover": "state-materials",
+    "ut-general-provider-manual-202609": "state-materials",
+    "va-spa-98-07-crossover": "state-materials",
+    "va-12vac30-80-170": "state-materials",
+    "va-12vac30-10-320": "state-materials",
+    "va-practitioner-part-b-crossover": "state-materials",
+    "hh-group-06025": "operational",
+    "hh-group-06125": "operational",
+    "hh-group-cr13730": "operational",
+    "hh-group-cr14067": "operational",
+    "hh-group-cr13892-original": "operational",
+    "hh-group-cr13892-rescinded": "operational"
   },
   "topics": {
     "qmb_crossover": [
@@ -1086,7 +1264,15 @@
       "ma-qmb-part-b-crossover",
       "ma-qmb-ground-ambulance-2024",
       "nj-qmb-part-b-crossover",
-      "pa-qmb-part-b-crossover"
+      "pa-qmb-part-b-crossover",
+      "ar-qmb-part-b-crossover",
+      "ar-qmb-hospital-outpatient-2013",
+      "ar-qmb-hospital-outpatient-2014",
+      "md-qmb-part-b-crossover",
+      "mt-qmb-part-b-crossover",
+      "ut-qmb-part-b-crossover",
+      "ut-qmb-anesthesia-units",
+      "va-qmb-part-b-crossover"
     ]
   }
 }

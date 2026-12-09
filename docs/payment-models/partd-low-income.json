@@ -1,0 +1,495 @@
+{
+  "sources": [
+    {
+      "id": "lis-ssa1860d14",
+      "edition": "2023 US Code, 42 USC 1395w-114",
+      "issuer": "GPO / Congress",
+      "role": "statute",
+      "pinpoint": "§1860D-14(a)(1), (3), (4), and (6). Financial thresholds, deemed eligibility, cost-sharing and distinct institutional and HCBS treatment.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/pdf/USCODE-2023-title42-chap7-subchapXVIII-partD-subpart2-sec1395w-114.pdf",
+      "sha256": "ba816ceb9fddf2f64e22b03a48d977b4f08cc83ef5fa3f1cd5d73eae15aead18",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2027-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these exact publisher bytes on December 9, 2026. A memo date alone does not date its public posting."
+      }
+    },
+    {
+      "id": "lis-ira11404-and-11201",
+      "edition": "Public Law 117-169, §§11201 and 11404",
+      "issuer": "Congress",
+      "role": "statute",
+      "pinpoint": "Full subsidy expansion and removal of catastrophic cost sharing effective for plan years beginning on or after January 1, 2024.",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ169/pdf/PLAW-117publ169.pdf",
+      "sha256": "5bd9bebe719d3d1738e751fe7978ef7bf05167ed8150471f306e010185baed4f",
+      "effective_from": "2024-01-01",
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2027-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2022-08-16",
+        "evidence": "Public Law 117-169 was enacted on August 16, 2022. The Statutes at Large fixes the enacted text."
+      },
+      "issued_on": "2022-08-16"
+    },
+    {
+      "id": "lis-423773-2025",
+      "edition": "2025 annual CFR, 42 CFR 423.773",
+      "issuer": "GPO / CMS",
+      "role": "federal regulation",
+      "pinpoint": "Subsections (a) through (c), application financial tests and deemed routes.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec423-773.pdf",
+      "sha256": "4d3cf8a50c388dce66659b9ad20cdb1f403a9ff47143ce22943db52ab99b2279",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these exact publisher bytes on December 9, 2026. A memo date alone does not date its public posting."
+      }
+    },
+    {
+      "id": "lis-423782-2025",
+      "edition": "2025 annual CFR, 42 CFR 423.782",
+      "issuer": "GPO / CMS",
+      "role": "federal regulation",
+      "pinpoint": "Subsection (a)(2)(i)(B) still refers to 135%; recognize §423.782(c) lesser-of rule and compare the later conforming amendment.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec423-782.pdf",
+      "sha256": "28561e626655a448138a44aafaa6a8a97e9dafb68f5bae4491154054c14c8978",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these exact publisher bytes on December 9, 2026. A memo date alone does not date its public posting."
+      }
+    },
+    {
+      "id": "lis-423772-2025",
+      "edition": "2025 annual CFR, 42 CFR 423.772",
+      "issuer": "GPO / CMS",
+      "role": "federal regulation",
+      "pinpoint": "Definitions of the institutionalized and qualifying home and community-based categories.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec423-772.pdf",
+      "sha256": "f84bc6115c1b20f1b411da739f7064761efb4205f518930a46a326a3a80d2e23",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these exact publisher bytes on December 9, 2026. A memo date alone does not date its public posting."
+      }
+    },
+    {
+      "id": "lis-manual-ch13",
+      "edition": "Medicare Prescription Drug Benefit Manual, chapter 13, September 2018",
+      "issuer": "CMS",
+      "role": "operational manual",
+      "pinpoint": "§§60.4.3–60.4.4. Apply the lesser of the statutory maximum and actual plan cost sharing after plan supplemental benefits. Pre-redesign example dollars are historical.",
+      "url": "https://www.cms.gov/medicare/prescription-drug-coverage/prescriptiondrugcovcontra/downloads/chapter-13-premium-and-cost-sharing-subsidies-for-low-income-individuals-v09-14-2018.pdf",
+      "sha256": "43e6c90640dbc072e95410d290ce12a857d7914dfe67730bc718c81c60450e4e",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2027-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these exact publisher bytes on December 9, 2026. A memo date alone does not date its public posting."
+      }
+    },
+    {
+      "id": "lis-fr4215-2026",
+      "edition": "CMS–4212–F, 91 FR 17384, April 6, 2026",
+      "issuer": "CMS",
+      "role": "final rule and historical explanation",
+      "pinpoint": "Part D low-income subsidy discussion and amended §423.782. CMS describes conforming this provision to the already implemented 2024 statutory expansion.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-06/pdf/2026-06600.pdf",
+      "sha256": "2ac62237bee760d8a96b0491ec9c04eac6525a7e3872e935c6349e30f347dd58",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2027-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-04-06",
+        "evidence": "Published in the Federal Register dated April 6, 2026."
+      }
+    },
+    {
+      "id": "lis-cy24-oct31",
+      "edition": "October 31 memo",
+      "issuer": "CMS",
+      "role": "plan-year parameters or historical comparison",
+      "pinpoint": "Earlier single/married limits. The corrected document label is preserved.",
+      "url": "https://www.cms.gov/files/document/cy2024lisresourcelimitsmemo508correctiong.pdf",
+      "sha256": "e736d9dd745d749066f93c066a86c4ed28e978f859239d8e36586511256be8a9",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2023-10-31",
+        "evidence": "Exact PDF member verified in the CMS HPMS weekly archive indexed for 2023-10-31."
+      },
+      "issued_on": "2023-10-31",
+      "weekly_archive_member": "5th Week of October 30-31, 2023/CY2024_LIS_Resource_Limits_Memo_508_Correction_G.pdf",
+      "member_sha256": "e736d9dd745d749066f93c066a86c4ed28e978f859239d8e36586511256be8a9",
+      "weekly_archive_url": "https://www.cms.gov/files/zip/hpms-memos-wk-5-october-30-31-2023.zip"
+    },
+    {
+      "id": "lis-cy24-nov14",
+      "edition": "November 14 correction",
+      "issuer": "CMS",
+      "role": "plan-year parameters or historical comparison",
+      "pinpoint": "Table 1. $15,510 single and $30,950 married before burial allowance.",
+      "url": "https://www.cms.gov/files/document/cy2024lisresourcelimitsmemo508correction1114-2023g.pdf",
+      "sha256": "f89ab0ca759c698a1702848c711cab0bf45c60b88020692db1f1ba4b571d355b",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2023-11-17",
+        "evidence": "Exact PDF member verified in the CMS HPMS weekly archive indexed for 2023-11-17."
+      },
+      "issued_on": "2023-11-14",
+      "weekly_archive_member": "3rd Week of November 13-17, 2023/CY2024_LIS_Resource_Limits_Memo_508_Correction_11_14 2023_G.pdf",
+      "member_sha256": "f89ab0ca759c698a1702848c711cab0bf45c60b88020692db1f1ba4b571d355b",
+      "weekly_archive_url": "https://www.cms.gov/files/zip/hpms-memos-wk-3-november-13-17-2023.zip"
+    },
+    {
+      "id": "lis-cy24-nov30",
+      "edition": "November 30 correction, HPMS weekly archive",
+      "issuer": "CMS",
+      "role": "plan-year parameters or historical comparison",
+      "pinpoint": "Memorandum pp. 1–4, especially footnote 1 and Tables 1–2. $15,720 single and $31,360 married; the prior partial-subsidy asset limit supplies the base.",
+      "url": "https://www.cms.gov/files/zip/hpms-memos-wk-5-november-27-30-2023.zip",
+      "sha256": "3972599279853802d84b221cee0761ac91ee28758446b0e242b9348792bb8d96",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2023-11-30",
+        "evidence": "Exact PDF member verified in the CMS HPMS weekly archive indexed for 2023-11-30."
+      },
+      "issued_on": "2023-11-30",
+      "weekly_archive_member": "5th Week of November 27-30, 2023/CY2024_LIS_Resource_Limits_Memo_508_Correctionv2.pdf",
+      "member_sha256": "c6e9e62e62f018123733666b730b7d0f32c1fb216539044d1af8cca3578bd89d",
+      "weekly_archive_url": "https://www.cms.gov/files/zip/hpms-memos-wk-5-november-27-30-2023.zip"
+    },
+    {
+      "id": "lis-cy25-limits",
+      "edition": "CY2025 memorandum",
+      "issuer": "CMS",
+      "role": "plan-year parameters or historical comparison",
+      "pinpoint": "Tables 1 and 2, the resource limits, monthly full-subsidy categories and per-fill caps. The last Table 2 row labels the FPL year 2024.",
+      "url": "https://www.cms.gov/files/document/calendaryear2025resourceandcostsharinglimitsforlowincomesubsidyg.pdf",
+      "sha256": "027bb01ee8b17533c50563c9ce5eeb0e52142df62fa5e3117486e658304b2ee3",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these exact publisher bytes on December 9, 2026. A memo date alone does not date its public posting."
+      },
+      "issued_on": "2024-10-31"
+    },
+    {
+      "id": "lis-cy26-limits",
+      "edition": "CY2026 memorandum, -g PDF",
+      "issuer": "CMS",
+      "role": "plan-year parameters or historical comparison",
+      "pinpoint": "Tables 1 and 2, resource limits and copayment ceilings, page 1 reference to the November 30, 2023 correction.",
+      "url": "https://www.cms.gov/files/document/cy2026-lis-resource-limits-memo-g.pdf",
+      "sha256": "de76276867819a5fd1ff068c91b75c51fbb471ee436be0fb612fd163b384285d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-01-01",
+      "reviewed_until": "2027-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these exact publisher bytes on December 9, 2026. A memo date alone does not date its public posting."
+      },
+      "issued_on": "2025-10-31"
+    },
+    {
+      "id": "lis-cy27-at-2026-url",
+      "edition": "CY2027 memorandum served from the cy2026 URL",
+      "issuer": "CMS",
+      "role": "plan-year parameters or historical comparison",
+      "pinpoint": "Subject and Table 2 name CY2027. Table 2 spells out $18,710/$37,340 with burial expenses in the last applicant row.",
+      "url": "https://www.cms.gov/files/document/cy2026-lis-resource-limits-memo.pdf",
+      "sha256": "90f921955845acf3e25e300bc668370d2d1ac8f307da38d5f217facdd1fa3ef2",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2027-01-01",
+      "reviewed_until": "2028-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these exact publisher bytes on December 9, 2026. A memo date alone does not date its public posting."
+      },
+      "issued_on": "2026-11-05"
+    },
+    {
+      "id": "lis-cy27-limits",
+      "edition": "CY2027 memorandum at the cy2027 URL",
+      "issuer": "CMS",
+      "role": "plan-year parameters or historical comparison",
+      "pinpoint": "Table 1 and opening text show $18,710/$37,340 with burial expenses. The last applicant row of Table 2 shows $18,090/$36,100.",
+      "url": "https://www.cms.gov/files/document/cy2027-lis-resource-limits-memo-g-pdf.pdf",
+      "sha256": "c1e8f6d6a88de82add70f87475c7f4281693793d8b862170382f3423e5ce8f96",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2027-01-01",
+      "reviewed_until": "2028-01-01",
+      "window_note": "The interval bounds the legislation, plan years or historical comparison checked here. Issuance and observation are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these exact publisher bytes on December 9, 2026. A memo date alone does not date its public posting."
+      },
+      "issued_on": "2026-11-05"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-partd-lis-financial-tests",
+      "title": "Financial tests for the Part D full low-income subsidy, CY2024–26",
+      "lean": "Rules.PartDLowIncome.financialTests",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "financial_record",
+        "route",
+        "household",
+        "countable_annual_income_cents",
+        "annual_poverty_line_cents",
+        "countable_resources_cents"
+      ],
+      "requirements": [
+        {
+          "source": "lis-ssa1860d14",
+          "event": "determination"
+        },
+        {
+          "source": "lis-ira11404-and-11201",
+          "event": "determination"
+        }
+      ],
+      "scope": "Application route on legally determined countable income, household FPL and countable resources after exclusions. Satisfaction of both tests does not determine enrollment or final eligibility.",
+      "lean_date_arguments": [
+        "determination"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "lis-423773-2025",
+        "lis-fr4215-2026",
+        "lis-cy24-oct31",
+        "lis-cy24-nov14"
+      ],
+      "source_series": [
+        {
+          "name": "annual_full_subsidy_parameters",
+          "event": "determination",
+          "editions": [
+            "lis-cy24-nov30",
+            "lis-cy25-limits",
+            "lis-cy26-limits"
+          ]
+        }
+      ],
+      "edition_history": [
+        {
+          "name": "cy2024_single_resource_limit",
+          "event": "determination",
+          "entries": [
+            {
+              "source": "lis-cy24-oct31",
+              "applicable_from": "2024-01-01",
+              "applicable_until": "2025-01-01",
+              "publication_status": "earliest inspected",
+              "value": "15510",
+              "unit": "USD, single, no additional burial allowance"
+            },
+            {
+              "source": "lis-cy24-nov14",
+              "applicable_from": "2024-01-01",
+              "applicable_until": "2025-01-01",
+              "publication_status": "correction",
+              "value": "15510",
+              "unit": "USD, single, no additional burial allowance",
+              "supersedes": "lis-cy24-oct31"
+            },
+            {
+              "source": "lis-cy24-nov30",
+              "applicable_from": "2024-01-01",
+              "applicable_until": "2025-01-01",
+              "publication_status": "replacement correction",
+              "value": "15720",
+              "unit": "USD, single, no additional burial allowance",
+              "supersedes": "lis-cy24-nov14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicare-partd-lis-copayment",
+      "title": "Single-phase Part D low-income dispensing cost sharing, CY2024–26",
+      "lean": "Rules.PartDLowIncome.price",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "claim_record",
+        "subsidy_record",
+        "subsidy_month",
+        "covered_fill",
+        "beneficiary_tier",
+        "drug_class",
+        "phase",
+        "ordinary_plan_liability_cents"
+      ],
+      "requirements": [
+        {
+          "source": "lis-ssa1860d14",
+          "event": "service"
+        },
+        {
+          "source": "lis-ira11404-and-11201",
+          "event": "service"
+        },
+        {
+          "source": "lis-manual-ch13",
+          "event": "service"
+        }
+      ],
+      "scope": "Covered single-phase dispensing event in an evidenced LIS month. Computes member and low-income subsidy portions after verified plan benefits. Straddle claims, retroactive reconciliation and individual drug coverage remain outside.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "lis-423773-2025",
+        "lis-423772-2025",
+        "lis-423782-2025",
+        "lis-fr4215-2026"
+      ],
+      "source_series": [
+        {
+          "name": "annual_full_subsidy_parameters",
+          "event": "service",
+          "editions": [
+            "lis-cy24-nov30",
+            "lis-cy25-limits",
+            "lis-cy26-limits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicare-partd-lis-2027-table-comparison",
+      "title": "Compare two official CY2027 resource rows before the plan year",
+      "lean": "Rules.PartDLowIncome.compareTable2",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "household",
+        "resources_before_burial_exclusion_cents"
+      ],
+      "requirements": [
+        {
+          "source": "lis-cy27-at-2026-url",
+          "event": "plan_date"
+        },
+        {
+          "source": "lis-cy27-limits",
+          "event": "plan_date"
+        }
+      ],
+      "scope": "Textual, prospective comparison of the two published Table 2 resource rows for single/married applicants with the indicated burial expense allowance. No actual beneficiary facts or eligibility determination.",
+      "lean_date_arguments": [
+        "plan_date"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": []
+    }
+  ]
+}

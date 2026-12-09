@@ -1,3 +1,7 @@
+import Rules.HomeHealthGroupCLI
+import Rules.RegionalCrossoverCLI
+import Rules.HospiceCapsCLI
+import Rules.PartDLowIncomeCLI
 import Rules.HomeHealthValueCLI
 import Rules.EasternCrossoverCLI
 import Rules.SnfPDPMCLI
@@ -78,6 +82,10 @@ private def resources : String → IO FederalCare.AlternateResources
 
 private def calculate (args : List String) : IO Unit := do
   match args with
+  | "medicare-hospice-inpatient-cap-fy2025" :: _ | "medicare-hospice-cgs-self-cap-fy2025" :: _ | "medicare-hospice-beneficiary-share-fy2025" :: _ | "medicare-hospice-cap-example-2018" :: _ => runHospiceCaps args
+  | "ar-qmb-part-b-crossover" :: _ | "ar-qmb-hospital-outpatient-2013" :: _ | "ar-qmb-hospital-outpatient-2014" :: _ | "md-qmb-part-b-crossover" :: _ | "mt-qmb-part-b-crossover" :: _ | "ut-qmb-part-b-crossover" :: _ | "ut-qmb-anesthesia-units" :: _ | "va-qmb-part-b-crossover" :: _ => runRegionalCrossover args
+  | "medicare-home-health-group-2025" :: _ => runHomeHealthGroup args
+  | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
   | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args
   | "medicare-home-health-value-2025" :: _ => runHomeHealthValue args

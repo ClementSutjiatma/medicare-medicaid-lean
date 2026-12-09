@@ -277,3 +277,14 @@
 'Rules.CoinsuranceCrossover.sd_drg_deductible_caps_high_gap' does not depend on any axioms
 'Rules.CoinsuranceCrossover.equal_sd_comparator_is_explicit' does not depend on any axioms
 'Rules.CoinsuranceCrossover.reported_nevada_cohort_excludes_equalities' does not depend on any axioms
+'Rules.InterstateProvider.incompleteRoutesDoNotCombine' does not depend on any axioms
+'Rules.InterstateProvider.exclusionControlsIndependentRoutes' does not depend on any axioms
+'Rules.InterstateProvider.childBoundary' does not depend on any axioms
+'Rules.InterstateProvider.fiveYearBoundary' does not depend on any axioms
+'Rules.CrossoverComparisons.south_carolina_three_quarters_before_credit' does not depend on any axioms
+'Rules.CrossoverComparisons.south_carolina_no_fractional_rounding' does not depend on any axioms
+'Rules.CrossoverComparisons.source_disagreement_withholds_unified_amount' does not depend on any axioms
+'Rules.DSHAllotment.october_changes_federal_fiscal_year' does not depend on any axioms
+'Rules.DSHAllotment.ffy2023_phased_match' does not depend on any axioms
+'Rules.DSHAllotment.tennessee_split_sums_to_annual' does not depend on any axioms
+'Rules.DSHAllotment.amendment_removes_fy2027_national_cut' does not depend on any axioms

@@ -2,7 +2,7 @@
 
 This repository implements selected payment rules across eight U.S. public coverage and care families in Lean 4.19.0, with a broader Medicare and Medicaid research inventory. It pairs the executable definitions with a larger collection of public source documents covering the federal programs and all 50 states. The source snapshot was assembled December 9, 2026. Each historical rule and table retains its own edition.
 
-The registry has **193 executable Medicare and Medicaid methods** and **200 across the eight program families**. The dated cases include Medicare home health and inpatient rehabilitation, and selected QMB crossover payments in 41 states and D.C. The federal text inventory covers both full Social Security Act title compilations and the 2025 annual edition of 42 CFR parts 400–456. The workflow guide records which provisions yield a decision, which inputs a reviewer must establish, and where the current implementation stops. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal inventory by edition](docs/FEDERAL-CORPUS.md) · [Four-layer coverage audit](docs/PAYMENT-SOURCE-COVERAGE.md) [Amendment history and 317 original enactments](docs/STATUTORY-HISTORY.md)
+The registry has **205 executable Medicare and Medicaid methods** and **212 across the eight program families**. The dated cases include Medicare home health and inpatient rehabilitation, and selected QMB crossover payments in 45 states and D.C. The federal text inventory covers both full Social Security Act title compilations and the 2025 annual edition of 42 CFR parts 400–456. The workflow guide records which provisions yield a decision, which inputs a reviewer must establish, and where the current implementation stops. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal inventory by edition](docs/FEDERAL-CORPUS.md) · [Four-layer coverage audit](docs/PAYMENT-SOURCE-COVERAGE.md) [Amendment history and 317 original enactments](docs/STATUTORY-HISTORY.md)
 
 ## Start here
 
@@ -148,3 +148,5 @@ python3 scripts/fetch_state_material.py waivers --all --out extra-waiver-sources
 ```
 
 Lean checks the definitions, examples and proofs in this repository. Source interpretation, missing inputs, date selection and correspondence with production systems require separate verification. The original build log and example output, plus the current dependency check for selected proofs, are in `checks/`.
+
+The 2025 CFR citation audit checks 2,442 printed Federal Register coordinates and traces seven verified differences to original amending pages. [Federal Register sources and edition history](docs/FEDERAL-REGISTER-CITATIONS.md)

@@ -1,0 +1,398 @@
+{
+  "sources": [
+    {
+      "id": "medicaid-dsh-allot-notice23",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-04-14/pdf/2023-07927.pdf",
+      "sha256": "4f2c32d5846a01a9d7fc1e1b97c18dc76cfe3c1f5b03e9639f9fb99559d4f58b",
+      "issuer": "Centers for Medicare & Medicaid Services / Federal Register",
+      "edition": "88 FR 23049, Medicaid DSH allotments and IMD limits",
+      "role": "federal_operational_guidance",
+      "pinpoint": "23049–23053 and Addenda 1–4, 23054–23067. B1 regular FMAP, J ordinary federal, K full 6.2-point maximum, L total computable. The notice finalizes FY2020–21 and publishes preliminary FY2022–23 amounts. The fiscal quarter and state eligibility govern matching an actual payment.",
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2023-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Funding and transaction periods, the enactment-date legislative snapshot, publication and reviewer receipt have different clocks. The reviewed window bounds this method or edition.",
+      "public_by": {
+        "date": "2023-04-14",
+        "evidence": "Federal Register publication of this notice."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 checked this exact edition."
+      },
+      "published_on": "2023-04-14"
+    },
+    {
+      "id": "medicaid-dsh-allot-notice22",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2022-03-16/pdf/2022-05459.pdf",
+      "sha256": "faf957b10fe0fb6731f791ee7eba5fa191fe556c50424a810f8162f77a3256d9",
+      "issuer": "Centers for Medicare & Medicaid Services / Federal Register",
+      "edition": "87 FR 14858, Medicaid DSH allotments and IMD limits",
+      "role": "federal_operational_guidance",
+      "pinpoint": "Preliminary FY2020–21 release. CMS 88 FR 23049 explicitly compares the final amounts and confirms the earlier preliminary amounts for both years are unchanged.",
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2021-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Funding and transaction periods, the enactment-date legislative snapshot, publication and reviewer receipt have different clocks. The reviewed window bounds this method or edition.",
+      "public_by": {
+        "date": "2022-03-16",
+        "evidence": "Federal Register publication of this notice."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 checked this exact edition."
+      },
+      "published_on": "2022-03-16"
+    },
+    {
+      "id": "medicaid-dsh-allot-cfr297",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec447-297.pdf",
+      "sha256": "1029e78dff75599270c643c33437ddda73dc5adc852fe0a76701bccf973f0d16",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "edition": "42 CFR 447.297, 2025 annual edition",
+      "role": "federal_rule",
+      "pinpoint": "Paragraphs (a), (c), (d). Effective FY-specific fiscal allocation, preliminary and final posting, final state allotment and disallowance of FFP for excess DSH expenditures. The 50 states and DC are within this section.",
+      "reviewed_from": "2024-04-27",
+      "reviewed_until": "2029-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Funding and transaction periods, the enactment-date legislative snapshot, publication and reviewer receipt have different clocks. The reviewed window bounds this method or edition.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed these exact official archive bytes by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 checked this exact edition."
+      }
+    },
+    {
+      "id": "medicaid-dsh-allot-cfr294",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec447-294.pdf",
+      "sha256": "0990122b547b3918fa5aea57f5872dccae7968b2132a9d1061229c72b891c307",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "edition": "42 CFR 447.294, 2025 annual edition",
+      "role": "federal_rule",
+      "pinpoint": "(e)(1)–(14), particularly (e)(14)(iv). State group allocations, uninsured, high volume and uncompensated care factors, applicable demonstration neutrality and redistribution of amounts over 90% of an unreduced preliminary state allotment. A state share requires source-verified CMS allocation.",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2029-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Funding and transaction periods, the enactment-date legislative snapshot, publication and reviewer receipt have different clocks. The reviewed window bounds this method or edition.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed these exact official archive bytes by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 checked this exact edition."
+      }
+    },
+    {
+      "id": "medicaid-dsh-allot-pl118158",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ158/pdf/PLAW-118publ158.pdf",
+      "sha256": "877a8a57794a5501bbe25361241b00ecb63d838a0edeb91be9f8c5666af0b7f3",
+      "issuer": "Congress / GovInfo",
+      "edition": "Public Law 118-158, §3401",
+      "role": "federal_statute",
+      "pinpoint": "Changes January 1 to April 1, 2025 under 1923(f)(7)(A). The 2024 US Code supplies the consolidated text and April 1–September 30 target.",
+      "reviewed_from": "2024-12-21",
+      "reviewed_until": "2025-03-15",
+      "effective_from": "2024-12-21",
+      "effective_until": "2025-03-15",
+      "window_note": "Funding and transaction periods, the enactment-date legislative snapshot, publication and reviewer receipt have different clocks. The reviewed window bounds this method or edition.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed these exact official archive bytes by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 checked this exact edition."
+      },
+      "enacted_on": "2024-12-21"
+    },
+    {
+      "id": "medicaid-dsh-allot-pl1194",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ4/pdf/PLAW-119publ4.pdf",
+      "sha256": "441462a094dff550bab6185cf8ff4024550540bcb490b3715b265a9d182c94e4",
+      "issuer": "Congress / GovInfo",
+      "edition": "Public Law 119-4, §2401",
+      "role": "federal_statute",
+      "pinpoint": "Removes the partial FY2025 cut and extends the remaining reductions to FY2028.",
+      "reviewed_from": "2025-03-15",
+      "reviewed_until": "2025-11-12",
+      "effective_from": "2025-03-15",
+      "effective_until": "2025-11-12",
+      "window_note": "Funding and transaction periods, the enactment-date legislative snapshot, publication and reviewer receipt have different clocks. The reviewed window bounds this method or edition.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed these exact official archive bytes by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 checked this exact edition."
+      },
+      "enacted_on": "2025-03-15"
+    },
+    {
+      "id": "medicaid-dsh-allot-pl11937",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ37/pdf/PLAW-119publ37.pdf",
+      "sha256": "e927893fc34a6fb410d8f674fbd68bacb7f74c00c181f5d5b5947950bc41ec4a",
+      "issuer": "Congress / GovInfo",
+      "edition": "Public Law 119-37, §6401",
+      "role": "federal_statute",
+      "pinpoint": "Sets the first Tennessee FY2026 partial period. Reschedules the federal FY2026 cut to January 31–September 30, 2026 and retains FY2027–28.",
+      "reviewed_from": "2025-11-12",
+      "reviewed_until": "2026-02-03",
+      "effective_from": "2025-11-12",
+      "effective_until": "2026-02-03",
+      "window_note": "Funding and transaction periods, the enactment-date legislative snapshot, publication and reviewer receipt have different clocks. The reviewed window bounds this method or edition.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed these exact official archive bytes by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 checked this exact edition."
+      },
+      "enacted_on": "2025-11-12"
+    },
+    {
+      "id": "medicaid-dsh-allot-pl11975",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf",
+      "sha256": "9b88b6b6c18916adb4efea89642e96d00a0071109b47c2213d9154f87873267d",
+      "issuer": "Congress / GovInfo",
+      "edition": "Public Law 119-75, §6105",
+      "role": "federal_statute",
+      "pinpoint": "Extends Tennessee by $35,351,507 for the second FY2026 segment and $53,100,000 for FY2027. Removes federal FY2026–27 reductions, retaining FY2028.",
+      "reviewed_from": "2026-02-03",
+      "reviewed_until": "2026-12-10",
+      "effective_from": "2026-02-03",
+      "effective_until": null,
+      "window_note": "Funding and transaction periods, the enactment-date legislative snapshot, publication and reviewer receipt have different clocks. The reviewed window bounds this method or edition.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed these exact official archive bytes by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 checked this exact edition."
+      },
+      "enacted_on": "2026-02-03"
+    },
+    {
+      "id": "medicaid-dsh-allot-pl11975-funding-period",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf",
+      "sha256": "9b88b6b6c18916adb4efea89642e96d00a0071109b47c2213d9154f87873267d",
+      "issuer": "Congress / GovInfo",
+      "edition": "Public Law 119-75, §6105",
+      "role": "federal_statute",
+      "pinpoint": "§6105(b), applied to the FY2028 funding period. The published rule determines the state-level maximum.",
+      "reviewed_from": "2027-10-01",
+      "reviewed_until": "2028-10-01",
+      "effective_from": "2026-02-03",
+      "effective_until": null,
+      "window_note": "Funding and transaction periods, the enactment-date legislative snapshot, publication and reviewer receipt have different clocks. The reviewed window bounds this method or edition.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed these exact official archive bytes by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 checked this exact edition."
+      },
+      "enacted_on": "2026-02-03"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-dsh-federal-published-allotment",
+      "title": "State federal and total Medicaid DSH ceilings, CMS April 2023 release",
+      "lean": "Rules.DSHAllotment.statePublication",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "state"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "funding_date"
+      ],
+      "requirements": [
+        {
+          "source": "medicaid-dsh-allot-notice23",
+          "event": "funding_date"
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-allot-notice22",
+        "medicaid-dsh-allot-cfr297",
+        "medicaid-dsh-usc-1923-2024"
+      ],
+      "source_series": [],
+      "scope": "Observe the contemporaneous release for 50 states and DC, FY2020–23. Select legal funding year by federal FY. Distinguish regular federal, ARP maximum federal and total computable ceilings, low-DSH group and preliminary/final status. A ceiling supplies no finding of actual expenditure or entitlement."
+    },
+    {
+      "id": "medicaid-dsh-earlier-preliminary-allotment",
+      "title": "Historical March 2022 CMS preliminary DSH state amounts for FY2020–21",
+      "lean": "Rules.DSHAllotment.priorFederal",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "state"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "funding_date"
+      ],
+      "requirements": [
+        {
+          "source": "medicaid-dsh-allot-notice22",
+          "event": "funding_date"
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-allot-notice23"
+      ],
+      "source_series": [],
+      "scope": "The 2022 notice, Addenda 3–4, published preliminary ARP-adjusted federal ceilings. The 2023 notice confirms all were unchanged in these two fiscal years. The later validation evidence does not enter the earlier public-access decision."
+    },
+    {
+      "id": "medicaid-dsh-quarterly-match-and-allotment",
+      "title": "Same-year Medicaid DSH matching and both state ceilings",
+      "lean": "Rules.DSHAllotment.checkFunding",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "state",
+        "payment_date",
+        "quarter_enhancement_eligibility",
+        "proposed_total_cents",
+        "previous_total_cents",
+        "previous_federal_cents",
+        "verified_ordinary_funding_facts",
+        "ledger_record"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "funding_date"
+      ],
+      "requirements": [
+        {
+          "source": "medicaid-dsh-allot-notice23",
+          "event": "funding_date"
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-usc-1923-2024"
+      ],
+      "source_series": [],
+      "scope": "For contemporaneous initially reported ordinary DSH, verify the correct federal funding FY, state quarter eligibility, previously allowed statewide total and federal amounts, any special IMD, demonstration, hospital and financing limits and releasability. Preliminary figures give preliminary comparisons. Outputs are exact fractions of a cent before reporting rounding. Prior-period or differently attributed payments, supplemental reimbursements and actual CMS awards require separate evidence."
+    },
+    {
+      "id": "medicaid-dsh-national-reduction-schedule",
+      "title": "Historical statutory national DSH reduction schedules FY2025–28",
+      "lean": "Rules.DSHAllotment.reductionSchedule",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "funding_date"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "statutory_snapshot"
+      ],
+      "requirements": [],
+      "validation_sources": [
+        "medicaid-dsh-usc-1923-2024",
+        "medicaid-dsh-allot-cfr294",
+        "medicaid-dsh-cms-20260224-all-state-call"
+      ],
+      "source_series": [
+        {
+          "event": "statutory_snapshot",
+          "editions": [
+            "medicaid-dsh-allot-pl118158",
+            "medicaid-dsh-allot-pl1194",
+            "medicaid-dsh-allot-pl11937",
+            "medicaid-dsh-allot-pl11975"
+          ]
+        }
+      ],
+      "scope": "Reconstruct the statute on the specified enactment-date snapshot and separately identify the target funding/date period, including a retrospective change. These are aggregate national schedules. An actual quarterly deduction requires contemporaneous CMS assigned state amounts, draw and disallowance records."
+    },
+    {
+      "id": "medicaid-dsh-tennessee-statutory-allotment",
+      "title": "Tennessee statutory annual and split-period DSH amounts",
+      "lean": "Rules.DSHAllotment.tennessee",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "funding_date"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "statutory_snapshot"
+      ],
+      "requirements": [],
+      "validation_sources": [
+        "medicaid-dsh-usc-1923-2024",
+        "medicaid-dsh-cms-20260224-all-state-call"
+      ],
+      "source_series": [
+        {
+          "event": "statutory_snapshot",
+          "editions": [
+            "medicaid-dsh-allot-pl118158",
+            "medicaid-dsh-allot-pl1194",
+            "medicaid-dsh-allot-pl11937",
+            "medicaid-dsh-allot-pl11975"
+          ]
+        }
+      ],
+      "scope": "Section 1923(f)(6)(A)(vi) establishes Tennessee-specific funding. The two FY2026 amounts cover separate periods and each may be claimed as FY2026 uncompensated care costs. Values apply once to the full period. Requires TennCare demonstration and payment sources for actual hospital payments."
+    },
+    {
+      "id": "medicaid-dsh-assigned-quarterly-reduction",
+      "title": "Apply a verified state-specific FY2028 DSH allocation to federal quarterly draws",
+      "lean": "Rules.DSHAllotment.assignedQuarter",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "state",
+        "original_preliminary_allotment_cents",
+        "cms_assigned_annual_reduction_cents",
+        "state_allocation_record"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "funding_date"
+      ],
+      "requirements": [
+        {
+          "source": "medicaid-dsh-allot-pl11975-funding-period",
+          "event": "funding_date"
+        },
+        {
+          "source": "medicaid-dsh-allot-cfr294",
+          "event": "funding_date"
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-usc-1923-2024",
+        "medicaid-dsh-allot-cfr297",
+        "medicaid-dsh-cms-20260224-all-state-call"
+      ],
+      "source_series": [],
+      "scope": "Conditional state-allocation scenario using a separately obtained annual reduction and preliminary federal allotment. The 90% ceiling plus the national aggregate are necessary checks, not a complete CMS distribution. Each FY2028 quarter deducts one fourth of the assigned state reduction as a deemed overpayment, with no ordinary reconsideration under SSA 1116(d) or (e). No actual assignment or award forecast is included."
+    }
+  ]
+}

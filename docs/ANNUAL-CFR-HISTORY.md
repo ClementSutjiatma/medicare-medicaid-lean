@@ -19,3 +19,5 @@ python3 scripts/cfr_history.py --cache "$CFR_EVIDENCE_DIR" --as-of 2026-12-09 --
 python3 scripts/cfr_history.py --cache "$CFR_EVIDENCE_DIR" --as-of 2026-12-09 --year 1996 --through 2025 --section 414.610 --acquire
 python3 scripts/cfr_history.py --cache "$CFR_EVIDENCE_DIR" --as-of 2026-12-09 --acquire
 ```
+
+The 2025 CFR citation audit checks 2,442 printed Federal Register coordinates and traces seven verified differences to original amending pages. [Federal Register sources and edition history](FEDERAL-REGISTER-CITATIONS.md)

@@ -78,3 +78,6 @@ import Rules.NationalDSH
 import Rules.MilitaryRelocation
 import Rules.DSHModernization
 import Rules.CoinsuranceCrossover
+import Rules.InterstateProvider
+import Rules.CrossoverComparisons
+import Rules.DSHAllotment

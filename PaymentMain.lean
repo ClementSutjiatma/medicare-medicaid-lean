@@ -1,3 +1,6 @@
+import Rules.DSHAllotmentCLI
+import Rules.CrossoverComparisonsCLI
+import Rules.InterstateProviderCLI
 import Rules.CoinsuranceCrossoverCLI
 import Rules.DSHModernizationCLI
 import Rules.MilitaryRelocationCLI
@@ -134,6 +137,9 @@ private def calculate (args : List String) : IO Unit := do
   | "medicare-air-ambulance-2025" :: _ => runAirAmbulance args
   | "medicaid-military-hcbs-relocation-2030" :: _ => runMilitaryRelocation args
   | "ak-qmb-hospital-exception" :: _ | "de-qmb-plan-crossover" :: _ | "de-qmb-outpatient-upl" :: _ | "id-qmb-december-2015" :: _ | "nv-qmb-fee-limits" :: _ | "nv-qmb-inpatient-psychiatric" :: _ | "sd-qmb-office" :: _ | "sd-qmb-snf-daily" :: _ | "sd-qmb-drg-reconciliation" :: _ | "nv-hospital-crossover-reprocessing-2864" :: _ => runCoinsuranceCrossover args
+  | "medicaid-interstate-provider-enrollment-2029" :: _ => runInterstateProvider args
+  | "ks-qmb-spa17-012" :: _ | "ms-qmb-part-a-b-sharing" :: _ | "nh-qmb-form-and-facility" :: _ | "sc-qmb-comparison-base" :: _ | "sc-qmb-august-2011-processing" :: _ => runCrossoverComparisons args
+  | "medicaid-dsh-federal-published-allotment" :: _ | "medicaid-dsh-earlier-preliminary-allotment" :: _ | "medicaid-dsh-quarterly-match-and-allotment" :: _ | "medicaid-dsh-national-reduction-schedule" :: _ | "medicaid-dsh-tennessee-statutory-allotment" :: _ | "medicaid-dsh-assigned-quarterly-reduction" :: _ => runDSHAllotment args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
   | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args

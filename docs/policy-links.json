@@ -312,6 +312,30 @@
       {
         "method": "nv-hospital-crossover-reprocessing-2864",
         "scope": "State-reported original Medicare crossover issue; the notice does not identify individual QMB eligibility."
+      },
+      {
+        "method": "medicaid-interstate-provider-enrollment-2029",
+        "scope": "§1902(kk)(10) interstate provider enrollment for a qualifying child, independent screening routes, exclusions and five-year participation."
+      },
+      {
+        "method": "ks-qmb-spa17-012",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "ms-qmb-part-a-b-sharing",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nh-qmb-form-and-facility",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sc-qmb-comparison-base",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sc-qmb-august-2011-processing",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
       }
     ],
     "SSA § 1848": [
@@ -1334,6 +1358,30 @@
       {
         "method": "medicaid-dsh-2026-prior-state-recovery",
         "scope": "CAA 2026 §6106 revised DSH hospital cap and qualifying retroactive rules."
+      },
+      {
+        "method": "medicaid-dsh-federal-published-allotment",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-earlier-preliminary-allotment",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-quarterly-match-and-allotment",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-national-reduction-schedule",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-tennessee-statutory-allotment",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-assigned-quarterly-reduction",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
       }
     ]
   },
@@ -1420,7 +1468,13 @@
     "sd-qmb-office": "South Dakota",
     "sd-qmb-snf-daily": "South Dakota",
     "sd-qmb-drg-reconciliation": "South Dakota",
-    "nv-hospital-crossover-reprocessing-2864": "Nevada"
+    "nv-hospital-crossover-reprocessing-2864": "Nevada",
+    "ks-qmb-spa17-012": "Kansas",
+    "ms-qmb-part-a-b-sharing": "Mississippi",
+    "nh-qmb-form-and-facility": "New Hampshire",
+    "sc-qmb-comparison-base": "South Carolina",
+    "sc-qmb-august-2011-processing": "South Carolina",
+    "medicaid-dsh-tennessee-statutory-allotment": "Tennessee"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -2090,7 +2144,29 @@
     "sd-arsd-6716030615-drg": "state-materials",
     "sd-arsd-67160460-snf": "state-materials",
     "sd-inpatient-manual-202607": "state-materials",
-    "sd-cms-2026-inpatient-deductible": "operational"
+    "sd-cms-2026-inpatient-deductible": "operational",
+    "interstate-pl11975-sec6101": "statutes",
+    "interstate-cms-call-20260224": "operational",
+    "interstate-olrc-119154-sec6101": "statutes",
+    "ks-spa-17-012-qmb": "state-materials",
+    "ms-spa-2010-001-qmb": "state-materials",
+    "ms-sos-part200-rule23": "state-materials",
+    "nh-nonprimary-may2023": "state-materials",
+    "nh-general-billing-oct2023": "state-materials",
+    "sc-spa-11-012-crossover": "state-materials",
+    "sc-spa-11-012-processing-2011": "state-materials",
+    "sc-spa-10-007-comparator": "state-materials",
+    "sc-usc-2010-sharing": "statutes",
+    "sc-hospital-manual-202610": "state-materials",
+    "medicaid-dsh-allot-notice23": "operational",
+    "medicaid-dsh-allot-notice22": "operational",
+    "medicaid-dsh-allot-cfr297": "federal-rules",
+    "medicaid-dsh-allot-cfr294": "federal-rules",
+    "medicaid-dsh-allot-pl118158": "statutes",
+    "medicaid-dsh-allot-pl1194": "statutes",
+    "medicaid-dsh-allot-pl11937": "statutes",
+    "medicaid-dsh-allot-pl11975": "statutes",
+    "medicaid-dsh-allot-pl11975-funding-period": "statutes"
   },
   "topics": {
     "qmb_crossover": [
@@ -2158,7 +2234,12 @@
       "sd-qmb-office",
       "sd-qmb-snf-daily",
       "sd-qmb-drg-reconciliation",
-      "nv-hospital-crossover-reprocessing-2864"
+      "nv-hospital-crossover-reprocessing-2864",
+      "ks-qmb-spa17-012",
+      "ms-qmb-part-a-b-sharing",
+      "nh-qmb-form-and-facility",
+      "sc-qmb-comparison-base",
+      "sc-qmb-august-2011-processing"
     ]
   }
 }

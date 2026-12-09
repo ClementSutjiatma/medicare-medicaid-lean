@@ -1,0 +1,467 @@
+{
+  "sources": [
+    {
+      "id": "ks-spa-17-012-qmb",
+      "issuer": "Kansas KDHE / CMS",
+      "edition": "KS 17-012 approved Supplement 1 to Attachment 4.19-B",
+      "role": "approved_state_plan",
+      "pinpoint": "All QMB A/B cells are SP, state-rate limited. The plan pays Medicare rates when a Medicare-covered service has no Medicaid benefit, unless a p. 3 exception applies; p. 3 is blank. The agency described this SPA as correcting the plan. It does not date the original behavior of the claims system.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/KS/KS-17-012.pdf",
+      "sha256": "2167f2659e3826493a7f2ea47febc7ddc8cb042e3105e459a5f09492ee76160c",
+      "effective_from": "2017-12-19",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "submitted_on": "2017-12-19",
+      "approved_on": "2018-01-25",
+      "approval_letter_date": "2018-01-26"
+    },
+    {
+      "id": "ms-spa-2010-001-qmb",
+      "issuer": "Mississippi Division of Medicaid / CMS",
+      "edition": "MS 2010-001, approved Attachment 4.19-B, p. 21",
+      "role": "approved_state_plan",
+      "pinpoint": "Part A inpatient and Part B full sharing. Part A for nursing facility, hospice or home health uses the state-plan limit for QMB-only and QMB-plus. The non-Medicaid-covered exclusion footnote attaches to the Medicare-Medicaid individual column.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MS/MS-10-001-Att.pdf",
+      "sha256": "95dab8401c6024f9cea752996b345e4a5fc1887c24d2465b585ba8897b14f55a",
+      "effective_from": "2010-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "approved_on": "2010-08-26"
+    },
+    {
+      "id": "ms-sos-part200-rule23",
+      "issuer": "Mississippi Secretary of State / Division of Medicaid",
+      "edition": "Title 23, Part 200, ch. 2 r. 2.3, SOS record 00000227c",
+      "role": "state_regulation",
+      "pinpoint": "Rule 2.3(B) caps combined Medicare/Medicaid at the state payment for a non-dual, applies state fiscal-year service limits, and bars billing the difference. Rule 2.3(C) pays full Part A inpatient hospital and Part B sharing. No first effective or early online-release date inferred from this compilation.",
+      "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000227c.pdf",
+      "sha256": "5252fbb03221feea4d41ba9544276b59148fbd6cf73ed37be0eb492be3cf3b49",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nh-nonprimary-may2023",
+      "issuer": "New Hampshire Division of Medicaid Services",
+      "edition": "Non-Primary Payer Claim Billing Requirements, updated May 23, 2023",
+      "role": "state_provider_instruction",
+      "pinpoint": "Page 2 pays Part A and UB-04 Part B sharing; CMS-1500 Part B pays lesser of sharing and Medicaid allowance less primary. Zero patient responsibility means zero payment. Verify original EOMB and matching charges/units.",
+      "url": "https://www.nhmmis.nh.gov/portals/wps/wcm/connect/9d07a0a4-82af-46c4-b758-d1a911bd9753/NH%2BMedicaid%2BNon-Primary%2BClaim%2BBilling%2BRequirements.pdf?CVID=oywGTyK&MOD=AJPERES",
+      "sha256": "c5ad0b8ff263b61cea9a61c5e7cfeb3e4e5f6e2fd90d22f3f42fa17c1ce227b6",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2023-05-23",
+        "evidence": "Public provider notice addressed to all NH Medicaid enrolled providers bears the May 23, 2023 update date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "original_notice_on": "2014-09-24",
+      "revision_on": "2023-05-23"
+    },
+    {
+      "id": "nh-general-billing-oct2023",
+      "issuer": "New Hampshire Medicaid",
+      "edition": "General Billing Provider Manual, Volume I, October 2023 edition",
+      "role": "state_provider_instruction",
+      "pinpoint": "Printed pp. 38–39. Hospital Part A pays responsibility less state coinsurance. SNF Part A uses state per diem minus Medicare. Part B text uses Medicare allowed minus Medicare with a separate zero rule when Medicare >= the NH allowance. The specific May 2023 notice differs for some claims; preserve both outputs.",
+      "url": "https://www.nhmmis.nh.gov/portals/wps/wcm/connect/bb7bf08e-1afb-4c20-9aaa-68a5adf1ec99/NHCSR-OMBP-3-Provider-Updated%2BGeneral%2BBilling%2BManual%2B2023-Att1-20231011.pdf?CVID=pIzalwN&MOD=AJPERES",
+      "sha256": "f567c505d131fa31007d8aa749855852187cc352350d24347a6277448abff7eb",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "sc-spa-11-012-crossover",
+      "issuer": "South Carolina DHHS / CMS",
+      "edition": "SC 11-012, approved Supplement 1, Attachment 4.19-B",
+      "role": "approved_state_plan",
+      "pinpoint": "Page 3(A),(B),(D). August 9, 2011 is a claims-processed date. For Medicare-only QMB services set Medicaid comparison payment to 75 percent of the Medicare rate, then credit the primary payment. Nursing facility Part A uses another attachment.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/SC/SC-11-012-Att.pdf",
+      "sha256": "02addac0d445c3daa0f82a98773c57ef56e2cd0d3316248e65090c8e8c07dfa0",
+      "effective_from": "2011-08-09",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "approved_on": "2011-10-17"
+    },
+    {
+      "id": "sc-spa-11-012-processing-2011",
+      "issuer": "South Carolina DHHS / CMS",
+      "edition": "SC 11-012, initial reviewed processing period",
+      "role": "approved_state_plan",
+      "pinpoint": "Same approved p. 3 edition required at the original processing event rather than the service date, including earlier August services.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/SC/SC-11-012-Att.pdf",
+      "sha256": "02addac0d445c3daa0f82a98773c57ef56e2cd0d3316248e65090c8e8c07dfa0",
+      "effective_from": "2011-08-09",
+      "effective_until": null,
+      "reviewed_from": "2011-08-09",
+      "reviewed_until": "2011-09-01",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "approved_on": "2011-10-17"
+    },
+    {
+      "id": "sc-spa-10-007-comparator",
+      "issuer": "South Carolina DHHS / CMS",
+      "edition": "SC 10-007, predecessor Supplement 1, Attachment 4.19-B",
+      "role": "approved_state_plan",
+      "pinpoint": "Prior p. 3(D) already includes the 75% QMB comparison base. P. 3 contains service-date and payment-date implementation for different categories. The successor did not originate the 75% rule.",
+      "url": "https://downloads.cms.gov/cmsgov/archived-downloads/MedicaidGenInfo/downloads/SC-10-007-Att.pdf",
+      "sha256": "f6b367897ef1ef46492578d816195cc1499c7f5bb55fef1a0e53638d25246ee6",
+      "effective_from": "2010-09-15",
+      "effective_until": null,
+      "reviewed_from": "2011-08-01",
+      "reviewed_until": "2011-08-09",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "approved_on": "2010-11-17"
+    },
+    {
+      "id": "sc-usc-2010-sharing",
+      "issuer": "Congress / GovInfo",
+      "edition": "2010 U.S. Code, 42 USC 1396a(n)",
+      "role": "federal_statute",
+      "pinpoint": "Subsection (n) allows state rate limits and protects a QMB from being charged remaining Medicare cost sharing, reviewed on the service day in August 2011.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2010-title42/pdf/USCODE-2010-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "54e616a5ac93b4871b82ec13b4f0deec9a053ac9c932bf499cd13b68343dcd55",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2011-08-01",
+      "reviewed_until": "2011-09-01",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "sc-hospital-manual-202610",
+      "issuer": "South Carolina Department of Health and Human Services",
+      "edition": "Hospital Services Provider Manual, October 1, 2026",
+      "role": "state_provider_instruction",
+      "pinpoint": "Medicare/Medicaid crossover subsection states health service allowance less primary versus sharing; identifies separate treatment of blood deductible, lifetime-reserve utilization and medical necessity denials. These classes require separate review.",
+      "url": "https://provider.scdhhs.gov/internet/pdf/manuals/Hospital/Manual.pdf",
+      "sha256": "713c8c284e6bf75d92e4dcf97269e77014ed14a51c2ab969db395798f6e6b51e",
+      "effective_from": "2026-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ks-qmb-spa17-012",
+      "title": "Kansas state-plan comparison and Medicare-only fallback",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverComparisons.calculate",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_amount",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ks-spa-17-012-qmb",
+          "event": "service"
+        },
+        {
+          "source": "ks-spa-17-012-qmb",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "One assigned Original Medicare claim, no additional insurance, Medicaid copay, noncovered days, special payment reduction or adjustment. Verify QMB eligibility on service day, enrolled provider, remittance, and state classification/allowance for same unit. Inpatient examples exclude blood deductible and lifetime reserve days. Ordinary covered office B or inpatient A, or a separately verified Medicare-only Part B office service. Absence of a supplied fee does not prove a service is Medicare-only."
+    },
+    {
+      "id": "ms-qmb-part-a-b-sharing",
+      "title": "Mississippi inpatient/Part B full sharing and Part A service limits",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverComparisons.calculate",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_amount",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ms-spa-2010-001-qmb",
+          "event": "service"
+        },
+        {
+          "source": "ms-sos-part200-rule23",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "One assigned Original Medicare claim, no additional insurance, Medicaid copay, noncovered days, special payment reduction or adjustment. Verify QMB eligibility on service day, enrolled provider, remittance, and state classification/allowance for same unit. Inpatient examples exclude blood deductible and lifetime reserve days. For listed Part A nonhospital services verify coverage, benefit availability and state fiscal-year service limits; the separate exhausted-limit case requires positive documentation of the applicable limit and utilization."
+    },
+    {
+      "id": "nh-qmb-form-and-facility",
+      "title": "New Hampshire provider form and facility guidance compared",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverComparisons.calculate",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_amount",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "nh-general-billing-oct2023",
+          "event": "service"
+        },
+        {
+          "source": "nh-nonprimary-may2023",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "One assigned Original Medicare claim, no additional insurance, Medicaid copay, noncovered days, special payment reduction or adjustment. Verify QMB eligibility on service day, enrolled provider, remittance, and state classification/allowance for same unit. Inpatient examples exclude blood deductible and lifetime reserve days. Interpret the May provider notice and October manual literally; one amount is returned only where their results agree. Exclude applicable state coinsurance, verify appropriate units, EOMB, provider type and form. The compared outputs are not a finding that either document or any claim is erroneous."
+    },
+    {
+      "id": "sc-qmb-comparison-base",
+      "title": "South Carolina 75-percent Medicare-only comparison base",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverComparisons.calculate",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_amount",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "sc-spa-11-012-crossover",
+          "event": "service"
+        },
+        {
+          "source": "sc-spa-11-012-crossover",
+          "event": "processing"
+        },
+        {
+          "source": "sc-hospital-manual-202610",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "One assigned Original Medicare claim, no additional insurance, Medicaid copay, noncovered days, special payment reduction or adjustment. Verify QMB eligibility on service day, enrolled provider, remittance, and state classification/allowance for same unit. Inpatient examples exclude blood deductible and lifetime reserve days. Ordinary inpatient A, assigned office B or hospital UB-04 B. Exclude Part A nursing facility, Part C, blood deductible, exhausted inpatient coverage, and nonassigned or Medicare-denied claims. The Medicare-only exception requires documented absence of state coverage and an exact-cent comparison base."
+    },
+    {
+      "id": "sc-qmb-august-2011-processing",
+      "title": "South Carolina change keyed to August 2011 processing",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverComparisons.calculate",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_amount",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "sc-usc-2010-sharing",
+          "event": "service"
+        },
+        {
+          "source": "sc-spa-11-012-processing-2011",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [
+        "sc-spa-10-007-comparator"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "One assigned Original Medicare claim, no additional insurance, Medicaid copay, noncovered days, special payment reduction or adjustment. Verify QMB eligibility on service day, enrolled provider, remittance, and state classification/allowance for same unit. Inpatient examples exclude blood deductible and lifetime reserve days. Only August 1–31 services with initial processing August 9–31, 2011. The earlier plan appears as comparison evidence, and the 75% provision predates this amendment."
+    }
+  ]
+}

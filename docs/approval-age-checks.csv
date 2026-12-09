@@ -1,0 +1,276 @@
+node,pdf_member,target_subgroup,min_age,max_age,comparison,summary_age_phrase
+80951,AK0262R0700.pdf,Autism,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+80951,AK0262R0700.pdf,Developmental Disability,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+80951,AK0262R0700.pdf,Intellectual Disability,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+80956,AK0263R0700.pdf,Medically Fragile,0,21,both bounds agree,ages 0-21 years
+80971,,,,,exact PDF filename unavailable,
+80961,AK0260R0700.pdf,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+80961,AK0260R0700.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+80961,AK0260R0700.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+127236,AL1746R0000.PDF,Intellectual Disability,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+80901,AL0391R0500.pdf,Intellectual Disability,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+80891,AL0001R1000.pdf,Intellectual Disability,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+80896,AL0241R0600.pdf,Disabled (Physical),18,63,both bounds agree,ages 18-63 years
+80906,AL0407R0400.PDF,Technology Dependent,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+81026,AR0936R0200.PDF,Autism,1,7,both bounds agree,ages 1-7 years
+81006,AR0188R0600.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81006,AR0188R0600.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81006,AR0188R0600.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81051,CA0336R0500.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81051,CA0336R0500.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81051,CA0336R0500.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81056,CA0139R0600.PDF,Medically Fragile,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81056,CA0139R0600.PDF,Technology Dependent,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81061,CA0183R0600.PDF,HIV/AIDS,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81076,CA0141R0700.pdf,Aged,65,,numeric difference for review,ages 60 or older
+81096,CA1166R0200.pdf,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81096,CA1166R0200.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81096,CA1166R0200.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81141,CO4180R0600.PDF,Developmental Disability,0,17,both bounds agree,ages 0-17 years
+81151,CO0007R0900.PDF,Developmental Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81106,CO0268R0600.PDF,Mental Illness,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81111,CO0288R0600.PDF,Brain Injury,16,,lower agrees; upper cell blank in text extraction,ages 16 or older
+81146,CO0293R0600.PDF,Developmental Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81241,CT1085R0200.pdf,Brain Injury,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81186,CT0302R0500.PDF,Brain Injury,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81201,CT0140R0800.pdf,Aged,65,,lower agrees; upper cell blank in text extraction,ages 65 or older
+81216,CT0993R0200.PDF,Autism,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+81231,,,,,exact PDF filename unavailable,
+81226,CT0653R0300.PDF,Mental Illness,22,,lower agrees; upper cell blank in text extraction,ages 22 or older
+81196,CT0301R0600.pdf,Disabled (Physical),18,64,both bounds agree,ages 18-64 years
+103596,DC1766R0100.pdf,Developmental Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+103596,DC1766R0100.pdf,Intellectual Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81281,DC0307R0500.PDF,Developmental Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 and older
+81281,DC0307R0500.PDF,Intellectual Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 and older
+81266,DE0009R0900.PDF,Autism,12,,lower agrees; upper cell blank in text extraction,ages 12 or older
+81266,DE0009R0900.PDF,Intellectual Disability,12,,lower agrees; upper cell blank in text extraction,ages 12 or older
+81351,FL0867R0300.PDF,Autism,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+81351,FL0867R0300.PDF,Developmental Disability,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+81351,FL0867R0300.PDF,Intellectual Disability,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+81356,,,,,unrecognized revision,
+81361,,,,,unrecognized revision,
+81431,GA0323R0600.pdf,Developmental Disability,5,,lower agrees; upper cell blank in text extraction,ages 5 or older
+81431,GA0323R0600.pdf,Intellectual Disability,5,,lower agrees; upper cell blank in text extraction,ages 5 or older
+81436,GA4170R0700.pdf,Disabled (Physical),21,64,both bounds agree,ages 21-64 years
+81436,GA4170R0700.pdf,Brain Injury,21,64,both bounds agree,ages 21-64 years
+81416,GA0175R0700.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81416,GA0175R0700.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81446,HI0013R0900.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81446,HI0013R0900.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81671,IA0819R0300.PDF,Serious Emotional Disturbance,0,17,both bounds agree,ages 0-17 years
+81691,IA0299R0600.pdf,Brain Injury,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81666,IA4111R0800.PDF,Disabled (Physical),0,64,both bounds agree,ages 0-64 years
+81661,IA0345R0500.PDF,Disabled (Physical),18,64,both bounds agree,ages 18-64 years
+81686,IA0213R0700.pdf,HIV/AIDS,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81676,IA4155R0700.PDF,Aged,65,,lower agrees; upper cell blank in text extraction,ages 65 or older
+81681,IA0242R0700.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81466,ID0076R0700.PDF,Autism,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81466,ID0076R0700.PDF,Developmental Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81466,ID0076R0700.PDF,Intellectual Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81556,IL0142R0800.pdf,Disabled (Physical),0,59,both bounds agree,ages 0-59 years
+81531,IL0350R0500.PDF,Autism,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81531,IL0350R0500.PDF,Developmental Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81531,IL0350R0500.PDF,Intellectual Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81541,IL0278R0600.PDF,Medically Fragile,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81541,IL0278R0600.PDF,Technology Dependent,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81536,,,,,exact PDF filename unavailable,
+81546,IL0202R0700.PDF,HIV/AIDS,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81566,IL0473R0300.PDF,Autism,3,21,both bounds agree,ages 3-21 years
+81566,IL0473R0300.PDF,Developmental Disability,3,21,both bounds agree,ages 3-21 years
+81566,IL0473R0300.PDF,Intellectual Disability,3,21,both bounds agree,ages 3-21 years
+81616,IN0378R0500.pdf,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81616,IN0378R0500.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81616,IN0378R0500.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81621,IN0387R0500.pdf,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81621,IN0387R0500.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81621,IN0387R0500.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81606,IN0210R0700.PDF,Aged,65,,numeric difference for review,ages 0-59 years
+81606,IN0210R0700.PDF,Disabled (Physical),0,64,numeric difference for review,ages 0-59 years
+81606,IN0210R0700.PDF,Disabled (Other),0,64,numeric difference for review,ages 0-59 years
+81601,IN4197R0500.PDF,Brain Injury,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81751,KS0476R0300.PDF,Autism,0,5,both bounds agree,ages 0-5 years
+81726,,,,,exact PDF filename unavailable,
+81731,KS0224R0700.PDF,Autism,5,,lower agrees; upper cell blank in text extraction,ages 5 or older
+81731,KS0224R0700.PDF,Developmental Disability,5,,lower agrees; upper cell blank in text extraction,ages 5 or older
+81731,KS0224R0700.PDF,Intellectual Disability,5,,lower agrees; upper cell blank in text extraction,ages 5 or older
+81741,KS0303R0600.pdf,Aged,65,,lower agrees; upper cell blank in text extraction,ages 65 or older
+81736,,,,,exact PDF filename unavailable,
+81746,KS0320R0500.PDF,Serious Emotional Disturbance,4,18,both bounds agree,ages 4-18 years
+81721,KS4165R0700.PDF,Medically Fragile,0,21,both bounds agree,ages 0-21 years
+81721,KS4165R0700.PDF,Technology Dependent,0,21,both bounds agree,ages 0-21 years
+81761,KY0333R0500.PDF,Brain Injury,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81786,KY0477R0300.PDF,Brain Injury,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+186016,KY2486R0000.pdf,Autism,0,21,both bounds agree,ages 0-21 years
+186016,KY2486R0000.pdf,Developmental Disability,0,21,both bounds agree,ages 0-21 years
+186016,KY2486R0000.pdf,Intellectual Disability,0,21,both bounds agree,ages 0-21 years
+186016,KY2486R0000.pdf,Serious Emotional Disturbance,0,21,both bounds agree,ages 0-21 years
+81781,KY0475R0300.PDF,Developmental Disability,0,,numeric difference for review,ages 18 or older
+81781,KY0475R0300.PDF,Intellectual Disability,0,,numeric difference for review,ages 18 or older
+81776,,,,,unrecognized revision,
+81771,,,,,exact PDF filename unavailable,
+81846,LA0401R0400.PDF,Autism,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+81846,LA0401R0400.PDF,Developmental Disability,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+81846,LA0401R0400.PDF,Intellectual Disability,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+81826,LA0472R0300.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81826,LA0472R0300.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+81826,LA0472R0300.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82011,,,,,unrecognized revision,
+82016,,,,,unrecognized revision,
+82031,MA0828R0300.PDF,Intellectual Disability,22,,lower agrees; upper cell blank in text extraction,ages 22 or older
+82021,MA0826R0300.PDF,Intellectual Disability,22,,lower agrees; upper cell blank in text extraction,ages 22 or older
+82026,MA0827R0300.PDF,Intellectual Disability,22,,lower agrees; upper cell blank in text extraction,ages 22 or older
+82041,MA0359R0500.PDF,Brain Injury,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81966,,,,,unrecognized revision,
+81941,,,,,archive unavailable,
+81936,,,,,unrecognized revision,
+81946,MD0339R0500.PDF,Autism,1,21,both bounds agree,ages 1-21 years
+81911,ME1082R0200.PDF,Brain Injury,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81896,ME0159R0800.pdf,Autism,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81896,ME0159R0800.pdf,Intellectual Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81901,ME0467R0400.pdf,Autism,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+81901,ME0467R0400.pdf,Intellectual Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+82086,MI4119R0700.pdf,Autism,0,17,both bounds agree,ages 0-17 years
+82086,MI4119R0700.pdf,Developmental Disability,0,17,both bounds agree,ages 0-17 years
+82086,MI4119R0700.pdf,Intellectual Disability,0,17,both bounds agree,ages 0-17 years
+82091,MI0167R0700.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82091,MI0167R0700.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82081,MI0438R0400.pdf,Serious Emotional Disturbance,0,21,both bounds agree,ages 0-21 years
+82166,MN4169R0700.pdf,Brain Injury,0,64,both bounds agree,ages 0-64 years
+82181,MN0166R0800.pdf,Disabled (Physical),0,64,both bounds agree,ages 0-64 years
+82181,MN0166R0800.pdf,Disabled (Other),0,64,both bounds agree,ages 0-64 years
+82171,MN4128R0800.PDF,Disabled (Other),0,64,both bounds agree,ages 0-64 years
+82186,MN0061R0800.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82186,MN0061R0800.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82161,MN0025R0900.PDF,Aged,65,,lower agrees; upper cell blank in text extraction,ages 65 or older
+82336,MO1021R0300.pdf,Disabled (Physical),18,63,both bounds agree,ages 18-63 years
+82336,MO1021R0300.pdf,Disabled (Other),18,63,both bounds agree,ages 18-63 years
+82291,MO0197R0700.PDF,HIV/AIDS,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+82306,MO4185R0600.PDF,Developmental Disability,0,17,both bounds agree,ages 0-17 years
+82306,MO4185R0600.PDF,Intellectual Disability,0,17,both bounds agree,ages 0-17 years
+82316,MO0178R0700.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82316,MO0178R0700.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82321,MO0404R0400.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82321,MO0404R0400.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82301,,,,,exact PDF filename unavailable,
+82311,MO0841R0300.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82311,MO0841R0300.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82311,MO0841R0300.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82241,MS0282R0600.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82241,MS0282R0600.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82241,MS0282R0600.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82251,MS0366R0500.PDF,Disabled (Physical),0,0,numeric difference for review,ages 0 or older
+82251,MS0366R0500.PDF,Brain Injury,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82381,MT0208R0700.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82381,MT0208R0700.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82396,MT0455R0300.pdf,Mental Illness,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+82751,NC4141R0700.PDF,Medically Fragile,0,20,both bounds agree,ages 0-20 years
+82756,NC0423R0400.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82756,NC0423R0400.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82771,NC1326R0100.PDF,Brain Injury,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+82786,ND0842R0300.PDF,Autism,0,17,numeric difference for review,ages 0-20 years
+82781,ND0834R0300.PDF,Medically Fragile,0,21,both bounds agree,ages 0-21 years
+82806,ND0568R0400.pdf,Medically Fragile,3,21,both bounds agree,ages 3-21 years
+82796,ND0037R0900.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82796,ND0037R0900.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82446,NE4154R0700.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82446,NE4154R0700.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82446,NE4154R0700.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82466,NE0394R0400.PDF,Autism,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+82466,NE0394R0400.PDF,Developmental Disability,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+82466,NE0394R0400.PDF,Intellectual Disability,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+82451,,,,,unrecognized revision,
+82526,NH0053R0800.pdf,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82526,NH0053R0800.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82526,NH0053R0800.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82536,NH0397R0500.pdf,Autism,0,21,both bounds agree,ages 0-21 years
+82536,NH0397R0500.pdf,Developmental Disability,0,21,both bounds agree,ages 0-21 years
+82536,NH0397R0500.pdf,Intellectual Disability,0,21,both bounds agree,ages 0-21 years
+82531,NH4177R0700.pdf,Brain Injury,22,,lower agrees; upper cell blank in text extraction,ages 22 or older
+82616,NM0173R0800.pdf,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82616,NM0173R0800.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82616,NM0173R0800.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82641,NM0223R0700.pdf,Medically Fragile,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82626,NM0448R0400.pdf,Medically Fragile,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82626,NM0448R0400.pdf,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82626,NM0448R0400.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82626,NM0448R0400.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82501,NV0125R0800.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82511,NV0152R0800.pdf,Aged,65,,lower agrees; upper cell blank in text extraction,ages 65 or older
+82671,NY0269R0500.PDF,Brain Injury,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+82826,OH0337R0600.pdf,Disabled (Physical),0,59,both bounds agree,ages 0-59 years
+82836,OH0231R0600.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82836,OH0231R0600.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82871,OH0380R0500.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+82871,OH0380R0500.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+137336,OH2226R0000.PDF,Serious Emotional Disturbance,0,20,both bounds agree,ages 0-20 years
+82861,,,,,archive unavailable,
+82916,OK0179R0800.pdf,Intellectual Disability,3,,lower agrees; upper cell blank in text extraction,ages 3 or older
+82921,OK0399R0500.pdf,Intellectual Disability,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+82931,OK0343R0500.PDF,Intellectual Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+82926,OK0351R0500.PDF,Intellectual Disability,3,17,both bounds agree,ages 3-17 years
+82936,OK0811R0300.PDF,Medically Fragile,19,,lower agrees; upper cell blank in text extraction,ages 19 or older
+82936,OK0811R0300.PDF,Technology Dependent,19,,lower agrees; upper cell blank in text extraction,ages 19 or older
+82976,,,,,unrecognized revision,
+82966,OR0117R0700.PDF,Developmental Disability,0,17,both bounds agree,ages 0-17 years
+82966,OR0117R0700.PDF,Intellectual Disability,0,17,both bounds agree,ages 0-17 years
+82971,,,,,unrecognized revision,
+82961,OR0565R0400.PDF,Disabled (Physical),0,17,both bounds agree,ages 0-17 years
+83056,PA0593R0400.pdf,Autism,21,,lower agrees; upper cell blank in text extraction,ages 21 or older
+83051,PA0324R0600.pdf,Developmental Disability,0,2,both bounds agree,ages 0-2 years
+83051,PA0324R0600.pdf,Intellectual Disability,0,2,both bounds agree,ages 0-2 years
+83061,PA0235R0700.pdf,Developmental Disability,18,59,both bounds agree,ages 18-59 years
+83106,SC0676R0300.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83121,SC0284R0600.PDF,Disabled (Physical),0,0,numeric difference for review,ages 0 or older
+83121,SC0284R0600.PDF,Disabled (Other),0,0,numeric difference for review,ages 0 or older
+83121,SC0284R0600.PDF,Brain Injury,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83136,,,,,exact PDF filename unavailable,
+83131,SC0237R0600.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83116,,,,,unrecognized revision,
+83111,SC0675R0300.PDF,Medically Fragile,0,21,both bounds agree,ages 0-21 years
+83186,SD0044R0900.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83186,SD0044R0900.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83176,SD0338R0500.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83176,SD0338R0500.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83216,TN0357R0500.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83256,,,,,exact PDF filename unavailable,
+83271,TX0281R0600.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83251,,,,,exact PDF filename unavailable,
+83276,TX0403R0400.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83276,TX0403R0400.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83236,TX0181R0700.PDF,Medically Fragile,0,20,both bounds agree,ages 0-20 years
+83241,TX0657R0300.PDF,Serious Emotional Disturbance,3,18,both bounds agree,ages 3-18 years
+83331,,,,,exact PDF filename unavailable,
+83341,UT0158R0800.pdf,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83341,UT0158R0800.pdf,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83341,UT0158R0800.pdf,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+100591,,,,,archive unavailable,
+83376,UT1246R0200.PDF,Medically Fragile,0,19,both bounds agree,ages 0-19 years
+83346,,,,,exact PDF filename unavailable,
+83326,,,,,unrecognized revision,
+83406,VA0430R0400.PDF,Autism,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+83406,VA0430R0400.PDF,Developmental Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+83406,VA0430R0400.PDF,Intellectual Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+83396,VA0372R0500.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83396,VA0372R0500.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83396,VA0372R0500.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83401,VA0358R0500.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83401,VA0358R0500.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83401,VA0358R0500.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83481,WA0409R0400.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83481,WA0409R0400.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83481,WA0409R0400.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83466,,,,,unrecognized revision,
+83471,WA0411R0400.PDF,Autism,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+83471,WA0411R0400.PDF,Developmental Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+83471,WA0411R0400.PDF,Intellectual Disability,18,,lower agrees; upper cell blank in text extraction,ages 18 or older
+83476,WA0410R0400.PDF,Autism,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83476,WA0410R0400.PDF,Developmental Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83476,WA0410R0400.PDF,Intellectual Disability,0,,lower agrees; upper cell blank in text extraction,ages 0 or older
+83586,WI0414R0500.pdf,Disabled (Physical),0,21,both bounds agree,ages 0-21 years
+83586,WI0414R0500.pdf,Disabled (Other),0,21,both bounds agree,ages 0-21 years
+83586,WI0414R0500.pdf,Autism,0,21,both bounds agree,ages 0-21 years
+83586,WI0414R0500.pdf,Developmental Disability,0,21,both bounds agree,ages 0-21 years
+83586,WI0414R0500.pdf,Intellectual Disability,0,21,both bounds agree,ages 0-21 years
+83586,WI0414R0500.pdf,Serious Emotional Disturbance,0,21,both bounds agree,ages 0-21 years
+83541,,,,,exact PDF filename unavailable,
+83551,WV0876R0300.pdf,Brain Injury,3,,lower agrees; upper cell blank in text extraction,ages 3 or older

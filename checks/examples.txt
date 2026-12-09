@@ -1,0 +1,8 @@
+North Dakota ASD waiver, age 18 on Oct 31 / Nov 1 2025: some false / some true
+Jan 2 readmission after a two-day gap: regulatory model = Rules.Medicare.HospitalTier.coinsurance, calendar-year interpretation = Rules.Medicare.HospitalTier.full
+Medicare reserve days, charge equals coinsurance: daily charge below threshold = false, deemed opt-out on average for one day = some true
+Medicaid, ordinary notice / confirmed death, minimum days: 10 / 0
+Medicaid clean-claim cohort of 201: 180 paid by day 30, 200 by day 90: Rules.Medicaid.Timeliness.fails
+New York Medicaid, documented 2025 waiver, sixth-birthday month: Rules.ChildCoverage.Outcome.coverageProtected
+Minnesota child aged 23 months in CMS December 2023 table, percent FPL: some 283
+Alabama FY2027 baseline matching rates, basis points: some { regularBps := 7255, enhancedBps := 8079 }

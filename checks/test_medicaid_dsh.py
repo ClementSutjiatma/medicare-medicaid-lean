@@ -26,6 +26,12 @@ REGISTRY = ROOT / "docs/payment-models/medicaid-dsh.json"
 
 
 class Evidence(unittest.TestCase):
+    def test_2026_amendment_ends_former_exception_at_rate_year_start(self):
+        sources, methods = read_registry()
+        for start, expected in (("2026-02-02","sources_selected"),("2026-02-03","unresolved")):
+            status = select(methods[POST], sources, {"rate_year_start":start,"rate_year_end":"2026-09-30"}, "2026-12-09")
+            self.assertEqual(status["status"],expected)
+
     def test_distinct_effective_publication_and_access_clocks(self):
         src, methods = read_registry()
         law, rule, spec = [src["medicaid-dsh-" + s] for s in ("pl116-260-203", "2024-final", "national-technical-spec")]

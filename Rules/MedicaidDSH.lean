@@ -38,6 +38,8 @@ structure Limit where
 
 /-- Positive and negative Medicaid margins and the net uninsured amount are pooled before applying a zero floor. -/
 def limit (rateStart : EventDay) (qualifies : Option Bool) (l : Ledger) : Except String Limit := do
+  if rateStart.value ≥ 20260203 then
+    throw "For rate years starting from February 3, 2026, apply Public Law 119-75 §6106."
   let uncompensated := (l.uninsuredCost : Int) - l.uninsuredReceipts - l.section1011
   let primary := (l.primaryCost : Int) - l.primaryRevenue + uncompensated
   let legacy := primary + l.secondaryCost - l.secondaryMedicaidRevenue - l.secondaryOtherRevenue

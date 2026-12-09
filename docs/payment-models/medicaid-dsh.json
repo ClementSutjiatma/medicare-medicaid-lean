@@ -9,10 +9,10 @@
       "role": "federal_statute",
       "pinpoint": "Enacted December 27, 2020. Section 203(a) changes the primary-payer rule and adds the higher-of exception. Section 203(b) gives October 1, 2021 as the effective date.",
       "reviewed_from": "2021-10-01",
-      "reviewed_until": "2026-12-10",
+      "reviewed_until": "2026-02-03",
       "effective_from": "2021-10-01",
-      "effective_until": null,
-      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "effective_until": "2026-02-03",
+      "window_note": "This interval covers the former national exception provision of §1923(g). Public Law 119-75 §6106 replaces it for state plan rate years beginning on or after February 3, 2026. A separate optional prior-year distribution can require further review.",
       "public_by": {
         "date": "2026-12-09",
         "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
@@ -522,7 +522,7 @@
         "rate_year_end"
       ],
       "lean_access_cutoff_argument": true,
-      "scope": "Requires a complete, reconciled, hospital-specific ledger of Medicaid inpatient/outpatient hospital services and uninsured hospital services, net of applicable regular, managed-care, supplemental, out-of-state and third-party revenues. Include Medicaid-eligible secondary populations once only, including Medicare/other coverage and attributable patient receipts. Exclude DSH from operating revenue and verify applicable statutory treatment of indigent-care payments and other offsets. Amounts are nonnegative cents; signed shortfalls are pooled. Eligibility, award, allotment, FFP, amounts collected and redistribution remain separate. Normal statutory cap only; special/waiver hospitals and contested classification require further review. Externally verified annual status and record must identify the same hospital CCN and the nationally determined list applicable to the state rate year.",
+      "scope": "Requires a complete, reconciled, hospital-specific ledger of Medicaid inpatient/outpatient hospital services and uninsured hospital services, net of applicable regular, managed-care, supplemental, out-of-state and third-party revenues. Include Medicaid-eligible secondary populations once only, including Medicare/other coverage and attributable patient receipts. Exclude DSH from operating revenue and verify applicable statutory treatment of indigent-care payments and other offsets. Amounts are nonnegative cents; signed shortfalls are pooled. Eligibility, award, allotment, FFP, amounts collected and redistribution remain separate. Normal statutory cap only; special/waiver hospitals and contested classification require further review. Externally verified annual status and record must identify the same hospital CCN and the nationally determined list applicable to the state rate year. Computes the baseline for the original rate year. For a later optional increase using unspent allotment under Public Law 119-75 §6106(b)(2), assess the state election and hospital separately.",
       "validation_sources": [
         "medicaid-dsh-usc-1923-2024",
         "medicaid-dsh-smd21006",
@@ -639,7 +639,7 @@
         "rate_year_end"
       ],
       "lean_access_cutoff_argument": true,
-      "scope": "Requires a complete, reconciled, hospital-specific ledger of Medicaid inpatient/outpatient hospital services and uninsured hospital services, net of applicable regular, managed-care, supplemental, out-of-state and third-party revenues. Include Medicaid-eligible secondary populations once only, including Medicare/other coverage and attributable patient receipts. Exclude DSH from operating revenue and verify applicable statutory treatment of indigent-care payments and other offsets. Amounts are nonnegative cents; signed shortfalls are pooled. Eligibility, award, allotment, FFP, amounts collected and redistribution remain separate. Normal statutory cap only; special/waiver hospitals and contested classification require further review. Full Texas release by CCN and exact state fiscal period. A CCN absent from the release stays unresolved. Published-ledger examples use the state workbook’s selected components; unreported secondary components in an ordinary hospital workbook do not estimate its alternative legacy counterfactual.",
+      "scope": "Requires a complete, reconciled, hospital-specific ledger of Medicaid inpatient/outpatient hospital services and uninsured hospital services, net of applicable regular, managed-care, supplemental, out-of-state and third-party revenues. Include Medicaid-eligible secondary populations once only, including Medicare/other coverage and attributable patient receipts. Exclude DSH from operating revenue and verify applicable statutory treatment of indigent-care payments and other offsets. Amounts are nonnegative cents; signed shortfalls are pooled. Eligibility, award, allotment, FFP, amounts collected and redistribution remain separate. Normal statutory cap only; special/waiver hospitals and contested classification require further review. Full Texas release by CCN and exact state fiscal period. A CCN absent from the release stays unresolved. Published-ledger examples use the state workbook’s selected components; unreported secondary components in an ordinary hospital workbook do not estimate its alternative legacy counterfactual. Computes the baseline for the original rate year. For a later optional increase using unspent allotment under Public Law 119-75 §6106(b)(2), assess the state election and hospital separately.",
       "validation_sources": [
         "medicaid-dsh-national-technical-spec",
         "medicaid-dsh-usc-1923-2024",

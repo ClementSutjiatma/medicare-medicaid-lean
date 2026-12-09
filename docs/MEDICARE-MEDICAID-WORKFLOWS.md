@@ -1,9 +1,15 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **145** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **167** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
 
 | Policy | What the expanded implementation can decide |
 |---|---|
+| Connecticut, Indiana, Michigan and Wisconsin crossovers | Seven methods cover selected provider classes and editions, including Indiana's ICN cutover, its reported EOB 4095 denial defect and Wisconsin's historical hospital exception. [State authorities, cases and limits](payment-models/state-plan-crossover.md) |
+| Medicare ground ambulance | Prices six ground service levels and loaded mileage, preserves unresolved July ZIP corrections and isolates three conflicting national and contractor rates. [Ambulance pricing and verification](payment-models/ground-ambulance.md) |
+| Medicare outpatient therapy | Checks 5,559 CY2025 code-locality prices, separate PT/SLP and OT thresholds, coverage conditions, and an independently documented 2018 denial correction. [Therapy payment and recovery](payment-models/outpatient-therapy.md) |
+| Hawaiʻi health-center PPS and wrap | Prices the reviewed Nanaikapono school-site medical encounter, computes the quarterly managed-care shortfall and tests both deadlines for year-end reconciliation. [Rates and state plan](payment-models/hawaii-health-centers.md) |
+| Medicaid hospital DSH limits and audits | Applies the 2021 statutory transition by the start of the state plan rate year, checks Texas rosters and replays the signed FY2022 hospital audit. [Limits, exceptions and recovery dates](payment-models/medicaid-dsh.md) |
+| Medicare provisions beginning in 2028 | Evaluates the generic Part D copay change and the material-dependent ultralight wheelchair payment provision on independently verified inputs. [Enactments and prospective replays](STATUTORY-HISTORY.md) |
 | Medicare acute inpatient hospitals | FY2025 national operating and capital payments, transfers, outliers and supported facility adjustments. Twenty-one synthetic claims match the CMS executable. [Claim pricing and threshold comparisons](payment-models/acute-inpatient.md) |
 | Medicare home oxygen | Nine equipment codes across the four 2025 quarterly DMEPOS fee schedules. Reviews the qualification, accepted order, rental history and regional price. [Coverage and rental payments](payment-models/home-oxygen.md) |
 | Territorial prescription-drug assistance | FY2006–2027 allocation reviews and FY2026–2027 federal expenditure reviews. A national reconstruction, territorial award, budget projection and actual paid claim each have different evidence requirements. [Enhanced allotment calculations](payment-models/territorial-eap.md) |

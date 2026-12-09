@@ -5532,5 +5532,1061 @@
         "allowable_net_paid_cents": "6000"
       }
     }
+  },
+  "medicare-partd-lis-lower-copay-cy2028": {
+    "events": {
+      "plan_date": "2028-01-01"
+    },
+    "examples": {
+      "generic with future CPI unknown": {
+        "residence": "IA",
+        "established_tier": "community-full-dual-at-or-below-100",
+        "drug_class": "generic",
+        "preceding_year_class_cap_cents": "unknown",
+        "september_cpi_multiplier_numerator": "unknown",
+        "september_cpi_multiplier_denominator": "unknown",
+        "clause_iii_cap_cents": "unknown",
+        "record": "2026-12-09/synthetic-scenario",
+        "facts_effective_from": "2028-01-01",
+        "facts_effective_through": "2028-12-31"
+      },
+      "preferred nongeneric with hypothetical flat CPI": {
+        "residence": "IA",
+        "established_tier": "community-full-dual-at-or-below-100",
+        "drug_class": "preferred-multisource-nongeneric",
+        "preceding_year_class_cap_cents": "165",
+        "september_cpi_multiplier_numerator": "100",
+        "september_cpi_multiplier_denominator": "100",
+        "clause_iii_cap_cents": "580",
+        "record": "2026-12-09/synthetic-scenario",
+        "facts_effective_from": "2028-01-01",
+        "facts_effective_through": "2028-12-31"
+      },
+      "missing future CPI": {
+        "residence": "IA",
+        "established_tier": "community-full-dual-at-or-below-100",
+        "drug_class": "preferred-multisource-nongeneric",
+        "preceding_year_class_cap_cents": "165",
+        "september_cpi_multiplier_numerator": "unknown",
+        "september_cpi_multiplier_denominator": "100",
+        "clause_iii_cap_cents": "580",
+        "record": "2026-12-09/synthetic-scenario",
+        "facts_effective_from": "2028-01-01",
+        "facts_effective_through": "2028-12-31"
+      }
+    }
+  },
+  "hi-health-center-qi2603-medical": {
+    "events": {
+      "service": "2024-12-17"
+    },
+    "examples": {
+      "three eligible visits": {
+        "provider": "014411",
+        "visit": "medical",
+        "units": "3",
+        "eligible_encounters_verified": "yes",
+        "encounter_record": "2026-12-09/synthetic-visit-roster"
+      }
+    }
+  },
+  "hi-health-center-quarterly-wrap": {
+    "events": {
+      "period_end": "2025-03-31",
+      "settlement": "2025-04-15"
+    },
+    "examples": {
+      "payment to facility after exclusions": {
+        "agreement": "standard-no-written-apm",
+        "provider_and_mco_reconciled": "yes",
+        "encounter_batches": "enc1@2025-03-19@014411@medical@10@QI-2603",
+        "total_net_mco_ledger_cents": "300000",
+        "mco_nonpps_cents": "10000",
+        "mco_risk_accruals_distributions_cents": "20000",
+        "mco_risk_losses_cents": "5000",
+        "mco_bonuses_and_incentives_cents": "15000",
+        "state_supplemental_gross_for_period": "40000",
+        "state_already_returned_for_period": "0",
+        "provider_record": "2026-12-09/synthetic-complete-provider-ledger",
+        "mco_record": "2026-12-09/synthetic-complete-mco-ledger",
+        "settlement_record": "2026-12-09/synthetic-quarterly-review",
+        "received_state_supplement": "yes",
+        "annual_report_filed": "unknown",
+        "filing_clock": "n/a",
+        "both_forms_and_instructions_ready": "unknown",
+        "next_quarter_estimate_cents": "2000"
+      },
+      "recovery exceeds next estimate": {
+        "agreement": "standard-no-written-apm",
+        "provider_and_mco_reconciled": "yes",
+        "encounter_batches": "enc1@2025-03-19@014411@medical@10@QI-2603",
+        "total_net_mco_ledger_cents": "300000",
+        "mco_nonpps_cents": "10000",
+        "mco_risk_accruals_distributions_cents": "20000",
+        "mco_risk_losses_cents": "5000",
+        "mco_bonuses_and_incentives_cents": "15000",
+        "state_supplemental_gross_for_period": "145000",
+        "state_already_returned_for_period": "0",
+        "provider_record": "2026-12-09/synthetic-complete-provider-ledger",
+        "mco_record": "2026-12-09/synthetic-complete-mco-ledger",
+        "settlement_record": "2026-12-09/synthetic-quarterly-review",
+        "received_state_supplement": "yes",
+        "annual_report_filed": "unknown",
+        "filing_clock": "n/a",
+        "both_forms_and_instructions_ready": "unknown",
+        "next_quarter_estimate_cents": "2000"
+      },
+      "negative risk-pool ledger": {
+        "agreement": "standard-no-written-apm",
+        "provider_and_mco_reconciled": "yes",
+        "encounter_batches": "enc1@2025-03-19@014411@medical@10@QI-2603",
+        "total_net_mco_ledger_cents": "-1000",
+        "mco_nonpps_cents": "10000",
+        "mco_risk_accruals_distributions_cents": "20000",
+        "mco_risk_losses_cents": "100000",
+        "mco_bonuses_and_incentives_cents": "15000",
+        "state_supplemental_gross_for_period": "40000",
+        "state_already_returned_for_period": "0",
+        "provider_record": "2026-12-09/synthetic-complete-provider-ledger",
+        "mco_record": "2026-12-09/synthetic-complete-mco-ledger",
+        "settlement_record": "2026-12-09/synthetic-quarterly-review",
+        "received_state_supplement": "yes",
+        "annual_report_filed": "unknown",
+        "filing_clock": "n/a",
+        "both_forms_and_instructions_ready": "unknown",
+        "next_quarter_estimate_cents": "2000"
+      },
+      "conditional other provider rate": {
+        "agreement": "standard-no-written-apm",
+        "provider_and_mco_reconciled": "yes",
+        "encounter_batches": "external@2025-03-19@synthetic-rhc@medical@10@32000/2026-12-09/verified-synthetic-rate",
+        "total_net_mco_ledger_cents": "300000",
+        "mco_nonpps_cents": "10000",
+        "mco_risk_accruals_distributions_cents": "20000",
+        "mco_risk_losses_cents": "5000",
+        "mco_bonuses_and_incentives_cents": "15000",
+        "state_supplemental_gross_for_period": "40000",
+        "state_already_returned_for_period": "0",
+        "provider_record": "2026-12-09/synthetic-complete-provider-ledger",
+        "mco_record": "2026-12-09/synthetic-complete-mco-ledger",
+        "settlement_record": "2026-12-09/synthetic-quarterly-review",
+        "received_state_supplement": "yes",
+        "annual_report_filed": "unknown",
+        "filing_clock": "n/a",
+        "both_forms_and_instructions_ready": "unknown",
+        "next_quarter_estimate_cents": "2000"
+      }
+    }
+  },
+  "hi-health-center-annual-wrap": {
+    "events": {
+      "period_end": "2025-12-31",
+      "settlement": "2026-07-10"
+    },
+    "examples": {
+      "final payment due to facility": {
+        "agreement": "standard-no-written-apm",
+        "provider_and_mco_reconciled": "yes",
+        "encounter_batches": "encA@2025-01-12@014411@medical@5@QI-2603,encB@2025-08-14@014411@medical@5@QI-2603",
+        "total_net_mco_ledger_cents": "300000",
+        "mco_nonpps_cents": "10000",
+        "mco_risk_accruals_distributions_cents": "20000",
+        "mco_risk_losses_cents": "5000",
+        "mco_bonuses_and_incentives_cents": "15000",
+        "state_supplemental_gross_for_period": "40000",
+        "state_already_returned_for_period": "0",
+        "provider_record": "2026-12-09/synthetic-complete-provider-ledger",
+        "mco_record": "2026-12-09/synthetic-complete-mco-ledger",
+        "settlement_record": "2026-12-09/synthetic-program-reimbursement-notice",
+        "received_state_supplement": "yes",
+        "annual_report_filed": "2026-05-22",
+        "filing_clock": "ordinary-documented",
+        "both_forms_and_instructions_ready": "unknown",
+        "next_quarter_estimate_cents": "unknown"
+      },
+      "annual recoverable after earlier state return": {
+        "agreement": "standard-no-written-apm",
+        "provider_and_mco_reconciled": "yes",
+        "encounter_batches": "encA@2025-01-12@014411@medical@5@QI-2603,encB@2025-08-14@014411@medical@5@QI-2603",
+        "total_net_mco_ledger_cents": "300000",
+        "mco_nonpps_cents": "10000",
+        "mco_risk_accruals_distributions_cents": "20000",
+        "mco_risk_losses_cents": "5000",
+        "mco_bonuses_and_incentives_cents": "15000",
+        "state_supplemental_gross_for_period": "150000",
+        "state_already_returned_for_period": "3000",
+        "provider_record": "2026-12-09/synthetic-complete-provider-ledger",
+        "mco_record": "2026-12-09/synthetic-complete-mco-ledger",
+        "settlement_record": "2026-12-09/synthetic-program-reimbursement-notice",
+        "received_state_supplement": "yes",
+        "annual_report_filed": "2026-05-22",
+        "filing_clock": "ordinary-documented",
+        "both_forms_and_instructions_ready": "unknown",
+        "next_quarter_estimate_cents": "unknown"
+      },
+      "form-and-instructions clock": {
+        "agreement": "standard-no-written-apm",
+        "provider_and_mco_reconciled": "yes",
+        "encounter_batches": "encA@2025-01-12@014411@medical@5@QI-2603,encB@2025-08-14@014411@medical@5@QI-2603",
+        "total_net_mco_ledger_cents": "300000",
+        "mco_nonpps_cents": "10000",
+        "mco_risk_accruals_distributions_cents": "20000",
+        "mco_risk_losses_cents": "5000",
+        "mco_bonuses_and_incentives_cents": "15000",
+        "state_supplemental_gross_for_period": "40000",
+        "state_already_returned_for_period": "0",
+        "provider_record": "2026-12-09/synthetic-complete-provider-ledger",
+        "mco_record": "2026-12-09/synthetic-complete-mco-ledger",
+        "settlement_record": "2026-12-09/synthetic-program-reimbursement-notice",
+        "received_state_supplement": "yes",
+        "annual_report_filed": "2026-05-22",
+        "filing_clock": "act8-instructions",
+        "both_forms_and_instructions_ready": "2026-02-10",
+        "next_quarter_estimate_cents": "unknown"
+      },
+      "unknown timing basis with resolved amount": {
+        "agreement": "standard-no-written-apm",
+        "provider_and_mco_reconciled": "yes",
+        "encounter_batches": "encA@2025-01-12@014411@medical@5@QI-2603,encB@2025-08-14@014411@medical@5@QI-2603",
+        "total_net_mco_ledger_cents": "300000",
+        "mco_nonpps_cents": "10000",
+        "mco_risk_accruals_distributions_cents": "20000",
+        "mco_risk_losses_cents": "5000",
+        "mco_bonuses_and_incentives_cents": "15000",
+        "state_supplemental_gross_for_period": "40000",
+        "state_already_returned_for_period": "0",
+        "provider_record": "2026-12-09/synthetic-complete-provider-ledger",
+        "mco_record": "2026-12-09/synthetic-complete-mco-ledger",
+        "settlement_record": "2026-12-09/synthetic-program-reimbursement-notice",
+        "received_state_supplement": "yes",
+        "annual_report_filed": "2026-05-22",
+        "filing_clock": "unresolved",
+        "both_forms_and_instructions_ready": "unknown",
+        "next_quarter_estimate_cents": "unknown"
+      }
+    }
+  },
+  "medicare-wheelchair-material-cy2028": {
+    "events": {
+      "furnishing": "2028-01-01"
+    },
+    "examples": {
+      "hypothetical titanium rental": {
+        "coverage": "ffs-payable-ultralight-manual-no-other-payer-or-collection-protection",
+        "acquisition": "rental",
+        "base_material": "titanium",
+        "supplier_charge_cents": "12000",
+        "ordinary_payment_cents": "8000",
+        "prior_notice": "required-prior-notice-satisfied",
+        "record": "2026-12-09/hypothetical-plan-scenario",
+        "facts_effective_from": "2028-01-01",
+        "facts_effective_through": "2028-12-31"
+      },
+      "standard base group": {
+        "coverage": "ffs-payable-ultralight-manual-no-other-payer-or-collection-protection",
+        "acquisition": "rental",
+        "base_material": "neither",
+        "supplier_charge_cents": "12000",
+        "ordinary_payment_cents": "8000",
+        "prior_notice": "required-prior-notice-satisfied",
+        "record": "2026-12-09/hypothetical-plan-scenario",
+        "facts_effective_from": "2028-01-01",
+        "facts_effective_through": "2028-12-31"
+      },
+      "notice unresolved": {
+        "coverage": "ffs-payable-ultralight-manual-no-other-payer-or-collection-protection",
+        "acquisition": "rental",
+        "base_material": "titanium",
+        "supplier_charge_cents": "12000",
+        "ordinary_payment_cents": "8000",
+        "prior_notice": "unknown",
+        "record": "2026-12-09/hypothetical-plan-scenario",
+        "facts_effective_from": "2028-01-01",
+        "facts_effective_through": "2028-12-31"
+      }
+    }
+  },
+  "medicare-outpatient-therapy-2025": {
+    "events": {
+      "service": "2025-07-15"
+    },
+    "examples": {
+      "same-day shared PE reduction and separate annual limits": {
+        "processing": "2025-07-20",
+        "setting": "private-therapy-837p",
+        "payer": "primary",
+        "beneficiary": "qmb",
+        "claim_record": "2025-07-20/day-and-claim",
+        "history_record": "2025-07-20/CWF-preclaim",
+        "evidence": "verified-complete",
+        "paid_PT_SLP_cents": "239000",
+        "paid_OT_cents": "299000",
+        "remaining_deductible_cents": "0",
+        "full_rate_line": "unknown",
+        "lines": "one/97110/GP/2/2740/2105/43/10000/yes/CQ/covered/none,two/92507/GN/1/7173/5711/99/12000/yes/none/covered/none,three/97530/GO/1/3269/2354/62/8000/yes/CO/covered/none"
+      },
+      "missing cross-threshold attestation": {
+        "processing": "2025-07-20",
+        "setting": "private-therapy-837p",
+        "payer": "primary",
+        "beneficiary": "qmb",
+        "claim_record": "2025-07-20/day-and-claim",
+        "history_record": "2025-07-20/CWF-preclaim",
+        "evidence": "verified-complete",
+        "paid_PT_SLP_cents": "239000",
+        "paid_OT_cents": "299000",
+        "remaining_deductible_cents": "0",
+        "full_rate_line": "unknown",
+        "lines": "one/97110/GP/2/2740/2105/43/10000/no/CQ/covered/none,two/92507/GN/1/7173/5711/99/12000/yes/none/covered/none,three/97530/GO/1/3269/2354/62/8000/yes/CO/covered/none"
+      },
+      "missing CWF snapshot": {
+        "processing": "2025-07-20",
+        "setting": "private-therapy-837p",
+        "payer": "primary",
+        "beneficiary": "qmb",
+        "claim_record": "2025-07-20/day-and-claim",
+        "history_record": "unknown",
+        "evidence": "verified-complete",
+        "paid_PT_SLP_cents": "239000",
+        "paid_OT_cents": "299000",
+        "remaining_deductible_cents": "0",
+        "full_rate_line": "unknown",
+        "lines": "one/97110/GP/2/2740/2105/43/10000/yes/CQ/covered/none,two/92507/GN/1/7173/5711/99/12000/yes/none/covered/none,three/97530/GO/1/3269/2354/62/8000/yes/CO/covered/none"
+      }
+    }
+  },
+  "medicare-therapy-reprocessing-2018": {
+    "events": {
+      "service": "2018-01-18"
+    },
+    "examples": {
+      "Part B MAC invalid indicator denial": {
+        "denial_date": "2018-02-15",
+        "processing": "2018-04-02",
+        "denial_record": "2018-04-05/dated-denial",
+        "reason": "invalid_Feb12_SPITAB_date",
+        "modifier": "KX",
+        "claim_type": "professional",
+        "automation": "automatic",
+        "referral": "no"
+      },
+      "nonautomatic claim brought to MAC": {
+        "denial_date": "2018-02-15",
+        "processing": "2018-04-02",
+        "denial_record": "2018-04-05/dated-denial",
+        "reason": "invalid_Feb12_SPITAB_date",
+        "modifier": "KX",
+        "claim_type": "professional",
+        "automation": "cannot-auto",
+        "referral": "yes"
+      },
+      "institutional claim outside this specific correction": {
+        "denial_date": "2018-02-15",
+        "processing": "2018-04-02",
+        "denial_record": "2018-04-05/dated-denial",
+        "reason": "invalid_Feb12_SPITAB_date",
+        "modifier": "KX",
+        "claim_type": "institutional-042x",
+        "automation": "automatic",
+        "referral": "no"
+      }
+    }
+  },
+  "ct-qmb-physician-crossover": {
+    "events": {
+      "service": "2026-12-03"
+    },
+    "examples": {
+      "1999 legislative example at current ceiling": {
+        "program": "ct-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "yes",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:7000:12000:0:0"
+      },
+      "verified higher physician fee": {
+        "program": "ct-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "yes",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:9500:12000:0:0"
+      }
+    }
+  },
+  "in-qmb-icn-before-july-2024": {
+    "events": {
+      "service": "2024-06-30"
+    },
+    "examples": {
+      "two-detail single ICN": {
+        "program": "in-qmb-only",
+        "coverage_from": "2024-01-01",
+        "coverage_through": "2024-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:7000:12000:0:0;sample/2:10000:8000:0:2000:10000:12000:0:0"
+      },
+      "same remaining monthly waiver": {
+        "program": "in-qmb-plus",
+        "coverage_from": "2024-01-01",
+        "coverage_through": "2024-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "500",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:10000:12000:0:0"
+      }
+    }
+  },
+  "in-qmb-icn-from-july-2024": {
+    "events": {
+      "service": "2024-07-01"
+    },
+    "examples": {
+      "two-detail single ICN": {
+        "program": "in-qmb-only",
+        "coverage_from": "2024-01-01",
+        "coverage_through": "2024-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:7000:12000:0:0;sample/2:10000:8000:0:2000:10000:12000:0:0"
+      },
+      "same remaining monthly waiver": {
+        "program": "in-qmb-plus",
+        "coverage_from": "2024-01-01",
+        "coverage_through": "2024-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "500",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:10000:12000:0:0"
+      }
+    }
+  },
+  "in-qmb-only-4095-correction": {
+    "events": {
+      "service": "2026-12-03"
+    },
+    "examples": {
+      "FQHC previously denied scenario": {
+        "program": "in-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "fqhc-4095",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "0",
+        "units": "sample/1:10000:8000:0:2000:8500:12000:0:0"
+      },
+      "RHC corrected payment": {
+        "program": "in-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "rhc-4095",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "2000",
+        "units": "sample/1:10000:8000:0:2000:8500:12000:0:0"
+      },
+      "nonclinic previously paid scenario": {
+        "program": "in-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "nonclinic-4095",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "2000",
+        "units": "sample/1:10000:8000:0:2000:8500:12000:0:0"
+      }
+    }
+  },
+  "mi-qmb-professional-crossover": {
+    "events": {
+      "service": "2026-12-03"
+    },
+    "examples": {
+      "documented charge ceiling": {
+        "program": "mi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:11000:12000:2800:0"
+      },
+      "fee screen binds": {
+        "program": "mi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:8800:12000:2000:0"
+      },
+      "post-insurer sharing": {
+        "program": "mi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:11000:12000:2000:700"
+      }
+    }
+  },
+  "wi-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-12-03"
+    },
+    "examples": {
+      "handbook professional example 1": {
+        "program": "wi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:9000:12000:0:0"
+      },
+      "handbook professional example 2": {
+        "program": "wi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:11000:12000:0:0"
+      },
+      "handbook professional example 3": {
+        "program": "wi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "physician-office",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:7500:12000:0:0"
+      },
+      "Medicare-only medical service": {
+        "program": "wi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "medicare-only-professional",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:8000:0:2000:unknown:12000:0:0"
+      },
+      "hospital deductible": {
+        "program": "wi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "outpatient-hospital-deductible",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:10000:0:10000:0:unknown:12000:0:0"
+      }
+    }
+  },
+  "wi-qmb-part-a-crossover": {
+    "events": {
+      "service": "2026-12-03"
+    },
+    "examples": {
+      "handbook inpatient example 1": {
+        "program": "wi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "inpatient-hospital",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:100000:100000:0:0:120000:120000:0:0"
+      },
+      "handbook inpatient example 2": {
+        "program": "wi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "inpatient-hospital",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:100000:80000:0:20000:75000:120000:0:0"
+      },
+      "handbook inpatient example 3": {
+        "program": "wi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "inpatient-hospital",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:100000:50000:0:50000:75000:120000:0:0"
+      },
+      "nursing home full sharing": {
+        "program": "wi-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "eligibility_record": "2026-12-09/synthetic-eligibility",
+        "adjudication_record": "2026-12-09/synthetic-remittance",
+        "claim_id": "sample",
+        "service_class": "nursing-home",
+        "ordinary_facts": "yes",
+        "ct_physician_fee_verified": "no",
+        "waiver_liability_remaining": "0",
+        "observed_medicaid_payment": "unknown",
+        "units": "sample/1:100000:50000:0:50000:unknown:120000:0:0"
+      }
+    }
+  },
+  "medicaid-dsh-pre-caa-limit": {
+    "events": {
+      "rate_year_start": "2021-07-01",
+      "rate_year_end": "2022-06-30"
+    },
+    "examples": {
+      "July year includes secondary-payer costs across October": {
+        "ccn": "450010",
+        "exception_status": "not-applicable",
+        "exception_source": "not-applicable",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "20000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000"
+      }
+    }
+  },
+  "medicaid-dsh-post-caa-limit": {
+    "events": {
+      "rate_year_start": "2022-07-01",
+      "rate_year_end": "2023-06-30"
+    },
+    "examples": {
+      "exception uses higher legacy amount": {
+        "ccn": "450010",
+        "exception_status": "yes",
+        "exception_source": "2026-12-09/synthetic-annual-national-selection",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "20000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000"
+      },
+      "exception uses higher primary amount": {
+        "ccn": "450010",
+        "exception_status": "yes",
+        "exception_source": "2026-12-09/synthetic-annual-national-selection",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "85000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000"
+      },
+      "ordinary hospital": {
+        "ccn": "450010",
+        "exception_status": "no",
+        "exception_source": "2026-12-09/synthetic-annual-national-selection",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "20000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000"
+      }
+    }
+  },
+  "tx-medicaid-dsh-fy2022-limit": {
+    "events": {
+      "rate_year_start": "2021-10-01",
+      "rate_year_end": "2022-09-30"
+    },
+    "examples": {
+      "same CCN in changing annual roster": {
+        "ccn": "450154",
+        "exception_status": "use-published",
+        "exception_source": "use-published",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "20000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000"
+      },
+      "national exception by either measure": {
+        "ccn": "450021",
+        "exception_status": "use-published",
+        "exception_source": "use-published",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "20000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000"
+      },
+      "United Regional published selected ledger": {
+        "ccn": "450010",
+        "exception_status": "use-published",
+        "exception_source": "use-published",
+        "ledger_source": "2026-12-09/Texas-FY2022-DSH-provider-summary-450010",
+        "reconciled": "yes",
+        "primary_cost_cents": "4623849200",
+        "primary_revenue_cents": "6347933200",
+        "secondary_cost_cents": "unreported",
+        "secondary_medicaid_revenue_cents": "unreported",
+        "secondary_other_revenue_cents": "unreported",
+        "uninsured_cost_cents": "2446563100",
+        "uninsured_receipts_cents": "541876300",
+        "section1011_cents": "0",
+        "dsh_paid_cents": "410808107"
+      },
+      "Baylor published selected ledger": {
+        "ccn": "450021",
+        "exception_status": "use-published",
+        "exception_source": "use-published",
+        "ledger_source": "2026-12-09/Texas-FY2022-DSH-provider-summary-450021",
+        "reconciled": "yes",
+        "primary_cost_cents": "9865861800",
+        "primary_revenue_cents": "10974019485",
+        "secondary_cost_cents": "4349555200",
+        "secondary_medicaid_revenue_cents": "53700700",
+        "secondary_other_revenue_cents": "3397279700",
+        "uninsured_cost_cents": "9820715800",
+        "uninsured_receipts_cents": "1432269900",
+        "section1011_cents": "0",
+        "dsh_paid_cents": "1314341425"
+      }
+    }
+  },
+  "tx-medicaid-dsh-fy2023-limit": {
+    "events": {
+      "rate_year_start": "2022-10-01",
+      "rate_year_end": "2023-09-30"
+    },
+    "examples": {
+      "same CCN in changing annual roster": {
+        "ccn": "450154",
+        "exception_status": "use-published",
+        "exception_source": "use-published",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "20000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000"
+      },
+      "national exception by either measure": {
+        "ccn": "450021",
+        "exception_status": "use-published",
+        "exception_source": "use-published",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "20000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000"
+      }
+    }
+  },
+  "tx-medicaid-dsh-fy2022-published-audit": {
+    "events": {
+      "rate_year_end": "2022-09-30"
+    },
+    "examples": {
+      "published excess and workbook gap": {
+        "ccn": "450010"
+      },
+      "negative raw UCC": {
+        "ccn": "450210"
+      },
+      "hospital absent from exception list": {
+        "ccn": "453323"
+      },
+      "Baylor included in annual exception": {
+        "ccn": "450021"
+      }
+    }
+  },
+  "medicaid-dsh-audit-clocks": {
+    "events": {
+      "rate_year_end": "2022-09-30",
+      "observation": "2025-12-31"
+    },
+    "examples": {
+      "earlier written acknowledgment": {
+        "source": "2026-12-09/synthetic-complete-record",
+        "ordinary": "ordinary-nonfraud",
+        "audit_completed": "2025-09-30",
+        "audit_submitted_to_cms": "2025-12-15",
+        "specified_state_written_notice": "2025-11-24",
+        "initial_provider_written_ack": "2025-11-20",
+        "formal_state_recoupment_without_notice": "unknown",
+        "all_triggers_reviewed": "yes",
+        "approved_plan_redistribution": "yes"
+      },
+      "CMS filing alone": {
+        "source": "2026-12-09/synthetic-complete-record",
+        "ordinary": "ordinary-nonfraud",
+        "audit_completed": "2025-09-30",
+        "audit_submitted_to_cms": "2025-12-15",
+        "specified_state_written_notice": "unknown",
+        "initial_provider_written_ack": "unknown",
+        "formal_state_recoupment_without_notice": "unknown",
+        "all_triggers_reviewed": "yes",
+        "approved_plan_redistribution": "yes"
+      },
+      "state issues report but no qualifying filing or notice verified": {
+        "source": "2026-12-09/synthetic-complete-record",
+        "ordinary": "ordinary-nonfraud",
+        "audit_completed": "unknown",
+        "audit_submitted_to_cms": "unknown",
+        "specified_state_written_notice": "unknown",
+        "initial_provider_written_ack": "unknown",
+        "formal_state_recoupment_without_notice": "unknown",
+        "all_triggers_reviewed": "no",
+        "approved_plan_redistribution": "yes"
+      }
+    }
+  },
+  "medicaid-dsh-uninsured-hospital-service": {
+    "events": {
+      "service": "2022-02-14"
+    },
+    "examples": {
+      "benefit-limit-exhausted": {
+        "classification": "benefit-limit-exhausted",
+        "all_liability_and_service_verified": "yes",
+        "source": "2026-12-09/synthetic-entire-service-coverage-review"
+      },
+      "administrative-denial": {
+        "classification": "administrative-denial",
+        "all_liability_and_service_verified": "yes",
+        "source": "2026-12-09/synthetic-entire-service-coverage-review"
+      },
+      "secure-custody": {
+        "classification": "secure-custody",
+        "all_liability_and_service_verified": "yes",
+        "source": "2026-12-09/synthetic-entire-service-coverage-review"
+      },
+      "ihs-neither-direct-nor-authorized": {
+        "classification": "ihs-neither-direct-nor-authorized",
+        "all_liability_and_service_verified": "yes",
+        "source": "2026-12-09/synthetic-entire-service-coverage-review"
+      },
+      "patient-cost-sharing": {
+        "classification": "patient-cost-sharing",
+        "all_liability_and_service_verified": "yes",
+        "source": "2026-12-09/synthetic-entire-service-coverage-review"
+      }
+    }
+  },
+  "medicare-ground-ambulance-2025": {
+    "events": {
+      "service": "2025-10-10"
+    },
+    "examples": {
+      "super rural pickup and seventeenth mile": {
+        "claim_record": "2025-10-12/trip",
+        "pickup_record": "2025-10-24/cms-q4",
+        "quarter": "4",
+        "geography": "published-ZIP5",
+        "hcpcs": "A0428",
+        "origin_destination": "RH",
+        "region": "super-rural",
+        "coverage": "verified-covered-assigned-FFS",
+        "common_destination": "yes",
+        "passengers": "1",
+        "ESRD": "not-applicable",
+        "beneficiary": "qmb",
+        "loaded_thousandths": "17001",
+        "base_fee_cents": "33873",
+        "first_mile_cents": "1386",
+        "other_mile_cents": "924",
+        "base_charge_cents": "100000",
+        "mileage_charge_cents": "100000",
+        "remaining_deductible_cents": "0"
+      },
+      "covered ESRD nonemergency BLS": {
+        "claim_record": "2025-10-12/trip",
+        "pickup_record": "2025-10-24/cms-q4",
+        "quarter": "4",
+        "geography": "published-ZIP5",
+        "hcpcs": "A0428",
+        "origin_destination": "RJ",
+        "region": "super-rural",
+        "coverage": "verified-covered-assigned-FFS",
+        "common_destination": "yes",
+        "passengers": "1",
+        "ESRD": "verified-treatment",
+        "beneficiary": "qmb",
+        "loaded_thousandths": "17001",
+        "base_fee_cents": "33873",
+        "first_mile_cents": "1386",
+        "other_mile_cents": "924",
+        "base_charge_cents": "100000",
+        "mileage_charge_cents": "100000",
+        "remaining_deductible_cents": "0"
+      },
+      "route evidence unknown": {
+        "claim_record": "2025-10-12/trip",
+        "pickup_record": "2025-10-24/cms-q4",
+        "quarter": "4",
+        "geography": "published-ZIP5",
+        "hcpcs": "A0428",
+        "origin_destination": "RH",
+        "region": "super-rural",
+        "coverage": "unknown",
+        "common_destination": "yes",
+        "passengers": "1",
+        "ESRD": "not-applicable",
+        "beneficiary": "qmb",
+        "loaded_thousandths": "17001",
+        "base_fee_cents": "33873",
+        "first_mile_cents": "1386",
+        "other_mile_cents": "924",
+        "base_charge_cents": "100000",
+        "mileage_charge_cents": "100000",
+        "remaining_deductible_cents": "0"
+      }
+    }
   }
 }

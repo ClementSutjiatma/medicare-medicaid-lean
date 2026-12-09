@@ -1,0 +1,410 @@
+{
+  "sources": [
+    {
+      "id": "hi-wrap-usc-1902bb-2024",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "cffdff2f51631553f379c4cc539eda3eeddf3d4c5f51b3911d38f491a028ea5e",
+      "edition": "2024 U.S. Code, 42 USC §1396a(bb)",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "Section 1902(bb)(5)(A)–(B) requires the positive PPS-minus-MCO gap for services under a managed-care contract and supplemental payments at least every four months. Paragraph (6) permits an agreed alternative methodology subject to the PPS floor.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-12-17",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Selected service or reconciliation interval. Statutory activation, state-plan effective date, release issuance, service dates and observations of reviewer access are recorded separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were observed in the public collection by the review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained the exact document from the issuing authority by this date."
+      }
+    },
+    {
+      "id": "hi-special-session-act8-wrap",
+      "url": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH2008/SLH2008SS_Act8.pdf",
+      "sha256": "fabfeba77949f6687ad1cbb7ea2c570f350aa9a584b66c779b9ca4f00388974d",
+      "edition": "Act 8, 2008 Special Session",
+      "issuer": "Hawaii Legislature",
+      "role": "state_statute",
+      "pinpoint": "Sections 2, 3 and 9. Section 2 is conditioned on CMS approval of the Hawaii state plan. Section 3 measures 150 days for final-payment reports from DHS adopting forms and issuing written instructions. Section 9 separately gives July 1, 2008 for the Act generally. Governor’s veto overridden July 8, 2008.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-12-17",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Selected service or reconciliation interval. Statutory activation, state-plan effective date, release issuance, service dates and observations of reviewer access are recorded separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were observed in the public collection by the review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained the exact document from the issuing authority by this date."
+      },
+      "reported_history": {
+        "general_act_effective": "2008-07-01",
+        "veto_overridden": "2008-07-08",
+        "section_2_trigger": "CMS approval of the Hawaii Medicaid state plan",
+        "forms_and_written_instructions_date": null
+      }
+    },
+    {
+      "id": "hi-hrs-346-53-61-wrap",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0346/HRS_0346-0053_0006_0001.htm",
+      "sha256": "d4589d1684d89cad051ddb3b0b18f02a161629ffa3a85c31fcfe5b8fd5a8be97",
+      "edition": "HRS §346-53.61, current text",
+      "issuer": "Hawaii Legislature",
+      "role": "state_statute",
+      "pinpoint": "Expressly conditions implementation of sections 346-53.62 through 346-53.64 on CMS plan approval. The source has no calendar approval date.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-12-17",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Selected service or reconciliation interval. Statutory activation, state-plan effective date, release issuance, service dates and observations of reviewer access are recorded separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were observed in the public collection by the review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained the exact document from the issuing authority by this date."
+      }
+    },
+    {
+      "id": "hi-hrs-346-53-62-wrap",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0346/HRS_0346-0053_0006_0002.htm",
+      "sha256": "fe77bf94d27c4e2a74f933685a01df6dbc6eeaf9ee05e9795217382e26e79e54",
+      "edition": "HRS §346-53.62, current text and statutory notes",
+      "issuer": "Hawaii Legislature",
+      "role": "state_statute",
+      "pinpoint": "Subsections (a) through (d). Fee-gap estimates and quarterly recoupment, annual settlement with MCO records and calculation notice, enumerated excluded payments, written consent to alternative method. Notes reproduce the Act 8 section 3 forms-and-instructions clock.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-12-17",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Selected service or reconciliation interval. Statutory activation, state-plan effective date, release issuance, service dates and observations of reviewer access are recorded separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were observed in the public collection by the review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained the exact document from the issuing authority by this date."
+      }
+    },
+    {
+      "id": "hi-spa-08-007-health-center-wrap",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/HI/HI-08-007.pdf",
+      "sha256": "15a9ca52317941e85d01b530262d8e4fb1072f1261b5eba1956c6266bed52f38",
+      "edition": "HI 08-007, Attachment 4.19-B, section 10",
+      "issuer": "Hawaii Department of Human Services / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Approved page 14.2, paragraphs 10.2(a)–(b), and pages 14.6–14.7 for eligible visits. Quarterly estimated payments, prior-quarter submitted claims, recoupment from next estimate, 150-day annual report and discrepancy resolution. Agency letter approves June 25, 2010 effective May 14, 2008.",
+      "effective_from": "2008-05-14",
+      "effective_until": null,
+      "reviewed_from": "2024-12-17",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Selected service or reconciliation interval. Statutory activation, state-plan effective date, release issuance, service dates and observations of reviewer access are recorded separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were observed in the public collection by the review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained the exact document from the issuing authority by this date."
+      },
+      "approved_on": "2010-06-25"
+    },
+    {
+      "id": "hi-composite-plan-202205-health-center-wrap",
+      "url": "https://humanservices.hawaii.gov/wp-content/uploads/2022/05/Attachment-4-Rev.-5.2022-4.19-Bje05.12.22.pdf",
+      "sha256": "5aed6bc55b4ef50cd6b727d649e2fbcf00f52074ea986bda5096c826902bfb6d",
+      "edition": "Hawaii Medicaid state plan consolidated May 2022, attachment 4.19-B",
+      "issuer": "Hawaii Department of Human Services",
+      "role": "approved_state_plan_compilation",
+      "pinpoint": "Section 10.2, approved p. 14.2 in this state compilation independently reproduces the signed quarterly and annual settlement clauses.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-12-17",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Selected service or reconciliation interval. Statutory activation, state-plan effective date, release issuance, service dates and observations of reviewer access are recorded separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were observed in the public collection by the review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained the exact document from the issuing authority by this date."
+      }
+    },
+    {
+      "id": "hi-hrs-1-29-time",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0001/HRS_0001-0029.htm",
+      "sha256": "02875ef0a98e6fc4b87c44e158dde8a4d0b2df91adca5310d9ff6f526447dcdc",
+      "edition": "HRS §1-29 computation of time",
+      "issuer": "Hawaii Legislature",
+      "role": "state_statute",
+      "pinpoint": "General time calculation excludes the first day and includes the last, subject to exclusions for Sundays, holidays and specified court rules. The model reports a nominal calendar reference only.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-12-17",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Selected service or reconciliation interval. Statutory activation, state-plan effective date, release issuance, service dates and observations of reviewer access are recorded separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were observed in the public collection by the review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained the exact document from the issuing authority by this date."
+      }
+    },
+    {
+      "id": "hi-memo-qi2603-nanaikapono-medical",
+      "url": "https://medquest.hawaii.gov/api/media/file/QI_2603_FFS26_01.pdf",
+      "sha256": "da93b028739af2818e2d5e948ab174e3c7f6619084cb168807ac2760e84d7413",
+      "edition": "QI-2603 / FFS 26-01, January 15, 2026",
+      "issuer": "Hawaii Department of Human Services, Med-QUEST Division",
+      "role": "state_provider_rate_release",
+      "pinpoint": "Page 1, medical-only PPS table. Waianae Coast Comprehensive Health Center Nanaikapono Elementary School, provider 014411. $387.29 Dec 17–31, 2024; $400.85 in 2025; $411.67 in 2026. PDF tells providers to use service dates. Original PDF acquired from Med-QUEST in the in-app browser; its issue date is independent of project access.",
+      "effective_from": "2024-12-17",
+      "effective_until": "2027-01-01",
+      "reviewed_from": "2024-12-17",
+      "reviewed_until": "2027-01-01",
+      "window_note": "Selected service or reconciliation interval. Statutory activation, state-plan effective date, release issuance, service dates and observations of reviewer access are recorded separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were observed in the public collection by the review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained the exact document from the issuing authority by this date."
+      },
+      "issued_on": "2026-01-15",
+      "rates": [
+        {
+          "provider": "014411",
+          "visit": "medical",
+          "start": "2024-12-17",
+          "stop": "2025-01-01",
+          "cents": 38729
+        },
+        {
+          "provider": "014411",
+          "visit": "medical",
+          "start": "2025-01-01",
+          "stop": "2026-01-01",
+          "cents": 40085
+        },
+        {
+          "provider": "014411",
+          "visit": "medical",
+          "start": "2026-01-01",
+          "stop": "2027-01-01",
+          "cents": 41167
+        }
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "id": "hi-health-center-qi2603-medical",
+      "title": "Nanaikapono Elementary School Medicaid medical PPS visit price",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.HawaiiHealthCenter.priceVisit",
+      "requirements": [
+        {
+          "source": "hi-wrap-usc-1902bb-2024",
+          "event": "service"
+        },
+        {
+          "source": "hi-spa-08-007-health-center-wrap",
+          "event": "service"
+        },
+        {
+          "source": "hi-memo-qi2603-nanaikapono-medical",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "provider",
+        "visit",
+        "units",
+        "eligible_encounters_verified",
+        "encounter_record"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify one medically necessary, covered, authorized and nonduplicative PPS encounter per unit for the identified site. Three service windows within the signed QI-2603 memo. No ordinary or Medicare crossover payment follows from the benchmark alone.",
+      "validation_sources": [
+        "hi-composite-plan-202205-health-center-wrap"
+      ]
+    },
+    {
+      "id": "hi-health-center-quarterly-wrap",
+      "title": "Hawaiʻi FQHC and RHC quarterly managed-care wrap reconciliation",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.HawaiiHealthCenter.settle",
+      "requirements": [
+        {
+          "source": "hi-wrap-usc-1902bb-2024",
+          "event": "period_end"
+        },
+        {
+          "source": "hi-spa-08-007-health-center-wrap",
+          "event": "period_end"
+        },
+        {
+          "source": "hi-memo-qi2603-nanaikapono-medical",
+          "event": "period_end"
+        },
+        {
+          "source": "hi-special-session-act8-wrap",
+          "event": "settlement"
+        },
+        {
+          "source": "hi-hrs-346-53-61-wrap",
+          "event": "settlement"
+        },
+        {
+          "source": "hi-hrs-346-53-62-wrap",
+          "event": "settlement"
+        }
+      ],
+      "inputs": [
+        "agreement",
+        "provider_and_mco_reconciled",
+        "encounter_batches",
+        "total_net_mco_ledger_cents",
+        "mco_nonpps_cents",
+        "mco_risk_accruals_distributions_cents",
+        "mco_risk_losses_cents",
+        "mco_bonuses_and_incentives_cents",
+        "state_supplemental_gross_for_period",
+        "state_already_returned_for_period",
+        "provider_record",
+        "mco_record",
+        "settlement_record",
+        "received_state_supplement",
+        "annual_report_filed",
+        "filing_clock",
+        "both_forms_and_instructions_ready",
+        "next_quarter_estimate_cents"
+      ],
+      "lean_date_arguments": [
+        "period_end",
+        "settlement"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Standard PPS with a verified Medicaid MCO contract and no written alternate methodology. Verify a complete distinct covered-encounter ledger for the entire center and relevant contracts, eligible PPS class, provider and service dates. For quarters verify claims received in the prior quarter and dated eligible encounters within that quarter. Reconcile state funds attributed to this period, all enumerated MCO exclusions and earlier recoveries only once. Individual rates from other sources are explicit conditional inputs with independent dated authority. Special scopes, disputed record differences and superseded rates require resolution. The next estimated supplement is separately documented. An unresolved remaining recovery is displayed when that estimate is smaller than the balance.",
+      "validation_sources": [
+        "hi-composite-plan-202205-health-center-wrap",
+        "hi-hrs-1-29-time"
+      ]
+    },
+    {
+      "id": "hi-health-center-annual-wrap",
+      "title": "Hawaiʻi FQHC and RHC annual managed-care wrap settlement",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.HawaiiHealthCenter.settle",
+      "requirements": [
+        {
+          "source": "hi-wrap-usc-1902bb-2024",
+          "event": "period_end"
+        },
+        {
+          "source": "hi-spa-08-007-health-center-wrap",
+          "event": "period_end"
+        },
+        {
+          "source": "hi-memo-qi2603-nanaikapono-medical",
+          "event": "period_end"
+        },
+        {
+          "source": "hi-special-session-act8-wrap",
+          "event": "settlement"
+        },
+        {
+          "source": "hi-hrs-346-53-61-wrap",
+          "event": "settlement"
+        },
+        {
+          "source": "hi-hrs-346-53-62-wrap",
+          "event": "settlement"
+        },
+        {
+          "source": "hi-hrs-1-29-time",
+          "event": "settlement"
+        }
+      ],
+      "inputs": [
+        "agreement",
+        "provider_and_mco_reconciled",
+        "encounter_batches",
+        "total_net_mco_ledger_cents",
+        "mco_nonpps_cents",
+        "mco_risk_accruals_distributions_cents",
+        "mco_risk_losses_cents",
+        "mco_bonuses_and_incentives_cents",
+        "state_supplemental_gross_for_period",
+        "state_already_returned_for_period",
+        "provider_record",
+        "mco_record",
+        "settlement_record",
+        "received_state_supplement",
+        "annual_report_filed",
+        "filing_clock",
+        "both_forms_and_instructions_ready",
+        "next_quarter_estimate_cents"
+      ],
+      "lean_date_arguments": [
+        "period_end",
+        "settlement"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Standard PPS with a verified Medicaid MCO contract and no written alternate methodology. Verify a complete distinct covered-encounter ledger for the entire center and relevant contracts, eligible PPS class, provider and service dates. For quarters verify claims received in the prior quarter and dated eligible encounters within that quarter. Reconcile state funds attributed to this period, all enumerated MCO exclusions and earlier recoveries only once. Individual rates from other sources are explicit conditional inputs with independent dated authority. Special scopes, disputed record differences and superseded rates require resolution. Annual provider report, MCO financial evidence, resolved discrepancies and formal final calculation notice required. Conditional ordinary versus Act 8 §3 filing triggers affect a nominal 150-day reference. A final legal timeliness determination also requires calendar and particular instructions.",
+      "validation_sources": [
+        "hi-composite-plan-202205-health-center-wrap"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "hi-qi-2609-directory-date-inversion",
+      "observed_on": "2026-12-09",
+      "status": "primary_text_observed_without_verified_original_bytes",
+      "directory": "https://medquest.hawaii.gov/en/plans-providers/provider-memos",
+      "directory_label_start": "2026-01-15",
+      "directory_label_end": "2025-12-31",
+      "memo": "https://medquest.hawaii.gov/api/media/file/QI_2609_FFS_26_04.pdf",
+      "memo_issued": "2026-03-30",
+      "memo_table_rows": [
+        {
+          "provider": "012930",
+          "start": "2026-01-15",
+          "through": "2026-12-31",
+          "medical_cents": 41167
+        },
+        {
+          "provider": "012932",
+          "start": "2026-01-16",
+          "through": "2026-12-31",
+          "medical_cents": 41167
+        }
+      ],
+      "official_pdf_sha256": null,
+      "scope": "First-party index and signed memo text were compared. These observations are outside the pinned executable rate catalog. Project has no evidence of first publication of the index error or a resulting claim.",
+      "individual_claim_identified": false
+    }
+  ]
+}

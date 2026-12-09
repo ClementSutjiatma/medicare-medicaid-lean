@@ -53,3 +53,5 @@ python3 scripts/federal_corpus.py --cache "$PAYMENT_EVIDENCE_DIR" --as-of 2026-1
   --source govinfo-cfr42-2025-vol4 --section '42 CFR 447.26' --node-status unassessed
 python3 scripts/payment_review.py replay ia-medicaid-qmb-99213 --as-of 2026-12-09
 ```
+
+The OLRC U.S. Code inventory separately resolves the 317 explicit references to original enactments in the two named subchapters. It can identify a changed body or amendment note between two editions. [Trace enactments, effective-date notes and edition changes](STATUTORY-HISTORY.md)

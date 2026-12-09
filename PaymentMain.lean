@@ -1,3 +1,10 @@
+import Rules.GroundAmbulanceCLI
+import Rules.MedicaidDSHCLI
+import Rules.StatePlanCrossoverCLI
+import Rules.TherapyCLI
+import Rules.WheelchairPaymentCLI
+import Rules.HawaiiHealthCenterCLI
+import Rules.LowIncomeDrugChangeCLI
 import Rules.TerritoryAllotmentCLI
 import Rules.HomeOxygenCLI
 import Rules.AcuteInpatientCLI
@@ -108,6 +115,14 @@ private def calculate (args : List String) : IO Unit := do
   | "wy-fqhc-before-march-2020" :: _ | "wy-fqhc-processing-march-2020" :: _ | "hi-qmb-part-b-provider" :: _ | "dc-qmb-part-b-crossover" :: _ | "dc-qmb-part-a-coinsurance" :: _ | "mo-qmb-outpatient-hospital" :: _ | "la-qmb-pharmacy-may-2009" :: _ => runClinicCrossover args
   | "medicare-ipps-claim-fy2025" :: _ => runAcuteInpatient args
   | "medicare-home-oxygen-rental-2025" :: _ => runHomeOxygen args
+  | "medicare-wheelchair-material-cy2028" :: _ => runWheelchairPayment args
+  | "medicare-partd-lis-lower-copay-cy2028" :: _ => runLowIncomeDrugChange args
+  | "hi-health-center-qi2603-medical" :: _ | "hi-health-center-quarterly-wrap" :: _ | "hi-health-center-annual-wrap" :: _ => runHawaiiHealthCenter args
+  | "medicare-outpatient-therapy-2025" :: _ => runTherapy2025 args
+  | "medicare-therapy-reprocessing-2018" :: _ => runTherapyRecovery args
+  | "ct-qmb-physician-crossover" :: _ | "in-qmb-icn-before-july-2024" :: _ | "in-qmb-icn-from-july-2024" :: _ | "in-qmb-only-4095-correction" :: _ | "mi-qmb-professional-crossover" :: _ | "wi-qmb-part-b-crossover" :: _ | "wi-qmb-part-a-crossover" :: _ => runStatePlanCrossover args
+  | "medicaid-dsh-pre-caa-limit" :: _ | "medicaid-dsh-post-caa-limit" :: _ | "tx-medicaid-dsh-fy2022-limit" :: _ | "tx-medicaid-dsh-fy2023-limit" :: _ | "tx-medicaid-dsh-fy2022-published-audit" :: _ | "medicaid-dsh-audit-clocks" :: _ | "medicaid-dsh-uninsured-hospital-service" :: _ => runMedicaidDSH args
+  | "medicare-ground-ambulance-2025" :: _ => runGroundAmbulance args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
   | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args

@@ -230,3 +230,27 @@
 'Rules.TerritoryAllotment.suspended_period_has_no_separate_admin_limit' depends on axioms: [propext]
 'Rules.TerritoryAllotment.administration_limited_by_remaining_tenth' depends on axioms: [propext]
 'Rules.TerritoryAllotment.grant_balance_limits_regular_fmap' depends on axioms: [propext]
+'Rules.LowIncomeDrugChange.genericRequiresNoForecast' does not depend on any axioms
+'Rules.LowIncomeDrugChange.separatesPreferredFromGeneric' does not depend on any axioms
+'Rules.HawaiiHealthCenter.pps_rate_boundaries' does not depend on any axioms
+'Rules.HawaiiHealthCenter.quarterly_exclusions_affect_gap' depends on axioms: [propext]
+'Rules.HawaiiHealthCenter.recoupment_is_limited_to_next_estimate' depends on axioms: [propext]
+'Rules.HawaiiHealthCenter.ordinary_filing_reference' does not depend on any axioms
+'Rules.WheelchairPayment.noExtraWhenCovered' depends on axioms: [propext]
+'Rules.WheelchairPayment.differenceBound' does not depend on any axioms
+'Rules.OutpatientTherapy.threshold_equality' does not depend on any axioms
+'Rules.OutpatientTherapy.pt_speech_share_balance' does not depend on any axioms
+'Rules.OutpatientTherapy.medical_review_boundary' does not depend on any axioms
+'Rules.StatePlanCrossover.indiana_icn_differs_from_sum_of_detail_prices' does not depend on any axioms
+'Rules.StatePlanCrossover.indiana_waiver_service_day_changes_payment' does not depend on any axioms
+'Rules.StatePlanCrossover.indiana_4095_provider_changes_corrected_processing' does not depend on any axioms
+'Rules.StatePlanCrossover.michigan_contractual_adjustment_limits_state_payment' does not depend on any axioms
+'Rules.StatePlanCrossover.michigan_within_three_limits' depends on axioms: [propext]
+'Rules.MedicaidDSH.transition_uses_start' does not depend on any axioms
+'Rules.MedicaidDSH.qualifying_hospital_uses_higher' does not depend on any axioms
+'Rules.MedicaidDSH.negative_ucc_caps_excess_at_paid' depends on axioms: [propext]
+'Rules.MedicaidDSH.uncovered_service_differs_from_denial' does not depend on any axioms
+'Rules.MedicaidDSH.september_completion_report_deadline' does not depend on any axioms
+'Rules.GroundAmbulance.rural_cap' does not depend on any axioms
+'Rules.GroundAmbulance.electronic_reporting_threshold' does not depend on any axioms
+'Rules.GroundAmbulance.fractional_mileage' does not depend on any axioms

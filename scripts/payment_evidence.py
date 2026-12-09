@@ -66,7 +66,9 @@ def capture(source, directory, offline, downloads=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
-    parser.add_argument("--method", help="Only fetch the sources required by this method")
+    scope = parser.add_mutually_exclusive_group()
+    scope.add_argument("--source", action="append", help="Fetch a named registered source or source collection (repeatable)")
+    scope.add_argument("--method", help="Only fetch the sources required by this method")
     parser.add_argument("--offline", action="store_true", help="Verify existing files and record observation")
     parser.add_argument("--from-downloads", type=Path, help="Import publisher-named files after verifying their registered checksums")
     args = parser.parse_args()
@@ -84,7 +86,9 @@ def main():
             if collection["id"] in sources:
                 parser.error(f"Duplicate source collection {collection['id']}")
             sources[collection["id"]] = collection
-    ids = set(sources)
+    ids = set(args.source or sources)
+    if ids - sources.keys():
+        parser.error("Unknown source IDs: " + ", ".join(sorted(ids - sources.keys())))
     if args.method:
         method = methods[args.method]
         ids = {r["source"] for r in method["requirements"]} | set(method.get("validation_sources", []))

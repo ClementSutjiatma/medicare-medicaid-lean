@@ -83,5 +83,173 @@
       "date": "2026-12-09",
       "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
     }
+  },
+  {
+    "id": "olrc-usc42-119-118",
+    "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/118/xml_usc42@119-118.zip",
+    "sha256": "3b34b46f068d0311d077ae2260d2440196e9c701bc6a8d05d75017f12add1268",
+    "edition": "U.S. Code, Title 42, OLRC release current through Public Law 119-118 (September 30, 2026)",
+    "issuer": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "role": "U.S. Code source credits and editorial amendment history",
+    "pinpoint": "Chapter 7, subchapters XVIII and XIX, direct code sections, source credits, amendment paragraphs, effective-date and prospective-amendment notes.",
+    "archive_member": "usc42.xml",
+    "current_through_public_law": "119-118",
+    "current_through_date": "2026-09-30",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+    }
+  },
+  {
+    "id": "olrc-usc42-119-154",
+    "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc42@119-154.zip",
+    "sha256": "0727cf35d5ef5f6520b1c15f3bdb70c9feb9b17eb12f37b36be67c566948423f",
+    "edition": "U.S. Code, Title 42, OLRC release current through Public Law 119-154 (December 2, 2026)",
+    "issuer": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "role": "U.S. Code source credits and editorial amendment history",
+    "pinpoint": "Chapter 7, subchapters XVIII and XIX, direct code sections, source credits, amendment paragraphs, effective-date and prospective-amendment notes.",
+    "archive_member": "usc42.xml",
+    "current_through_public_law": "119-154",
+    "current_through_date": "2026-12-02",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+    }
+  },
+  {
+    "id": "loc-usc1970-sup5-title42-front",
+    "edition": "1970 U.S. Code, Supplement V, volume III title page",
+    "url": "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1970-02800/uscode1970-028000001/uscode1970-028000001.pdf",
+    "sha256": "3e56576b4814a1137d7ccc180f1db1795674f929d41d5aa72234d49eccad92ae",
+    "issuer": "Office of the Law Revision Counsel / Library of Congress",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Volume III includes Title 42 and identifies the supplement’s January 21, 1971–January 18, 1976 coverage. Imprint year 1976.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "edition_current_through": "1976-01-18",
+    "printed_or_enactment_year": 1976
+  },
+  {
+    "id": "loc-usc1970-sup5-title42-ch7",
+    "edition": "1970 U.S. Code, Supplement V, Title 42, chapter 7",
+    "url": "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1970-02804/uscode1970-028042007/uscode1970-028042007.pdf",
+    "sha256": "4257a9f0d6ba262d2a7d71442eeb81aaef29cfa6c5bf1c4918273ca485f2643a",
+    "issuer": "Office of the Law Revision Counsel / Library of Congress",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Printed page 3377 (PDF page 134), §1395i-1, References in Text. The printed image shows 49 Stat. 967 for the August 29, 1935 chapter 812 Act.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "edition_current_through": "1976-01-18",
+    "printed_or_enactment_year": 1976
+  },
+  {
+    "id": "loc-usc1976-title-front",
+    "edition": "1976 U.S. Code, main edition title page",
+    "url": "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1976-00100/uscode1976-001000001/uscode1976-001000001.pdf",
+    "sha256": "0ccab608e18f7390b19363da173e2f62f05019bdaf30d433fd4e93b13ea5b121",
+    "issuer": "Office of the Law Revision Counsel / Library of Congress",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "The title page states laws in force January 3, 1977. Government Printing Office imprint year 1977.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "edition_current_through": "1977-01-03",
+    "printed_or_enactment_year": 1977
+  },
+  {
+    "id": "loc-usc1976-title42-ch7",
+    "edition": "1976 U.S. Code, Title 42, chapter 7",
+    "url": "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1976-01004/uscode1976-010042007/uscode1976-010042007.pdf",
+    "sha256": "8b913b9c3de6880ddeb947f17e10cd3babd3b7a9d9638c9391695f19eb226e92",
+    "issuer": "Office of the Law Revision Counsel / Library of Congress",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Printed page 793 (PDF page 363), §1395i-1, References in Text. The printed image gives 49 Stat. 867 for the same dated chapter.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "edition_current_through": "1977-01-03",
+    "printed_or_enactment_year": 1977
+  },
+  {
+    "id": "govinfo-usc1998-1395i1",
+    "edition": "1994 U.S. Code and Supplement IV, 1998 annual compilation, §1395i-1",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-1998-title42/pdf/USCODE-1998-title42-chap7-subchapXVIII-partA-sec1395i-1.pdf",
+    "sha256": "abe317d63352df3877e2d0c5ea5ff30833b61974c0cbeaa3d9d6643397714b46",
+    "issuer": "Office of the Law Revision Counsel / GovInfo",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Printed page 1760 (PDF page 2), §1395i-1 References in Text gives 49 Stat. 867.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    }
+  },
+  {
+    "id": "govinfo-usc2000-1395i1",
+    "edition": "2000 U.S. Code, 42 USC §1395i-1, Authorization of appropriations",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-2000-title42/pdf/USCODE-2000-title42-chap7-subchapXVIII-partA-sec1395i-1.pdf",
+    "sha256": "11022e8d142aa83375d93d59ff9d8ed18604c9f02cb752815ea6ab4fd209ad95",
+    "issuer": "Office of the Law Revision Counsel / GovInfo",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Printed page 1914 (PDF page 2), §1395i-1 References in Text gives 49 Stat. 867.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    }
+  },
+  {
+    "id": "govinfo-stat49-p867-image",
+    "edition": "Statutes at Large, volume 49, printed page 867",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg867-3.pdf",
+    "sha256": "de9be2762c085ab1575ee48e4afe411b6a5b42e64ffc644233a9c19cd5ab607a",
+    "issuer": "GovInfo / U.S. Government Publishing Office",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "First page of STATUTE-49-Pg867-3. The running head places printed page 867 at August 26, 1935, chapters 693–695, including postal legislation.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "printed_or_enactment_year": 1935
   }
 ]

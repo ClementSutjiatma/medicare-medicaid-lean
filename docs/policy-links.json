@@ -192,6 +192,46 @@
       {
         "method": "la-qmb-pharmacy-may-2009",
         "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "hi-health-center-qi2603-medical",
+        "scope": "§1902(bb) Medicaid PPS for FQHCs/RHCs, including (bb)(5) managed-care supplements."
+      },
+      {
+        "method": "hi-health-center-quarterly-wrap",
+        "scope": "§1902(bb) Medicaid PPS for FQHCs/RHCs, including (bb)(5) managed-care supplements."
+      },
+      {
+        "method": "hi-health-center-annual-wrap",
+        "scope": "§1902(bb) Medicaid PPS for FQHCs/RHCs, including (bb)(5) managed-care supplements."
+      },
+      {
+        "method": "ct-qmb-physician-crossover",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "in-qmb-icn-before-july-2024",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "in-qmb-icn-from-july-2024",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "in-qmb-only-4095-correction",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "mi-qmb-professional-crossover",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "wi-qmb-part-b-crossover",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "wi-qmb-part-a-crossover",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
       }
     ],
     "SSA § 1848": [
@@ -206,6 +246,10 @@
       {
         "method": "medicare-ldct-global-price-2025-jan",
         "scope": "Participating physician global line subject to the January 2025 office fee limit."
+      },
+      {
+        "method": "medicare-outpatient-therapy-2025",
+        "scope": "Published locality fees and manual PE payment reduction for therapy services."
       }
     ],
     "42 CFR 410.152": [
@@ -348,6 +392,14 @@
       {
         "method": "medicare-ab-historical-cost-parameters",
         "scope": "Historical nominal hospital, reserve, SNF daily amounts and annual Part B deductible. Distinguishes nonexistent tiers and the special 1989 rule. No premiums, benefit determination, spell reconstruction or charge allocation."
+      },
+      {
+        "method": "medicare-outpatient-therapy-2025",
+        "scope": "§1833(g)(7)–(8), PT/SLP and OT expenses, retroactive KX rules and targeted review."
+      },
+      {
+        "method": "medicare-therapy-reprocessing-2018",
+        "scope": "§1833(g), retrospective 2018 repeal and identified reprocessing obligation."
       }
     ],
     "SSA § 1834": [
@@ -358,6 +410,14 @@
       {
         "method": "medicare-home-oxygen-rental-2025",
         "scope": "Home oxygen fee, continued medical need and 36-month equipment rental cap."
+      },
+      {
+        "method": "medicare-wheelchair-material-cy2028",
+        "scope": "§1834(a)(24) CY2028 material groups and conditional supplier charge differential."
+      },
+      {
+        "method": "medicare-ground-ambulance-2025",
+        "scope": "§1834(l) AFS ground base, mileage, rural add-ons, ESRD reduction, sunset and retroactive extension."
       }
     ],
     "42 CFR 410.37": [
@@ -940,6 +1000,10 @@
       {
         "method": "medicare-partd-lis-2027-table-comparison",
         "scope": "Textual, prospective comparison of the two published Table 2 resource rows for single/married applicants with the indicated burial expense allowance. No actual beneficiary facts or eligibility determination."
+      },
+      {
+        "method": "medicare-partd-lis-lower-copay-cy2028",
+        "scope": "§1860D-14(a)(1)(D)(ii) prospective 2028 statutory ceiling for the lower full-dual tier."
       }
     ],
     "42 CFR 423.773": [
@@ -1137,6 +1201,36 @@
         "method": "territorial-eap-ffp-fy2027",
         "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
       }
+    ],
+    "SSA § 1923": [
+      {
+        "method": "medicaid-dsh-pre-caa-limit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "medicaid-dsh-post-caa-limit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "tx-medicaid-dsh-fy2022-limit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "tx-medicaid-dsh-fy2023-limit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "tx-medicaid-dsh-fy2022-published-audit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "medicaid-dsh-audit-clocks",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "medicaid-dsh-uninsured-hospital-service",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      }
     ]
   },
   "jurisdictions": {
@@ -1190,7 +1284,20 @@
     "dc-qmb-part-b-crossover": "District of Columbia",
     "dc-qmb-part-a-coinsurance": "District of Columbia",
     "mo-qmb-outpatient-hospital": "Missouri",
-    "la-qmb-pharmacy-may-2009": "Louisiana"
+    "la-qmb-pharmacy-may-2009": "Louisiana",
+    "hi-health-center-qi2603-medical": "Hawaii",
+    "hi-health-center-quarterly-wrap": "Hawaii",
+    "hi-health-center-annual-wrap": "Hawaii",
+    "ct-qmb-physician-crossover": "Connecticut",
+    "in-qmb-icn-before-july-2024": "Indiana",
+    "in-qmb-icn-from-july-2024": "Indiana",
+    "in-qmb-only-4095-correction": "Indiana",
+    "mi-qmb-professional-crossover": "Michigan",
+    "wi-qmb-part-b-crossover": "Wisconsin",
+    "wi-qmb-part-a-crossover": "Wisconsin",
+    "tx-medicaid-dsh-fy2022-limit": "Texas",
+    "tx-medicaid-dsh-fy2023-limit": "Texas",
+    "tx-medicaid-dsh-fy2022-published-audit": "Texas"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -1714,7 +1821,96 @@
     "eap-guam-federal-program-inventory-2027": "state-materials",
     "eap-puerto-rico-fy2024-expenditures-report": "state-materials",
     "eap-puerto-rico-fy2025-expenditures-report": "state-materials",
-    "eap-2026-pdsc-api-crosscheck": "operational"
+    "eap-2026-pdsc-api-crosscheck": "operational",
+    "lis-pl119-75-sec6219": "statutes",
+    "lis-proposed-fr2026-21420": "federal-rules",
+    "lis-olrc119154-1395w114": "statutes",
+    "hi-wrap-usc-1902bb-2024": "statutes",
+    "hi-special-session-act8-wrap": "state-materials",
+    "hi-hrs-346-53-61-wrap": "state-materials",
+    "hi-hrs-346-53-62-wrap": "state-materials",
+    "hi-spa-08-007-health-center-wrap": "state-materials",
+    "hi-composite-plan-202205-health-center-wrap": "state-materials",
+    "hi-hrs-1-29-time": "state-materials",
+    "hi-memo-qi2603-nanaikapono-medical": "state-materials",
+    "wheelchair-pl119-140": "statutes",
+    "therapy-ssa1833": "statutes",
+    "therapy-bba2018": "statutes",
+    "therapy-cr10341": "operational",
+    "therapy-cr10531": "operational",
+    "therapy-bba2018-announcement": "operational",
+    "therapy-2025-cr13826": "operational",
+    "therapy-iom104ch5": "operational",
+    "therapy-iom102ch15": "operational",
+    "therapy-abn-aug2018": "operational",
+    "therapy-qmb-cr10433": "operational",
+    "therapy-mppr-2025": "operational",
+    "therapy-always-2025": "operational",
+    "therapy-pfs-b-2025": "operational",
+    "therapy-pfs-c-2025": "operational",
+    "therapy-pfs-d-2025": "operational",
+    "state-plan-qmb-usc-2023": "statutes",
+    "ct-cgs-17b-265-crossover": "state-materials",
+    "ct-pa02-7-54-dual-rates": "state-materials",
+    "ct-cmap-workshop-202603": "state-materials",
+    "ct-olr-1999-r0852": "state-materials",
+    "in-spa-04-008-icn": "state-materials",
+    "in-crossover-waiver-pre-202407": "state-materials",
+    "in-crossover-waiver-from-202407": "state-materials",
+    "in-ihcp-bt2025187-clinic-pricing": "state-materials",
+    "in-ihcp-bt2026186-qmb-edit": "state-materials",
+    "mi-spa-97-024-crossover": "state-materials",
+    "mi-mdhhs-cob-202610": "state-materials",
+    "wi-spa-91-0028-crossover": "state-materials",
+    "wi-419b-item14-crossover": "state-materials",
+    "wi-forwardhealth-topic686-202612": "state-materials",
+    "wi-forwardhealth-professional-201009-adjustment": "state-materials",
+    "therapy-ncd270-6": "operational",
+    "wi-spa-93-039-crossover": "state-materials",
+    "wi-statutes-ch49-qmb-ceilings": "state-materials",
+    "wi-2011-act32-part-a-hospital": "state-materials",
+    "wi-2011-hospital-updates-index": "state-materials",
+    "medicaid-dsh-pl116-260-203": "statutes",
+    "medicaid-dsh-usc-1923-2024": "statutes",
+    "medicaid-dsh-2017-final": "federal-rules",
+    "medicaid-dsh-2024-final": "federal-rules",
+    "medicaid-dsh-smd21006": "operational",
+    "medicaid-dsh-national-technical-spec": "operational",
+    "medicaid-dsh-cms-program-index": "operational",
+    "medicaid-dsh-cfr-447295": "federal-rules",
+    "medicaid-dsh-cfr-447299": "federal-rules",
+    "medicaid-dsh-cfr-455304": "federal-rules",
+    "medicaid-dsh-cfr-433316": "federal-rules",
+    "medicaid-dsh-tx-exception-fy2022": "state-materials",
+    "medicaid-dsh-tx-exception-fy2023": "state-materials",
+    "medicaid-dsh-tx-2022-reissued-audit": "state-materials",
+    "medicaid-dsh-tx-2022-provider-workbook": "state-materials",
+    "medicaid-dsh-tx-audit-index": "state-materials",
+    "medicaid-dsh-tx-2022-project-schedule": "state-materials",
+    "medicaid-dsh-tx-2022-march-notice": "state-materials",
+    "ambulance-ssa1834l": "statutes",
+    "ambulance-pl118-158": "statutes",
+    "ambulance-pl119-4": "statutes",
+    "ambulance-pl119-37": "statutes",
+    "ambulance-cfr414610": "regulations",
+    "ambulance-cfr41040": "regulations",
+    "ambulance-benefit-ch10": "operational",
+    "ambulance-claims-ch15": "operational",
+    "ambulance-cr13837": "operational",
+    "ambulance-afs-2025": "operational",
+    "ambulance-afs-documentation": "operational",
+    "ambulance-zip5-q1-2025": "operational",
+    "ambulance-zip5-q2-2025": "operational",
+    "ambulance-zip5-q3-may": "operational",
+    "ambulance-zip5-q3-june": "operational",
+    "ambulance-zip5-q4-2025": "operational",
+    "ambulance-zip5-year-end": "operational",
+    "ambulance-cr14037": "operational",
+    "ambulance-mln-aug7": "operational",
+    "ambulance-mln-oct15": "operational",
+    "ambulance-mln-oct21": "operational",
+    "ambulance-fcso2025": "operational",
+    "ambulance-cert-ambulance": "operational"
   },
   "topics": {
     "qmb_crossover": [
@@ -1756,7 +1952,14 @@
       "dc-qmb-part-b-crossover",
       "dc-qmb-part-a-coinsurance",
       "mo-qmb-outpatient-hospital",
-      "la-qmb-pharmacy-may-2009"
+      "la-qmb-pharmacy-may-2009",
+      "ct-qmb-physician-crossover",
+      "in-qmb-icn-before-july-2024",
+      "in-qmb-icn-from-july-2024",
+      "in-qmb-only-4095-correction",
+      "mi-qmb-professional-crossover",
+      "wi-qmb-part-b-crossover",
+      "wi-qmb-part-a-crossover"
     ]
   }
 }

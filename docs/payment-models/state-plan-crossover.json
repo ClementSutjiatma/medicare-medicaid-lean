@@ -1,0 +1,830 @@
+{
+  "sources": [
+    {
+      "id": "state-plan-qmb-usc-2023",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/pdf/USCODE-2023-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "49904af7de6b34d787f9d41788cfdcd44393095b86f126271af16cba3d4dc3bb",
+      "issuer": "Congress / GovInfo",
+      "edition": "2023 U.S. Code 42 USC §1396a(n)",
+      "role": "federal_statute",
+      "pinpoint": "Section 1396a(n)(1)–(3). State payment limits and payment in full for QMBs.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-06-01",
+      "reviewed_until": "2024-08-01",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ct-cgs-17b-265-crossover",
+      "url": "https://www.cga.ct.gov/current/pub/chap_319v.htm",
+      "sha256": "c2930909f86fdcf7f5e6db1a61e56defd341c8cfeaacf4f66672d806f9a05807",
+      "issuer": "Connecticut General Assembly",
+      "edition": "Connecticut General Statutes, chapter 319v, current compilation",
+      "role": "state_statute",
+      "pinpoint": "Sections 17b-265(e) and 17b-265a. Combined payments are limited to the applicable Medicaid fee. The physician increase is subject to available Medicaid appropriations.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ct-pa02-7-54-dual-rates",
+      "url": "https://www.cga.ct.gov/2002/act/Pa/2002PA-00007-R00HB-06004SS1-PA.htm",
+      "sha256": "85b1aff6ea9b1d9c987fa40be6e992a65bc07a329b516e4b08ba5631e1acefab",
+      "issuer": "Connecticut General Assembly",
+      "edition": "May 9 special session, Public Act 02-7 §54",
+      "role": "state_statute",
+      "pinpoint": "Section 54, effective from passage, directs a physician rate increase beginning April 1, 2003, within available Medicaid appropriations. The act does not specify the claim-specific adjusted fee.",
+      "effective_from": "2003-04-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ct-cmap-workshop-202603",
+      "url": "https://www.ctdssmap.com/CTPortal/Portals/0/StaticContent/Publications/new_provider_workshop.pdf",
+      "sha256": "b8bb06ea3948d3bfc36f2b3580e34a398a804f41fc9de7aaa893b2d55274dced",
+      "issuer": "Connecticut DSS / Connecticut Medical Assistance Program",
+      "edition": "New Provider Workshop Q1 March 2026",
+      "role": "state_provider_instruction",
+      "pinpoint": "Slide 60, Medicare coinsurance and deductible. State pays up to the available fee gap and cost sharing. Subject to payer coordination.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ct-olr-1999-r0852",
+      "url": "https://www.cga.ct.gov/PS99/rpt/olr/htm/99-R-0852.htm",
+      "sha256": "c53d5425033f97b5422a8459de0ee761335daff14e215f395e02ba2da413794a",
+      "issuer": "Connecticut General Assembly, Office of Legislative Research",
+      "edition": "OLR report 99-R-0852, September 1, 1999",
+      "role": "state_legislative_report",
+      "pinpoint": "Legislative analyst describes the provider letter, delayed 1991 state law, federal 1997 change, $54 million removed in FY1999–2001 budget and an illustrative $20-to-zero result. No individual payment error or patient access outcome established.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "reported_history": {
+        "report_on": "1999-09-01",
+        "state_enactment_year": 1991,
+        "federal_clarification_year": 1997,
+        "first_affected_service_date": null,
+        "reported_individual_erroneous_claim": null
+      }
+    },
+    {
+      "id": "in-spa-04-008-icn",
+      "url": "https://provider.indianamedicaid.com/ihcp/StatePlan/Attachments_and_Supplements/Section_4/4.19b_s1a.pdf",
+      "sha256": "00aca07e2c624a5931b8345ed8aec0a2ad1f704397fc4b6500d3833c150f69e3",
+      "issuer": "Indiana Family and Social Services Administration / IHCP / CMS",
+      "edition": "Supplement 1 to Attachment 4.19-B, TN 02-010 pp. 1–2 and TN 04-008 p. 3",
+      "role": "approved_state_plan",
+      "pinpoint": "TN 04-008 p. 3 defines an ICN including all revenue/HCPCS details on its record. Compare total state allowance to Medicare and cap the difference at sharing. TN 02-010 p. 2 selects the method for QMB and QMB Plus.",
+      "effective_from": "2002-07-01",
+      "effective_until": null,
+      "reviewed_from": "2024-06-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "approved_on": "2005-01-11"
+    },
+    {
+      "id": "in-crossover-waiver-pre-202407",
+      "url": "https://secure.in.gov/medicaid/providers/files/modules/claim-submission-and-processing.pdf",
+      "sha256": "ed78ad46fdba56ab715b6b043dcd9574a3a9b060ba2a768eec2cad0234d86635",
+      "issuer": "Indiana Family and Social Services Administration / IHCP",
+      "edition": "Claim Submission and Processing v8.6, published November 24, 2026. Policies as of July 1, 2024.",
+      "role": "state_provider_instruction",
+      "pinpoint": "Section 6, pp. 109–110. Professional reimbursement and distinct before/after service-date instructions for separately established monthly HCBS waiver liability. The agency described its implementation as in progress.",
+      "effective_from": null,
+      "effective_until": "2024-07-01",
+      "reviewed_from": "2024-06-01",
+      "reviewed_until": "2024-07-01",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "publication_on": "2026-11-24",
+      "reported_history": {
+        "waiver_policy_boundary": "2024-07-01",
+        "first_correctly_processed_claim": null
+      }
+    },
+    {
+      "id": "in-crossover-waiver-from-202407",
+      "url": "https://secure.in.gov/medicaid/providers/files/modules/claim-submission-and-processing.pdf",
+      "sha256": "ed78ad46fdba56ab715b6b043dcd9574a3a9b060ba2a768eec2cad0234d86635",
+      "issuer": "Indiana Family and Social Services Administration / IHCP",
+      "edition": "Claim Submission and Processing v8.6, published November 24, 2026. Policies as of July 1, 2024.",
+      "role": "state_provider_instruction",
+      "pinpoint": "Section 6, pp. 109–110. Professional reimbursement and distinct before/after service-date instructions for separately established monthly HCBS waiver liability. The agency described its implementation as in progress.",
+      "effective_from": "2024-07-01",
+      "effective_until": null,
+      "reviewed_from": "2024-07-01",
+      "reviewed_until": "2024-08-01",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "publication_on": "2026-11-24",
+      "reported_history": {
+        "waiver_policy_boundary": "2024-07-01",
+        "first_correctly_processed_claim": null
+      }
+    },
+    {
+      "id": "in-ihcp-bt2025187-clinic-pricing",
+      "url": "https://www.in.gov/medicaid/providers/files/bulletins/BT2025187.pdf",
+      "sha256": "e8b04dd0a6bf18243f7d67e530b6ae6aa63bc80328ff0e4c4850b7e4df0a0dcc",
+      "issuer": "Indiana Family and Social Services Administration / IHCP",
+      "edition": "IHCP Bulletin BT2025187, December 23, 2025",
+      "role": "state_provider_instruction",
+      "pinpoint": "Page 1 announces FQHC/RHC crossover full-sharing logic, including QMB-only, bypassing PPS and ordinary lesser-of pricing. January 28, 2026 is the system change date.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "publication_on": "2025-12-23",
+      "reported_history": {
+        "implementation_date": "2026-01-28"
+      }
+    },
+    {
+      "id": "in-ihcp-bt2026186-qmb-edit",
+      "url": "https://www.in.gov/medicaid/providers/files/bulletins/BT2026186.pdf",
+      "sha256": "ad484d6fae8426496eeb1c291a404ab35248ea4d66ad11bedd8ad492ee8a94b7",
+      "issuer": "Indiana Family and Social Services Administration / IHCP",
+      "edition": "IHCP Bulletin BT2026186, November 3, 2026",
+      "role": "state_agency_error_report",
+      "pinpoint": "Page 1. EOB 4095 QMB-only clinic bypass had extended to all providers. Corrected for FQHC/RHC only. Affected paid nonclinic claims are adjusted, and affected denied clinic claims are reprocessed, for service from January 9, 2024. The notice states that correction was complete by publication.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "publication_on": "2026-11-03",
+      "reported_history": {
+        "affected_service_from": "2024-01-09",
+        "first_incorrect_processing": null,
+        "corrected_by": "2026-11-03",
+        "exact_deployment_date": null,
+        "reported_individual_erroneous_claim": null
+      }
+    },
+    {
+      "id": "mi-spa-97-024-crossover",
+      "url": "https://www.mdch.state.mi.us/dch-medicaid/manuals/MichiganStatePlan/MichiganStatePlan.pdf",
+      "sha256": "cf143910703b44f68bc184f47394b0bf0dc6adb285f75512f7f769e6d28d7b2d",
+      "issuer": "Michigan MDHHS / HCFA",
+      "edition": "July 1, 2026 Michigan State Plan compilation, TN 97-024",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 to Attachment 4.19-B, p. 2. QMB and QMB Plus Part B state plan method effective October 1, 1997. Compilation reproduces plan pages and describes itself as informational.",
+      "effective_from": "1997-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "mi-mdhhs-cob-202610",
+      "url": "https://www.mdch.state.mi.us/dch-medicaid/manuals/MedicaidProviderManual.pdf",
+      "sha256": "9a752662b9fce0a441e1262734f368e33929cacc49f5c012ec561f89a17f377d",
+      "issuer": "Michigan MDHHS",
+      "edition": "Medicaid Provider Manual, October 1, 2026 version",
+      "role": "state_provider_instruction",
+      "pinpoint": "Coordination of Benefits §§2.6.E–F, pp. 8–10. Assigned QMB services, enrolled providers, fee screen and provider actual charge less contractual adjustments. Special facility routes require separate review.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "edition_on": "2026-10-01"
+    },
+    {
+      "id": "wi-spa-91-0028-crossover",
+      "url": "https://www.dhs.wisconsin.gov/mandatoryreports/mastateplan/4-19b-supplement.pdf",
+      "sha256": "f42bf944dbfbaff7aac5c183dd779effc6f3f25efab59c1f395036b86ae7cd9c",
+      "issuer": "Wisconsin DHS / HCFA",
+      "edition": "Supplement 1 to Attachment 4.19-B, TN 91-0028",
+      "role": "approved_state_plan",
+      "pinpoint": "Pages 1–3, QMB Part A/B and Medicare rate for medical services not otherwise covered by the plan.",
+      "effective_from": "1991-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "wi-419b-item14-crossover",
+      "url": "https://www.dhs.wisconsin.gov/mandatoryreports/mastateplan/4-19b-noninstitutional.pdf",
+      "sha256": "6d77ea760aa7fcea7ad4f5141b775d72ee74aafe5345e2f7697ecd6c311ad784",
+      "issuer": "Wisconsin DHS",
+      "edition": "Wisconsin State Plan Attachment 4.19-B, item 14, p. 9",
+      "role": "approved_state_plan",
+      "pinpoint": "Part B coinsurance is limited to state maximum less Medicare. Medicare-only services use the Medicare rate. Item 14 identifies its applicability as July 1, 1989.",
+      "effective_from": "1989-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "wi-spa-93-039-crossover",
+      "url": "https://www.dhs.wisconsin.gov/mandatoryreports/mastateplan/4-19b-noninstitutional.pdf",
+      "sha256": "6d77ea760aa7fcea7ad4f5141b775d72ee74aafe5345e2f7697ecd6c311ad784",
+      "issuer": "Wisconsin DHS / HCFA",
+      "edition": "Wisconsin State Plan, Attachment 4.19-B p. 17, TN 93-039",
+      "role": "approved_state_plan",
+      "pinpoint": "Printed p. 17 selects full Part A deductibles/coinsurance and full Part B deductible, with state-plan limits on Part B coinsurance, across the three groups. The later Wisconsin Act 32 specifically addresses inpatient hospital services.",
+      "effective_from": "1993-10-16",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "wi-statutes-ch49-qmb-ceilings",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/49.pdf",
+      "sha256": "4166dbb4e8ed8b799b3e7ef6252ae9506ffdc7b4c2c5d252ee36f497f425f03d",
+      "issuer": "Wisconsin Legislature / Legislative Reference Bureau",
+      "edition": "Updated 2023–24 Wisconsin Statutes, chapter 49, certified December 4, 2026",
+      "role": "state_statute",
+      "pinpoint": "Sections 49.46(2)(c)2., 49.468(1)(b) and 49.47(6)(a)6.b. distinguish Part B coinsurance and Part A inpatient hospital deductibles/coinsurance. The cap is the Medicaid allowance less Medicare. The specified inpatient hospital limit does not name nursing homes.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "certified_on": "2026-12-04"
+    },
+    {
+      "id": "wi-2011-act32-part-a-hospital",
+      "url": "https://docs.legis.wisconsin.gov/2011/related/acts/32.pdf",
+      "sha256": "36d065d9b2f302b2836a8eb8a1c02ebad74e555cf723aefcdcf7f4378d3d4550",
+      "issuer": "Wisconsin Legislature",
+      "edition": "2011 Wisconsin Act 32, enacted June 26 and published June 30, 2011",
+      "role": "state_statute",
+      "pinpoint": "Sections 1453m, 1455 and related changes to chapter 49 add the inpatient-hospital Part A limit. Act amendments, original enactment and publication are distinct from operational claim processing.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "reported_history": {
+        "enacted_on": "2011-06-26",
+        "published_on": "2011-06-30"
+      }
+    },
+    {
+      "id": "wi-2011-hospital-updates-index",
+      "url": "https://www.forwardhealth.wi.gov/WIPortal/Tab/42/icscontent/provider/updates/hospital.htm.spage",
+      "sha256": "f6d50a133bd2af4568121257bd8e24e754dc0c0e8fae61550490e966b3bf25df",
+      "issuer": "Wisconsin DHS, ForwardHealth",
+      "edition": "Hospital provider publications index, entry for 2011-41",
+      "role": "state_provider_instruction",
+      "pinpoint": "The issuer indexes Update 2011-41 on July 28, 2011 and links the July bulletin on the inpatient hospital payment change. The current source bytes establish the index and its date.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "reported_history": {
+        "indexed_update_date": "2011-07-28"
+      }
+    },
+    {
+      "id": "wi-forwardhealth-topic686-202612",
+      "url": "https://www.forwardhealth.wi.gov/WIPortal/Subsystem/KW/Print.aspx?c=42&ia=1&nt=&p=1&s=7&sa=50",
+      "sha256": "f473bb007512f33f80a5a2d07d583711cd1c6f64a8777ed7e3f5fe2445a74363",
+      "issuer": "Wisconsin DHS, ForwardHealth",
+      "edition": "ForwardHealth Online Handbook, Topic 686, December 9, 2026 capture",
+      "role": "state_provider_instruction",
+      "pinpoint": "Topic 686 gives six worked professional and inpatient hospital examples. Outpatient hospital priced by detail with full deductible. Nursing-home cost sharing paid in full. PPS/AIR CHC and Tribal FQHC encounters are carved out. The print service embeds its generation timestamp in the HTML.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "wi-forwardhealth-professional-201009-adjustment",
+      "url": "https://www.forwardhealth.wi.gov/WIPortal/cms/public/html/RABannerPage",
+      "sha256": "f4eb43f50d6a17dd8118148b99bb29d6ae27f1bfbfaffc7f1fd124ef049a7adf",
+      "issuer": "Wisconsin DHS, ForwardHealth",
+      "edition": "System Generated Claim Adjustment Messages, week of September 6, 2010",
+      "role": "state_agency_error_report",
+      "pinpoint": "Professional crossover claims processed and paid November 10, 2008 through April 29, 2009 without detail-level paid amounts had incorrect reductions. The update describes automated adjustments for single-detail claims or paper claims with remittances, and denial/resubmission for other claims. The affected interval refers to processing, not service dates.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The review window bounds this reconstruction. Its endpoints do not establish first applicability or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer or designated publisher supplied the checked edition by this date. Earlier public availability of these bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and verified these exact bytes on December 9, 2026."
+      },
+      "reported_history": {
+        "processed_from": "2008-11-10",
+        "processed_through": "2009-04-29",
+        "adjustment_notice_week_of": "2010-09-06",
+        "affected_service_from": null,
+        "individual_claim_identified": false
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ct-qmb-physician-crossover",
+      "title": "Connecticut dual-eligible physician fee ceiling",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.StatePlanCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ct-cgs-17b-265-crossover",
+          "event": "service"
+        },
+        {
+          "source": "ct-pa02-7-54-dual-rates",
+          "event": "service"
+        },
+        {
+          "source": "ct-cmap-workshop-202603",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "adjudication_record",
+        "claim_id",
+        "service_class",
+        "ordinary_facts",
+        "ct_physician_fee_verified",
+        "waiver_liability_remaining",
+        "observed_medicaid_payment",
+        "units"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify QMB-only or QMB-plus on the service day, assigned Original Medicare, state FFS, enrolled furnishing and billing providers, final allowed remittance, comparable covered unit, complete identified claim, and absence of other payment edits or permitted Medicaid member obligations. Cash must equal the amount used as primary credit. Enter the applicable physician fee after any available appropriated increase. Eligible, assigned ordinary office service covered by both payers. Other insurance excluded. The check against the 1999 analyst example compares the arithmetic and supplies no proof of actual claim error.",
+      "validation_sources": [
+        "ct-olr-1999-r0852"
+      ]
+    },
+    {
+      "id": "in-qmb-icn-before-july-2024",
+      "title": "Indiana June 2024 professional ICN and waiver liability",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.StatePlanCrossover.settle",
+      "requirements": [
+        {
+          "source": "state-plan-qmb-usc-2023",
+          "event": "service"
+        },
+        {
+          "source": "in-spa-04-008-icn",
+          "event": "service"
+        },
+        {
+          "source": "in-crossover-waiver-pre-202407",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "adjudication_record",
+        "claim_id",
+        "service_class",
+        "ordinary_facts",
+        "ct_physician_fee_verified",
+        "waiver_liability_remaining",
+        "observed_medicaid_payment",
+        "units"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify QMB-only or QMB-plus on the service day, assigned Original Medicare, state FFS, enrolled furnishing and billing providers, final allowed remittance, comparable covered unit, complete identified claim, and absence of other payment edits or permitted Medicaid member obligations. Cash must equal the amount used as primary credit. Complete single ICN with ordinary Medicare/Medicaid-covered professional details all on the service date. Sum before applying the limit. For prior waiver credit verify remaining monthly balance and nonbinding fee cap. Excludes clinic encounters, TPL and institutional billing."
+    },
+    {
+      "id": "in-qmb-icn-from-july-2024",
+      "title": "Indiana July 2024 professional ICN and waiver liability",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.StatePlanCrossover.settle",
+      "requirements": [
+        {
+          "source": "state-plan-qmb-usc-2023",
+          "event": "service"
+        },
+        {
+          "source": "in-spa-04-008-icn",
+          "event": "service"
+        },
+        {
+          "source": "in-crossover-waiver-from-202407",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "adjudication_record",
+        "claim_id",
+        "service_class",
+        "ordinary_facts",
+        "ct_physician_fee_verified",
+        "waiver_liability_remaining",
+        "observed_medicaid_payment",
+        "units"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify QMB-only or QMB-plus on the service day, assigned Original Medicare, state FFS, enrolled furnishing and billing providers, final allowed remittance, comparable covered unit, complete identified claim, and absence of other payment edits or permitted Medicaid member obligations. Cash must equal the amount used as primary credit. Complete single ICN with ordinary Medicare/Medicaid-covered professional details all on the service date. Sum before applying the limit. For prior waiver credit verify remaining monthly balance and nonbinding fee cap. Excludes clinic encounters, TPL and institutional billing."
+    },
+    {
+      "id": "in-qmb-only-4095-correction",
+      "title": "Indiana corrected QMB-only EOB 4095 clinic bypass",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.StatePlanCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "in-spa-04-008-icn",
+          "event": "service"
+        },
+        {
+          "source": "in-ihcp-bt2025187-clinic-pricing",
+          "event": "service"
+        },
+        {
+          "source": "in-ihcp-bt2026186-qmb-edit",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "adjudication_record",
+        "claim_id",
+        "service_class",
+        "ordinary_facts",
+        "ct_physician_fee_verified",
+        "waiver_liability_remaining",
+        "observed_medicaid_payment",
+        "units"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify QMB-only or QMB-plus on the service day, assigned Original Medicare, state FFS, enrolled furnishing and billing providers, final allowed remittance, comparable covered unit, complete identified claim, and absence of other payment edits or permitted Medicaid member obligations. Cash must equal the amount used as primary credit. December 2026 comparison with issuer-reported corrected processing. Single QMB-only separately identified non-surgical detail otherwise bundled with an outpatient surgery under EOB 4095. Verify the FQHC/RHC enrollment and service classification or actual nonclinic provider. Excludes other edits and amounts paid on the surgery or wrap claim. Ordinary ICN calculation, when a fee is supplied, is a separate comparator.",
+      "validation_sources": [
+        "in-ihcp-bt2026186-qmb-edit"
+      ]
+    },
+    {
+      "id": "mi-qmb-professional-crossover",
+      "title": "Michigan QMB professional cost-sharing, fee-screen and actual-charge ceilings",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.StatePlanCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "mi-spa-97-024-crossover",
+          "event": "service"
+        },
+        {
+          "source": "mi-mdhhs-cob-202610",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "adjudication_record",
+        "claim_id",
+        "service_class",
+        "ordinary_facts",
+        "ct_physician_fee_verified",
+        "waiver_liability_remaining",
+        "observed_medicaid_payment",
+        "units"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify QMB-only or QMB-plus on the service day, assigned Original Medicare, state FFS, enrolled furnishing and billing providers, final allowed remittance, comparable covered unit, complete identified claim, and absence of other payment edits or permitted Medicaid member obligations. Cash must equal the amount used as primary credit. Ordinary assigned physician service with a comparable fee screen. Document actual charge and total contractual adjustments, including any applicable writeoff. Document any third-payer amount paid against the same original sharing. The adjudicated Medicaid member obligation must be zero."
+    },
+    {
+      "id": "wi-qmb-part-b-crossover",
+      "title": "Wisconsin Part B professional coinsurance and outpatient hospital deductible",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.StatePlanCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "wi-spa-91-0028-crossover",
+          "event": "service"
+        },
+        {
+          "source": "wi-419b-item14-crossover",
+          "event": "service"
+        },
+        {
+          "source": "wi-spa-93-039-crossover",
+          "event": "service"
+        },
+        {
+          "source": "wi-statutes-ch49-qmb-ceilings",
+          "event": "service"
+        },
+        {
+          "source": "wi-forwardhealth-topic686-202612",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "adjudication_record",
+        "claim_id",
+        "service_class",
+        "ordinary_facts",
+        "ct_physician_fee_verified",
+        "waiver_liability_remaining",
+        "observed_medicaid_payment",
+        "units"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify QMB-only or QMB-plus on the service day, assigned Original Medicare, state FFS, enrolled furnishing and billing providers, final allowed remittance, comparable covered unit, complete identified claim, and absence of other payment edits or permitted Medicaid member obligations. Cash must equal the amount used as primary credit. Compare both limits on an ordinary professional coinsurance-only detail. Confirm the Medicare-only medical service and absence of separate rate for that exception. Separately price a covered outpatient hospital deductible-only detail paid neither in full nor denied in full. Excludes combined hospital deductible/coinsurance, professional deductibles and PPS/AIR clinics.",
+      "validation_sources": [
+        "wi-forwardhealth-professional-201009-adjustment"
+      ]
+    },
+    {
+      "id": "wi-qmb-part-a-crossover",
+      "title": "Wisconsin Part A hospital and nursing-home crossovers",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.StatePlanCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "wi-spa-91-0028-crossover",
+          "event": "service"
+        },
+        {
+          "source": "wi-spa-93-039-crossover",
+          "event": "service"
+        },
+        {
+          "source": "wi-2011-act32-part-a-hospital",
+          "event": "service"
+        },
+        {
+          "source": "wi-statutes-ch49-qmb-ceilings",
+          "event": "service"
+        },
+        {
+          "source": "wi-forwardhealth-topic686-202612",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "eligibility_record",
+        "adjudication_record",
+        "claim_id",
+        "service_class",
+        "ordinary_facts",
+        "ct_physician_fee_verified",
+        "waiver_liability_remaining",
+        "observed_medicaid_payment",
+        "units"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify QMB-only or QMB-plus on the service day, assigned Original Medicare, state FFS, enrolled furnishing and billing providers, final allowed remittance, comparable covered unit, complete identified claim, and absence of other payment edits or permitted Medicaid member obligations. Cash must equal the amount used as primary credit. Verify the entire covered Part A inpatient hospital claim as the payment unit, including its applicable state DRG or per diem amount. The nursing-home route accepts a covered Part A nursing-home claim with documented sharing, without patient liability or wrap dollars.",
+      "validation_sources": [
+        "wi-2011-hospital-updates-index"
+      ]
+    }
+  ]
+}

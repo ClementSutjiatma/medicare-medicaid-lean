@@ -18,6 +18,8 @@ For a rural Missouri rehabilitation stay, a corrected CMS wage table changes the
 
 ## Payment review
 
+Texas added counselors and marriage and family therapists to its full Medicare cost-sharing instruction in the March 2024 provider manual. The review traces the earlier approved plan pages and shows the payment difference on a claim while the provider-specific approval remains unresolved. [Texas authority trace and replay](docs/TEXAS-COUNSELOR-CROSSOVER.md)
+
 The January 2025 schedule lookup covers 1,910 Iowa physician codes with positive state fees, including 1,872 that match a supported Medicare setting. For a qualifying $80 office charge for 99214, Medicare pays $64 gross, Iowa pays $2.80 and the patient owes $0. The provider absorbs the remaining $13.20. [Reproduce the crossover from both official schedules](docs/payment-models/state-fees.md)
 
 For a historical Iowa Part B claim for a Qualified Medicare Beneficiary (QMB), the example uses $120 approved, $96 already paid by Medicare, $24 coinsurance and a $105 state fee. Medicaid owes the provider $9. The invented collection clause directs the provider to collect the residual $15. Federal protection leaves the patient's liability for that cost sharing at $0. The revised clause restores the baseline on every modeled input. [Clause comparison and legal premises](docs/payment-models/crossover.md)

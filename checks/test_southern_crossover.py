@@ -62,6 +62,36 @@ class StateAmounts(unittest.TestCase):
                                 coinsurance=0, medicare_cash=0, medicare_for_state=0, medicaid_fee="unknown")
         self.assertEqual((ledger["medicaid_cents"], ledger["beneficiary_cents"]), (8000, 0))
 
+    def test_counselor_authority_comparison(self):
+        line = dict(deductible=0, coinsurance=2000, medicare_for_state=8000, medicare_cash=7840)
+        for kind in ("licensed-professional-counselor", "licensed-marriage-family-therapist"):
+            for fee, ordinary in ((8000, 0), (9999, 1999), (10000, 2000)):
+                with self.subTest(kind=kind, fee=fee):
+                    result = self.calculate("tx-qmb-part-b-crossover", service_class=kind, medicaid_fee=fee, **line)
+                    self.assertEqual(result["status"], "authority_unresolved")
+                    self.assertIsNone(result["exception_effective_from"])
+                    self.assertNotIn("medicaid_cents", result)
+                    for reading, state in (("ordinary_rule", ordinary), ("manual_full_sharing", 2000)):
+                        ledger = result[reading]
+                        self.assertEqual((ledger["medicaid_cents"], ledger["beneficiary_cents"]), (state, 0))
+                        self.assertEqual(ledger["provider_cash_cents"], 7840 + state)
+                        self.assertEqual(ledger["protected_unpaid_cost_sharing_cents"], 2000 - state)
+
+    def test_counselor_missing_fee_and_common_claim_gates(self):
+        tx = "tx-qmb-part-b-crossover"
+        line = dict(service_class="licensed-professional-counselor", medicaid_fee="unknown")
+        missing_fee = self.calculate(tx, **line)
+        self.assertEqual(missing_fee["status"], "authority_unresolved")
+        self.assertEqual(missing_fee["ordinary_rule"]["status"], "unresolved")
+        self.assertEqual(missing_fee["manual_full_sharing"]["medicaid_cents"], 8400)
+        self.assertEqual(missing_fee["beneficiary_cents"], 0)
+        for method, change in ((tx, dict(facts_record="2026-12-10/later")), (tx, dict(ordinary_facts="no")),
+                               ("tx-qmb-inpatient-crossover", {}), ("fl-qmb-part-b-crossover", {})):
+            with self.subTest(method=method, change=change):
+                result = self.calculate(method, **(line | change))
+                self.assertEqual(result["status"], "unresolved")
+                self.assertNotIn("manual_full_sharing", result)
+
     def test_partial_inpatient_and_zero_ceiling(self):
         for fee, amount in ((700000,67600),(632400,0),(800100,167600)):
             self.assertEqual(self.calculate("tx-qmb-inpatient-crossover",medicaid_fee=fee)["medicaid_cents"],amount)

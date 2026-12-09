@@ -1455,6 +1455,34 @@
         "medicare_for_state": 1600,
         "medicare_cash": 1600,
         "medicaid_fee": "unknown"
+      },
+      "counselor with no room under the state fee": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "tx-mqmb",
+        "service_class": "licensed-professional-counselor",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 10000,
+        "deductible": 0,
+        "coinsurance": 2000,
+        "medicare_for_state": 8000,
+        "medicare_cash": 8000,
+        "medicaid_fee": 8000
+      },
+      "marriage and family therapist with room for full coinsurance": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "tx-mqmb",
+        "service_class": "licensed-marriage-family-therapist",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 10000,
+        "deductible": 0,
+        "coinsurance": 2000,
+        "medicare_for_state": 8000,
+        "medicare_cash": 8000,
+        "medicaid_fee": 10000
       }
     }
   },

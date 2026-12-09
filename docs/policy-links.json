@@ -838,7 +838,21 @@
     "tx-spa-13-025-exceptions": "state-materials",
     "fl-plan-4-19b-202504-crossover": "state-materials",
     "fl-spa-10-015-approval": "state-materials",
-    "irf-fy25-correction-inspection": "federal-rules"
+    "irf-fy25-correction-inspection": "federal-rules",
+    "tx-tmppm-202402-crossover": "state-materials",
+    "tx-bh-202402-crossover": "state-materials",
+    "tx-tmppm-202403-crossover": "state-materials",
+    "tx-bh-202403-crossover": "state-materials",
+    "tx-tmppm-changelog-2024": "state-materials",
+    "tx-tmppm-202403-introduction": "state-materials",
+    "tx-tmhp-20240221-enrollment": "state-materials",
+    "cmcs-20231214-mft-mhc": "operational",
+    "tx-tac-3541143-adoption": "state-materials",
+    "tx-spa-12-022-letter": "state-materials",
+    "tx-spa-12-022-pages": "state-materials",
+    "tx-spa-13-039-primary-fees": "state-materials",
+    "tx-compiled-plan-crossover-202610": "state-materials",
+    "tx-state-plan-custodian-202610": "state-materials"
   },
   "topics": {
     "qmb_crossover": [

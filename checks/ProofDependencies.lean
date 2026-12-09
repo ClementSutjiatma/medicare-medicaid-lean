@@ -130,6 +130,8 @@ import Rules
 #print axioms Rules.SouthernCrossover.same_remittance_different_state_amounts
 #print axioms Rules.SouthernCrossover.part_a_and_part_b_deductibles_differ
 #print axioms Rules.SouthernCrossover.early_record_withheld
+#print axioms Rules.SouthernCrossover.counselor_readings_differ_iff
+#print axioms Rules.SouthernCrossover.counselor_exception_witness
 #print axioms Rules.HomeHealth.threshold_boundary
 #print axioms Rules.HomeHealth.initial_lupa_premium
 #print axioms Rules.HomeHealth.partial_period_prorated

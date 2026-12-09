@@ -135,6 +135,330 @@
         "evidence": "The project inspected and hashed this edition on December 9, 2026."
       },
       "approved_on": "2011-03-17"
+    },
+    {
+      "id": "tx-tmppm-202402-crossover",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/pdf-chapters/2024/2024-02-february/1_02_texas_medicaid_reimbursement.pdf",
+      "edition": "2024-02 reimbursement manual, volume 1 section 2",
+      "issuer": "Texas HHSC / Texas Medicaid & Healthcare Partnership",
+      "role": "state_provider_instruction",
+      "pinpoint": "§2.7.5.1, printed p. 12. Compare the mental-health profession list for full Medicare cost sharing.",
+      "sha256": "71bd6fbd5c1dad60b40b663ce59ef6be8a249b9bc90fc5117d735789faa5624e",
+      "reviewed_from": "2024-02-01",
+      "reviewed_until": "2024-03-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "This is a comparison of the named manual edition, not a finding about the first service eligible for the exception.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      }
+    },
+    {
+      "id": "tx-bh-202402-crossover",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/pdf-chapters/2024/2024-02-february/2_02_behavioral_health.pdf",
+      "edition": "2024-02 Behavioral Health and Case Management Services Handbook",
+      "issuer": "Texas HHSC / Texas Medicaid & Healthcare Partnership",
+      "role": "state_provider_instruction",
+      "pinpoint": "§4.8, printed pp. 42–43. Two notes on when Texas Medicaid may pay full cost sharing, including the instruction to consult volume 1.",
+      "sha256": "4d12da23f0317f54139d9adcb2b47871de857819da3466542c3d66be740b81a4",
+      "reviewed_from": "2024-02-01",
+      "reviewed_until": "2024-03-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "This is a comparison of the named manual edition, not a finding about the first service eligible for the exception.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      }
+    },
+    {
+      "id": "tx-tmppm-202403-crossover",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/pdf-chapters/2024/2024-03-march/1_02_texas_medicaid_reimbursement.pdf",
+      "edition": "2024-03 reimbursement manual, volume 1 section 2",
+      "issuer": "Texas HHSC / Texas Medicaid & Healthcare Partnership",
+      "role": "state_provider_instruction",
+      "pinpoint": "§2.7.5.1, printed p. 12. Compare the mental-health profession list for full Medicare cost sharing.",
+      "sha256": "df47606526149368b3127825fd5103864f190ec5946dafb41608072f16a76573",
+      "reviewed_from": "2024-03-01",
+      "reviewed_until": "2024-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "This is a comparison of the named manual edition, not a finding about the first service eligible for the exception.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      }
+    },
+    {
+      "id": "tx-bh-202403-crossover",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/pdf-chapters/2024/2024-03-march/2_02_behavioral_health.pdf",
+      "edition": "2024-03 Behavioral Health and Case Management Services Handbook",
+      "issuer": "Texas HHSC / Texas Medicaid & Healthcare Partnership",
+      "role": "state_provider_instruction",
+      "pinpoint": "§4.8, printed pp. 42–43. Two notes on when Texas Medicaid may pay full cost sharing, including the instruction to consult volume 1.",
+      "sha256": "4d3a3d47653d5872241c64a6c6e4cd65717f7fa22e92fb873940605ea86f71e9",
+      "reviewed_from": "2024-03-01",
+      "reviewed_until": "2024-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "This is a comparison of the named manual edition, not a finding about the first service eligible for the exception.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      }
+    },
+    {
+      "id": "tx-tmppm-changelog-2024",
+      "url": "https://www.tmhp.com/resources/provider-manuals/tmppm/2024-tmppm-release-notes",
+      "edition": "2024 annual release notes, March 2024 section",
+      "issuer": "Texas HHSC / Texas Medicaid & Healthcare Partnership",
+      "role": "state_provider_instruction",
+      "pinpoint": "March 2024 table, Volume 1, Section 2, row for the reimbursement chapter. TMHP attributes the addition of LMFTs and LPCs to §2.7.5.1. The entry gives no approval or service-effective date.",
+      "sha256": "ac5de1821b6c3715b8b80959450a146ca4f64731fcbb726f207dc3271417f8a7",
+      "reviewed_from": "2024-03-01",
+      "reviewed_until": "2024-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "This is a comparison of the named manual edition, not a finding about the first service eligible for the exception.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      },
+      "last_updated_on": "2024-12-31",
+      "reported_history": {
+        "documented_change": "TMHP added LMFTs and LPCs to the full-sharing list in §2.7.5.1.",
+        "first_examined_edition_with_change": "2024-03",
+        "comparison_edition_without_change": "2024-02",
+        "provider_specific_authorizing_instrument": null,
+        "exception_service_effective_from": null,
+        "first_production_claim_date": null,
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "tx-tmppm-202403-introduction",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/pdf-chapters/2024/2024-03-march/1_00a_preliminary_information.pdf",
+      "edition": "March 2024 manual introduction",
+      "issuer": "Texas HHSC / Texas Medicaid & Healthcare Partnership",
+      "role": "state_provider_instruction",
+      "pinpoint": "Printed pp. 3 and 6, monthly updates and provider responsibility. Describes prior-month revisions and the relationship of the manual to provider participation.",
+      "sha256": "565acbb0960711af31b38ddf53f47e7085efdb082ec627b70bd52b4e18adeb3e",
+      "reviewed_from": "2024-03-01",
+      "reviewed_until": "2024-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "This is a comparison of the named manual edition, not a finding about the first service eligible for the exception.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      }
+    },
+    {
+      "id": "tx-tmhp-20240221-enrollment",
+      "url": "https://www.tmhp.com/news/2024-02-21-lpc-and-lmft-providers-must-enroll-medicare-effective-march-1-2024",
+      "edition": "LPC and LMFT Providers Must Enroll in Medicare Effective March 1, 2024",
+      "issuer": "Texas HHSC / Texas Medicaid & Healthcare Partnership",
+      "role": "state_provider_instruction",
+      "pinpoint": "February 21 notice. Dates Medicare-first billing and enrollment requirements, including exceptions and coordination. Supplies no start date for full crossover cost sharing.",
+      "sha256": "bb22d3ac472943d840ba94013fc200c91f8bbddec1c0d68a82a608a29c66e374",
+      "reviewed_from": "2024-03-01",
+      "reviewed_until": "2024-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Transition notice reviewed for March 2024. The dates in the article concern enrollment and billing.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      },
+      "issued_on": "2024-02-21"
+    },
+    {
+      "id": "cmcs-20231214-mft-mhc",
+      "url": "https://www.medicaid.gov/sites/default/files/2023-12/cib12142023.pdf",
+      "edition": "December 14, 2023 CMCS informational bulletin on MFT, MHC and IOP services",
+      "issuer": "CMS / Center for Medicaid and CHIP Services",
+      "role": "federal_guidance",
+      "pinpoint": "Pp. 1–3. Section 4121 of Pub. L. 117-328 expanded Part B for qualifying MFT/MHC services from January 1, 2024. CMCS describes enrollment, primary billing and recovery of interim Medicaid payments.",
+      "sha256": "69493ab0d3d7b976f0306354d728d7a8bc47acb7e47a136fc816b8b7ef70b80b",
+      "reviewed_from": "2024-03-01",
+      "reviewed_until": "2024-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Federal transition guidance. The January effective date belongs to the Medicare benefit and does not determine state crossover amounts.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      },
+      "issued_on": "2023-12-14"
+    },
+    {
+      "id": "tx-tac-3541143-adoption",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth243954/m2/1/high_res_d/0622is.pdf",
+      "edition": "37 TexReg 4575–77, adoption of 1 TAC §354.1143 amendment",
+      "issuer": "Texas HHSC / Texas Register",
+      "role": "state_rulemaking",
+      "pinpoint": "June 22, 2012 edition, printed pp. 4576–77 / PDF pp. 102–103, TRD-201202863. HHSC describes the discretionary access/cost-effectiveness exception, CMS approval of specific adjustments, and implementation tied to the SPA effective date.",
+      "sha256": "425ac7e7d7cb6d3d06ad5a1adfcecde8d1095848eb16cc5f11dcb86aa3b6308b",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-05-01",
+      "effective_from": "2012-07-01",
+      "effective_until": null,
+      "window_note": "Authority pathway reviewed in connection with April 2025 claims. The date of the general rule does not date an adjustment for either profession.",
+      "public_by": {
+        "date": "2012-06-22",
+        "evidence": "Public issue of the cited register edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      },
+      "issued_on": "2012-06-22"
+    },
+    {
+      "id": "tx-spa-12-022-letter",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-12-22-Ltr.pdf",
+      "edition": "Texas SPA 12-022 letter",
+      "issuer": "Texas HHSC / Centers for Medicare & Medicaid Services",
+      "role": "approved_state_plan",
+      "pinpoint": "Approval letter p. 1; the earlier mental-health exception and its effective date.",
+      "sha256": "8fb471147ba383efa4131979412714a8701e007b9caca9b9a510347cbc6df6c2",
+      "reviewed_from": "2012-05-01",
+      "reviewed_until": "2012-06-01",
+      "effective_from": "2012-05-01",
+      "effective_until": null,
+      "window_note": "Historical origin of the three-profession exception. This packet uses the named month of 2012. Supersession and April 2025 pricing are separately represented.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      },
+      "approved_on": "2012-08-20"
+    },
+    {
+      "id": "tx-spa-12-022-pages",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-12-22-Att.pdf",
+      "edition": "Texas SPA 12-022 approved plan pages",
+      "issuer": "Texas HHSC / Centers for Medicare & Medicaid Services",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 to Attachment 4.19-B, plan p. 3 / PDF p. 4, explicit list of the three professions subject to Medicare-rate treatment.",
+      "sha256": "fd4b1ed784acbdb920ef4ea52e2c1363c1b3e8845d448fd86168ec699be5c62c",
+      "reviewed_from": "2012-05-01",
+      "reviewed_until": "2012-06-01",
+      "effective_from": "2012-05-01",
+      "effective_until": null,
+      "window_note": "Historical origin of the three-profession exception. This packet uses the named month of 2012. Supersession and April 2025 pricing are separately represented.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      },
+      "approved_on": "2012-08-20"
+    },
+    {
+      "id": "tx-spa-13-039-primary-fees",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-13-39.pdf",
+      "edition": "Texas SPA 13-039, approved pages",
+      "issuer": "Texas HHSC / Centers for Medicare & Medicaid Services",
+      "role": "approved_state_plan",
+      "pinpoint": "Attachment 4.19-B, pp. 37 and 37a / PDF pp. 10–11. Ordinary Medicaid fee for LPC and LMFT. The base fee methodology is a different instrument from the crossover supplement.",
+      "sha256": "c6d3630cddb2cca6668e97ca2106b1623d71be733205bcf959221d1a19c39fef",
+      "reviewed_from": "2013-09-01",
+      "reviewed_until": "2013-10-01",
+      "effective_from": "2013-09-01",
+      "effective_until": null,
+      "window_note": "Historical control for Medicaid-primary fee setting. No state crossover exception onset inferred.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      },
+      "approved_on": "2014-05-27"
+    },
+    {
+      "id": "tx-compiled-plan-crossover-202610",
+      "url": "https://www.hhs.texas.gov/sites/default/files/documents/medicaid-chip-state-plan-attachments.pdf",
+      "edition": "Texas compiled state plan attachments, inspected December 9, 2026",
+      "issuer": "Texas HHSC",
+      "role": "state_plan_compilation",
+      "pinpoint": "Supplement 1 to Attachment 4.19-B, p. 4 / PDF p. 1259. The informational compilation retains the stamped page from TX 13-25.",
+      "sha256": "2bfbc45fe297614aea2918245bccda5a736284413738ec88dad6851c87c7b43b",
+      "reviewed_from": "2026-12-09",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Comparison against the informational compilation identified by HHSC in October 2026, not a certification that no other authority exists.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      }
+    },
+    {
+      "id": "tx-state-plan-custodian-202610",
+      "url": "https://www.hhs.texas.gov/services/health/medicaid-chip/about-medicaid-chip/state-plan",
+      "edition": "State Plan and Amendments, site lists October 26, 2026",
+      "issuer": "Texas HHSC",
+      "role": "state_plan_directory",
+      "pinpoint": "Scope note identifies the site copy as informational and CMS Region 6 as the keeper of the official plan.",
+      "sha256": "541d7498d14ddcc89b0247c96c7518bd78ef2d1b931d3494c8019a5c0b22927d",
+      "reviewed_from": "2026-12-09",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Custody statement inspected on the review day.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version from the public publisher was inspected by December 9, 2026. The edition label, internal revision date, or approval date alone does not establish earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the source and verified its SHA-256 on December 9, 2026."
+      }
     }
   ],
   "methods": [
@@ -187,7 +511,7 @@
         "Medicare",
         "Medicaid"
       ],
-      "lean": "Rules.SouthernCrossover.settle",
+      "lean": "Rules.SouthernCrossover.review",
       "requirements": [
         {
           "source": "qmb-south-1396an",
@@ -220,11 +544,27 @@
         "medicare_cash",
         "medicaid_fee"
       ],
-      "scope": "April 2025. One assigned and paid/adjudicated Original Medicare claim with documented state QMB enrollment, Medicaid FFS, no other payer, nominal copay, spenddown, denial, separate adjustment or unresolved billing limit. A dated fact record supports all amounts, eligibility and service classification. MQMB, covered professional service, ground/air ambulance, psychiatrist/psychologist/licensed clinical social worker, or qualifying renal dialysis facility. The supplied deductible is the amount applied by Medicare within the annual limit. Other exceptions, including portable x-ray equipment transport, licensed marriage and family therapists, licensed professional counselors and separately billed nephrology services, require distinct classification and review.",
+      "scope": "April 2025. One assigned and paid/adjudicated Original Medicare claim with documented state QMB enrollment, Medicaid FFS, no other payer, nominal copay, spenddown, denial, separate adjustment or unresolved billing limit. A dated fact record supports all amounts, eligibility and service classification. MQMB, covered professional service, ground/air ambulance, psychiatrist/psychologist/licensed clinical social worker, or qualifying renal dialysis facility. The supplied deductible is the amount applied by Medicare within the annual limit. For a licensed professional counselor or licensed marriage and family therapist billing under their own provider ID without another listed credential, compare the ordinary and manual full-sharing ledgers. The legal authority and effective date of the expanded exception remain under review. Portable x-ray equipment transport and separately billed nephrology services require distinct classification and review.",
       "lean_date_arguments": [
         "service"
       ],
-      "lean_access_cutoff_argument": true
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "tx-tmppm-202402-crossover",
+        "tx-bh-202402-crossover",
+        "tx-tmppm-202403-crossover",
+        "tx-bh-202403-crossover",
+        "tx-tmppm-changelog-2024",
+        "tx-tmppm-202403-introduction",
+        "tx-tmhp-20240221-enrollment",
+        "cmcs-20231214-mft-mhc",
+        "tx-tac-3541143-adoption",
+        "tx-spa-12-022-letter",
+        "tx-spa-12-022-pages",
+        "tx-spa-13-039-primary-fees",
+        "tx-compiled-plan-crossover-202610",
+        "tx-state-plan-custodian-202610"
+      ]
     },
     {
       "id": "fl-qmb-part-b-crossover",

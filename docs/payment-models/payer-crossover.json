@@ -1,0 +1,995 @@
+{
+  "sources": [
+    {
+      "id": "payer-usc-2016-qmb",
+      "issuer": "Congress / GovInfo",
+      "edition": "2016 U.S. Code, 42 USC §1396a(n)",
+      "role": "federal_statute",
+      "pinpoint": "State cost-sharing limits and protection from billing the QMB for the residual.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2016-title42/pdf/USCODE-2016-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "683d74e12476009eba8ebfe9d9e1dffc0d23af72111fdaf9d8fcf7901113100b",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2017-06-01",
+      "reviewed_until": "2017-08-01",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "payer-usc-1999-qmb",
+      "issuer": "Congress / GovInfo",
+      "edition": "1999 U.S. Code, 42 USC §1396a(n)",
+      "role": "federal_statute",
+      "pinpoint": "Subsection (n), original Medicare sharing and acceptance of payment in full.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-1999-title42/pdf/USCODE-1999-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "6e5976c76631c22fd536f24131f1eb34345f55377bb51afde235b6cf9398b5cc",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1999-12-01",
+      "reviewed_until": "2000-01-01",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "az-ars-36-2972-qmb",
+      "issuer": "Arizona Legislature",
+      "edition": "Arizona Revised Statutes §36-2972",
+      "role": "state_statute",
+      "pinpoint": "Subsections B–D establish QMB administration, coordination of benefits, contractor obligations and administration payment for members outside contracts.",
+      "url": "https://www.azleg.gov/ars/36/02972.htm",
+      "sha256": "ffce42e39df8ccad7cc127f9516484c145257dfec7d8e7fced76e9320c3df353",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "az-ars-36-2971-qmb",
+      "issuer": "Arizona Legislature",
+      "edition": "Arizona Revised Statutes §36-2971",
+      "role": "state_statute",
+      "pinpoint": "Definitions include QMB dual and QMB-only categories.",
+      "url": "https://www.azleg.gov/ars/36/02971.htm",
+      "sha256": "bbda65a727f3456455fb3128f130daef2b87cf5c3bf58f8d1a812561135370f2",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "az-ffs-ch9-202606",
+      "issuer": "Arizona Health Care Cost Containment System (AHCCCS)",
+      "edition": "FFS Provider Billing Manual Chapter 9, June 3, 2026 revision",
+      "role": "state_provider_instruction",
+      "pinpoint": "Pages 5–6, QMB-only and QMB Dual. Assigned Medicare coverage, AHCCCS registration, actual fee-for-service rather than contractor payment. References A.A.C. R9-29-301/302.",
+      "url": "https://azahcccs.gov/PlansProviders/Downloads/FFSProviderManual/FFS_Chap09Medicare.pdf",
+      "sha256": "2158b584fb733c18bcdeceafbddbad190e85dee1ccccbd1871e14dcabd05bcb2",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "revision_on": "2026-06-03"
+    },
+    {
+      "id": "az-acom-201-202310",
+      "issuer": "Arizona Health Care Cost Containment System (AHCCCS)",
+      "edition": "AHCCCS Contractor Operations Manual 201, edition effective October 1, 2023",
+      "role": "state_contractor_instruction",
+      "pinpoint": "Sections III.A and III.B, pp. 2–5, Table 1. For registered providers, ordinary comparable services use contracted rate, separate-payment inclusion, Medicare-only coverage and Part A SNF day 21–100 carve-out. A different binding subcontract requires review.",
+      "url": "https://www.azahcccs.gov/shared/Downloads/ACOM/PolicyFiles/200/201.pdf",
+      "sha256": "fe7b26bd73a70c224c105a14ad0f21cdfeae5879c56142297af6f9c24158c86c",
+      "effective_from": "2023-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "approved_on": "2023-06-15"
+    },
+    {
+      "id": "cms-mm14279-snf-2026",
+      "issuer": "CMS",
+      "edition": "MM14279 CY 2026 beneficiary cost sharing",
+      "role": "cms_billing_instruction",
+      "pinpoint": "Page 2. Covered Part A SNF days 21–100 in one benefit period are $217 per day during calendar 2026.",
+      "url": "https://www.cms.gov/files/document/mm14279-medicare-deductible-coinsurance-premium-rates-cy-2026-update.pdf",
+      "sha256": "7085899baca54c0515f3b8c2c988b9138df0064145b5704b27a2cbb0b35e2115",
+      "effective_from": "2026-01-01",
+      "effective_until": "2027-01-01",
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "ne-spa-11-27-qmb",
+      "issuer": "Nebraska DHHS / CMS",
+      "edition": "NE 11-27; Supplement 1 to Attachment 4.19-B p. 2",
+      "role": "approved_state_plan",
+      "pinpoint": "The plan page selects MR for each QMB and QMB-plus Part A/B deductible and coinsurance column, superseding MS-04-02. The 2017 successor replaces this page.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/NE/NE-11-27-Att.pdf",
+      "sha256": "522078ec35a2987ced069b589860d9f2ee9ee2dca4e4454183676d7128f3e84d",
+      "effective_from": "2011-07-01",
+      "effective_until": "2017-07-01",
+      "reviewed_from": "2017-06-01",
+      "reviewed_until": "2017-07-01",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "approved_on": "2011-11-02"
+    },
+    {
+      "id": "ne-spa-11-27-transmittal",
+      "issuer": "Nebraska DHHS / CMS",
+      "edition": "NE 11-27 CMS-179",
+      "role": "federal_state_plan_approval",
+      "pinpoint": "Approval November 2, 2011 and effective date July 1, 2011. Describes reimbursement of Medicare Part A and B deductible/coinsurance and replacement of Supplement 1 page 2.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/NE/NE-11-27-179.pdf",
+      "sha256": "b48435964c05bd27bd36eb3468f5aa85360afc504b127c7186138cc7f0329c6c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2017-06-01",
+      "reviewed_until": "2017-07-01",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "approved_on": "2011-11-02"
+    },
+    {
+      "id": "ne-oig-a071103168",
+      "issuer": "HHS Office of Inspector General",
+      "edition": "February 2012 report A-07-11-03168",
+      "role": "federal_audit",
+      "pinpoint": "FY2009 Part B audit: 68 of 100 sampled claims exceeded state limits according to OIG. Nebraska attributed the 2004 plan table to a transcription error and disputed the interpretation. OIG retained the historical finding and acknowledged the 2011 correction. Report discusses distinct eligibility and service exceptions.",
+      "url": "https://oig.hhs.gov/documents/audit/8499/A-07-11-03168-Complete%20Report.pdf",
+      "sha256": "467e175c41fbd60096527da3ca7a7971610f4d6f7ad9350f55bf30b02c4689bb",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2017-07-01",
+      "reviewed_until": "2017-08-01",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "reported_history": {
+        "audit_period_start": "2008-10-01",
+        "audit_period_end": "2009-09-30",
+        "errors_in_sample": 68,
+        "sample_size": 100,
+        "state_disputed": true,
+        "successor_approved_on": "2011-11-02"
+      }
+    },
+    {
+      "id": "ne-spa-17-0007-qmb",
+      "issuer": "Nebraska DHHS / CMS",
+      "edition": "NE 17-0007, approval letter and approved Supplement 1 to Attachment 4.19-B",
+      "role": "approved_state_plan",
+      "pinpoint": "September 15, 2017 approval letter and final plan table specify zero at or above state rate, capped gap otherwise, and the Medicare rate for Medicare-only services. The letter distinguishes July 27 submission from the July 1 effective date.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/NE/NE-17-0007.pdf",
+      "sha256": "c120f4c3f244ee03e95bccf244336d6bc0e34b1a202bbde46024701eac6c97fe",
+      "effective_from": "2017-07-01",
+      "effective_until": null,
+      "reviewed_from": "2017-07-01",
+      "reviewed_until": "2017-08-01",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "approved_on": "2017-09-15",
+      "submitted_on": "2017-07-27"
+    },
+    {
+      "id": "ne-provider-bulletin-17-18",
+      "issuer": "Nebraska DHHS",
+      "edition": "Medicaid Provider Bulletin 17-18, June 26, 2017",
+      "role": "state_provider_instruction",
+      "pinpoint": "All providers. Credit Medicare and third-party payments for the same service, then pay the remaining lesser allowance. Announces July 1 implementation.",
+      "url": "https://dhhs.ne.gov/Medicaid%20Provider%20Bulletins/Provider%20Bulletin%2017-18.pdf",
+      "sha256": "7bfa97a01d2929c09b0ad063cd6f5dba9f9ce32d7bf015fb68d275e9b8bb21c0",
+      "effective_from": "2017-07-01",
+      "effective_until": null,
+      "reviewed_from": "2017-07-01",
+      "reviewed_until": "2017-08-01",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "publication_on": "2017-06-26"
+    },
+    {
+      "id": "co-spa-14-042-crossover",
+      "issuer": "Colorado HCPF / CMS",
+      "edition": "CO 14-042, approved Supplement 1 to Attachment 4.19-B",
+      "role": "approved_state_plan",
+      "pinpoint": "Final plan page distinguishes comparable rates, unavailable or incompatible fee methods, inadequate original claim detail coding and five named UB-04 Part B categories. This edition clarifies the state methodology effective October 1, 2014.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/CO/CO-14-042.pdf",
+      "sha256": "2b5b89acab56bfa9acfb6f945273892bf2c6cbe63e28f144094a67d5e74dece4",
+      "effective_from": "2014-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "approved_on": "2015-07-15"
+    },
+    {
+      "id": "co-nf-bulletin-b0000049",
+      "issuer": "Colorado Medicaid / Automated Medical Payments, archived by Colorado State Publications Library",
+      "edition": "Colorado Medicaid Bulletin B0000049, February 2000",
+      "role": "state_agency_error_report",
+      "pinpoint": "Nursing facility accommodation crossovers processed between December 1998 and February 2000 paid incorrectly. Agency instructed lesser-of and announced February 11 processing and February 15 remittance. Bulletins do not identify an individual claim or its paid amount.",
+      "url": "https://spl.cde.state.co.us/artemis/hcpserials/hcp613internet/hcp613200002_2internet.pdf",
+      "sha256": "a4a714fdc55789cabe7f89e320324a99d0ff3864c14ba99d9db3a7815e116135",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2000-02-11",
+      "reviewed_until": "2000-02-12",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "reported_history": {
+        "affected_processing_from_month": "1998-12",
+        "affected_processing_through_month": "2000-02",
+        "scheduled_adjustment_cycle": "2000-02-11",
+        "scheduled_remittance_date": "2000-02-15",
+        "first_affected_service_date": null,
+        "verified_individual_payment": null
+      }
+    },
+    {
+      "id": "co-oig-a071303189",
+      "issuer": "HHS Office of Inspector General",
+      "edition": "December 2013 OIG report A-07-13-03189",
+      "role": "federal_audit",
+      "pinpoint": "Printed p. 4 table gives Medicare, state fee, actual Medicaid paid and allowable amounts for three sampled claims. See pp. 5–6 and Appendix F for state disagreement and OIG response. Individual service dates and QMB eligibility class are undisclosed.",
+      "url": "https://oig.hhs.gov/documents/audit/8616/A-07-13-03189-Complete%20Report.pdf",
+      "sha256": "5957634711ccbfdfa21891a038b469d29c8db4def7358a7d519251584b38302b",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2010-10-01",
+      "reviewed_until": "2010-10-02",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "reported_history": {
+        "audit_period_start": "2010-10-01",
+        "audit_period_end": "2012-09-30",
+        "report_month": "2013-12",
+        "errors_in_sample": 30,
+        "sample_size": 100,
+        "minimum_estimated_medicaid_dollars": 3139895,
+        "estimated_federal_share_dollars": 1670386,
+        "state_disputed": true,
+        "exact_sample_service_days": null
+      }
+    },
+    {
+      "id": "co-oig-a071303189-audit-end",
+      "issuer": "HHS Office of Inspector General",
+      "edition": "A-07-13-03189, last day of the two-year audit period",
+      "role": "federal_audit",
+      "pinpoint": "Summary and audit scope bound the sample by federal fiscal years 2011 and 2012. September 30, 2012 is the audit-period endpoint, independent of the unknown individual service dates and the December 2013 report.",
+      "url": "https://oig.hhs.gov/documents/audit/8616/A-07-13-03189-Complete%20Report.pdf",
+      "sha256": "5957634711ccbfdfa21891a038b469d29c8db4def7358a7d519251584b38302b",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2012-09-30",
+      "reviewed_until": "2012-10-01",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "co-asc-bulletin-2012",
+      "issuer": "Colorado Department of Health Care Policy and Financing / fiscal agent",
+      "edition": "Colorado Medicaid provider bulletin B1200314, February 2012",
+      "role": "state_provider_instruction",
+      "pinpoint": "Printed p. 3, ASC facility billing. Describes lower-of with separate subsequent credits for other insurance and Medicaid copay. The bulletin supports the contemporaneous ASC instruction and does not establish the provider class of any OIG sampled claim.",
+      "url": "https://spl.cde.state.co.us/artemis/hcpserials/hcp613internet/hcp613201202_3internet.pdf",
+      "sha256": "00e00c52abaf7f853d3db189562b5d5b220ed4497731f429775115bca6a79b30",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2012-02-01",
+      "reviewed_until": "2012-03-01",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "ri-spa-25-0015-crossover",
+      "issuer": "Rhode Island EOHHS / CMS",
+      "edition": "RI 25-0015, approved Attachment 4.19-A p. 3(p)",
+      "role": "approved_state_plan",
+      "pinpoint": "Approved plan p. 3(p): secondary stays outside DRG receive Medicare coinsurance and deductible times the hospital-specific ratio of costs to charges calculated by EOHHS from the Medicare cost report. The amendment itself concerned behavioral health units; the crossover formula already appeared in earlier editions.",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/RI-25-0015.pdf",
+      "sha256": "ea222554bc6614007c35278ff819b625fcebbbef450cbc1c9f8118b49b8ca142",
+      "effective_from": "2025-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "approved_on": "2026-11-17",
+      "submitted_on": "2025-11-14"
+    },
+    {
+      "id": "ri-spa-21-0016-crossover",
+      "issuer": "Rhode Island EOHHS / CMS",
+      "edition": "Prior Attachment 4.19-A p. 3, TN 21-0016, superseding 19-006",
+      "role": "approved_state_plan",
+      "pinpoint": "Page 3(o) includes the same hospital-specific cost-ratio calculation. This distinguishes the continued crossover text from the later behavioral health amendment.",
+      "url": "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2025-07/Attachment%204.19-A%20with%20supplements.pdf",
+      "sha256": "587b156565e3a4ed1e9d69821b1dd1dc0eab2bf4251500b751d2564f160edf5e",
+      "effective_from": "2021-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "approved_on": "2022-05-24"
+    },
+    {
+      "id": "ri-provider-update-feb2021-crossover",
+      "issuer": "Rhode Island EOHHS",
+      "edition": "February 2021 Provider Update, Volume 337",
+      "role": "state_agency_error_report",
+      "pinpoint": "Page 3, institutional crossover correction. Additional insurer amounts reduced the computed Medicaid amount on some claims and affected claims required provider adjustment or void/resubmission. This notice neither identifies an individual claim nor specifies the first affected date or amount.",
+      "url": "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2021-03/pu337.pdf",
+      "sha256": "2ea1880de19f0a3c472e6dce9ef027c1a7eaf502c5648f7aa3d857d5b39202d0",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "reported_history": {
+        "report_month": "2021-02",
+        "first_affected_service_date": null,
+        "first_affected_processing_date": null,
+        "required_replacement_frequency": 7,
+        "required_void_frequency": 8
+      }
+    },
+    {
+      "id": "vt-general-provider-202611",
+      "issuer": "Vermont Department of Vermont Health Access / Gainwell",
+      "edition": "Vermont Medicaid General Provider Manual, November 10, 2026 edition",
+      "role": "state_provider_instruction",
+      "pinpoint": "Qualified Medicare Beneficiary subsection and PQ pure-QMB category. Pure QMB has Medicare cost-sharing coverage. The exhausted-day inpatient Medicaid claim requires an additional full benefit entitlement.",
+      "url": "https://www.vtmedicaid.com/assets/manuals/GeneralProviderManual.pdf",
+      "sha256": "bfbdb0ce366229118346abf2db4b8745d42416a010cf3419cd64fed2898461f1",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-09",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "vt-inpatient-crossovers-20261209",
+      "issuer": "Vermont Department of Vermont Health Access / Gainwell",
+      "edition": "Vermont Medicaid General Billing and Forms Manual, December 9, 2026 edition",
+      "role": "state_provider_instruction",
+      "pinpoint": "Medicaid & Medicare crossover billing, printed p. 11, and inpatient claims with Medicare Part A exhausting during the stay, pp. 88–89. Separate full sharing for eligible lines from the Form Locator 54a Part B credit and the Medicaid DRG route. Amounts above $10,000 require DVHA review and approval plus documents.",
+      "url": "https://www.vtmedicaid.com/assets/manuals/GeneralBillingFormsManual.pdf",
+      "sha256": "7ebb383ecd5c8ad6a6c38713a2e5c4c2b7b4efbc9225230804f4f445b65f0232",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-09",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Intervals bound this reconstruction. The review endpoint alone establishes no repeal or end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Issuer edition or official publication archive observed by this date. Earliest public availability of these bytes is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this artifact on December 9, 2026."
+      },
+      "edition_on": "2026-12-09"
+    }
+  ],
+  "methods": [
+    {
+      "id": "az-qmb-state-ffs",
+      "title": "AHCCCS FFS QMB-only and full-benefit assigned services",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.PayerCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "az-ars-36-2972-qmb",
+          "event": "service"
+        },
+        {
+          "source": "az-ars-36-2971-qmb",
+          "event": "service"
+        },
+        {
+          "source": "az-ffs-ch9-202606",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "class",
+        "medicare_allowed",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "additional_insurance",
+        "state_or_contract_amount",
+        "hospital_ratio",
+        "snf_benefit_day",
+        "dvha_review",
+        "part_b_contractual_adjustment",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify service-date QMB coverage, payer category, properly enrolled furnishing provider, single assigned Original Medicare payment unit, matched primary remittance, and absence of adjustment, withholding, additional insurance or permitted Medicaid member cost sharing unless expressly modeled. Dated membership, financial and classification evidence must be available at the cutoff. Direct state FFS. Verify registered physician and final Medicare-approved office service. QMB-only or QMB Dual on the service day."
+    },
+    {
+      "id": "az-qmb-contractor",
+      "title": "AHCCCS contractor ceiling, inclusive contracts and SNF days",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.PayerCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "az-ars-36-2972-qmb",
+          "event": "service"
+        },
+        {
+          "source": "cms-mm14279-snf-2026",
+          "event": "service"
+        },
+        {
+          "source": "az-acom-201-202310",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "class",
+        "medicare_allowed",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "additional_insurance",
+        "state_or_contract_amount",
+        "hospital_ratio",
+        "snf_benefit_day",
+        "dvha_review",
+        "part_b_contractual_adjustment",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify service-date QMB coverage, payer category, properly enrolled furnishing provider, single assigned Original Medicare payment unit, matched primary remittance, and absence of adjustment, withholding, additional insurance or permitted Medicaid member cost sharing unless expressly modeled. Dated membership, financial and classification evidence must be available at the cutoff. QMB Dual enrolled with a covered AHCCCS contractor. For ordinary comparable claims supply the documented applicable subcontract rate without nonstandard terms. Use the included-sharing branch only when a verified separate provider payment already includes the sharing. Medicare-only and ordinary contracted items exclude conflicting special rate arrangements. SNF requires one covered day and the 2026 daily sharing."
+    },
+    {
+      "id": "ne-qmb-june-2017",
+      "title": "Nebraska June 2017 full-sharing predecessor before new limit",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.PayerCrossover.settle",
+      "requirements": [
+        {
+          "source": "payer-usc-2016-qmb",
+          "event": "service"
+        },
+        {
+          "source": "ne-spa-11-27-qmb",
+          "event": "service"
+        },
+        {
+          "source": "ne-spa-11-27-qmb",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [
+        "ne-spa-11-27-transmittal",
+        "ne-oig-a071103168"
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "class",
+        "medicare_allowed",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "additional_insurance",
+        "state_or_contract_amount",
+        "hospital_ratio",
+        "snf_benefit_day",
+        "dvha_review",
+        "part_b_contractual_adjustment",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify service-date QMB coverage, payer category, properly enrolled furnishing provider, single assigned Original Medicare payment unit, matched primary remittance, and absence of adjustment, withholding, additional insurance or permitted Medicaid member cost sharing unless expressly modeled. Dated membership, financial and classification evidence must be available at the cutoff. One ordinary professional claim, documented QMB-only or QMB-plus, with both service and processing in June. The then-effective table selected full Medicare sharing. Excludes other insurance and unusual service categories."
+    },
+    {
+      "id": "ne-qmb-july-2017",
+      "title": "Nebraska July 2017 covered and Medicare-only payment",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.PayerCrossover.settle",
+      "requirements": [
+        {
+          "source": "payer-usc-2016-qmb",
+          "event": "service"
+        },
+        {
+          "source": "ne-spa-17-0007-qmb",
+          "event": "service"
+        },
+        {
+          "source": "ne-provider-bulletin-17-18",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [
+        "ne-spa-11-27-qmb",
+        "ne-oig-a071103168"
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "class",
+        "medicare_allowed",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "additional_insurance",
+        "state_or_contract_amount",
+        "hospital_ratio",
+        "snf_benefit_day",
+        "dvha_review",
+        "part_b_contractual_adjustment",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify service-date QMB coverage, payer category, properly enrolled furnishing provider, single assigned Original Medicare payment unit, matched primary remittance, and absence of adjustment, withholding, additional insurance or permitted Medicaid member cost sharing unless expressly modeled. Dated membership, financial and classification evidence must be available at the cutoff. One Nebraska FFS assigned claim. The third-party payment must be verified on this same unit and have been applied to its sharing. A Medicare-only route requires verified absence of coverage under the state plan."
+    },
+    {
+      "id": "co-qmb-crossover-exceptions",
+      "title": "Colorado comparable, incompatible and expressly exempt crossovers",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.PayerCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "co-spa-14-042-crossover",
+          "event": "service"
+        },
+        {
+          "source": "co-spa-14-042-crossover",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [
+        "co-nf-bulletin-b0000049",
+        "co-oig-a071303189"
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "class",
+        "medicare_allowed",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "additional_insurance",
+        "state_or_contract_amount",
+        "hospital_ratio",
+        "snf_benefit_day",
+        "dvha_review",
+        "part_b_contractual_adjustment",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify service-date QMB coverage, payer category, properly enrolled furnishing provider, single assigned Original Medicare payment unit, matched primary remittance, and absence of adjustment, withholding, additional insurance or permitted Medicaid member cost sharing unless expressly modeled. Dated membership, financial and classification evidence must be available at the cutoff. Ordinary FFS or a verified approved-plan class. For incomplete coding use an inspection of the original submitted crossover, not information missing from the reviewer file. Confirm a freestanding clinic or independent rehabilitation facility, UB-04 and Part B as applicable."
+    },
+    {
+      "id": "co-nf-february-2000-adjustment",
+      "title": "Colorado nursing facility accommodation correction cycle",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.PayerCrossover.settle",
+      "requirements": [
+        {
+          "source": "payer-usc-1999-qmb",
+          "event": "service"
+        },
+        {
+          "source": "co-nf-bulletin-b0000049",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [
+        "co-nf-bulletin-b0000049"
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "class",
+        "medicare_allowed",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "additional_insurance",
+        "state_or_contract_amount",
+        "hospital_ratio",
+        "snf_benefit_day",
+        "dvha_review",
+        "part_b_contractual_adjustment",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify service-date QMB coverage, payer category, properly enrolled furnishing provider, single assigned Original Medicare payment unit, matched primary remittance, and absence of adjustment, withholding, additional insurance or permitted Medicaid member cost sharing unless expressly modeled. Dated membership, financial and classification evidence must be available at the cutoff. December 1999 service with documented nursing facility accommodation and verified inclusion in the February 11, 2000 adjustment cycle. Compare a supplied original gross Medicaid amount with the corrected expected amount for the same unit. February 15 was the announced statement date. Do not infer the amount paid or recovered on any real claim."
+    },
+    {
+      "id": "ri-qmb-inpatient-cost-ratio",
+      "title": "Rhode Island hospital-specific secondary inpatient payment",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.PayerCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ri-spa-25-0015-crossover",
+          "event": "service"
+        },
+        {
+          "source": "ri-spa-25-0015-crossover",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [
+        "ri-spa-21-0016-crossover",
+        "ri-provider-update-feb2021-crossover"
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "class",
+        "medicare_allowed",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "additional_insurance",
+        "state_or_contract_amount",
+        "hospital_ratio",
+        "snf_benefit_day",
+        "dvha_review",
+        "part_b_contractual_adjustment",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify service-date QMB coverage, payer category, properly enrolled furnishing provider, single assigned Original Medicare payment unit, matched primary remittance, and absence of adjustment, withholding, additional insurance or permitted Medicaid member cost sharing unless expressly modeled. Dated membership, financial and classification evidence must be available at the cutoff. Verify inpatient hospital stay subject to Attachment 4.19-A p. 3(p), with admission, discharge and rate applicability within the reviewed December window. Use discharge as service date. Supply the EOHHS-certified ratio for this hospital and period, between zero and one. No third insurance. Fractional-cent results require a verified rounding instruction. The separate 2021 report is linked for investigation."
+    },
+    {
+      "id": "vt-qmb-inpatient-crossover",
+      "title": "Vermont inpatient cost sharing, manual review and exhausted-day Part B credits",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.PayerCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "vt-general-provider-202611",
+          "event": "service"
+        },
+        {
+          "source": "vt-inpatient-crossovers-20261209",
+          "event": "processing"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "class",
+        "medicare_allowed",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "additional_insurance",
+        "state_or_contract_amount",
+        "hospital_ratio",
+        "snf_benefit_day",
+        "dvha_review",
+        "part_b_contractual_adjustment",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify service-date QMB coverage, payer category, properly enrolled furnishing provider, single assigned Original Medicare payment unit, matched primary remittance, and absence of adjustment, withholding, additional insurance or permitted Medicaid member cost sharing unless expressly modeled. Dated membership, financial and classification evidence must be available at the cutoff. December 9, 2026 only. A normal inpatient crossover includes only Medicare-covered sharing. For the Part B ancillary line, verify a full-benefit Medicaid inpatient whose Part A coverage exhausted during the stay, Part B payment and writeoff, both Medicare EOMBs, exhaustion date and billing instructions. FL 54a is a prior-payment field on the separate underlying Medicaid inpatient bill, not another payment. For sharing above $10,000 verify approval, Medicare Attachment Summary Form, EOMB and discharge summary."
+    },
+    {
+      "id": "co-oig-part-b-2011-2012",
+      "title": "Colorado actual OIG Part B sampled-claim table, FY2011–2012",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.PayerCrossover.auditReprice",
+      "requirements": [
+        {
+          "source": "co-oig-a071303189",
+          "event": "audit_period_start"
+        },
+        {
+          "source": "co-oig-a071303189-audit-end",
+          "event": "audit_period_end"
+        }
+      ],
+      "validation_sources": [
+        "co-oig-a071303189",
+        "co-asc-bulletin-2012",
+        "co-spa-14-042-crossover"
+      ],
+      "inputs": [
+        "sample_row"
+      ],
+      "lean_date_arguments": [
+        "audit_period_start",
+        "audit_period_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "The event days bound the entire OIG audit period. The report displays three actual sampled claims in whole dollars and withholds dates, individual identity and QMB subtype. Reproduce the auditors’ allowable comparison; the state disputed their recommendations. The later plan is included as chronology, not authority for repricing these rows."
+    }
+  ]
+}

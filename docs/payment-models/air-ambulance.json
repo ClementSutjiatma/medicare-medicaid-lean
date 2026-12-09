@@ -1,0 +1,215 @@
+{
+  "sources": [
+    {
+      "id": "air-ab02031",
+      "edition": "CMS Air Ambulance Transportation of Deceased Beneficiary, AB-02-031",
+      "issuer": "CMS",
+      "role": "claims rule",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/transmittals/downloads/ab02031.pdf",
+      "sha256": "c11cec933fb3c3cfc8fed30ade79715943ad8bc7546de0b47d1dbf7a95f5c6c5",
+      "pinpoint": "Applies the partial base payment and QL modifier to qualifying post-takeoff, pre-loading deaths; no rural increment or mileage.",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Service year is the modeled review window. This source has a separate evidenced public date and reviewer access date.",
+      "public_by": {
+        "date": "2002-03-07",
+        "evidence": "Dated official publication, OIG report listing or archived public capture."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer captured the linked primary source and verified its content hash."
+      },
+      "issued_on": "2002-03-07",
+      "carrier_effective_on": "2002-03-07",
+      "intermediary_effective_on": "2002-07-01"
+    },
+    {
+      "id": "air-oig-native",
+      "edition": "Medicare claims for air ambulance services, A-09-04-00029",
+      "issuer": "HHS Office of Inspector General",
+      "role": "corroboration",
+      "url": "https://oig.hhs.gov/documents/audit/5485/A-09-04-00029-Complete%20Report.pdf",
+      "sha256": "6fd70617e4624696d2a7866a46fe681b02d69aefc988f05b82f420df826a4438",
+      "pinpoint": "Finding on a specific transport: Noridian already reduced base to the ground equivalent but paid 128 miles at the air rate. OIG calculated $2,845 overpaid. Historical record only.",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Service year is the modeled review window. This source has a separate evidenced public date and reviewer access date.",
+      "public_by": {
+        "date": "2005-07-06",
+        "evidence": "Dated official publication, OIG report listing or archived public capture."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer captured the linked primary source and verified its content hash."
+      },
+      "issued_on": "2005-07-06",
+      "reported_history": {
+        "artifact_date": "2005-07-06",
+        "artifact": "OIG audit A-09-04-00029",
+        "underlying_case": "Specific claim discussed in the report",
+        "observed_ground_equivalent_base": true,
+        "erroneous_air_mileage": 128,
+        "overpayment_dollars": 2845,
+        "linked_2025_claim": false
+      }
+    },
+    {
+      "id": "air-oig-covenant",
+      "edition": "Audit of air ambulance claims paid to Covenant Health System, A-06-06-00046",
+      "issuer": "HHS Office of Inspector General",
+      "role": "corroboration",
+      "url": "https://oig.hhs.gov/documents/audit/4891/A-06-06-00046-Complete%20Report.pdf",
+      "sha256": "e937a4fc63d4a577322ddc06d7537c0bc5c2a98c45d1add0e72d0ffa5f82fd6b",
+      "pinpoint": "CY2002 100-claim sample. Findings included incorrect wing, inappropriate air, excess nearest-hospital mileage, and inaccuracy. Covenant disputed medical necessity and nearest-hospital findings; read comments and OIG response.",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Service year is the modeled review window. This source has a separate evidenced public date and reviewer access date.",
+      "public_by": {
+        "date": "2007-02-15",
+        "evidence": "Dated official publication, OIG report listing or archived public capture."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer captured the linked primary source and verified its content hash."
+      },
+      "issued_on": "2007-02-15",
+      "reported_history": {
+        "artifact_date": "2007-02-15",
+        "artifact": "OIG audit A-06-06-00046",
+        "billed_rotary_furnished_fixed": 1,
+        "mileage_inaccuracy": 3,
+        "nearest_hospital_mileage_finding": 6,
+        "provider_disputed_nearest_and_necessity": true,
+        "linked_2025_claim": false
+      }
+    },
+    {
+      "id": "ambulance-archive-aug7",
+      "edition": "August 7, 2025 captured CMS ambulance ZIP download page",
+      "issuer": "CMS",
+      "role": "corroboration",
+      "url": "https://web.archive.org/web/20250807095148id_/https://www.cms.gov/medicare/payment/fee-schedules/ambulance",
+      "sha256": "3bf4f928516ae6565718319f8665875145dda30611699058e0881598801768b7",
+      "pinpoint": "The historical CMS page linked the ZIP5 download labelled revised August 4. The page identifies the link, not the contents of the July 29 correction or cases paid.",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Service year is the modeled review window. This source has a separate evidenced public date and reviewer access date.",
+      "public_by": {
+        "date": "2025-08-07",
+        "evidence": "Dated official publication, OIG report listing or archived public capture."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer captured the linked primary source and verified its content hash."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-air-ambulance-2025",
+      "title": "Fixed-wing and rotary-wing air ambulance fee schedule and flight event review",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.AirAmbulance.calculate",
+      "requirements": [
+        {
+          "source": "ambulance-ssa1834l",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-cfr414610",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-cfr41040",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-benefit-ch10",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-claims-ch15",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-cr13837",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-afs-2025",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-afs-documentation",
+          "event": "service"
+        },
+        {
+          "source": "therapy-qmb-cr10433",
+          "event": "service"
+        },
+        {
+          "source": "air-ab02031",
+          "event": "service"
+        }
+      ],
+      "source_series": [
+        {
+          "name": "Applicable pickup ZIP5 edition or correction notice",
+          "event": "service",
+          "editions": [
+            "ambulance-zip5-q1-2025",
+            "ambulance-zip5-q2-2025",
+            "ambulance-mln-aug7",
+            "ambulance-zip5-q4-2025"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "ambulance-fcso2025",
+        "air-oig-native",
+        "air-oig-covenant",
+        "ambulance-archive-aug7"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "claim_record",
+        "pickup_record",
+        "geography",
+        "quarter",
+        "hcpcs",
+        "mileage_code",
+        "scenario",
+        "necessity",
+        "hospital",
+        "QL",
+        "region",
+        "beneficiary",
+        "evidence",
+        "passengers",
+        "loaded_thousandths",
+        "approved_thousandths",
+        "urban_base_cents",
+        "rural_base_cents",
+        "urban_mile_cents",
+        "rural_mile_cents",
+        "base_charge_cents",
+        "mileage_charge_cents",
+        "remaining_deductible_cents"
+      ],
+      "scope": "Assigned CY2025 Original Medicare air ambulance, four code rows in 109 carrier/localities, loaded statute mileage, rural base and all-mile effect, paired wing codes, nearer hospital mileage limit, QL/death and weather timelines, cost sharing and QMB. Ground sufficiency holds both air components pending ground-equivalent pricing. Conflicting MAC prices and absent July corrected pickup proof hold."
+    }
+  ]
+}

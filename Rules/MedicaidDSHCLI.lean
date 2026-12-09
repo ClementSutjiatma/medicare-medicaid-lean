@@ -1,5 +1,6 @@
 import Lean.Data.Json
 import Rules.MedicaidDSH
+import Rules.NationalDSH
 
 open Lean Rules.MedicaidDSH Rules.SourceTime
 
@@ -20,6 +21,19 @@ private def texasRow (data : Json) (table ccn : String) : Except String Json := 
   | .ok row => return row
   | .error _ => throw "This CCN has no verified row in the selected release."
 
+private def publishedNationalRow (r : Rules.NationalDSH.Row) : Json :=
+  Json.mkObj [("ccn",r.ccn),("provider_jurisdiction",r.state),("federal_roster_year",toJson r.year),
+    ("published_yyyymmdd",toJson r.published),("total_inpatient_days",toJson r.inpatient),
+    ("medicare_part_a_ssi_days",toJson r.ssi),("ssi_percent_basis_points",toJson r.basisPoints),
+    ("national_days_threshold",toJson r.dayThreshold),("national_percent_threshold_basis_points",toJson r.percentThreshold),
+    ("qualifies_by_days",toJson r.byDays),("qualifies_by_percent",toJson r.byPercentage),("qualifies",toJson (Rules.NationalDSH.qualifies r))]
+
+private def nationalSelection (args : List String) : Except String Json := do
+  let [y,m,d,cutoff,ccn,state] := args | throw "Supply the state rate-year start, CCN and provider jurisdiction."
+  let row ← Rules.NationalDSH.lookup ⟨← date3 y m d⟩ ⟨← iso cutoff⟩ ccn state
+  return Json.mkObj [("status","published_national_exception_decision"),("hospital_limit_decision","requires_separate_rate_year_authority"),
+    ("published_exception_row",publishedNationalRow row)]
+
 private def limits (method : String) (data : Json) (args : List String) : Except String Json := do
   let [sy,sm,sd,ey,em,ed,cutoff,ccn,ex,authority,ledger,agreed,pc,pr,sc,smr,sor,uc,ur,s1011,pay] := args
     | throw "Supply the hospital, dated records and reconciled cost and payment components."
@@ -36,6 +50,12 @@ private def limits (method : String) (data : Json) (args : List String) : Except
         let known ← record authority
         if known > asOf then throw "The annual determination was unavailable by the cutoff."
         pure (some (ex == "yes"),Json.null)
+    | "medicaid-dsh-national-roster-limit" => do
+        let [payer,route,proof] := authority.splitOn "@" | throw "Supply payer jurisdiction, verified ordinary program route and dated authority."
+        if !Rules.NationalDSH.ordinaryPayer payer || route != "ordinary-approved-dsh" || (← record proof) > asOf then
+          throw "Verify an applicable ordinary state or DC hospital DSH route, eligible provider and dated state-plan evidence."
+        let row ← Rules.NationalDSH.lookup ⟨first⟩ ⟨asOf⟩ ccn ex
+        pure (some (Rules.NationalDSH.qualifies row),publishedNationalRow row)
     | _ => do
         let year := if method == "tx-medicaid-dsh-fy2022-limit" then 2022 else 2023
         if first != (year-1)*10000+1001 || last != year*10000+930 ||
@@ -105,6 +125,7 @@ def runMedicaidDSH (args : List String) : IO Unit := do
   let out : Except String Json := do
     let data ← data
     match args with
+    | "medicaid-dsh-national-exception" :: tail => nationalSelection tail
     | "medicaid-dsh-audit-clocks" :: tail => clockReport tail
     | "tx-medicaid-dsh-fy2022-published-audit" :: tail => publishedAudit data tail
     | "medicaid-dsh-uninsured-hospital-service" :: tail => coverage tail

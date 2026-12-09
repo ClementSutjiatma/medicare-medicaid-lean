@@ -6588,5 +6588,1611 @@
         "remaining_deductible_cents": "0"
       }
     }
+  },
+  "az-qmb-state-ffs": {
+    "events": {
+      "service": "2026-12-03",
+      "processing": "2026-12-04"
+    },
+    "examples": {
+      "state FFS comparable service": {
+        "program": "az-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "comparable",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "8500",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "QMB only Medicare service": {
+        "program": "az-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "medicare-only",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "az-qmb-contractor": {
+    "events": {
+      "service": "2026-12-03",
+      "processing": "2026-12-04"
+    },
+    "examples": {
+      "contracted office": {
+        "program": "az-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "comparable",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "8500",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "contract includes sharing": {
+        "program": "az-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "contract-payment-includes-sharing",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "Medicare-only": {
+        "program": "az-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "medicare-only",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "covered SNF day 21": {
+        "program": "az-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "covered-part-a-snf-day",
+        "medicare_allowed": "61700",
+        "medicare_paid": "40000",
+        "deductible": "0",
+        "coinsurance": "21700",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "35000",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "21",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "ne-qmb-june-2017": {
+    "events": {
+      "service": "2017-06-28",
+      "processing": "2017-06-30"
+    },
+    "examples": {
+      "same claim before July": {
+        "program": "ne-qmb-plus",
+        "coverage_from": "2017-01-01",
+        "coverage_through": "2017-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "comparable",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "7500",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "ne-qmb-july-2017": {
+    "events": {
+      "service": "2017-07-01",
+      "processing": "2017-07-10"
+    },
+    "examples": {
+      "fee below Medicare": {
+        "program": "ne-qmb-plus",
+        "coverage_from": "2017-01-01",
+        "coverage_through": "2017-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "comparable",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "7500",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "both primary payers credited": {
+        "program": "ne-qmb-plus",
+        "coverage_from": "2017-01-01",
+        "coverage_through": "2017-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "comparable",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "400",
+        "state_or_contract_amount": "9300",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "Medicare-only": {
+        "program": "ne-qmb-plus",
+        "coverage_from": "2017-01-01",
+        "coverage_through": "2017-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "medicare-only",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "co-qmb-crossover-exceptions": {
+    "events": {
+      "service": "2026-12-03",
+      "processing": "2026-12-04"
+    },
+    "examples": {
+      "comparable": {
+        "program": "co-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "comparable",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "8500",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "certified incompatible methodology": {
+        "program": "co-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "verified-incompatible-allowance",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "original claim lacks HCPCS detail": {
+        "program": "co-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "original-crossover-lacks-detail-coding",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "freestanding FQHC": {
+        "program": "co-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "ub04-freestanding-fqhc-part-b",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "8500",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "nursing facility Part B": {
+        "program": "co-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "ub04-nursing-facility-part-b",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "8500",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "Medicare-only": {
+        "program": "co-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "medicare-only",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "co-nf-february-2000-adjustment": {
+    "events": {
+      "service": "1999-12-15",
+      "processing": "2000-02-11"
+    },
+    "examples": {
+      "illustrative overpayment": {
+        "program": "co-qmb-plus",
+        "coverage_from": "1999-01-01",
+        "coverage_through": "1999-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "nf-accommodation",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "8500",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "2000"
+      },
+      "no observed prior payment": {
+        "program": "co-qmb-plus",
+        "coverage_from": "1999-01-01",
+        "coverage_through": "1999-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "nf-accommodation",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "8000",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "ri-qmb-inpatient-cost-ratio": {
+    "events": {
+      "service": "2026-12-03",
+      "processing": "2026-12-04"
+    },
+    "examples": {
+      "illustrative 37 percent ratio": {
+        "program": "ri-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "inpatient-cost-report-ratio",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "37/100",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "illustrative 62 percent ratio": {
+        "program": "ri-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "inpatient-cost-report-ratio",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "62/100",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "vt-qmb-inpatient-crossover": {
+    "events": {
+      "service": "2026-12-09",
+      "processing": "2026-12-09"
+    },
+    "examples": {
+      "ordinary covered sharing": {
+        "program": "vt-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "inpatient-crossover",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "exact threshold": {
+        "program": "vt-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "inpatient-crossover",
+        "medicare_allowed": "3800000",
+        "medicare_paid": "2800000",
+        "deductible": "0",
+        "coinsurance": "1000000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "above threshold approved": {
+        "program": "vt-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "inpatient-crossover",
+        "medicare_allowed": "3800001",
+        "medicare_paid": "2800000",
+        "deductible": "0",
+        "coinsurance": "1000001",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "approved-with-support",
+        "part_b_contractual_adjustment": "0",
+        "observed_medicaid": "unknown"
+      },
+      "ancillary after exhaustion": {
+        "program": "vt-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-claim",
+        "classification_record": "2026-12-09/synthetic-provider-rate-classification",
+        "facts_verified": "yes",
+        "class": "part-b-ancillary-after-a-exhaustion",
+        "medicare_allowed": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "additional_insurance": "0",
+        "state_or_contract_amount": "unknown",
+        "hospital_ratio": "unknown",
+        "snf_benefit_day": "unknown",
+        "dvha_review": "not-required",
+        "part_b_contractual_adjustment": "3000",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "co-oig-part-b-2011-2012": {
+    "events": {
+      "audit_period_start": "2010-10-01",
+      "audit_period_end": "2012-09-30"
+    },
+    "examples": {
+      "published claim A": {
+        "sample_row": "A"
+      },
+      "published claim B": {
+        "sample_row": "B"
+      },
+      "published claim C": {
+        "sample_row": "C"
+      }
+    }
+  },
+  "medicare-air-ambulance-2025": {
+    "events": {
+      "service": "2025-10-10"
+    },
+    "examples": {
+      "fixed wing capped nearer hospital miles": {
+        "claim_record": "2025-10-15/aviation-log",
+        "pickup_record": "2025-10-24/ZIP5",
+        "geography": "published-ZIP5",
+        "quarter": "4",
+        "hcpcs": "A0430",
+        "mileage_code": "A0435",
+        "scenario": "loaded",
+        "necessity": "air-required",
+        "hospital": "eligible-acute",
+        "QL": "none",
+        "region": "super-rural",
+        "beneficiary": "qmb",
+        "evidence": "verified-flight",
+        "passengers": "1",
+        "loaded_thousandths": "120000",
+        "approved_thousandths": "90010",
+        "urban_base_cents": "368179",
+        "rural_base_cents": "552268",
+        "urban_mile_cents": "1075",
+        "rural_mile_cents": "1613",
+        "base_charge_cents": "1000000",
+        "mileage_charge_cents": "400000",
+        "remaining_deductible_cents": "0"
+      },
+      "ground equivalent required": {
+        "claim_record": "2025-10-15/aviation-log",
+        "pickup_record": "2025-10-24/ZIP5",
+        "geography": "published-ZIP5",
+        "quarter": "4",
+        "hcpcs": "A0430",
+        "mileage_code": "A0435",
+        "scenario": "loaded",
+        "necessity": "ground-sufficient",
+        "hospital": "eligible-acute",
+        "QL": "none",
+        "region": "super-rural",
+        "beneficiary": "qmb",
+        "evidence": "verified-flight",
+        "passengers": "1",
+        "loaded_thousandths": "120000",
+        "approved_thousandths": "90010",
+        "urban_base_cents": "368179",
+        "rural_base_cents": "552268",
+        "urban_mile_cents": "1075",
+        "rural_mile_cents": "1613",
+        "base_charge_cents": "1000000",
+        "mileage_charge_cents": "400000",
+        "remaining_deductible_cents": "0"
+      },
+      "post-takeoff preloading death": {
+        "claim_record": "2025-10-15/aviation-log",
+        "pickup_record": "2025-10-24/ZIP5",
+        "geography": "published-ZIP5",
+        "quarter": "4",
+        "hcpcs": "A0430",
+        "mileage_code": "none",
+        "scenario": "posttakeoff-preload-death",
+        "necessity": "air-required",
+        "hospital": "eligible-acute",
+        "QL": "QL",
+        "region": "super-rural",
+        "beneficiary": "qmb",
+        "evidence": "verified-flight",
+        "passengers": "1",
+        "loaded_thousandths": "0",
+        "approved_thousandths": "0",
+        "urban_base_cents": "368179",
+        "rural_base_cents": "552268",
+        "urban_mile_cents": "1075",
+        "rural_mile_cents": "1613",
+        "base_charge_cents": "1000000",
+        "mileage_charge_cents": "0",
+        "remaining_deductible_cents": "0"
+      }
+    }
+  },
+  "medicaid-dsh-national-exception": {
+    "events": {
+      "rate_year_start": "2025-07-01"
+    },
+    "examples": {
+      "both measures": {
+        "ccn": "330059",
+        "provider_jurisdiction": "NY"
+      },
+      "SSI days alone": {
+        "ccn": "450021",
+        "provider_jurisdiction": "TX"
+      },
+      "leading-zero CCN": {
+        "ccn": "010001",
+        "provider_jurisdiction": "AL"
+      },
+      "American Samoa published nonqualifier": {
+        "ccn": "640001",
+        "provider_jurisdiction": "AS"
+      }
+    }
+  },
+  "medicaid-dsh-national-roster-limit": {
+    "events": {
+      "rate_year_start": "2025-07-01",
+      "rate_year_end": "2026-06-30"
+    },
+    "examples": {
+      "NY higher legacy amount": {
+        "ccn": "330059",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "20000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000",
+        "provider_jurisdiction": "NY",
+        "payer_route_and_source": "NY@ordinary-approved-dsh@2026-12-09/synthetic-NY-route"
+      },
+      "qualifier selects higher primary amount": {
+        "ccn": "450021",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "85000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000",
+        "provider_jurisdiction": "TX",
+        "payer_route_and_source": "TX@ordinary-approved-dsh@2026-12-09/synthetic-approved-route"
+      },
+      "ordinary hospital without secondary counterfactual": {
+        "ccn": "010001",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "unreported",
+        "secondary_medicaid_revenue_cents": "unreported",
+        "secondary_other_revenue_cents": "unreported",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000",
+        "provider_jurisdiction": "AL",
+        "payer_route_and_source": "AL@ordinary-approved-dsh@2026-12-09/synthetic-AL-route"
+      },
+      "separately verified out-of-state provider": {
+        "ccn": "450021",
+        "ledger_source": "2026-12-09/synthetic-finalized-hospital-ledger",
+        "reconciled": "yes",
+        "primary_cost_cents": "100000",
+        "primary_revenue_cents": "80000",
+        "secondary_cost_cents": "50000",
+        "secondary_medicaid_revenue_cents": "10000",
+        "secondary_other_revenue_cents": "20000",
+        "uninsured_cost_cents": "90000",
+        "uninsured_receipts_cents": "5000",
+        "section1011_cents": "1500",
+        "dsh_paid_cents": "110000",
+        "provider_jurisdiction": "TX",
+        "payer_route_and_source": "OK@ordinary-approved-dsh@2026-12-09/synthetic-out-of-state-route"
+      }
+    }
+  },
+  "medicaid-military-hcbs-relocation-2030": {
+    "events": {
+      "decision": "2030-12-01"
+    },
+    "examples": {
+      "listed dependent with hearing open": {
+        "evidence_mode": "prospective-stipulation",
+        "record": "2026-12-09/illustrative-future-facts",
+        "origin": "TX",
+        "destination": "CO",
+        "relocated_on": "2030-07-15",
+        "member": "defined-dependent-moving-with-active-member",
+        "last_active_on": "not-applicable",
+        "enrollment": "a10AiiVI-if-hcbs",
+        "at_relocation": "on-defined-list",
+        "residency_election": "no-opt-out",
+        "list_action": "slot-assessed-denied-hearing-open",
+        "assistance": "unknown"
+      },
+      "hearing exhausted, ordinary residency opt-out": {
+        "evidence_mode": "prospective-stipulation",
+        "record": "2026-12-09/illustrative-future-facts",
+        "origin": "TX",
+        "destination": "CO",
+        "relocated_on": "2030-07-15",
+        "member": "defined-dependent-moving-with-active-member",
+        "last_active_on": "not-applicable",
+        "enrollment": "a10AiiVI-if-hcbs",
+        "at_relocation": "on-defined-list",
+        "residency_election": "voluntary-opt-out",
+        "list_action": "slot-assessed-denied-hearing-exhausted",
+        "assistance": "unknown"
+      },
+      "former member beyond twelve months": {
+        "evidence_mode": "prospective-stipulation",
+        "record": "2026-12-09/illustrative-future-facts",
+        "origin": "TX",
+        "destination": "CO",
+        "relocated_on": "2030-07-15",
+        "member": "former-service-move",
+        "last_active_on": "2029-11-30",
+        "enrollment": "a10AiiVI-if-hcbs",
+        "at_relocation": "on-defined-list",
+        "residency_election": "no-opt-out",
+        "list_action": "slot-assessed-denied-hearing-open",
+        "assistance": "unknown"
+      },
+      "former member after documented move, covered service": {
+        "evidence_mode": "prospective-stipulation",
+        "record": "2026-12-09/illustrative-future-facts",
+        "origin": "TX",
+        "destination": "CO",
+        "relocated_on": "2030-07-15",
+        "member": "former-service-move",
+        "last_active_on": "2030-08-01",
+        "enrollment": "enrolled",
+        "at_relocation": "receiving-defined-hcbs",
+        "residency_election": "no-opt-out",
+        "list_action": "slot-assessed-denied-hearing-open",
+        "assistance": "furnished-covered-by-origin-available-and-guidance-satisfied"
+      }
+    }
+  },
+  "medicaid-dsh-2026-modified-hospital-limit": {
+    "events": {
+      "rate_year_start": "2026-07-01",
+      "rate_year_end": "2027-06-30"
+    },
+    "examples": {
+      "pooled secondary deficit, forecast": {
+        "ccn": "010001",
+        "ledger_basis": "estimate",
+        "all_dated_classifications_reconciled": "yes",
+        "ledger_record": "2026-12-09/synthetic-verified-forecast",
+        "primary_cost_cents": "100000",
+        "primary_medicaid_cents": "80000",
+        "primary_medicare_applicable_plan_cents": "3000",
+        "uninsured_cost_cents": "70000",
+        "uninsured_payments_cents": "10000",
+        "section1011_cents": "2000",
+        "dsh_paid_cents": "50000",
+        "secondary_service_pools": "m@medicare@120000@10000@60000,n@no-fault@35000@5000@55000,w@workers-comp@20000@5000@10000,g@group-health-only@90000@0@0,x@medicaid-not-payer@30000@0@0"
+      },
+      "net secondary surplus, forecast": {
+        "ccn": "010001",
+        "ledger_basis": "estimate",
+        "all_dated_classifications_reconciled": "yes",
+        "ledger_record": "2026-12-09/synthetic-verified-forecast",
+        "primary_cost_cents": "100000",
+        "primary_medicaid_cents": "80000",
+        "primary_medicare_applicable_plan_cents": "3000",
+        "uninsured_cost_cents": "70000",
+        "uninsured_payments_cents": "10000",
+        "section1011_cents": "2000",
+        "dsh_paid_cents": "50000",
+        "secondary_service_pools": "m@medicare@10000@1000@50000,g@group-health-only@90000@0@0"
+      },
+      "liability including self-insured": {
+        "ccn": "010001",
+        "ledger_basis": "estimate",
+        "all_dated_classifications_reconciled": "yes",
+        "ledger_record": "2026-12-09/synthetic-verified-forecast",
+        "primary_cost_cents": "100000",
+        "primary_medicaid_cents": "80000",
+        "primary_medicare_applicable_plan_cents": "3000",
+        "uninsured_cost_cents": "70000",
+        "uninsured_payments_cents": "10000",
+        "section1011_cents": "2000",
+        "dsh_paid_cents": "50000",
+        "secondary_service_pools": "l@self-insured-liability@30000@1000@15000"
+      }
+    }
+  },
+  "medicaid-dsh-2026-prior-year-increase": {
+    "events": {
+      "rate_year_start": "2022-10-01",
+      "rate_year_end": "2023-09-30",
+      "state_action": "2026-12-02"
+    },
+    "examples": {
+      "requested increase fits both limits": {
+        "ccn": "010001",
+        "ledger_basis": "actual",
+        "all_dated_classifications_reconciled": "yes",
+        "ledger_record": "2026-12-09/synthetic-finalized-cost-report",
+        "primary_cost_cents": "100000",
+        "primary_medicaid_cents": "80000",
+        "primary_medicare_applicable_plan_cents": "3000",
+        "uninsured_cost_cents": "70000",
+        "uninsured_payments_cents": "10000",
+        "section1011_cents": "2000",
+        "dsh_paid_cents": "50000",
+        "secondary_service_pools": "m@medicare@120000@10000@60000,n@no-fault@35000@5000@55000,w@workers-comp@20000@5000@10000,g@group-health-only@90000@0@0,x@medicaid-not-payer@30000@0@0",
+        "state_authority_record": "2026-12-09/synthetic-verified-prior-authority",
+        "state_elected": "yes",
+        "verified_federal_basis": "yes",
+        "federal_allotment_cents": "2000000",
+        "already_charged_federal_cents": "1900000",
+        "requested_total_payment_cents": "40000",
+        "requested_verified_federal_charge_cents": "24000",
+        "state_plan_route": "existing-approved",
+        "approval_request_date": "unknown",
+        "audit_submission_deadline": "unknown",
+        "cms_approval_date": "unknown"
+      },
+      "federal headroom insufficient": {
+        "ccn": "010001",
+        "ledger_basis": "actual",
+        "all_dated_classifications_reconciled": "yes",
+        "ledger_record": "2026-12-09/synthetic-finalized-cost-report",
+        "primary_cost_cents": "100000",
+        "primary_medicaid_cents": "80000",
+        "primary_medicare_applicable_plan_cents": "3000",
+        "uninsured_cost_cents": "70000",
+        "uninsured_payments_cents": "10000",
+        "section1011_cents": "2000",
+        "dsh_paid_cents": "50000",
+        "secondary_service_pools": "m@medicare@120000@10000@60000,n@no-fault@35000@5000@55000,w@workers-comp@20000@5000@10000,g@group-health-only@90000@0@0,x@medicaid-not-payer@30000@0@0",
+        "state_authority_record": "2026-12-09/synthetic-verified-prior-authority",
+        "state_elected": "yes",
+        "verified_federal_basis": "yes",
+        "federal_allotment_cents": "2000000",
+        "already_charged_federal_cents": "1980000",
+        "requested_total_payment_cents": "40000",
+        "requested_verified_federal_charge_cents": "24000",
+        "state_plan_route": "existing-approved",
+        "approval_request_date": "unknown",
+        "audit_submission_deadline": "unknown",
+        "cms_approval_date": "unknown"
+      },
+      "timely approved retroactive modification": {
+        "ccn": "010001",
+        "ledger_basis": "actual",
+        "all_dated_classifications_reconciled": "yes",
+        "ledger_record": "2026-12-09/synthetic-finalized-cost-report",
+        "primary_cost_cents": "100000",
+        "primary_medicaid_cents": "80000",
+        "primary_medicare_applicable_plan_cents": "3000",
+        "uninsured_cost_cents": "70000",
+        "uninsured_payments_cents": "10000",
+        "section1011_cents": "2000",
+        "dsh_paid_cents": "50000",
+        "secondary_service_pools": "m@medicare@120000@10000@60000,n@no-fault@35000@5000@55000,w@workers-comp@20000@5000@10000,g@group-health-only@90000@0@0,x@medicaid-not-payer@30000@0@0",
+        "state_authority_record": "2026-12-09/synthetic-verified-prior-authority",
+        "state_elected": "yes",
+        "verified_federal_basis": "yes",
+        "federal_allotment_cents": "2000000",
+        "already_charged_federal_cents": "1900000",
+        "requested_total_payment_cents": "40000",
+        "requested_verified_federal_charge_cents": "24000",
+        "state_plan_route": "retroactive-modification",
+        "approval_request_date": "2026-09-22",
+        "audit_submission_deadline": "2026-11-30",
+        "cms_approval_date": "2026-11-29"
+      }
+    }
+  },
+  "medicaid-dsh-2026-prior-state-recovery": {
+    "events": {
+      "rate_year_start": "2022-10-01",
+      "state_action": "2026-12-02"
+    },
+    "examples": {
+      "provider already paid consistently with October 2021 law": {
+        "already_paid": "yes",
+        "qualifies_for_described_prior_year": "yes",
+        "consistent_with_oct2021_limit": "yes",
+        "prior_payment_and_state_recovery_record": "2026-12-09/synthetic-prior-limit-and-qualifying-year-verification"
+      }
+    }
+  },
+  "ak-qmb-hospital-exception": {
+    "events": {
+      "service": "2026-12-03",
+      "claim_submission": "2026-12-04"
+    },
+    "examples": {
+      "inpatient gap": {
+        "program": "ak-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "inpatient-hospital-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "9000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "outpatient Medicare equals state": {
+        "program": "ak-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "outpatient-hospital-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "8000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "outpatient sharing cap": {
+        "program": "ak-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "outpatient-hospital-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "11500",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "de-qmb-plan-crossover": {
+    "events": {
+      "service": "2026-12-03",
+      "claim_submission": "2026-12-04"
+    },
+    "examples": {
+      "covered professional": {
+        "program": "de-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "office-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "8500",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "zero responsibility denied": {
+        "program": "de-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "office-B",
+        "medicare_approved": "8000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "0",
+        "same_unit_state_allowance": "8800",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "zero inpatient": {
+        "program": "de-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "inpatient-hospital-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "7000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "Medicare-only": {
+        "program": "de-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "verified-medicare-only-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "unknown",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "de-qmb-outpatient-upl": {
+    "events": {
+      "service": "2026-12-03",
+      "claim_submission": "2026-12-04"
+    },
+    "examples": {
+      "positive payment excluded from UPL": {
+        "program": "de-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "outpatient-hospital-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "9300",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "zero payment excluded from UPL": {
+        "program": "de-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "outpatient-hospital-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "7800",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "id-qmb-december-2015": {
+    "events": {
+      "service": "2015-12-02",
+      "claim_submission": "2015-12-03"
+    },
+    "examples": {
+      "QMB-plus SNF exceeds sharing": {
+        "program": "id-qmb-plus",
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2015-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "covered-SNF-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "11500",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "QMB-only SNF unstarred": {
+        "program": "id-qmb-only",
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2015-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "covered-SNF-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "11500",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "plus SNF Medicare exceeds rate": {
+        "program": "id-qmb-plus",
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2015-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "covered-SNF-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "7000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "QMB-only office": {
+        "program": "id-qmb-only",
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2015-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "office-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "8500",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "QMB-plus office": {
+        "program": "id-qmb-plus",
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2015-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "office-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "8500",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "unstarred hospital": {
+        "program": "id-qmb-plus",
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2015-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "inpatient-hospital-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "unknown",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "nv-qmb-fee-limits": {
+    "events": {
+      "service": "2026-12-03",
+      "claim_submission": "2026-12-04"
+    },
+    "examples": {
+      "ordinary office": {
+        "program": "nv-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "office-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "9000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "confirmed no state rate": {
+        "program": "nv-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "verified-no-established-rate-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "unknown",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "Medicare-only": {
+        "program": "nv-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "verified-medicare-only-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "unknown",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "nv-qmb-inpatient-psychiatric": {
+    "events": {
+      "service": "2026-12-03",
+      "claim_submission": "2026-12-04"
+    },
+    "examples": {
+      "deductible cap": {
+        "program": "nv-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "freestanding-psychiatric-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "1000",
+        "coinsurance": "1000",
+        "same_unit_state_allowance": "11000",
+        "age": "21",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "limited gap age 64": {
+        "program": "nv-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "freestanding-psychiatric-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "1000",
+        "coinsurance": "1000",
+        "same_unit_state_allowance": "8400",
+        "age": "64",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "zero excess Medicare": {
+        "program": "nv-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "freestanding-psychiatric-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "1000",
+        "coinsurance": "1000",
+        "same_unit_state_allowance": "7900",
+        "age": "40",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "sd-qmb-office": {
+    "events": {
+      "service": "2026-12-03",
+      "claim_submission": "2026-12-04"
+    },
+    "examples": {
+      "office shares paid in full": {
+        "program": "sd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "office-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "same_unit_state_allowance": "unknown",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "sd-qmb-snf-daily": {
+    "events": {
+      "service": "2026-12-03",
+      "claim_submission": "2026-12-04"
+    },
+    "examples": {
+      "day 21": {
+        "program": "sd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "covered-SNF-A",
+        "medicare_approved": "61700",
+        "medicare_paid": "40000",
+        "deductible": "0",
+        "coinsurance": "21700",
+        "same_unit_state_allowance": "unknown",
+        "age": "unknown",
+        "benefit_day": "21",
+        "observed_medicaid": "unknown"
+      },
+      "day 100": {
+        "program": "sd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "covered-SNF-A",
+        "medicare_approved": "71700",
+        "medicare_paid": "50000",
+        "deductible": "0",
+        "coinsurance": "21700",
+        "same_unit_state_allowance": "unknown",
+        "age": "unknown",
+        "benefit_day": "100",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "sd-qmb-drg-reconciliation": {
+    "events": {
+      "service": "2026-12-03",
+      "claim_submission": "2026-12-04"
+    },
+    "examples": {
+      "DRG exceeds Medicare by 500 dollars": {
+        "program": "sd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "verified-DRG-inpatient-A",
+        "medicare_approved": "450000",
+        "medicare_paid": "250000",
+        "deductible": "173600",
+        "coinsurance": "26400",
+        "same_unit_state_allowance": "300000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "large DRG gap capped": {
+        "program": "sd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "verified-DRG-inpatient-A",
+        "medicare_approved": "450000",
+        "medicare_paid": "250000",
+        "deductible": "173600",
+        "coinsurance": "26400",
+        "same_unit_state_allowance": "500000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "Medicare higher than state": {
+        "program": "sd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "verified-DRG-inpatient-A",
+        "medicare_approved": "450000",
+        "medicare_paid": "250000",
+        "deductible": "173600",
+        "coinsurance": "26400",
+        "same_unit_state_allowance": "240000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "equal amounts not specified": {
+        "program": "sd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "verified-DRG-inpatient-A",
+        "medicare_approved": "450000",
+        "medicare_paid": "250000",
+        "deductible": "173600",
+        "coinsurance": "26400",
+        "same_unit_state_allowance": "250000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "unknown"
+      },
+      "instruction exceeds actual sharing": {
+        "program": "sd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-coverage",
+        "remittance_record": "2026-12-09/synthetic-remittance",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "verified-DRG-inpatient-A",
+        "medicare_approved": "270000",
+        "medicare_paid": "250000",
+        "deductible": "0",
+        "coinsurance": "20000",
+        "same_unit_state_allowance": "300000",
+        "age": "unknown",
+        "benefit_day": "unknown",
+        "observed_medicaid": "42000"
+      }
+    }
+  },
+  "nv-hospital-crossover-reprocessing-2864": {
+    "events": {
+      "original_processing": "2021-11-15"
+    },
+    "examples": {
+      "underpaid outpatient fits published criteria": {
+        "claim_class": "outpatient-crossover",
+        "medicaid_allowed": "5000",
+        "medicare_sharing": "2000",
+        "original_medicaid_paid": "500",
+        "remittance_record": "2021-11-15/synthetic-original-RA",
+        "facts_verified": "yes"
+      },
+      "inpatient paid at cap excluded": {
+        "claim_class": "inpatient-crossover",
+        "medicaid_allowed": "5000",
+        "medicare_sharing": "2000",
+        "original_medicaid_paid": "2000",
+        "remittance_record": "2021-11-15/synthetic-original-RA",
+        "facts_verified": "yes"
+      },
+      "equal state allowance excluded": {
+        "claim_class": "inpatient-crossover",
+        "medicaid_allowed": "2000",
+        "medicare_sharing": "2000",
+        "original_medicaid_paid": "500",
+        "remittance_record": "2021-11-15/synthetic-original-RA",
+        "facts_verified": "yes"
+      },
+      "other claim type excluded": {
+        "claim_class": "other-claim",
+        "medicaid_allowed": "5000",
+        "medicare_sharing": "2000",
+        "original_medicaid_paid": "500",
+        "remittance_record": "2021-11-15/synthetic-original-RA",
+        "facts_verified": "yes"
+      }
+    }
   }
 }

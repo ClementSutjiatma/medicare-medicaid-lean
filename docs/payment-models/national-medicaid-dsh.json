@@ -1,0 +1,597 @@
+{
+  "sources": [
+    {
+      "id": "cms-dsh-national-release-directory",
+      "url": "https://www.medicaid.gov/sites/default/files/2025-09/dsh-exception-list-updated.json",
+      "sha256": "a2d04686e00679024512d87118b77dc28a6173cccf162b423b0a5c9d1221380e",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "National Medicaid DSH exception list directory",
+      "role": "federal_provider_data_release",
+      "pinpoint": "Drupal table 162456 on the federal Medicaid DSH page links five original Excel releases and gives a publication date for each.",
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2026-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Select the list using the first day of the Medicaid state plan rate year. CMS publication and direct reviewer access are separately evidenced.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The program directory delivered these exact bytes by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 verified this publicly served original on this date."
+      }
+    },
+    {
+      "id": "cms-national-dsh-exceptions-fy2022",
+      "url": "https://www.medicaid.gov/medicaid/downloads/october-2021-exception-list.xlsx",
+      "sha256": "26be30e2708061cf8b90adc695324ab7846ac5e875cfbef0297528726da9b5aa",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "October 1, 2021 Medicaid DSH annual exception list, FY2022",
+      "role": "federal_provider_data_release",
+      "pinpoint": "All three tabs, 6,024 distinct CCNs. National thresholds are 7,041 days and 11.85%. Ranked sheets independently reproduce the comprehensive decisions.",
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2022-10-01",
+      "effective_from": "2021-10-01",
+      "effective_until": "2022-10-01",
+      "window_note": "Select the list using the first day of the Medicaid state plan rate year. CMS publication and direct reviewer access are separately evidenced.",
+      "public_by": {
+        "date": "2024-04-05",
+        "evidence": "CMS lists this edition, its original workbook link and the date it published that edition. Exact project byte retrieval is recorded separately."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 verified this publicly served original on this date."
+      },
+      "national_counts": {
+        "year": 2022,
+        "total": 6024,
+        "qualifying": 333,
+        "thresholds": [
+          7041,
+          1185
+        ],
+        "jurisdictions": {
+          "AK": 25,
+          "AL": 107,
+          "AR": 100,
+          "AZ": 106,
+          "CA": 403,
+          "CO": 104,
+          "CT": 41,
+          "DC": 13,
+          "DE": 15,
+          "FL": 251,
+          "GA": 162,
+          "GU": 2,
+          "HI": 26,
+          "IA": 121,
+          "ID": 51,
+          "IL": 205,
+          "IN": 167,
+          "KS": 151,
+          "KY": 116,
+          "LA": 203,
+          "MA": 98,
+          "MD": 59,
+          "ME": 38,
+          "MI": 161,
+          "MN": 142,
+          "MO": 141,
+          "MP": 1,
+          "MS": 107,
+          "MT": 67,
+          "NC": 131,
+          "ND": 49,
+          "NE": 97,
+          "NH": 30,
+          "NJ": 96,
+          "NM": 54,
+          "NV": 57,
+          "NY": 200,
+          "OH": 232,
+          "OK": 148,
+          "OR": 62,
+          "PA": 225,
+          "PR": 59,
+          "RI": 14,
+          "SC": 84,
+          "SD": 59,
+          "TN": 137,
+          "TX": 587,
+          "UT": 57,
+          "VA": 105,
+          "VI": 2,
+          "VT": 16,
+          "WA": 105,
+          "WI": 143,
+          "WV": 63,
+          "WY": 29
+        }
+      },
+      "reported_history": {
+        "official_publication": "2024-04-05",
+        "state_plan_rate_year_start_from": "2021-10-01",
+        "state_plan_rate_year_start_before": "2022-10-01"
+      }
+    },
+    {
+      "id": "cms-national-dsh-exceptions-fy2023",
+      "url": "https://www.medicaid.gov/medicaid/downloads/october-2022-exception-list.xlsx",
+      "sha256": "eb7139878980e7320eeac9b485bebd6999ffc7281d12daf06ba42e0a4c164b9f",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "October 1, 2022 Medicaid DSH annual exception list, FY2023",
+      "role": "federal_provider_data_release",
+      "pinpoint": "All three tabs, 6,008 distinct CCNs. National thresholds are 6,806 days and 10.89%. Ranked sheets independently reproduce the comprehensive decisions.",
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2023-10-01",
+      "effective_from": "2022-10-01",
+      "effective_until": "2023-10-01",
+      "window_note": "Select the list using the first day of the Medicaid state plan rate year. CMS publication and direct reviewer access are separately evidenced.",
+      "public_by": {
+        "date": "2024-04-05",
+        "evidence": "CMS lists this edition, its original workbook link and the date it published that edition. Exact project byte retrieval is recorded separately."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 verified this publicly served original on this date."
+      },
+      "national_counts": {
+        "year": 2023,
+        "total": 6008,
+        "qualifying": 330,
+        "thresholds": [
+          6806,
+          1089
+        ],
+        "jurisdictions": {
+          "AK": 24,
+          "AL": 113,
+          "AR": 102,
+          "AZ": 117,
+          "CA": 400,
+          "CO": 104,
+          "CT": 39,
+          "DC": 12,
+          "DE": 15,
+          "FL": 251,
+          "GA": 165,
+          "GU": 2,
+          "HI": 25,
+          "IA": 123,
+          "ID": 50,
+          "IL": 202,
+          "IN": 165,
+          "KS": 149,
+          "KY": 116,
+          "LA": 203,
+          "MA": 97,
+          "MD": 58,
+          "ME": 38,
+          "MI": 161,
+          "MN": 140,
+          "MO": 135,
+          "MP": 1,
+          "MS": 108,
+          "MT": 66,
+          "NC": 128,
+          "ND": 50,
+          "NE": 98,
+          "NH": 30,
+          "NJ": 96,
+          "NM": 54,
+          "NV": 57,
+          "NY": 194,
+          "OH": 231,
+          "OK": 145,
+          "OR": 62,
+          "PA": 222,
+          "PR": 61,
+          "RI": 14,
+          "SC": 84,
+          "SD": 60,
+          "TN": 139,
+          "TX": 582,
+          "UT": 58,
+          "VA": 108,
+          "VI": 2,
+          "VT": 16,
+          "WA": 105,
+          "WI": 140,
+          "WV": 63,
+          "WY": 28
+        }
+      },
+      "reported_history": {
+        "official_publication": "2024-04-05",
+        "state_plan_rate_year_start_from": "2022-10-01",
+        "state_plan_rate_year_start_before": "2023-10-01"
+      }
+    },
+    {
+      "id": "cms-national-dsh-exceptions-fy2024",
+      "url": "https://www.medicaid.gov/medicaid/downloads/october-2023-exception-list.xlsx",
+      "sha256": "8cdc5db28b1ce0a5163e7e51ecf1b16b361ee7cf3b0759be2e1ade6c3bb27f21",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "October 1, 2023 Medicaid DSH annual exception list, FY2024",
+      "role": "federal_provider_data_release",
+      "pinpoint": "All three tabs, 6,038 distinct CCNs. National thresholds are 6,972 days and 10.01%. Ranked sheets independently reproduce the comprehensive decisions.",
+      "reviewed_from": "2023-10-01",
+      "reviewed_until": "2024-10-01",
+      "effective_from": "2023-10-01",
+      "effective_until": "2024-10-01",
+      "window_note": "Select the list using the first day of the Medicaid state plan rate year. CMS publication and direct reviewer access are separately evidenced.",
+      "public_by": {
+        "date": "2024-04-05",
+        "evidence": "CMS lists this edition, its original workbook link and the date it published that edition. Exact project byte retrieval is recorded separately."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 verified this publicly served original on this date."
+      },
+      "national_counts": {
+        "year": 2024,
+        "total": 6038,
+        "qualifying": 329,
+        "thresholds": [
+          6972,
+          1001
+        ],
+        "jurisdictions": {
+          "AK": 24,
+          "AL": 114,
+          "AR": 106,
+          "AS": 1,
+          "AZ": 122,
+          "CA": 402,
+          "CO": 107,
+          "CT": 39,
+          "DC": 12,
+          "DE": 14,
+          "FL": 250,
+          "GA": 165,
+          "GU": 2,
+          "HI": 26,
+          "IA": 124,
+          "ID": 51,
+          "IL": 205,
+          "IN": 167,
+          "KS": 150,
+          "KY": 114,
+          "LA": 209,
+          "MA": 98,
+          "MD": 59,
+          "ME": 38,
+          "MI": 161,
+          "MN": 139,
+          "MO": 137,
+          "MP": 1,
+          "MS": 108,
+          "MT": 66,
+          "NC": 129,
+          "ND": 50,
+          "NE": 98,
+          "NH": 30,
+          "NJ": 95,
+          "NM": 55,
+          "NV": 57,
+          "NY": 193,
+          "OH": 230,
+          "OK": 147,
+          "OR": 63,
+          "PA": 224,
+          "PR": 61,
+          "RI": 14,
+          "SC": 85,
+          "SD": 61,
+          "TN": 139,
+          "TX": 576,
+          "UT": 59,
+          "VA": 106,
+          "VI": 2,
+          "VT": 16,
+          "WA": 103,
+          "WI": 145,
+          "WV": 60,
+          "WY": 29
+        }
+      },
+      "reported_history": {
+        "official_publication": "2024-04-05",
+        "state_plan_rate_year_start_from": "2023-10-01",
+        "state_plan_rate_year_start_before": "2024-10-01"
+      }
+    },
+    {
+      "id": "cms-national-dsh-exceptions-fy2025",
+      "url": "https://www.medicaid.gov/medicaid/downloads/october-2024-exception-list.xlsx",
+      "sha256": "bf9bce132065574e3265eb721dedaecea2c4391fe5e34f5a23fe512c5cda942a",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "October 1, 2024 Medicaid DSH annual exception list, FY2025",
+      "role": "federal_provider_data_release",
+      "pinpoint": "All three tabs, 6,054 distinct CCNs. National thresholds are 6,959 days and 9.90%. Ranked sheets independently reproduce the comprehensive decisions.",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "window_note": "Select the list using the first day of the Medicaid state plan rate year. CMS publication and direct reviewer access are separately evidenced.",
+      "public_by": {
+        "date": "2024-09-11",
+        "evidence": "CMS lists this edition, its original workbook link and the date it published that edition. Exact project byte retrieval is recorded separately."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 verified this publicly served original on this date."
+      },
+      "national_counts": {
+        "year": 2025,
+        "total": 6054,
+        "qualifying": 332,
+        "thresholds": [
+          6959,
+          990
+        ],
+        "jurisdictions": {
+          "AK": 24,
+          "AL": 114,
+          "AR": 107,
+          "AS": 1,
+          "AZ": 125,
+          "CA": 406,
+          "CO": 107,
+          "CT": 39,
+          "DC": 12,
+          "DE": 15,
+          "FL": 258,
+          "GA": 163,
+          "GU": 2,
+          "HI": 25,
+          "IA": 123,
+          "ID": 51,
+          "IL": 206,
+          "IN": 169,
+          "KS": 149,
+          "KY": 115,
+          "LA": 210,
+          "MA": 98,
+          "MD": 59,
+          "ME": 38,
+          "MI": 159,
+          "MN": 139,
+          "MO": 134,
+          "MP": 1,
+          "MS": 110,
+          "MT": 65,
+          "NC": 129,
+          "ND": 51,
+          "NE": 96,
+          "NH": 30,
+          "NJ": 95,
+          "NM": 56,
+          "NV": 57,
+          "NY": 189,
+          "OH": 232,
+          "OK": 148,
+          "OR": 63,
+          "PA": 221,
+          "PR": 62,
+          "RI": 14,
+          "SC": 85,
+          "SD": 63,
+          "TN": 139,
+          "TX": 577,
+          "UT": 58,
+          "VA": 104,
+          "VI": 2,
+          "VT": 16,
+          "WA": 103,
+          "WI": 151,
+          "WV": 60,
+          "WY": 29
+        }
+      },
+      "reported_history": {
+        "official_publication": "2024-09-11",
+        "state_plan_rate_year_start_from": "2024-10-01",
+        "state_plan_rate_year_start_before": "2025-10-01"
+      }
+    },
+    {
+      "id": "cms-national-dsh-exceptions-fy2026",
+      "url": "https://www.medicaid.gov/medicaid/downloads/october-2025-exception-list.xlsx",
+      "sha256": "c81b7759b713549d95d51a0c18e6cb7b78549f93191061cc2d52045ae0a8a0e5",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "October 1, 2025 Medicaid DSH annual exception list, FY2026",
+      "role": "federal_provider_data_release",
+      "pinpoint": "All three tabs, 6,110 distinct CCNs. National thresholds are 6,888 days and 9.56%. Ranked sheets independently reproduce the comprehensive decisions.",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-10-01",
+      "effective_from": "2025-10-01",
+      "effective_until": "2026-10-01",
+      "window_note": "Select the list using the first day of the Medicaid state plan rate year. CMS publication and direct reviewer access are separately evidenced.",
+      "public_by": {
+        "date": "2025-09-30",
+        "evidence": "CMS lists this edition, its original workbook link and the date it published that edition. Exact project byte retrieval is recorded separately."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and SHA-256 verified this publicly served original on this date."
+      },
+      "national_counts": {
+        "year": 2026,
+        "total": 6110,
+        "qualifying": 339,
+        "thresholds": [
+          6888,
+          956
+        ],
+        "jurisdictions": {
+          "AK": 24,
+          "AL": 112,
+          "AR": 108,
+          "AZ": 128,
+          "CA": 407,
+          "CO": 108,
+          "CT": 41,
+          "DC": 12,
+          "DE": 15,
+          "FL": 266,
+          "GA": 166,
+          "GU": 2,
+          "HI": 26,
+          "IA": 124,
+          "ID": 51,
+          "IL": 207,
+          "IN": 171,
+          "KS": 152,
+          "KY": 119,
+          "LA": 211,
+          "MA": 100,
+          "MD": 60,
+          "ME": 39,
+          "MI": 160,
+          "MN": 137,
+          "MO": 135,
+          "MP": 1,
+          "MS": 117,
+          "MT": 65,
+          "NC": 129,
+          "ND": 50,
+          "NE": 97,
+          "NH": 30,
+          "NJ": 96,
+          "NM": 56,
+          "NV": 56,
+          "NY": 190,
+          "OH": 229,
+          "OK": 153,
+          "OR": 62,
+          "PA": 218,
+          "PR": 62,
+          "RI": 14,
+          "SC": 88,
+          "SD": 61,
+          "TN": 144,
+          "TX": 588,
+          "UT": 58,
+          "VA": 104,
+          "VI": 2,
+          "VT": 16,
+          "WA": 103,
+          "WI": 151,
+          "WV": 60,
+          "WY": 29
+        }
+      },
+      "reported_history": {
+        "official_publication": "2025-09-30",
+        "state_plan_rate_year_start_from": "2025-10-01",
+        "state_plan_rate_year_start_before": "2026-10-01"
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-dsh-national-exception",
+      "title": "Published national Medicaid DSH exception status, FY2022–FY2026",
+      "lean": "Rules.NationalDSH.lookup",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "ccn",
+        "provider_jurisdiction"
+      ],
+      "lean_date_arguments": [
+        "rate_year_start"
+      ],
+      "lean_access_cutoff_argument": true,
+      "requirements": [],
+      "source_series": [
+        {
+          "name": "Annual CMS national exception roster",
+          "event": "rate_year_start",
+          "editions": [
+            "cms-national-dsh-exceptions-fy2022",
+            "cms-national-dsh-exceptions-fy2023",
+            "cms-national-dsh-exceptions-fy2024",
+            "cms-national-dsh-exceptions-fy2025",
+            "cms-national-dsh-exceptions-fy2026"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "cms-dsh-national-release-directory",
+        "medicaid-dsh-national-technical-spec",
+        "medicaid-dsh-2024-final"
+      ],
+      "scope": "Select the release by the first day of the paying state’s rate year. Match the hospital cost-report CCN and its published location. Every reported jurisdiction is included. Eligibility for payment, provider identities outside the released universe and later unregistered lists remain unresolved. This decision reports the published workbook. Legal use for a hospital-specific limit requires a separate rate-year authority. Public Law 119-75 §6106 ends the former exception for starts on or after February 3, 2026."
+    },
+    {
+      "id": "medicaid-dsh-national-roster-limit",
+      "title": "Medicaid DSH hospital-specific limit with verified national exception",
+      "lean": "Rules.MedicaidDSH.assess",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "ccn",
+        "provider_jurisdiction",
+        "payer_route_and_source",
+        "ledger_source",
+        "reconciled",
+        "primary_cost_cents",
+        "primary_revenue_cents",
+        "secondary_cost_cents",
+        "secondary_medicaid_revenue_cents",
+        "secondary_other_revenue_cents",
+        "uninsured_cost_cents",
+        "uninsured_receipts_cents",
+        "section1011_cents",
+        "dsh_paid_cents"
+      ],
+      "lean_date_arguments": [
+        "rate_year_start",
+        "rate_year_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "requirements": [
+        {
+          "source": "medicaid-dsh-pl116-260-203",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-2024-final",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447295",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447299",
+          "event": "rate_year_end"
+        }
+      ],
+      "source_series": [
+        {
+          "name": "Annual CMS national exception roster",
+          "event": "rate_year_start",
+          "editions": [
+            "cms-national-dsh-exceptions-fy2022",
+            "cms-national-dsh-exceptions-fy2023",
+            "cms-national-dsh-exceptions-fy2024",
+            "cms-national-dsh-exceptions-fy2025",
+            "cms-national-dsh-exceptions-fy2026"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "cms-dsh-national-release-directory",
+        "medicaid-dsh-national-technical-spec",
+        "medicaid-dsh-usc-1923-2024"
+      ],
+      "scope": "Standard federally limited DSH only. Supply separately verified state/DC payer, applicable approved plan, eligible route, complete reconciled cost/revenue/payments for the state’s year, and out-of-state authority where relevant. The located CCN is a provider geography. Financed awards, state allotments, special hospitals, demonstration payments and territorial payment methods remain unresolved. The former higher-of rule applies only to starts before February 3, 2026."
+    }
+  ]
+}

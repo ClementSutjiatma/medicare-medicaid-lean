@@ -72,3 +72,9 @@ import Rules.OutpatientTherapy
 import Rules.StatePlanCrossover
 import Rules.MedicaidDSH
 import Rules.GroundAmbulance
+import Rules.PayerCrossover
+import Rules.AirAmbulance
+import Rules.NationalDSH
+import Rules.MilitaryRelocation
+import Rules.DSHModernization
+import Rules.CoinsuranceCrossover

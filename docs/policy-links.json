@@ -232,6 +232,86 @@
       {
         "method": "wi-qmb-part-a-crossover",
         "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "az-qmb-state-ffs",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "az-qmb-contractor",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "ne-qmb-june-2017",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "ne-qmb-july-2017",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "co-qmb-crossover-exceptions",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "co-nf-february-2000-adjustment",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "ri-qmb-inpatient-cost-ratio",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "vt-qmb-inpatient-crossover",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "co-oig-part-b-2011-2012",
+        "scope": "State Medicare crossover fee limit in the OIG findings. The audit does not identify QMB subtype for a sampled individual."
+      },
+      {
+        "method": "medicaid-military-hcbs-relocation-2030",
+        "scope": "Subsections (a)(90) and (yy) govern the CY2030 active-duty interstate relocation provision."
+      },
+      {
+        "method": "ak-qmb-hospital-exception",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "de-qmb-plan-crossover",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "de-qmb-outpatient-upl",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "id-qmb-december-2015",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nv-qmb-fee-limits",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nv-qmb-inpatient-psychiatric",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sd-qmb-office",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sd-qmb-snf-daily",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sd-qmb-drg-reconciliation",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nv-hospital-crossover-reprocessing-2864",
+        "scope": "State-reported original Medicare crossover issue; the notice does not identify individual QMB eligibility."
       }
     ],
     "SSA § 1848": [
@@ -418,6 +498,10 @@
       {
         "method": "medicare-ground-ambulance-2025",
         "scope": "§1834(l) AFS ground base, mileage, rural add-ons, ESRD reduction, sunset and retroactive extension."
+      },
+      {
+        "method": "medicare-air-ambulance-2025",
+        "scope": "§1834(l) air transport geography, medical necessity, wing-specific base and mileage, and special QL rule."
       }
     ],
     "42 CFR 410.37": [
@@ -1230,6 +1314,26 @@
       {
         "method": "medicaid-dsh-uninsured-hospital-service",
         "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "medicaid-dsh-national-exception",
+        "scope": "§1923(g)(2) annual nationwide hospital exception and conditional DSH limit."
+      },
+      {
+        "method": "medicaid-dsh-national-roster-limit",
+        "scope": "§1923(g)(2) annual nationwide hospital exception and conditional DSH limit."
+      },
+      {
+        "method": "medicaid-dsh-2026-modified-hospital-limit",
+        "scope": "CAA 2026 §6106 revised DSH hospital cap and qualifying retroactive rules."
+      },
+      {
+        "method": "medicaid-dsh-2026-prior-year-increase",
+        "scope": "CAA 2026 §6106 revised DSH hospital cap and qualifying retroactive rules."
+      },
+      {
+        "method": "medicaid-dsh-2026-prior-state-recovery",
+        "scope": "CAA 2026 §6106 revised DSH hospital cap and qualifying retroactive rules."
       }
     ]
   },
@@ -1297,7 +1401,26 @@
     "wi-qmb-part-a-crossover": "Wisconsin",
     "tx-medicaid-dsh-fy2022-limit": "Texas",
     "tx-medicaid-dsh-fy2023-limit": "Texas",
-    "tx-medicaid-dsh-fy2022-published-audit": "Texas"
+    "tx-medicaid-dsh-fy2022-published-audit": "Texas",
+    "az-qmb-state-ffs": "Arizona",
+    "az-qmb-contractor": "Arizona",
+    "ne-qmb-june-2017": "Nebraska",
+    "ne-qmb-july-2017": "Nebraska",
+    "co-qmb-crossover-exceptions": "Colorado",
+    "co-nf-february-2000-adjustment": "Colorado",
+    "ri-qmb-inpatient-cost-ratio": "Rhode Island",
+    "vt-qmb-inpatient-crossover": "Vermont",
+    "co-oig-part-b-2011-2012": "Colorado",
+    "ak-qmb-hospital-exception": "Alaska",
+    "de-qmb-plan-crossover": "Delaware",
+    "de-qmb-outpatient-upl": "Delaware",
+    "id-qmb-december-2015": "Idaho",
+    "nv-qmb-fee-limits": "Nevada",
+    "nv-qmb-inpatient-psychiatric": "Nevada",
+    "sd-qmb-office": "South Dakota",
+    "sd-qmb-snf-daily": "South Dakota",
+    "sd-qmb-drg-reconciliation": "South Dakota",
+    "nv-hospital-crossover-reprocessing-2864": "Nevada"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -1910,7 +2033,64 @@
     "ambulance-mln-oct15": "operational",
     "ambulance-mln-oct21": "operational",
     "ambulance-fcso2025": "operational",
-    "ambulance-cert-ambulance": "operational"
+    "ambulance-cert-ambulance": "operational",
+    "payer-usc-2016-qmb": "statutes",
+    "payer-usc-1999-qmb": "statutes",
+    "az-ars-36-2972-qmb": "state-materials",
+    "az-ars-36-2971-qmb": "state-materials",
+    "az-ffs-ch9-202606": "state-materials",
+    "az-acom-201-202310": "state-materials",
+    "cms-mm14279-snf-2026": "operational",
+    "ne-spa-11-27-qmb": "state-materials",
+    "ne-spa-11-27-transmittal": "state-materials",
+    "ne-oig-a071103168": "operational",
+    "ne-spa-17-0007-qmb": "state-materials",
+    "ne-provider-bulletin-17-18": "state-materials",
+    "co-spa-14-042-crossover": "state-materials",
+    "co-nf-bulletin-b0000049": "state-materials",
+    "co-oig-a071303189": "operational",
+    "co-oig-a071303189-audit-end": "operational",
+    "co-asc-bulletin-2012": "state-materials",
+    "ri-spa-25-0015-crossover": "state-materials",
+    "ri-spa-21-0016-crossover": "state-materials",
+    "ri-provider-update-feb2021-crossover": "state-materials",
+    "vt-general-provider-202611": "state-materials",
+    "vt-inpatient-crossovers-20261209": "state-materials",
+    "air-ab02031": "operational",
+    "air-oig-native": "operational",
+    "air-oig-covenant": "operational",
+    "ambulance-archive-aug7": "operational",
+    "cms-dsh-national-release-directory": "operational",
+    "cms-national-dsh-exceptions-fy2022": "operational",
+    "cms-national-dsh-exceptions-fy2023": "operational",
+    "cms-national-dsh-exceptions-fy2024": "operational",
+    "cms-national-dsh-exceptions-fy2025": "operational",
+    "cms-national-dsh-exceptions-fy2026": "operational",
+    "military-pl11975-sec6103": "statutes",
+    "military-arpa9817-hcbs": "statutes",
+    "military-cms-call-20260224": "operational",
+    "medicaid-dsh-2026-pl11975-sec6106": "statutes",
+    "medicaid-dsh-1862b8f-applicable-plan": "statutes",
+    "medicaid-dsh-cms-20260224-all-state-call": "operational",
+    "ak-spa-93-016-hospital": "state-materials",
+    "de-sp-302-sharing": "state-materials",
+    "de-dmap-manual-897": "state-materials",
+    "de-spa-09-002-upl": "state-materials",
+    "de-register-16-867-upl": "state-materials",
+    "id-usc-2014-1902n": "statutes",
+    "id-spa-15-0009-coordination": "state-materials",
+    "nv-msm100-20260729-qmb": "state-materials",
+    "nv-msm4100-20260729-psych": "state-materials",
+    "nv-notice-3992-msm": "state-materials",
+    "nv-notice-3454-msm": "state-materials",
+    "nv-notice-2864-reprocess": "state-materials",
+    "nv-notice-3081-zero-primary": "state-materials",
+    "sd-spa-24-0014-qmb": "state-materials",
+    "sd-arsd-6716260701-qmb": "state-materials",
+    "sd-arsd-6716030615-drg": "state-materials",
+    "sd-arsd-67160460-snf": "state-materials",
+    "sd-inpatient-manual-202607": "state-materials",
+    "sd-cms-2026-inpatient-deductible": "operational"
   },
   "topics": {
     "qmb_crossover": [
@@ -1959,7 +2139,26 @@
       "in-qmb-only-4095-correction",
       "mi-qmb-professional-crossover",
       "wi-qmb-part-b-crossover",
-      "wi-qmb-part-a-crossover"
+      "wi-qmb-part-a-crossover",
+      "az-qmb-state-ffs",
+      "az-qmb-contractor",
+      "ne-qmb-june-2017",
+      "ne-qmb-july-2017",
+      "co-qmb-crossover-exceptions",
+      "co-nf-february-2000-adjustment",
+      "ri-qmb-inpatient-cost-ratio",
+      "vt-qmb-inpatient-crossover",
+      "co-oig-part-b-2011-2012",
+      "ak-qmb-hospital-exception",
+      "de-qmb-plan-crossover",
+      "de-qmb-outpatient-upl",
+      "id-qmb-december-2015",
+      "nv-qmb-fee-limits",
+      "nv-qmb-inpatient-psychiatric",
+      "sd-qmb-office",
+      "sd-qmb-snf-daily",
+      "sd-qmb-drg-reconciliation",
+      "nv-hospital-crossover-reprocessing-2864"
     ]
   }
 }

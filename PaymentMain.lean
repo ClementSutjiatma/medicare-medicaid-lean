@@ -1,3 +1,8 @@
+import Rules.CoinsuranceCrossoverCLI
+import Rules.DSHModernizationCLI
+import Rules.MilitaryRelocationCLI
+import Rules.AirAmbulanceCLI
+import Rules.PayerCrossoverCLI
 import Rules.GroundAmbulanceCLI
 import Rules.MedicaidDSHCLI
 import Rules.StatePlanCrossoverCLI
@@ -121,8 +126,14 @@ private def calculate (args : List String) : IO Unit := do
   | "medicare-outpatient-therapy-2025" :: _ => runTherapy2025 args
   | "medicare-therapy-reprocessing-2018" :: _ => runTherapyRecovery args
   | "ct-qmb-physician-crossover" :: _ | "in-qmb-icn-before-july-2024" :: _ | "in-qmb-icn-from-july-2024" :: _ | "in-qmb-only-4095-correction" :: _ | "mi-qmb-professional-crossover" :: _ | "wi-qmb-part-b-crossover" :: _ | "wi-qmb-part-a-crossover" :: _ => runStatePlanCrossover args
+  | "medicaid-dsh-national-exception" :: _ | "medicaid-dsh-national-roster-limit" :: _ => runMedicaidDSH args
+  | "medicaid-dsh-2026-modified-hospital-limit" :: _ | "medicaid-dsh-2026-prior-year-increase" :: _ | "medicaid-dsh-2026-prior-state-recovery" :: _ => runDSHModernization args
   | "medicaid-dsh-pre-caa-limit" :: _ | "medicaid-dsh-post-caa-limit" :: _ | "tx-medicaid-dsh-fy2022-limit" :: _ | "tx-medicaid-dsh-fy2023-limit" :: _ | "tx-medicaid-dsh-fy2022-published-audit" :: _ | "medicaid-dsh-audit-clocks" :: _ | "medicaid-dsh-uninsured-hospital-service" :: _ => runMedicaidDSH args
   | "medicare-ground-ambulance-2025" :: _ => runGroundAmbulance args
+  | "az-qmb-state-ffs" :: _ | "az-qmb-contractor" :: _ | "ne-qmb-june-2017" :: _ | "ne-qmb-july-2017" :: _ | "co-qmb-crossover-exceptions" :: _ | "co-nf-february-2000-adjustment" :: _ | "ri-qmb-inpatient-cost-ratio" :: _ | "vt-qmb-inpatient-crossover" :: _ | "co-oig-part-b-2011-2012" :: _ => runPayerCrossover args
+  | "medicare-air-ambulance-2025" :: _ => runAirAmbulance args
+  | "medicaid-military-hcbs-relocation-2030" :: _ => runMilitaryRelocation args
+  | "ak-qmb-hospital-exception" :: _ | "de-qmb-plan-crossover" :: _ | "de-qmb-outpatient-upl" :: _ | "id-qmb-december-2015" :: _ | "nv-qmb-fee-limits" :: _ | "nv-qmb-inpatient-psychiatric" :: _ | "sd-qmb-office" :: _ | "sd-qmb-snf-daily" :: _ | "sd-qmb-drg-reconciliation" :: _ | "nv-hospital-crossover-reprocessing-2864" :: _ => runCoinsuranceCrossover args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
   | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args

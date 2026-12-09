@@ -55,3 +55,5 @@ python3 scripts/payment_review.py replay ia-medicaid-qmb-99213 --as-of 2026-12-0
 ```
 
 The OLRC U.S. Code inventory separately resolves the 317 explicit references to original enactments in the two named subchapters. It can identify a changed body or amendment note between two editions. [Trace enactments, effective-date notes and edition changes](STATUTORY-HISTORY.md)
+
+The historical lookup covers the 30 annual CFR editions from 1996 through 2025. The statutory amendment screen joins 178 of the 180 inventoried Social Security Act sections to their cited U.S. Code provisions and reports unresolved references. [Annual regulation text](ANNUAL-CFR-HISTORY.md) · [Amendment history by legal subdivision](STATUTORY-AMENDMENT-SCREEN.md)

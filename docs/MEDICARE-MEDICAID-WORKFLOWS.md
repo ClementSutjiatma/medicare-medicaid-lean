@@ -1,6 +1,12 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **167** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **193** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+
+- Review Arizona, Colorado, Nebraska, Rhode Island and Vermont crossover payments, including Colorado’s published historical audit. [State plans and event requirements](payment-models/payer-crossover.md)
+- Review Alaska, Delaware, Idaho, Nevada and South Dakota crossover limits and exceptions. Idaho’s relevant Medicaid payment can exceed Medicare cost sharing. [Coinsurance decisions](payment-models/coinsurance-crossover.md)
+- Price supported air ambulance bases and mileage, reproduce the national DSH eligibility distribution and apply the amended hospital-specific limit and earlier-year state option. [Air ambulance](payment-models/air-ambulance.md) · [Hospital-year data](payment-models/national-medicaid-dsh.md) · [DSH amendments](payment-models/medicaid-dsh-2026.md)
+- Check the prospective 2030 Medicaid military-family residency and waiting-list provisions. [Military relocation](payment-models/military-relocation.md)
+
 
 | Policy | What the expanded implementation can decide |
 |---|---|

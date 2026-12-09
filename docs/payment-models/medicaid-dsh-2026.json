@@ -1,0 +1,211 @@
+{
+  "sources": [
+    {
+      "id": "medicaid-dsh-2026-pl11975-sec6106",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf",
+      "sha256": "9b88b6b6c18916adb4efea89642e96d00a0071109b47c2213d9154f87873267d",
+      "issuer": "Congress / GovInfo",
+      "edition": "Public Law 119-75, Consolidated Appropriations Act, 2026, §6106",
+      "role": "federal_statute",
+      "pinpoint": "140 Stat. 643–645. Subsection (a) repeals the percentile exception, adds the hospital/year aggregate for Medicare or §1862(b)(8)(F) and changes covered receipts. Subsection (b) separates mandatory application by SPRY start from an optional earlier unspent-allotment increase and preserves qualifying prior payments against state recovery.",
+      "effective_from": "2026-02-03",
+      "effective_until": null,
+      "reviewed_from": "2026-02-03",
+      "reviewed_until": "2029-10-01",
+      "window_note": "Statutory applicability is determined by rate-year start, and the prior-year option by separate state action. Exact editions have independent access observations. Future periods are conditional statutory estimates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official archive exposed the exact bytes by this observation date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project verified the original document by SHA-256 at this date."
+      },
+      "enacted_on": "2026-02-03",
+      "reported_history": {
+        "prior_option_rate_year_start_from": "2022-10-01",
+        "prior_option_rate_year_start_before": "2026-02-03",
+        "mandatory_rate_year_start_from": "2026-02-03",
+        "retroactive_approval_request_deadline": "applicable independent certified audit submission deadline"
+      }
+    },
+    {
+      "id": "medicaid-dsh-1862b8f-applicable-plan",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395y.pdf",
+      "sha256": "25080b05a9322704054bdaf96ebcce39e36fa3ef52a7f78ff7c26bedc02f46e6",
+      "issuer": "Congress / GovInfo",
+      "edition": "2024 U.S. Code, 42 USC §1395y(b)(8)(F)",
+      "role": "federal_statute",
+      "pinpoint": "Defines applicable plan as liability insurance (including self-insurance), no-fault or workers’ compensation laws or plans. The current OLRC XML release independently confirms that definition.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2029-10-01",
+      "window_note": "Statutory applicability is determined by rate-year start, and the prior-year option by separate state action. Exact editions have independent access observations. Future periods are conditional statutory estimates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official archive exposed the exact bytes by this observation date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project verified the original document by SHA-256 at this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-cms-20260224-all-state-call",
+      "url": "https://www.medicaid.gov/resources-for-states/downloads/covid19allstatecall02242026.pdf",
+      "sha256": "5cbb213ffb7b055cd39c6c3f4a6c201d59e2cef6bdc0f2b98b9ede90e448bfd2",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "All-State Call, February 24, 2026",
+      "role": "federal_operational_guidance",
+      "pinpoint": "Slides 16 and 17. CMS distinguishes §6105 state allotments from §6106 hospital-specific limits and confirms elimination of the 97th percentile test and the option for unspent past allotments.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2029-10-01",
+      "window_note": "Statutory applicability is determined by rate-year start, and the prior-year option by separate state action. Exact editions have independent access observations. Future periods are conditional statutory estimates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official archive exposed the exact bytes by this observation date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project verified the original document by SHA-256 at this date."
+      },
+      "issued_on": "2026-02-24"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-dsh-2026-modified-hospital-limit",
+      "title": "CAA 2026 Medicaid DSH hospital-specific limit for rate years starting February 3, 2026 or later",
+      "lean": "Rules.DSHModernization.assess",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "medicaid-dsh-2026-pl11975-sec6106",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-1862b8f-applicable-plan",
+          "event": "rate_year_end"
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-cms-20260224-all-state-call"
+      ],
+      "lean_date_arguments": [
+        "rate_year_start",
+        "rate_year_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "ccn",
+        "ledger_basis",
+        "all_dated_classifications_reconciled",
+        "ledger_record",
+        "primary_cost_cents",
+        "primary_medicaid_cents",
+        "primary_medicare_applicable_plan_cents",
+        "uninsured_cost_cents",
+        "uninsured_payments_cents",
+        "section1011_cents",
+        "dsh_paid_cents",
+        "secondary_service_pools"
+      ],
+      "scope": "Ordinary DSH for a verified state program and qualified hospital. Assign each covered hospital service once. For the secondary population verify Medicaid/waiver was a payer after Medicare, liability (including self-insurance), no-fault, or workers’ compensation. Aggregate the hospital’s entire qualifying population annually before the positive-shortfall test. Group health alone and services for which Medicaid is not a payer are excluded. Deduct all covered receipts, apply uninsured/indigent rules and document section 1011 where applicable. Separate estimated future full-year input from completed reconciled amounts. Eligibility, special payment authorities, financing, actual awards and collections require other evidence."
+    },
+    {
+      "id": "medicaid-dsh-2026-prior-year-increase",
+      "title": "Prior-year optional DSH increase using an unspent federal allotment",
+      "lean": "Rules.DSHModernization.priorIncrease",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "medicaid-dsh-1862b8f-applicable-plan",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-cfr-455304",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-2026-pl11975-sec6106",
+          "event": "state_action"
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-cms-20260224-all-state-call"
+      ],
+      "lean_date_arguments": [
+        "rate_year_start",
+        "rate_year_end",
+        "state_action"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "ccn",
+        "ledger_basis",
+        "all_dated_classifications_reconciled",
+        "ledger_record",
+        "primary_cost_cents",
+        "primary_medicaid_cents",
+        "primary_medicare_applicable_plan_cents",
+        "uninsured_cost_cents",
+        "uninsured_payments_cents",
+        "section1011_cents",
+        "dsh_paid_cents",
+        "secondary_service_pools",
+        "state_authority_record",
+        "state_elected",
+        "verified_federal_basis",
+        "federal_allotment_cents",
+        "already_charged_federal_cents",
+        "requested_total_payment_cents",
+        "requested_verified_federal_charge_cents",
+        "state_plan_route",
+        "approval_request_date",
+        "audit_submission_deadline",
+        "cms_approval_date"
+      ],
+      "scope": "Ordinary DSH for a verified state program and qualified hospital. Assign each covered hospital service once. For the secondary population verify Medicaid/waiver was a payer after Medicare, liability (including self-insurance), no-fault, or workers’ compensation. Aggregate the hospital’s entire qualifying population annually before the positive-shortfall test. Group health alone and services for which Medicaid is not a payer are excluded. Deduct all covered receipts, apply uninsured/indigent rules and document section 1011 where applicable. Separate estimated future full-year input from completed reconciled amounts. Eligibility, special payment authorities, financing, actual awards and collections require other evidence. State election limited to SPRYs starting October 1, 2022 through February 2, 2026 with unspent federal allotments. Verify total and federal charges for the entire state and original federal year on the same basis, all other adjustments already charged/reserved, and appropriate effective matching. The requested full increase must fit both the hospital limit and federal amount available. Secretary approval is required when the plan/waiver/SPA must change, with a timely approval request. A paid increase enters the annual report or a required amendment."
+    },
+    {
+      "id": "medicaid-dsh-2026-prior-state-recovery",
+      "title": "Prior DSH payment protected from state recoupment under §6106(b)(2)(B)",
+      "lean": "Rules.DSHModernization.priorProtection",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "medicaid-dsh-1862b8f-applicable-plan",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-2026-pl11975-sec6106",
+          "event": "state_action"
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-cms-20260224-all-state-call"
+      ],
+      "lean_date_arguments": [
+        "rate_year_start",
+        "state_action"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "already_paid",
+        "qualifies_for_described_prior_year",
+        "consistent_with_oct2021_limit",
+        "prior_payment_and_state_recovery_record"
+      ],
+      "scope": "Positive protection only for an actual state payment for a qualifying prior rate year and a verified finding that the hospital met the October 1, 2021 version of §1923(g). The input requires verification of the described period and unspent-allotment facts where relevant. If missing, this method supplies no finding that recoupment is permitted. Federal disallowance, fraud, unrelated state recovery bases and amounts collected remain unassessed."
+    }
+  ]
+}

@@ -250,6 +250,10 @@
       {
         "method": "medicare-ltch-pps-fy2025",
         "scope": "FY 2025 qualified LTCH discharge, site-neutral and standard pricing including short stays and high-cost outliers."
+      },
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
       }
     ],
     "42 CFR 412.64": [
@@ -350,6 +354,10 @@
       {
         "method": "medicare-g0328-2024q4",
         "scope": "Assigned independent-lab G0328 screening, permitted test, frequency and gross payment"
+      },
+      {
+        "method": "medicare-home-oxygen-rental-2025",
+        "scope": "Home oxygen fee, continued medical need and 36-month equipment rental cap."
       }
     ],
     "42 CFR 410.37": [
@@ -406,6 +414,10 @@
       {
         "method": "medicare-ipps-table-pricing-fy2025",
         "scope": "FY2025 IPPS operating base, transfer fraction and capped exception comparison for the represented hospital and MS-DRG."
+      },
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
       }
     ],
     "SSA § 1903": [
@@ -416,6 +428,14 @@
       {
         "method": "medicaid-ffs-family-planning-fy2025",
         "scope": "Eligible family planning expenditures and beneficiary cost-sharing exemption."
+      },
+      {
+        "method": "territorial-eap-ffp-fy2026",
+        "scope": "§1903(a)(1) or (a)(7), federal share of allowable EAP expenditures."
+      },
+      {
+        "method": "territorial-eap-ffp-fy2027",
+        "scope": "§1903(a)(1) or (a)(7), federal share of allowable EAP expenditures."
       }
     ],
     "SSA § 1905": [
@@ -989,6 +1009,134 @@
         "method": "medicare-dsnp-territory-one-plan-2027",
         "scope": "CY2027 territorial exception §422.514(h)(3)(iv) for the audited final edition."
       }
+    ],
+    "42 CFR 412.84": [
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
+      }
+    ],
+    "42 CFR 412.86": [
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
+      }
+    ],
+    "42 CFR 412.312": [
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
+      }
+    ],
+    "42 CFR 414.226": [
+      {
+        "method": "medicare-home-oxygen-rental-2025",
+        "scope": "National oxygen equipment fee and rental payment, including conditional stationary and portable payments."
+      }
+    ],
+    "42 CFR 410.38": [
+      {
+        "method": "medicare-home-oxygen-rental-2025",
+        "scope": "Original Medicare DME benefit, order, and eligible home equipment requirements."
+      }
+    ],
+    "SSA § 1935": [
+      {
+        "method": "territorial-eap-allocation-fy2006",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2007",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2008",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2009",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2010",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2011",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2012",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2013",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2014",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2015",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2016",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2017",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2018",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2019",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2020",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2021",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2022",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2023",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2024",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2025",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2026",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2027",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-ffp-fy2026",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-ffp-fy2027",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      }
     ]
   },
   "jurisdictions": {
@@ -1492,7 +1640,81 @@
     "la-lac-50-8303-crossover": "state-materials",
     "la-pharmacy-200811-part-b": "state-materials",
     "territorial-dsnp-cy27-fr": "federal-rules",
-    "territorial-msp-cms-faq-april2026": "operational"
+    "territorial-msp-cms-faq-april2026": "operational",
+    "acute-1886": "statutes",
+    "acute-transfer": "federal-rules",
+    "acute-412f": "federal-rules",
+    "acute-412m": "federal-rules",
+    "acute-412i": "federal-rules",
+    "acute-fy25-final": "federal-rules",
+    "acute-fy25-cn": "federal-rules",
+    "acute-fy25-ifc": "federal-rules",
+    "acute-fy25-cr": "operational",
+    "acute-table5-fy25": "federal-rules",
+    "acute-table2-ifc-fy25": "federal-rules",
+    "acute-ccr-fy25": "operational",
+    "acute-grouper-fy25": "operational",
+    "acute-ipsf-20251205": "operational",
+    "acute-pricer-src-fy25": "operational",
+    "acute-pricer-exe-fy25": "operational",
+    "acute-low-oct": "statutes",
+    "acute-low-jan": "statutes",
+    "acute-low-apr": "statutes",
+    "acute-lv-cr13949": "operational",
+    "acute-lv-cr14045": "operational",
+    "oxygen-ssa1834": "statutes",
+    "oxygen-cfr414226": "federal-rules",
+    "oxygen-cfr41038": "federal-rules",
+    "oxygen-iom-ch20": "operational",
+    "oxygen-cr12877": "operational",
+    "oxygen-cr12607": "operational",
+    "oxygen-memo-20210927": "operational",
+    "oxygen-memo-20220708": "operational",
+    "oxygen-lcd-l33797": "operational",
+    "oxygen-article-a52514": "operational",
+    "oxygen-mln13888": "operational",
+    "oxygen-zip-state-2025": "operational",
+    "oxygen-cgs-faq": "operational",
+    "oxygen-cgs-q325": "operational",
+    "oxygen-cert-2025": "operational",
+    "oxygen-doj-lincare-2023": "operational",
+    "oxygen-fees-2025q1": "operational",
+    "oxygen-fees-2025q2": "operational",
+    "oxygen-fees-2025q3": "operational",
+    "oxygen-fees-2025q4": "operational",
+    "eap-pl108-173-mma": "statutes",
+    "eap-2005-final-rule": "federal-rules",
+    "eap-2025-423-907": "federal-rules",
+    "eap-pl116-94-fy2020-2021": "statutes",
+    "eap-usc-2024-1396u-5": "statutes",
+    "eap-usc-1396b-2024-html": "statutes",
+    "eap-fmap-fy2026": "federal-rules",
+    "eap-fmap-fy2027": "federal-rules",
+    "eap-part-d-api-2008": "federal-rules",
+    "eap-part-d-api-2009": "federal-rules",
+    "eap-part-d-api-2010": "federal-rules",
+    "eap-part-d-api-2011": "federal-rules",
+    "eap-part-d-api-2012": "federal-rules",
+    "eap-part-d-api-2013": "federal-rules",
+    "eap-part-d-api-2014": "federal-rules",
+    "eap-part-d-api-2015": "federal-rules",
+    "eap-part-d-api-2016": "federal-rules",
+    "eap-part-d-api-2017": "federal-rules",
+    "eap-part-d-api-2018": "federal-rules",
+    "eap-part-d-api-2019": "federal-rules",
+    "eap-part-d-api-2020": "federal-rules",
+    "eap-part-d-api-2021": "federal-rules",
+    "eap-part-d-api-2022": "federal-rules",
+    "eap-part-d-api-2023": "federal-rules",
+    "eap-part-d-api-2024": "federal-rules",
+    "eap-part-d-api-2025": "federal-rules",
+    "eap-part-d-api-2026": "federal-rules",
+    "eap-part-d-api-2027": "federal-rules",
+    "eap-puerto-rico-fy2022-award-report": "state-materials",
+    "eap-guam-federal-program-inventory-2027": "state-materials",
+    "eap-puerto-rico-fy2024-expenditures-report": "state-materials",
+    "eap-puerto-rico-fy2025-expenditures-report": "state-materials",
+    "eap-2026-pdsc-api-crosscheck": "operational"
   },
   "topics": {
     "qmb_crossover": [

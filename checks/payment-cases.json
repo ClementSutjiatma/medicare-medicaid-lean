@@ -4640,5 +4640,897 @@
         "record_available": "2026-12-09/synthetic-prospective-dossier"
       }
     }
+  },
+  "medicare-ipps-claim-fy2025": {
+    "events": {
+      "discharge": "2025-01-15"
+    },
+    "examples": {
+      "ordinary": {
+        "admission": "2025-01-09",
+        "grouper": "42.0",
+        "drg": "291",
+        "days": 6,
+        "disposition": "ordinary",
+        "charges_cents": 3000000,
+        "facts_record": "2025-01-15/synthetic-reviewed-discharge",
+        "ordinary_facts": "yes",
+        "weight_10000": 13048,
+        "geometric_los_10": 39,
+        "postacute": "yes",
+        "special": "no",
+        "wage_10000": 7742,
+        "geo_10000": 8392,
+        "exception_wage_10000": 7764,
+        "exception_geo_10000": 8409,
+        "op_ccr_1000": 202,
+        "cap_ccr_1000": 19,
+        "op_ime_billion": 41120646,
+        "cap_ime_billion": 33860468,
+        "dsh_share_10000": 2205,
+        "dsh_limited": "no",
+        "cap_dsh_10000": 457,
+        "uncompensated_cents": 150558,
+        "low_volume_million": 0,
+        "update": "quality-ehr",
+        "vbp_100b": 99670614640,
+        "hrr_10000": 9929,
+        "hac": "no"
+      },
+      "outlier": {
+        "admission": "2025-01-09",
+        "grouper": "42.0",
+        "drg": "291",
+        "days": 6,
+        "disposition": "ordinary",
+        "charges_cents": 60000000,
+        "facts_record": "2025-01-15/synthetic-reviewed-discharge",
+        "ordinary_facts": "yes",
+        "weight_10000": 13048,
+        "geometric_los_10": 39,
+        "postacute": "yes",
+        "special": "no",
+        "wage_10000": 7742,
+        "geo_10000": 8392,
+        "exception_wage_10000": 7764,
+        "exception_geo_10000": 8409,
+        "op_ccr_1000": 202,
+        "cap_ccr_1000": 19,
+        "op_ime_billion": 41120646,
+        "cap_ime_billion": 33860468,
+        "dsh_share_10000": 2205,
+        "dsh_limited": "no",
+        "cap_dsh_10000": 457,
+        "uncompensated_cents": 150558,
+        "low_volume_million": 0,
+        "update": "quality-ehr",
+        "vbp_100b": 99670614640,
+        "hrr_10000": 9929,
+        "hac": "no"
+      },
+      "short-acute": {
+        "admission": "2025-01-14",
+        "grouper": "42.0",
+        "drg": "291",
+        "days": 1,
+        "disposition": "acute",
+        "charges_cents": 60000000,
+        "facts_record": "2025-01-15/synthetic-reviewed-discharge",
+        "ordinary_facts": "yes",
+        "weight_10000": 13048,
+        "geometric_los_10": 39,
+        "postacute": "yes",
+        "special": "no",
+        "wage_10000": 7742,
+        "geo_10000": 8392,
+        "exception_wage_10000": 7764,
+        "exception_geo_10000": 8409,
+        "op_ccr_1000": 202,
+        "cap_ccr_1000": 19,
+        "op_ime_billion": 41120646,
+        "cap_ime_billion": 33860468,
+        "dsh_share_10000": 2205,
+        "dsh_limited": "no",
+        "cap_dsh_10000": 457,
+        "uncompensated_cents": 150558,
+        "low_volume_million": 0,
+        "update": "quality-ehr",
+        "vbp_100b": 99670614640,
+        "hrr_10000": 9929,
+        "hac": "no"
+      },
+      "short-special": {
+        "admission": "2025-01-14",
+        "grouper": "42.0",
+        "drg": "987",
+        "days": 1,
+        "disposition": "postacute",
+        "charges_cents": 60000000,
+        "facts_record": "2025-01-15/synthetic-reviewed-discharge",
+        "ordinary_facts": "yes",
+        "weight_10000": 35027,
+        "geometric_los_10": 82,
+        "postacute": "yes",
+        "special": "yes",
+        "wage_10000": 7742,
+        "geo_10000": 8392,
+        "exception_wage_10000": 7764,
+        "exception_geo_10000": 8409,
+        "op_ccr_1000": 202,
+        "cap_ccr_1000": 19,
+        "op_ime_billion": 41120646,
+        "cap_ime_billion": 33860468,
+        "dsh_share_10000": 2205,
+        "dsh_limited": "no",
+        "cap_dsh_10000": 457,
+        "uncompensated_cents": 150558,
+        "low_volume_million": 0,
+        "update": "quality-ehr",
+        "vbp_100b": 99670614640,
+        "hrr_10000": 9929,
+        "hac": "no"
+      },
+      "burn": {
+        "admission": "2025-01-03",
+        "grouper": "42.0",
+        "drg": "927",
+        "days": 12,
+        "disposition": "ordinary",
+        "charges_cents": 110000000,
+        "facts_record": "2025-01-15/synthetic-reviewed-discharge",
+        "ordinary_facts": "yes",
+        "weight_10000": 237228,
+        "geometric_los_10": 240,
+        "postacute": "no",
+        "special": "no",
+        "wage_10000": 7742,
+        "geo_10000": 8392,
+        "exception_wage_10000": 7764,
+        "exception_geo_10000": 8409,
+        "op_ccr_1000": 202,
+        "cap_ccr_1000": 19,
+        "op_ime_billion": 41120646,
+        "cap_ime_billion": 33860468,
+        "dsh_share_10000": 2205,
+        "dsh_limited": "no",
+        "cap_dsh_10000": 457,
+        "uncompensated_cents": 150558,
+        "low_volume_million": 0,
+        "update": "quality-ehr",
+        "vbp_100b": 99670614640,
+        "hrr_10000": 9929,
+        "hac": "no"
+      },
+      "low-dsh": {
+        "admission": "2025-01-12",
+        "grouper": "42.0",
+        "drg": "291",
+        "days": 3,
+        "disposition": "ordinary",
+        "charges_cents": 50000000,
+        "facts_record": "2025-01-15/synthetic-reviewed-discharge",
+        "ordinary_facts": "yes",
+        "weight_10000": 13048,
+        "geometric_los_10": 39,
+        "postacute": "yes",
+        "special": "no",
+        "wage_10000": 7950,
+        "geo_10000": 8546,
+        "exception_wage_10000": 0,
+        "exception_geo_10000": 0,
+        "op_ccr_1000": 314,
+        "cap_ccr_1000": 16,
+        "op_ime_billion": 99426302,
+        "cap_ime_billion": 189525110,
+        "dsh_share_10000": 333,
+        "dsh_limited": "yes",
+        "cap_dsh_10000": 0,
+        "uncompensated_cents": 0,
+        "low_volume_million": 0,
+        "update": "quality-ehr",
+        "vbp_100b": 100000000000,
+        "hrr_10000": 10000,
+        "hac": "no"
+      },
+      "west": {
+        "admission": "2025-01-11",
+        "grouper": "42.0",
+        "drg": "195",
+        "days": 4,
+        "disposition": "ordinary",
+        "charges_cents": 100000000,
+        "facts_record": "2025-01-15/synthetic-reviewed-discharge",
+        "ordinary_facts": "yes",
+        "weight_10000": 6227,
+        "geometric_los_10": 23,
+        "postacute": "yes",
+        "special": "no",
+        "wage_10000": 14510,
+        "geo_10000": 12904,
+        "exception_wage_10000": 0,
+        "exception_geo_10000": 0,
+        "op_ccr_1000": 243,
+        "cap_ccr_1000": 24,
+        "op_ime_billion": 0,
+        "cap_ime_billion": 0,
+        "dsh_share_10000": 1428,
+        "dsh_limited": "yes",
+        "cap_dsh_10000": 0,
+        "uncompensated_cents": 64864,
+        "low_volume_million": 0,
+        "update": "quality-ehr",
+        "vbp_100b": 101390949950,
+        "hrr_10000": 9801,
+        "hac": "no"
+      },
+      "urban": {
+        "admission": "2025-01-08",
+        "grouper": "42.0",
+        "drg": "291",
+        "days": 7,
+        "disposition": "ordinary",
+        "charges_cents": 60000000,
+        "facts_record": "2025-01-15/synthetic-reviewed-discharge",
+        "ordinary_facts": "yes",
+        "weight_10000": 13048,
+        "geometric_los_10": 39,
+        "postacute": "yes",
+        "special": "no",
+        "wage_10000": 7579,
+        "geo_10000": 8271,
+        "exception_wage_10000": 0,
+        "exception_geo_10000": 0,
+        "op_ccr_1000": 298,
+        "cap_ccr_1000": 16,
+        "op_ime_billion": 0,
+        "cap_ime_billion": 0,
+        "dsh_share_10000": 2855,
+        "dsh_limited": "no",
+        "cap_dsh_10000": 595,
+        "uncompensated_cents": 73068,
+        "low_volume_million": 0,
+        "update": "quality-ehr",
+        "vbp_100b": 99991312990,
+        "hrr_10000": 9976,
+        "hac": "yes"
+      }
+    }
+  },
+  "medicare-home-oxygen-rental-2025": {
+    "events": {
+      "service": "2025-07-15"
+    },
+    "examples": {
+      "rural Texas stationary oxygen first rental": {
+        "cycle_start": "2025-07-15",
+        "therapy_initiation": "2025-07-15",
+        "billing_anchor": "2025-07-15",
+        "claim_record": "2025-07-20/record",
+        "history_record": "2025-07-20/complete",
+        "prior_months": "none",
+        "hcpcs": "E1390",
+        "modifiers": "RR+N1",
+        "cycle_status": "one-uninterrupted-component",
+        "prerequisites": "verified",
+        "initial_route": "qualifying-awake-rest",
+        "abg_tenths": "550",
+        "saturation_tenths": "960",
+        "association": "none",
+        "hematocrit_tenths": "430",
+        "test_date": "2025-07-15",
+        "study_record": "2025-07-20/clinical",
+        "test_site": "outpatient-time-of-need",
+        "discharge": "unknown",
+        "continued_route": "unknown",
+        "repeat_test": "unknown",
+        "new_order": "unknown",
+        "continued_record": "unknown",
+        "mobility": "unknown",
+        "day_flow_tenths": "20",
+        "night_flow_tenths": "20",
+        "fee_cents": "17332",
+        "rate_known": "2026-12-09",
+        "charge_cents": "22000",
+        "remaining_deductible_cents": "0",
+        "initial_evaluation": "2025-07-15",
+        "repeat_evaluation": "unknown"
+      },
+      "initial coverage ABG and oximetry disagree": {
+        "cycle_start": "2025-07-15",
+        "therapy_initiation": "2025-07-15",
+        "billing_anchor": "2025-07-15",
+        "claim_record": "2025-07-20/record",
+        "history_record": "2025-07-20/complete",
+        "prior_months": "none",
+        "hcpcs": "E1390",
+        "modifiers": "RR+N1",
+        "cycle_status": "one-uninterrupted-component",
+        "prerequisites": "verified",
+        "initial_route": "qualifying-awake-rest",
+        "abg_tenths": "610",
+        "saturation_tenths": "880",
+        "association": "none",
+        "hematocrit_tenths": "430",
+        "test_date": "2025-07-15",
+        "study_record": "2025-07-20/clinical",
+        "test_site": "outpatient-time-of-need",
+        "discharge": "unknown",
+        "continued_route": "unknown",
+        "repeat_test": "unknown",
+        "new_order": "unknown",
+        "continued_record": "unknown",
+        "mobility": "unknown",
+        "day_flow_tenths": "20",
+        "night_flow_tenths": "20",
+        "fee_cents": "17332",
+        "rate_known": "2026-12-09",
+        "charge_cents": "22000",
+        "remaining_deductible_cents": "0",
+        "initial_evaluation": "2025-07-15",
+        "repeat_evaluation": "unknown"
+      },
+      "36 paid months across one component": {
+        "cycle_start": "2022-07-15",
+        "therapy_initiation": "2022-07-15",
+        "billing_anchor": "2022-07-15",
+        "claim_record": "2025-07-20/record",
+        "history_record": "2025-07-20/complete",
+        "prior_months": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+        "hcpcs": "E1390",
+        "modifiers": "RR+N1",
+        "cycle_status": "one-uninterrupted-component",
+        "prerequisites": "verified",
+        "initial_route": "qualifying-awake-rest",
+        "abg_tenths": "550",
+        "saturation_tenths": "960",
+        "association": "none",
+        "hematocrit_tenths": "430",
+        "test_date": "2025-07-15",
+        "study_record": "2025-07-20/clinical",
+        "test_site": "outpatient-time-of-need",
+        "discharge": "unknown",
+        "continued_route": "unknown",
+        "repeat_test": "unknown",
+        "new_order": "unknown",
+        "continued_record": "unknown",
+        "mobility": "unknown",
+        "day_flow_tenths": "20",
+        "night_flow_tenths": "20",
+        "fee_cents": "17332",
+        "rate_known": "2026-12-09",
+        "charge_cents": "22000",
+        "remaining_deductible_cents": "0",
+        "initial_evaluation": "2025-07-15",
+        "repeat_evaluation": "unknown"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2006": {
+    "events": {
+      "funding": "2006-01-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2005-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2007": {
+    "events": {
+      "funding": "2006-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2006-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2008": {
+    "events": {
+      "funding": "2007-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2007-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2009": {
+    "events": {
+      "funding": "2008-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2008-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2010": {
+    "events": {
+      "funding": "2009-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2009-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2011": {
+    "events": {
+      "funding": "2010-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2010-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2012": {
+    "events": {
+      "funding": "2011-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2011-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2013": {
+    "events": {
+      "funding": "2012-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2012-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2014": {
+    "events": {
+      "funding": "2013-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2013-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2015": {
+    "events": {
+      "funding": "2014-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2014-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2016": {
+    "events": {
+      "funding": "2015-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2015-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2017": {
+    "events": {
+      "funding": "2016-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2016-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2018": {
+    "events": {
+      "funding": "2017-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2017-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2019": {
+    "events": {
+      "funding": "2018-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2018-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2020": {
+    "events": {
+      "funding": "2019-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2019-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2021": {
+    "events": {
+      "funding": "2020-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2020-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2022": {
+    "events": {
+      "funding": "2021-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2021-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      },
+      "verified aggregate scenario": {
+        "territory": "PR",
+        "population_as_of": "2021-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "7000000000",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2023": {
+    "events": {
+      "funding": "2022-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2022-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2024": {
+    "events": {
+      "funding": "2023-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2023-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2025": {
+    "events": {
+      "funding": "2024-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2024-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2026": {
+    "events": {
+      "funding": "2025-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2025-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-allocation-fy2027": {
+    "events": {
+      "funding": "2026-12-01"
+    },
+    "examples": {
+      "synthetic participating roster": {
+        "territory": "GU",
+        "population_as_of": "2026-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      },
+      "verified aggregate scenario": {
+        "territory": "PR",
+        "population_as_of": "2026-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "7000000000",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "no-qualifying-plan",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      },
+      "pending plan evidence": {
+        "territory": "GU",
+        "population_as_of": "2026-09-15",
+        "facts_record": "2026-12-09/synthetic-approval-roster-and-secretary-estimates",
+        "roster_and_counts_verified": "yes",
+        "aggregate_cents_or_reference": "published-growth",
+        "american_samoa": "approved/20",
+        "guam": "approved/60",
+        "northern_marianas": "unverified",
+        "puerto_rico": "approved/900",
+        "virgin_islands": "approved/20"
+      }
+    }
+  },
+  "territorial-eap-ffp-fy2026": {
+    "events": {
+      "paid": "2025-12-03"
+    },
+    "examples": {
+      "regular medical match": {
+        "territory": "GU",
+        "expenditure_class": "approved-drug-assistance",
+        "facts_record": "2026-12-09/synthetic-paid-ledger-and-award",
+        "award_plan_and_ledger_verified": "yes",
+        "award_cents": "100000",
+        "federal_used_cents": "40000",
+        "admin_federal_used_cents": "9900",
+        "allowable_net_paid_cents": "6000"
+      },
+      "administration room binds": {
+        "territory": "GU",
+        "expenditure_class": "ordinary-plan-administration",
+        "facts_record": "2026-12-09/synthetic-paid-ledger-and-award",
+        "award_plan_and_ledger_verified": "yes",
+        "award_cents": "100000",
+        "federal_used_cents": "40000",
+        "admin_federal_used_cents": "9900",
+        "allowable_net_paid_cents": "6000"
+      },
+      "Puerto Rico near award exhaustion": {
+        "territory": "PR",
+        "expenditure_class": "approved-drug-assistance",
+        "facts_record": "2026-12-09/synthetic-paid-ledger-and-award",
+        "award_plan_and_ledger_verified": "yes",
+        "award_cents": "100000",
+        "federal_used_cents": "99800",
+        "admin_federal_used_cents": "9900",
+        "allowable_net_paid_cents": "6000"
+      }
+    }
+  },
+  "territorial-eap-ffp-fy2027": {
+    "events": {
+      "paid": "2026-12-03"
+    },
+    "examples": {
+      "regular medical match": {
+        "territory": "GU",
+        "expenditure_class": "approved-drug-assistance",
+        "facts_record": "2026-12-09/synthetic-paid-ledger-and-award",
+        "award_plan_and_ledger_verified": "yes",
+        "award_cents": "100000",
+        "federal_used_cents": "40000",
+        "admin_federal_used_cents": "9900",
+        "allowable_net_paid_cents": "6000"
+      },
+      "administration room binds": {
+        "territory": "GU",
+        "expenditure_class": "ordinary-plan-administration",
+        "facts_record": "2026-12-09/synthetic-paid-ledger-and-award",
+        "award_plan_and_ledger_verified": "yes",
+        "award_cents": "100000",
+        "federal_used_cents": "40000",
+        "admin_federal_used_cents": "9900",
+        "allowable_net_paid_cents": "6000"
+      },
+      "Puerto Rico near award exhaustion": {
+        "territory": "PR",
+        "expenditure_class": "approved-drug-assistance",
+        "facts_record": "2026-12-09/synthetic-paid-ledger-and-award",
+        "award_plan_and_ledger_verified": "yes",
+        "award_cents": "100000",
+        "federal_used_cents": "99800",
+        "admin_federal_used_cents": "9900",
+        "allowable_net_paid_cents": "6000"
+      }
+    }
   }
 }

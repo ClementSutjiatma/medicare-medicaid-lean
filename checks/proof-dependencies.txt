@@ -218,3 +218,15 @@
 'Rules.PartDLowIncome.territorialResidence' does not depend on any axioms
 'Rules.TerritorialCoordination.unknownAdoption' does not depend on any axioms
 'Rules.TerritorialCoordination.adoptedProgramEndsException' does not depend on any axioms
+'Rules.AcuteInpatient.burn_boundaries' does not depend on any axioms
+'Rules.AcuteInpatient.combined_gate' depends on axioms: [propext]
+'Rules.AcuteInpatient.small_hospital_cap' depends on axioms: [propext]
+'Rules.AcuteInpatient.no_performance_adjustment' depends on axioms: [propext, Quot.sound]
+'Rules.HomeOxygen.room_air_boundary' does not depend on any axioms
+'Rules.HomeOxygen.same_day_abg_controls' does not depend on any axioms
+'Rules.HomeOxygen.ordinary_anniversary' does not depend on any axioms
+'Rules.TerritoryAllotment.first_three_quarters_start_in_january' depends on axioms: [propext]
+'Rules.TerritoryAllotment.fy2008_uses_2007_base' depends on axioms: [propext]
+'Rules.TerritoryAllotment.suspended_period_has_no_separate_admin_limit' depends on axioms: [propext]
+'Rules.TerritoryAllotment.administration_limited_by_remaining_tenth' depends on axioms: [propext]
+'Rules.TerritoryAllotment.grant_balance_limits_regular_fmap' depends on axioms: [propext]

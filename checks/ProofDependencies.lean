@@ -219,3 +219,15 @@ import Rules
 #print axioms Rules.PartDLowIncome.territorialResidence
 #print axioms Rules.TerritorialCoordination.unknownAdoption
 #print axioms Rules.TerritorialCoordination.adoptedProgramEndsException
+#print axioms Rules.AcuteInpatient.burn_boundaries
+#print axioms Rules.AcuteInpatient.combined_gate
+#print axioms Rules.AcuteInpatient.small_hospital_cap
+#print axioms Rules.AcuteInpatient.no_performance_adjustment
+#print axioms Rules.HomeOxygen.room_air_boundary
+#print axioms Rules.HomeOxygen.same_day_abg_controls
+#print axioms Rules.HomeOxygen.ordinary_anniversary
+#print axioms Rules.TerritoryAllotment.first_three_quarters_start_in_january
+#print axioms Rules.TerritoryAllotment.fy2008_uses_2007_base
+#print axioms Rules.TerritoryAllotment.suspended_period_has_no_separate_admin_limit
+#print axioms Rules.TerritoryAllotment.administration_limited_by_remaining_tenth
+#print axioms Rules.TerritoryAllotment.grant_balance_limits_regular_fmap

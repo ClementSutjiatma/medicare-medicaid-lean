@@ -1,9 +1,12 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **119** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **145** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
 
 | Policy | What the expanded implementation can decide |
 |---|---|
+| Medicare acute inpatient hospitals | FY2025 national operating and capital payments, transfers, outliers and supported facility adjustments. Twenty-one synthetic claims match the CMS executable. [Claim pricing and threshold comparisons](payment-models/acute-inpatient.md) |
+| Medicare home oxygen | Nine equipment codes across the four 2025 quarterly DMEPOS fee schedules. Reviews the qualification, accepted order, rental history and regional price. [Coverage and rental payments](payment-models/home-oxygen.md) |
+| Territorial prescription-drug assistance | FY2006–2027 allocation reviews and FY2026–2027 federal expenditure reviews. A national reconstruction, territorial award, budget projection and actual paid claim each have different evidence requirements. [Enhanced allotment calculations](payment-models/territorial-eap.md) |
 | Long-term care hospitals | FY2025 standard, short-stay, site-neutral and high-cost outlier payments. Twenty supported scenarios match the CMS Pricer. A Hawaii facility without a published wage row remains unresolved. [LTCH payments and correction](payment-models/long-term-hospital.md) |
 | Medicare home health admission notices | Tracks accepted notices, dated exceptions and late-filing adjustments. A continuing-period example gives two readings $90.07 apart. [Claim facts and CMS Pricer comparison](payment-models/home-health-notice.md) |
 | Wyoming, Hawaii, D.C., Missouri and Louisiana | Seven selected state methods include separate Wyoming service and processing dates, two District payment limits and Louisiana’s historical nursing-facility pharmacy rule. [Authorities and worked examples](payment-models/clinic-crossover.md) |

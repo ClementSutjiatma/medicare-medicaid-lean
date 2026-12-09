@@ -62,3 +62,6 @@ import Rules.HomeHealthNotice
 import Rules.LongTermHospital
 import Rules.ClinicCrossover
 import Rules.TerritorialCoordination
+import Rules.AcuteInpatient
+import Rules.HomeOxygen
+import Rules.TerritoryAllotment

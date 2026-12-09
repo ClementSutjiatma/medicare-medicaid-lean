@@ -1,0 +1,40 @@
+# Medicare acute inpatient PPS claims, FY 2025
+
+The method prices a fully covered Original Medicare stay at a national-rate acute hospital, from a final discharge DRG and a dated provider file through the CMS Pricer total. It covers ordinary discharges, acute transfers, postacute transfers, and the special postacute blend. The output separates operating and capital payments, high-cost outliers, indirect medical education, disproportionate share, uncompensated care, low volume, readmissions, value-based purchasing and the hospital-acquired condition reduction. Results apply to the established claim facts and provider determinations. [42 USC 1395ww](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395ww.pdf) · [FY2025 final rule](https://www.govinfo.gov/content/pkg/FR-2024-08-28/pdf/2024-17021.pdf)
+
+## Reproduce a final claim
+
+The January 15, 2025 discharge below uses a synthetic six-day stay and a real hospital file for Alabama CCN 010011. The charge amount is in cents. The billing record must establish the §412.4 disposition, including the destination and postacute timing when applicable. The supplied DRG must be the final group for that discharge, v42.0 through March 31 and v42.1 starting April 1. The source-backed CLI verifies the DRG’s transfer flags, the hospital and county, the ordinary and transition wages, and its applicable provider-specific file (PSF). The PSF file name contains the December 5, 2025 export date. Each row also has its own effective date. [CMS DRG edition schedule](https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/ms-drg-classifications-and-software) · [42 CFR 412.4](https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-sec412-4.pdf) · [CMS provider-specific files](https://www.cms.gov/medicare/payment/prospective-payment-systems/provider-specific-data-public-use-text-format)
+
+```sh
+python3 scripts/payment_evidence.py CACHE --method medicare-ipps-claim-fy2025
+python3 scripts/acute_inpatient.py --cache CACHE --ccn 010011 --drg 291 --grouper 42.0 \
+  --admission 2025-01-09 --discharge 2025-01-15 --days 6 --disposition ordinary \
+  --charges-cents 60000000 --facts-record 2025-01-15/synthetic-final-bill \
+  --ordinary-facts yes --as-of 2026-12-09
+```
+
+The supported final bill has no benefit exhaustion, NTAP, islet isolation, no-cost product, exceptional claim-specific weight, affiliation or supplemental special payment. The CCN branch requires a non-waiver type-00 hospital with federal capital payment method B, an applicable PSF row and in-range operating and capital cost-to-charge ratios. The geography uses the contiguous states and DC and excludes Maryland’s separate payment regime. Neonatal DRG 789 transfers, approved alternative CCRs, other hospital types and special capital methods remain open. The claim amount precedes sequestration, beneficiary liability, remittance and final cost-report reconciliation. [CMS FY2025 instructions](https://www.cms.gov/files/document/r12869cp.pdf)
+
+## Two reproducible review leads
+
+**A higher transitional wage can lower the Pricer total on a high-cost case.** Table 2 has an ordinary FY2025 wage of 0.7742 and a transitional exception of 0.7764 for CCN 010011. The September 30 interim final action describes an additional payment determined from the FY2024 wage comparison. The two columns below were independently priced by CMS's FY2025.1 executable. For the counterfactual ordinary column, the test removes the PSF’s supplemental wage indicator and prior-wage field. All claim fields and other provider inputs stay fixed. [CMS interim final action, 89 FR 80405, section II.B](https://www.govinfo.gov/content/pkg/FR-2024-10-03/pdf/2024-22765.pdf) · [CMS Table 2 archive](https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-tables-2-3-and-4a-and-4b.zip)
+
+| Same DRG 291 stay | Ordinary wage | With transitional wage | Change |
+| --- | ---: | ---: | ---: |
+| $30,000 covered charges, total payment | $9,910.55 | $9,924.15 | +$13.60 |
+| $600,000 covered charges, operating outlier | $60,390.35 | $60,334.26 | −$56.09 |
+| $600,000 covered charges, capital outlier | $5,968.09 | $5,961.70 | −$6.39 |
+| $600,000 covered charges, total payment | $76,268.99 | $76,220.11 | **−$48.88** |
+
+The higher wage raises the base and the geographic share of the fixed-loss thresholds. In the high-cost case, the fall in both outliers outweighs the increase in other components. The method reports both complete ledgers and their signed difference. Verifying an actual underpayment would require paid claims, the contemporaneous PSF, MAC processing and reconciliation records, and a determination of how CMS applies the exception to those payments. The paired requests and resulting component amounts are in `checks/acute-ipps-transition-fy2025.json`. [CMS Pricer source](https://www.cms.gov/files/zip/ipps-pricer-2027-0-v2-14-1-java-source-code.zip)
+
+**A one-cent charge change can open a capital outlier.** For the same DRG, hospital and transitional wage, $225,022.82 in covered charges returns a $0 outlier. At $225,022.83 the operating outlier remains $0 and the capital outlier is **$262.05**. Capital costs already exceed their allocated threshold at both charge levels. The additional cent crosses the combined operating-and-capital gate. CMS then pays 80% of the positive capital excess. Qualifying burn DRGs use 90%. This is a boundary in the implemented payment methodology. [42 CFR 412.84 and .86](https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-part412-subpartF.pdf) · [CMS FY2025 Pricer executable](https://www.cms.gov/files/zip/ipps-pricer-2027-0-v2-14-1-executable-jar.zip)
+
+## Dates and verification
+
+FY2025 discharges run from October 1, 2024 through September 30, 2025. The wage interim final action took effect September 30 and appeared in the Federal Register October 3. The October 2 correction changed national rate-setting data and DRG weights. The PSF export and subsequent distribution of Pricer software support retrospective reconstruction. The project first verified these exact files on December 9, 2026. The separate claim-record date establishes when the reviewer had the complete final claim evidence. [Published correction](https://www.govinfo.gov/content/pkg/FR-2024-10-02/pdf/2024-22501.pdf)
+
+For low-volume payment the registry selects the enacted extension covering that discharge. The first period ends December 31, 2024. The American Relief Act extends the methodology through March 31, 2025. The full-year continuing appropriations act extends it through September 30. CMS issued the January instructions January 6 for January 8 implementation. It issued the April instructions May 5, effective April 1 and implemented May 19. The claim calculation uses the MAC’s applicable PSF grant and factor. Eligibility determinations and continued mileage qualification require the hospital’s underlying records. [Pub L 118-42, div G §306](https://www.govinfo.gov/content/pkg/PLAW-118publ42/pdf/PLAW-118publ42.pdf) · [Pub L 118-158 §3201](https://www.govinfo.gov/content/pkg/PLAW-118publ158/pdf/PLAW-118publ158.pdf) · [Pub L 119-4 §2201](https://www.govinfo.gov/content/pkg/PLAW-119publ4/pdf/PLAW-119publ4.pdf) · [CMS January instruction](https://www.cms.gov/files/document/r13035otn.pdf) · [CMS April instruction](https://www.cms.gov/files/document/r13151otn.pdf)
+
+The test suite compares total and individual component cents for 21 primary CMS Pricer scenarios, plus the two counterfactual baseline runs above. The fixtures include all four quality/EHR rate combinations, positive and negative quality adjustments, acute and postacute transfer classifications based on an established final bill, burn, low volume, corrected wages, April grouping, and the cost threshold boundary. The source packet verifies 21 editions. Use `PAYMENT_EVIDENCE_DIR=CACHE python3 -m unittest discover -s checks -p test_acute_inpatient.py -v` after building `payments`. [CMS Pricer executable](https://www.cms.gov/files/zip/ipps-pricer-2027-0-v2-14-1-executable-jar.zip)

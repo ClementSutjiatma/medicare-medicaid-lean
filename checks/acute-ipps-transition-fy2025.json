@@ -1,0 +1,134 @@
+[
+  {
+    "name": "ordinary",
+    "claim": {
+      "providerCcn": "010011",
+      "lengthOfStay": 6,
+      "coveredDays": 6,
+      "lifetimeReserveDays": 0,
+      "coveredCharges": 30000,
+      "reviewCode": "00",
+      "diagnosisRelatedGroup": "291",
+      "dischargeDate": "2025-01-15"
+    },
+    "ordinary_provider_request": {
+      "cbsaActualGeographicLocation": "13820",
+      "costOfLivingAdjustment": "1.000",
+      "countyCode": "01073",
+      "effectiveDate": "2024-10-28",
+      "fiscalYearBeginDate": "2024-07-01",
+      "hospitalQualityIndicator": "1",
+      "intermediaryNumber": "10111",
+      "operatingCostToChargeRatio": "0.202",
+      "providerCcn": "010011",
+      "providerType": "00",
+      "stateCode": "01",
+      "waiverIndicator": "N",
+      "bedSize": 261,
+      "bundleModel1Discount": "0.0",
+      "capitalCostToChargeRatio": "0.019",
+      "capitalExceptionPaymentRate": "0.00",
+      "capitalIndirectMedicalEducationRatio": "0.1180",
+      "capitalPpsPaymentCode": "B",
+      "hacReductionParticipantIndicator": "N",
+      "hrrAdjustment": "0.9929",
+      "hrrParticipantIndicator": "1",
+      "internsToBedsRatio": "0.0769",
+      "lowVolumeAdjustmentFactor": "0.000000",
+      "medicaidRatio": "0.1403",
+      "oldCapitalHoldHarmlessRate": "500.00",
+      "passThroughAmountForAllogenicStemCellAcquisition": "0.00",
+      "passThroughAmountForDirectMedicalEducation": "153.83",
+      "passThroughAmountForSupplyChainCosts": "0.00",
+      "passThroughAmountForOrganAcquisition": "0",
+      "passThroughTotalAmount": "153.83",
+      "ppsFacilitySpecificRate": "2191.91",
+      "supplementalSecurityIncomeRatio": "0.0802",
+      "uncompensatedCareAmount": "1505.58",
+      "vbpAdjustment": "0.99670614640",
+      "vbpParticipantIndicator": "Y"
+    },
+    "actual_provider_extra": {
+      "supplementalWageIndexIndicator": "1",
+      "supplementalWageIndex": "0.8173"
+    },
+    "ordinary": {
+      "wage": 0.7742,
+      "total": 9910.55,
+      "operating_outlier": 0.0,
+      "capital_outlier": null
+    },
+    "with_transition": {
+      "wage": 0.7764,
+      "total": 9924.15,
+      "operating_outlier": 0.0,
+      "capital_outlier": null
+    }
+  },
+  {
+    "name": "outlier",
+    "claim": {
+      "providerCcn": "010011",
+      "lengthOfStay": 6,
+      "coveredDays": 6,
+      "lifetimeReserveDays": 0,
+      "coveredCharges": 600000,
+      "reviewCode": "00",
+      "diagnosisRelatedGroup": "291",
+      "dischargeDate": "2025-01-15"
+    },
+    "ordinary_provider_request": {
+      "cbsaActualGeographicLocation": "13820",
+      "costOfLivingAdjustment": "1.000",
+      "countyCode": "01073",
+      "effectiveDate": "2024-10-28",
+      "fiscalYearBeginDate": "2024-07-01",
+      "hospitalQualityIndicator": "1",
+      "intermediaryNumber": "10111",
+      "operatingCostToChargeRatio": "0.202",
+      "providerCcn": "010011",
+      "providerType": "00",
+      "stateCode": "01",
+      "waiverIndicator": "N",
+      "bedSize": 261,
+      "bundleModel1Discount": "0.0",
+      "capitalCostToChargeRatio": "0.019",
+      "capitalExceptionPaymentRate": "0.00",
+      "capitalIndirectMedicalEducationRatio": "0.1180",
+      "capitalPpsPaymentCode": "B",
+      "hacReductionParticipantIndicator": "N",
+      "hrrAdjustment": "0.9929",
+      "hrrParticipantIndicator": "1",
+      "internsToBedsRatio": "0.0769",
+      "lowVolumeAdjustmentFactor": "0.000000",
+      "medicaidRatio": "0.1403",
+      "oldCapitalHoldHarmlessRate": "500.00",
+      "passThroughAmountForAllogenicStemCellAcquisition": "0.00",
+      "passThroughAmountForDirectMedicalEducation": "153.83",
+      "passThroughAmountForSupplyChainCosts": "0.00",
+      "passThroughAmountForOrganAcquisition": "0",
+      "passThroughTotalAmount": "153.83",
+      "ppsFacilitySpecificRate": "2191.91",
+      "supplementalSecurityIncomeRatio": "0.0802",
+      "uncompensatedCareAmount": "1505.58",
+      "vbpAdjustment": "0.99670614640",
+      "vbpParticipantIndicator": "Y"
+    },
+    "actual_provider_extra": {
+      "supplementalWageIndexIndicator": "1",
+      "supplementalWageIndex": "0.8173"
+    },
+    "ordinary": {
+      "wage": 0.7742,
+      "total": 76268.99,
+      "operating_outlier": 60390.35,
+      "capital_outlier": 5968.09
+    },
+    "with_transition": {
+      "wage": 0.7764,
+      "total": 76220.11,
+      "operating_outlier": 60334.26,
+      "capital_outlier": 5961.7
+    }
+  }
+]

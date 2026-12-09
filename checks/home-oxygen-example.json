@@ -1,0 +1,63 @@
+{
+  "claim": {
+    "case_id": "synthetic-july-texas",
+    "service": "2025-07-15",
+    "cycle_start": "2025-07-15",
+    "therapy_initiation": "2025-07-15",
+    "billing_anchor": "2025-07-15",
+    "hcpcs": "E1390",
+    "modifiers": [
+      "RR",
+      "N1"
+    ],
+    "state": "TX",
+    "zip": "79830",
+    "charge_cents": 22000,
+    "remaining_deductible_cents": 0,
+    "day_flow_tenths": 20,
+    "night_flow_tenths": 20,
+    "assigned_ffs_primary": true,
+    "home_on_anniversary": true,
+    "current_medical_need": true,
+    "order_and_delivery_verified": true,
+    "no_duplicate_component": true,
+    "address_at_service_verified": true,
+    "applicable_documentation_met": true
+  },
+  "clinical": {
+    "case_id": "synthetic-july-texas",
+    "initial": {
+      "route": "qualifying-awake-rest",
+      "test_date": "2025-07-15",
+      "oximetry_date": "2025-07-15",
+      "evaluated_on": "2025-07-15",
+      "known": "2025-07-20",
+      "id": "qualified-lab-and-clinician",
+      "site": "outpatient-time-of-need",
+      "abg_tenths": 550,
+      "saturation_tenths": 960,
+      "association": "none",
+      "hematocrit_tenths": 430,
+      "ordered_and_evaluated": true,
+      "qualified_lab_or_practitioner": true,
+      "symptomatic_improves": true,
+      "no_national_exclusion": true,
+      "time_of_need_verified": true,
+      "same_room_air_awake_conditions": true
+    }
+  },
+  "history": {
+    "case_id": "synthetic-july-texas",
+    "component": "stationary",
+    "complete": true,
+    "no_restart_or_anchor_change": true,
+    "known": "2025-07-20",
+    "id": "reconciled-component-ledger",
+    "months": []
+  },
+  "records": {
+    "case_id": "synthetic-july-texas",
+    "known": "2025-07-20",
+    "id": "assigned-primary-and-address"
+  }
+}

@@ -1,0 +1,12 @@
+# Territorial Medicare and Medicaid coordination
+
+A residence record changes which program a reviewer should examine. Section 1860D-14(a)(3)(F) restricts ordinary Part D low-income subsidies to residents of the 50 states and D.C. For a resident of American Samoa, Guam, the Northern Mariana Islands, Puerto Rico or the U.S. Virgin Islands, financial assistance may be available under a territorial plan. The Part D financial and dispensing replays take residence from the dated evidence for their own event. They return a territorial-plan referral or, if residence is missing, an unresolved result. A referral gives no individual copay or benefit amount. [Statute](https://www.govinfo.gov/content/pkg/USCODE-2023-title42/pdf/USCODE-2023-title42-chap7-subchapXVIII-partD-subpart2-sec1395w-114.pdf) · [42 CFR 423.907](https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/xhtml/CFR-2025-title42-vol3-part423-subpartS.html)
+
+CMS reported on April 6, 2026 that Medicare Savings Programs were mandatory in the 50 states and D.C., optional in the five territories, and that no territory had adopted them at the time. The QMB audit uses this report to identify the 51 mandatory jurisdictions. It dates the adoption observation to publication. Territorial Medicaid payments for full-benefit dual enrollees and other assistance arrangements require their own authorities. [Final rule, page 17532](https://www.govinfo.gov/content/pkg/FR-2026-04-06/pdf/2026-06600.pdf) · [CMS April FAQ, question 11](https://www.cms.gov/files/document/cy-2027-updates-514hfaqs.pdf#page=5)
+
+Under 42 CFR 422.514(h)(3)(iv), an organization operating in a territory without an MSP is exempt from the single-D-SNP restriction in (h)(1)(i). The final rule became effective June 1, 2026 and applies to coverage beginning January 1, 2027. The executable case requires evidence that covers the contract date and was available by the review cutoff. A record establishing only the April 2026 adoption status leaves a January 2027 case unresolved. The result addresses the single-plan provision. The limits on new enrollment and the other exceptions need independent decisions. [Final regulatory text, page 17582](https://www.govinfo.gov/content/pkg/FR-2026-04-06/pdf/2026-06600.pdf#page=199)
+
+```sh
+python3 scripts/payment_review.py replay medicare-dsnp-territory-one-plan-2027 --as-of 2026-12-09
+python3 scripts/payment_gap_audit.py --as-of 2026-12-09 --crossover-service 2020-02-20 --crossover-processing 2020-03-01
+```

@@ -1,3 +1,7 @@
+import Rules.TerritorialCoordinationCLI
+import Rules.ClinicCrossoverCLI
+import Rules.LongTermHospitalCLI
+import Rules.HomeHealthNoticeCLI
 import Rules.InterstateCrossoverCLI
 import Rules.HistoricalCostCLI
 import Rules.InpatientPsychiatryCLI
@@ -93,6 +97,10 @@ private def calculate (args : List String) : IO Unit := do
   | "medicare-ab-historical-cost-parameters" :: _ | "medicare-snf-cost-sharing-1989" :: _ | "medicare-acute-cost-sharing-1989" :: _ | "medicare-1990-opening-benefits" :: _ | "medicare-1990-transition-deductible" :: _ => runHistoricalCost args
   | "medicare-ipf-pps-fy2025" :: _ => runInpatientPsychiatry args
   | "ky-qmb-part-b-crossover" :: _ | "nc-qmb-part-b-crossover" :: _ | "ok-qmb-part-b-crossover" :: _ | "ok-qmb-dialysis-2016" :: _ | "or-qmb-part-b-crossover" :: _ | "tn-qmb-professional-2015" :: _ => runInterstateCrossover args
+  | "medicare-home-health-notice-2025" :: _ => runHomeHealthNotice args
+  | "medicare-dsnp-territory-one-plan-2027" :: _ => runTerritorialCoordination args
+  | "medicare-ltch-pps-fy2025" :: _ => runLongTermHospital args
+  | "wy-fqhc-before-march-2020" :: _ | "wy-fqhc-processing-march-2020" :: _ | "hi-qmb-part-b-provider" :: _ | "dc-qmb-part-b-crossover" :: _ | "dc-qmb-part-a-coinsurance" :: _ | "mo-qmb-outpatient-hospital" :: _ | "la-qmb-pharmacy-may-2009" :: _ => runClinicCrossover args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
   | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args

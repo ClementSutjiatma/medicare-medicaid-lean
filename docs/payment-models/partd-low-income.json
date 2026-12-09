@@ -5,7 +5,7 @@
       "edition": "2023 US Code, 42 USC 1395w-114",
       "issuer": "GPO / Congress",
       "role": "statute",
-      "pinpoint": "§1860D-14(a)(1), (3), (4), and (6). Financial thresholds, deemed eligibility, cost-sharing and distinct institutional and HCBS treatment.",
+      "pinpoint": "§1860D-14(a)(1), (3), (4), and (6). Financial thresholds, deemed eligibility, cost-sharing and distinct institutional and HCBS treatment. Subsection (a)(3)(F) expressly excludes residents outside the 50 states and D.C. from ordinary LIS and refers to §1935(e).",
       "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/pdf/USCODE-2023-title42-chap7-subchapXVIII-partD-subpart2-sec1395w-114.pdf",
       "sha256": "ba816ceb9fddf2f64e22b03a48d977b4f08cc83ef5fa3f1cd5d73eae15aead18",
       "effective_from": null,
@@ -340,7 +340,8 @@
         "household",
         "countable_annual_income_cents",
         "annual_poverty_line_cents",
-        "countable_resources_cents"
+        "countable_resources_cents",
+        "residence"
       ],
       "requirements": [
         {
@@ -352,7 +353,7 @@
           "event": "determination"
         }
       ],
-      "scope": "Application route on legally determined countable income, household FPL and countable resources after exclusions. Satisfaction of both tests does not determine enrollment or final eligibility.",
+      "scope": "Application route on legally determined countable income, household FPL and countable resources after exclusions. Satisfaction of both tests does not determine enrollment or final eligibility. The dated record must establish event-time residence. A resident of a territory is referred to a separate plan review.",
       "lean_date_arguments": [
         "determination"
       ],
@@ -407,7 +408,10 @@
             }
           ]
         }
-      ]
+      ],
+      "input_defaults": {
+        "residence": "unknown"
+      }
     },
     {
       "id": "medicare-partd-lis-copayment",
@@ -424,7 +428,8 @@
         "beneficiary_tier",
         "drug_class",
         "phase",
-        "ordinary_plan_liability_cents"
+        "ordinary_plan_liability_cents",
+        "residence"
       ],
       "requirements": [
         {
@@ -440,7 +445,7 @@
           "event": "service"
         }
       ],
-      "scope": "Covered single-phase dispensing event in an evidenced LIS month. Computes member and low-income subsidy portions after verified plan benefits. Straddle claims, retroactive reconciliation and individual drug coverage remain outside.",
+      "scope": "Covered single-phase dispensing event in an evidenced LIS month. Computes member and low-income subsidy portions after verified plan benefits. Straddle claims, retroactive reconciliation and individual drug coverage remain outside. The dated record must establish event-time residence. A resident of a territory is referred to a separate plan review.",
       "lean_date_arguments": [
         "service"
       ],
@@ -461,7 +466,10 @@
             "lis-cy26-limits"
           ]
         }
-      ]
+      ],
+      "input_defaults": {
+        "residence": "unknown"
+      }
     },
     {
       "id": "medicare-partd-lis-2027-table-comparison",

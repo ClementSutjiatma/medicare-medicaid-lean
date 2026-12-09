@@ -1,0 +1,211 @@
+[
+  {
+    "source": "govinfo-cfr42-2025-vol4",
+    "source_sha256": "4cf41a8e31c0078dd51b6cbbad7ebb23adbc7ccb3adda4f3c2ad8e234837340e",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[13]/SUBPART[1]/SECTION[7]/P[6]",
+    "section": "42 CFR 447.26",
+    "text_sha256": "4aab90ef8867ccdc3368b8d8854c94750efdbd359100082d836adb941f65752a",
+    "method": "medicaid-ppc-federal",
+    "case": "pediatric joint replacement DVT or PE",
+    "reviewed_on": "2026-12-09",
+    "scope": "Identifies the selected inpatient HAC class and the pediatric joint-replacement DVT/PE exclusion."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol4",
+    "source_sha256": "4cf41a8e31c0078dd51b6cbbad7ebb23adbc7ccb3adda4f3c2ad8e234837340e",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[13]/SUBPART[1]/SECTION[7]/P[15]",
+    "section": "42 CFR 447.26",
+    "text_sha256": "f79a635a5f4004bfb40e1e663a86845025e71f33a38f3b24c5eaf6526dc03357",
+    "method": "medicaid-ppc-federal",
+    "case": "condition predated this provider",
+    "reviewed_on": "2026-12-09",
+    "scope": "Withholds a reduction at this provider for a condition that existed before treatment began."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol4",
+    "source_sha256": "4cf41a8e31c0078dd51b6cbbad7ebb23adbc7ccb3adda4f3c2ad8e234837340e",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[13]/SUBPART[1]/SECTION[7]/P[17]",
+    "section": "42 CFR 447.26",
+    "text_sha256": "34345d935c3ce09b5d8114bb9230582e4b4e5736bc41f8ecdb6a18e3d75fc058",
+    "method": "fl-medicaid-outpatient-ppc-201207",
+    "case": "isolated increase with N indicator",
+    "reviewed_on": "2026-12-09",
+    "scope": "Compares otherwise payable outpatient claim amounts to establish an increase."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol4",
+    "source_sha256": "4cf41a8e31c0078dd51b6cbbad7ebb23adbc7ccb3adda4f3c2ad8e234837340e",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[13]/SUBPART[1]/SECTION[7]/P[18]",
+    "section": "42 CFR 447.26",
+    "text_sha256": "2e48ac8e4499ab98e7a3145261c885c95e1bc1d3e38f4def6e1e9191a35b5fc5",
+    "method": "fl-medicaid-outpatient-ppc-201207",
+    "case": "isolated increase with N indicator",
+    "reviewed_on": "2026-12-09",
+    "scope": "Limits the reduction to a separately verified amount directly attributable to treatment of the condition."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol4",
+    "source_sha256": "4cf41a8e31c0078dd51b6cbbad7ebb23adbc7ccb3adda4f3c2ad8e234837340e",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[13]/SUBPART[2]/SECTION[4]/P[33]",
+    "section": "42 CFR 447.203",
+    "text_sha256": "13f2be7537b84cefbd22068d200aa25e02a467cf69aec72b9e982a5bd7532c7c",
+    "method": "medicaid-spa-access-review",
+    "case": "exactly four percent",
+    "reviewed_on": "2026-12-09",
+    "scope": "Tests the aggregate payment-rate comparison with 80% of Medicare for supplied comparable services."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol4",
+    "source_sha256": "4cf41a8e31c0078dd51b6cbbad7ebb23adbc7ccb3adda4f3c2ad8e234837340e",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[13]/SUBPART[2]/SECTION[4]/P[34]",
+    "section": "42 CFR 447.203",
+    "text_sha256": "cec23fe2d289c43fc6ffc765d65e25304af888f854ff57624b0bdfb03ae3cd90",
+    "method": "medicaid-spa-access-review",
+    "case": "exactly four percent",
+    "reviewed_on": "2026-12-09",
+    "scope": "Tests the cumulative fiscal-year spending reduction at the inclusive 4% boundary on the supplied benefit category."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol3",
+    "source_sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[10]/SUBPART[16]/SECTION[3]/P[2]",
+    "section": "42 CFR 423.773",
+    "text_sha256": "c4be2bfe18f70d9a49170f663734133f6f5fe4e79d16abff78c99e41b9c004e6",
+    "method": "medicare-partd-lis-financial-tests",
+    "case": "statutory income equality",
+    "reviewed_on": "2026-12-09",
+    "scope": "Checks the strict income comparison at 150% of household FPL for the post-2023 application route."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol3",
+    "source_sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[10]/SUBPART[16]/SECTION[3]/P[5]",
+    "section": "42 CFR 423.773",
+    "text_sha256": "a340c63268141887ce7cda52f708824affac73a319620511b8d3cf3282805fb5",
+    "method": "medicare-partd-lis-financial-tests",
+    "case": "statutory income equality",
+    "reviewed_on": "2026-12-09",
+    "scope": "Checks the strict income comparison at 150% of household FPL for the post-2023 application route."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol3",
+    "source_sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[10]/SUBPART[16]/SECTION[6]/P[7]",
+    "section": "42 CFR 423.782",
+    "text_sha256": "4e8d6e2810b5987b113ba8b8dc56af5c002c97cc35221fdee64e3d26df940717",
+    "method": "medicare-partd-lis-copayment",
+    "case": "institutional Medicaid",
+    "reviewed_on": "2026-12-09",
+    "scope": "Applies zero cost sharing for an established full-benefit dual institutional or qualifying HCBS category."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol3",
+    "source_sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[10]/SUBPART[16]/SECTION[6]/P[8]",
+    "section": "42 CFR 423.782",
+    "text_sha256": "de1820c6f402ae44d559f65f9525270f9b150f482dc16435ab82cd2852462c34",
+    "method": "medicare-partd-lis-copayment",
+    "case": "lower copayment",
+    "reviewed_on": "2026-12-09",
+    "scope": "Applies the lower annual maximum for a full dual at or below 100% FPL."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol3",
+    "source_sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[10]/SUBPART[16]/SECTION[6]/P[16]",
+    "section": "42 CFR 423.782",
+    "text_sha256": "d3088abefe591a3a4fd1b215671e8f09abcbc17f91c1984f62466b8da523a0fc",
+    "method": "medicare-partd-lis-copayment",
+    "case": "QMB-only with lower plan liability",
+    "reviewed_on": "2026-12-09",
+    "scope": "Applies a plan copayment below the statutory maximum to one covered single-phase dispensing event."
+  },
+  {
+    "source": "govinfo-ssa-18",
+    "source_sha256": "e6b7e4a40579c4a7813c99a6ab5df25dc36878b80fc76139e6275ae25ef65b64",
+    "path": "/statuteCompilation[1]/main[1]/title[1]/part[4]/subpart[2]/section[4]/subsection[1]/paragraph[1]/subparagraph[4]/clause[1]",
+    "section": "SSA § 1860D-14",
+    "text_sha256": "a2b8603244b570873976885106d296eb60c0cabd6d32995d8a256d340da8f56c",
+    "method": "medicare-partd-lis-copayment",
+    "case": "institutional Medicaid",
+    "reviewed_on": "2026-12-09",
+    "scope": "Applies the verified zero-copayment category to a covered dispensing event."
+  },
+  {
+    "source": "govinfo-ssa-18",
+    "source_sha256": "e6b7e4a40579c4a7813c99a6ab5df25dc36878b80fc76139e6275ae25ef65b64",
+    "path": "/statuteCompilation[1]/main[1]/title[1]/part[4]/subpart[2]/section[4]/subsection[1]/paragraph[1]/subparagraph[4]/clause[2]",
+    "section": "SSA § 1860D-14",
+    "text_sha256": "be887d7175bd17cf909e0c4610b2cdb097f61c3540b5b0ab68c072d2b90592ad",
+    "method": "medicare-partd-lis-copayment",
+    "case": "lower copayment",
+    "reviewed_on": "2026-12-09",
+    "scope": "Applies the lower copayment for a qualifying full dual in 2024–26. Later amendments have separate applicability."
+  },
+  {
+    "source": "govinfo-ssa-19",
+    "source_sha256": "b378c42b9e79255a14f862fefd000ab845c96c21decc3aa4929bc1bb1eb70dde",
+    "path": "/statuteCompilation[1]/main[1]/title[1]/section[3]/subsection[14]/paragraph[2]",
+    "section": "SSA § 1902",
+    "text_sha256": "4ddb8890ad4152e73af786abdb08181161b1e939e837fc8b163b38558db1e014",
+    "method": "ia-medicaid-qmb-99213",
+    "case": "full QMB with $50 charge",
+    "reviewed_on": "2026-12-09",
+    "scope": "For the modeled Iowa professional service, limits Medicaid payment to the positive difference between the state allowance and the Medicare amount."
+  },
+  {
+    "source": "govinfo-ssa-19",
+    "source_sha256": "b378c42b9e79255a14f862fefd000ab845c96c21decc3aa4929bc1bb1eb70dde",
+    "path": "/statuteCompilation[1]/main[1]/title[1]/section[3]/subsection[14]/paragraph[3]/subparagraph[2]",
+    "section": "SSA § 1902",
+    "text_sha256": "7946bb36b83fc2fc4d6f9501f837b6185f01c99ec722fca24877b2ce8868012f",
+    "method": "ia-medicaid-qmb-99213",
+    "case": "full QMB with $50 charge",
+    "reviewed_on": "2026-12-09",
+    "scope": "For the included QMB and covered Medicare sharing, the beneficiary owes none of the protected residual."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol3",
+    "source_sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[5]/SUBPART[7]/SECTION[7]/P[9]",
+    "section": "42 CFR 418.309",
+    "text_sha256": "87ce2c4846d541cc4b7131427c8e399147189c2a0c8dfd7b1f109ad61b770879",
+    "method": "medicare-hospice-beneficiary-share-fy2025",
+    "case": "first snapshot",
+    "reviewed_on": "2026-12-09",
+    "scope": "Uses established patient days at this hospice in the cap year and all-hospice lifetime days through the evidence snapshot."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol3",
+    "source_sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[5]/SUBPART[7]/SECTION[7]/P[10]",
+    "section": "42 CFR 418.309",
+    "text_sha256": "d293a20d27f4816c8639afac8408837e32e173a4f2c7e966f0ae93c664a54c13",
+    "method": "medicare-hospice-beneficiary-share-fy2025",
+    "case": "later snapshot",
+    "reviewed_on": "2026-12-09",
+    "scope": "Changes the count for the same cap year using a later verified beneficiary-day denominator."
+  },
+  {
+    "source": "govinfo-ssa-18",
+    "source_sha256": "e6b7e4a40579c4a7813c99a6ab5df25dc36878b80fc76139e6275ae25ef65b64",
+    "path": "/statuteCompilation[1]/main[1]/title[1]/part[4]/subpart[2]/section[4]/subsection[1]/paragraph[3]/subparagraph[6]",
+    "section": "SSA § 1860D-14",
+    "text_sha256": "0436d37b613b917601d58039c094b668059f66392a3b0fd946cf90a16f985e80",
+    "method": "medicare-partd-lis-copayment",
+    "case": "territorial residence",
+    "reviewed_on": "2026-12-09",
+    "scope": "Territorial residence disqualifies an applicant from the ordinary Part D low-income subsidy. The individual assistance route is a separate determination."
+  },
+  {
+    "source": "govinfo-cfr42-2025-vol3",
+    "source_sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "path": "/CFRDOC[1]/TITLE[1]/CHAPTER[1]/SUBCHAP[1]/PART[10]/SUBPART[19]/SECTION[5]/P[1]",
+    "section": "42 CFR 423.907",
+    "text_sha256": "632a34ea732104221bae933b8b119d6d66f528f5e0616b19eb06be7e71900a1b",
+    "method": "medicare-partd-lis-copayment",
+    "case": "territorial residence",
+    "reviewed_on": "2026-12-09",
+    "scope": "Territorial residence disqualifies an applicant from the ordinary Part D low-income subsidy. The individual assistance route is a separate determination."
+  }
+]

@@ -1,9 +1,13 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **109** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **119** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
 
 | Policy | What the expanded implementation can decide |
 |---|---|
+| Long-term care hospitals | FY2025 standard, short-stay, site-neutral and high-cost outlier payments. Twenty supported scenarios match the CMS Pricer. A Hawaii facility without a published wage row remains unresolved. [LTCH payments and correction](payment-models/long-term-hospital.md) |
+| Medicare home health admission notices | Tracks accepted notices, dated exceptions and late-filing adjustments. A continuing-period example gives two readings $90.07 apart. [Claim facts and CMS Pricer comparison](payment-models/home-health-notice.md) |
+| Wyoming, Hawaii, D.C., Missouri and Louisiana | Seven selected state methods include separate Wyoming service and processing dates, two District payment limits and Louisiana’s historical nursing-facility pharmacy rule. [Authorities and worked examples](payment-models/clinic-crossover.md) |
+| Territorial Medicare and Medicaid | Locates ordinary Part D LIS by residence, checks the CY2027 single-plan exception, and separates 51 mandatory MSP jurisdictions from five optional territories. [Territorial rules](payment-models/territorial-coordination.md) |
 | Historical Medicare cost sharing | July 1966–2026 nominal Part A and B rates, the 1989 annual hospital and SNF exception, and the 1990 benefit counters, continuous SNF exemption and transitional hospital deductible waivers. [Historical rates and decision cases](payment-models/historical-cost.md) |
 | Medicare inpatient psychiatric facilities | FY2025 standard, transfer, comorbidity, ECT, teaching, location and high-cost outlier components. Seventeen claims match the CMS Pricer. [Facility, diagnosis and Pricer evidence](payment-models/inpatient-psychiatry.md) |
 | Home health prior claims and period timing | Reconstructs early/late status and admission source from date-stamped records visible during Medicare processing. A submitted occurrence code can establish an institutional source before an inpatient claim arrives. [Prior claim and processing rules](payment-models/home-health-history.md) |

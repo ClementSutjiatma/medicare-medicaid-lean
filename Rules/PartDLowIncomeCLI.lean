@@ -24,9 +24,19 @@ private def available (value : String) (cutoff : Nat) (earliest : Nat := 0) : Ex
   let day ← civil when
   return !identifier.trim.isEmpty && identifier != "unknown" && earliest ≤ day && day ≤ cutoff
 
+private def residenceDecision (code : String) : Option Json :=
+  match residence code with
+  | .stateOrDC => none
+  | .unknown => some (pending "Establish residence for the event in the dated evidence, using a jurisdiction postal code.")
+  | .territory => some (Json.mkObj [("status","territorial_plan_review"),
+      ("ordinary_part_d_lis_eligible_by_residence",false),
+      ("reason","Review the territorial assistance plan and its individual eligibility and coverage terms.")])
+
 private def financial (p : Parameters) (args : List String) (cutoff : Nat) : Except String Json := do
-  let [record,route,household,income,poverty,resources] := args | throw "Supply the applicant financial record."
-  if !(← available record cutoff) || route != "application" then
+  let [record,route,household,income,poverty,resources,code] := args | throw "Supply the applicant financial record."
+  if !(← available record cutoff) then return pending "A dated financial and residence record is required."
+  if let some result := residenceDecision code then return result
+  if route != "application" then
     return pending "A dated application-route record for this determination is required. Deemed beneficiaries use a different route."
   if !["single","married-living-together"].contains household then return pending "Establish the applicable household limit."
   let some i ← numeric income | return pending "Countable annual income is required."
@@ -39,8 +49,10 @@ private def financial (p : Parameters) (args : List String) (cutoff : Nat) : Exc
     ("resource_limit_cents",toJson (if married then p.marriedResourceLimit else p.singleResourceLimit))]
 
 private def dispensing (p : Parameters) (args : List String) (event cutoff : Nat) : Except String Json := do
-  let [claim,determination,period,ordinary,level,kind,phase,plan] := args | throw "Supply the dispensing and full-subsidy evidence."
-  if !(← available claim cutoff event) || !(← available determination cutoff) then
+  let [claim,determination,period,ordinary,level,kind,phase,plan,code] := args | throw "Supply the dispensing and full-subsidy evidence."
+  if !(← available claim cutoff event) then return pending "A dated dispensing and residence record is required."
+  if let some result := residenceDecision code then return result
+  if !(← available determination cutoff) then
     return pending "Both the dispensing record and evidence of the monthly subsidy status are required."
   let some month := period.toNat? | return pending "Supply the established eligibility month as YYYYMM."
   if month != event / 100 || ordinary != "covered-single-phase" then
@@ -77,8 +89,9 @@ def run (args : List String) : Except String Json := do
     return Json.mkObj [("status","textual_comparison"),("cy2026_url_table2_within_limit",toJson variant),
       ("cy2027_url_table2_within_limit",toJson labeled)]
   let some p := parameters (event / 10000) | return pending "No reviewed plan-year parameters."
-  if method == "medicare-partd-lis-financial-tests" then return ← financial p rest cutoff
-  return ← dispensing p rest event cutoff
+  if method == "medicare-partd-lis-financial-tests" then
+    return ← financial p (if rest.length == 6 then rest ++ ["unknown"] else rest) cutoff
+  return ← dispensing p (if rest.length == 8 then rest ++ ["unknown"] else rest) event cutoff
 
 end PartDLISCLI
 

@@ -1,4 +1,18 @@
+import Rules.FederalMatch
+
 namespace Rules.PartDLowIncome
+
+/-- Residence is established for the event being reviewed. The ordinary subsidy
+applies in the fifty states and D.C.; a territorial assistance plan is separate. -/
+inductive Residence where | stateOrDC | territory | unknown deriving DecidableEq
+
+def residence (postalCode : String) : Residence :=
+  if Rules.FederalMatch.isTerritory postalCode then .territory
+  else if Rules.FederalMatch.publishedRates.any (fun row => row.1 == postalCode) then .stateOrDC
+  else .unknown
+
+theorem territorialResidence :
+    ["AS", "GU", "MP", "PR", "VI"].all (fun code => residence code == .territory) = true := by decide
 
 structure Parameters where
   singleResourceLimit : Nat

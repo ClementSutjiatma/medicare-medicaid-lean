@@ -172,7 +172,37 @@ def matches(record, a):
     return True
 
 
-def materialize(record, node, source, audience, base, refs):
+def node_links(sources, cutoff):
+    """Return only dated project correspondences for the requested, verified editions."""
+    from payment_review import read_registry
+    _, methods = read_registry()
+    cases = json.loads((ROOT / "checks/payment-cases.json").read_text())
+    selected = {s["id"]: s for s in sources}
+    by_source = defaultdict(dict)
+    seen = set()
+    for link in json.loads((ROOT / "docs/federal-node-links.json").read_text()):
+        source = selected.get(link["source"])
+        if source is None or date_value(link["reviewed_on"]) > date_value(cutoff):
+            continue
+        method = methods.get(link["method"])
+        if (source["sha256"] != link["source_sha256"] or method is None
+                or link["case"] not in cases[link["method"]]["examples"] or not link["scope"].strip()):
+            raise ValueError(f"Stale federal node mapping for {link['source']} / {link['method']}")
+        key = (link["source"], link["path"], link["method"], link["case"])
+        if key in seen:
+            raise ValueError(f"Duplicate federal node mapping: {key}")
+        seen.add(key)
+        by_source[link["source"]].setdefault(link["path"], []).append(link | {"lean": method["lean"]})
+    return by_source
+
+
+def checked_links(links, record, text):
+    if any(link["text_sha256"] != sha(text) or link["section"] != record["section"] for link in links):
+        raise ValueError(f"Federal node text or section changed at {record['path']}")
+    return [{k: link[k] for k in ("method", "case", "lean", "reviewed_on", "scope")} for link in links]
+
+
+def materialize(record, node, source, audience, base, refs, exact_links=()):
     text = text_of(node)
     key = record["section"]
     related = bool(key and (key in base or refs.get(key)))
@@ -181,7 +211,8 @@ def materialize(record, node, source, audience, base, refs):
         "available_by": source[audience + "_by"]["date"], "event_applicability": "unassessed",
         "path_sha256": sha(record["path"]), "text_sha256": sha(text), "text": text,
         "model_status": "related-section-has-scoped-model" if related else "no-section-model-link",
-        "exact_node_model": "unassessed", "related_baseline": base.get(key),
+        "exact_node_model": "scoped-case-linked" if exact_links else "unassessed",
+        "exact_node_links": list(exact_links), "related_baseline": base.get(key),
         "related_methods": refs.get(key, []),
     }
 
@@ -198,6 +229,7 @@ def inventory(a):
         print(json.dumps(dict(status="unresolved", cutoff=a.as_of, audience=a.audience,
                               reason="Collection access is unestablished at cutoff.")))
         return 3
+    correspondences = node_links(sources, a.as_of)
     base, refs = scopes()
     old_titles, old_editions = older_index()
     reports, result = {}, []
@@ -211,6 +243,8 @@ def inventory(a):
         kinds, missing_num, no_identifier, empty_text, no_section = (Counter() for _ in range(5))
         identifiers, sec_numbers = Counter(), set()
         linked, unlinked = 0, 0
+        remaining_paths = dict(correspondences[sid])
+        case_linked_kinds = Counter()
         for node, r in stream:
             r["source_id"] = sid
             r["relative_path"] = r["path"][len(r["section_path"])+1:] if r["section_path"] else None
@@ -235,18 +269,26 @@ def inventory(a):
                     linked += 1
                 else:
                     unlinked += 1
-            if (a.query or a.jsonl) and matches(r, a):
-                row = materialize(r, node, source, a.audience, base, refs)
+            local = remaining_paths.pop(r["path"], [])
+            exact_links = checked_links(local, r, text_of(node)) if local else []
+            if exact_links:
+                case_linked_kinds[kind] += 1
+            node_status = "scoped-case-linked" if exact_links else "unassessed"
+            if (a.query or a.jsonl) and (not a.node_status or node_status == a.node_status) and matches(r, a):
+                row = materialize(r, node, source, a.audience, base, refs, exact_links)
                 if a.jsonl:
                     print(json.dumps(row, ensure_ascii=False))
                 else:
                     result.append(row)
                 count += 1
+        if remaining_paths:
+            raise ValueError(f"Federal node mappings reference absent paths in {sid}: {sorted(remaining_paths)}")
         if not is_act:
             annual_sections.update(sec_numbers)
         duplicate = {k: v for k, v in identifiers.items() if v > 1}
         summary = dict(edition=source["edition"], url=source["url"], source_sha256=source["sha256"],
                        available_by=source[a.audience + "_by"]["date"], records=dict(kinds),
+                       exact_nodes_with_scoped_case_by_kind=dict(case_linked_kinds),
                        section_labels=len(sec_numbers), without_printed_number=dict(missing_num),
                        empty_normalized_text=dict(empty_text), outside_identified_section=dict(no_section),
                        section_nodes_with_scoped_link=linked, section_nodes_without_scoped_link=unlinked)
@@ -287,7 +329,12 @@ def main():
     p.add_argument("--part", type=int, help="Filter this CFR part when exporting records")
     p.add_argument("--include-children", action="store_true", help="Return all records within matched section")
     p.add_argument("--jsonl", action="store_true", help="Stream matching records with text (all records if no filter)")
+    p.add_argument("--node-status", choices=("scoped-case-linked", "unassessed"),
+                   help="Stream exact-node case links or records without a reviewed node link.")
     a = p.parse_args()
+    if a.node_status:
+        a.include_children = True
+        a.jsonl = True
     if a.subdivision and not a.section:
         p.error("Supply --section when selecting a subdivision.")
     if a.part is not None and not a.jsonl:

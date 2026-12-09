@@ -202,3 +202,19 @@
 'Rules.HistoricalCost.reserveHistoryPreserved' does not depend on any axioms
 'Rules.HistoricalCost.thirtyDayBreak' does not depend on any axioms
 'Rules.HistoricalCost.januaryDecemberProtection' does not depend on any axioms
+'Rules.HomeHealthNotice.maximum_penalty' depends on axioms: [propext, Quot.sound]
+'Rules.HomeHealthNotice.purged_anniversary_boundary' does not depend on any axioms
+'Rules.HomeHealthNotice.line_on_receipt_is_payable' does not depend on any axioms
+'Rules.LongTermHospital.missing_prior_blocks' does not depend on any axioms
+'Rules.LongTermHospital.icu_boundary' does not depend on any axioms
+'Rules.LongTermHospital.rehab_exclusion' does not depend on any axioms
+'Rules.LongTermHospital.cost_threshold_boundary' depends on axioms: [propext]
+'Rules.ClinicCrossover.wyoming_same_service_different_processing' does not depend on any axioms
+'Rules.ClinicCrossover.wyoming_penny_for_qualifying_zero_line' does not depend on any axioms
+'Rules.ClinicCrossover.missouri_hospital_class_changes_payment' does not depend on any axioms
+'Rules.ClinicCrossover.district_part_a_medicare_drg_binds' does not depend on any axioms
+'Rules.ClinicCrossover.hawaii_site_changes_payment' does not depend on any axioms
+'Rules.ClinicCrossover.louisiana_prevents_second_payment_for_bundled_supplies' does not depend on any axioms
+'Rules.PartDLowIncome.territorialResidence' does not depend on any axioms
+'Rules.TerritorialCoordination.unknownAdoption' does not depend on any axioms
+'Rules.TerritorialCoordination.adoptedProgramEndsException' does not depend on any axioms

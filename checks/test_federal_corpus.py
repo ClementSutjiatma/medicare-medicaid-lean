@@ -4,6 +4,8 @@ from contextlib import redirect_stdout
 from datetime import date
 import hashlib
 import io
+import os
+import subprocess
 import json
 from pathlib import Path
 import sys
@@ -75,3 +77,32 @@ class Corpus(unittest.TestCase):
             f.write_bytes(b"<ed/>")
             with self.assertRaisesRegex(ValueError, "digest mismatch"):
                 fc.verified_xml(f, "0"*64)
+
+
+class ExactCases(unittest.TestCase):
+    def test_identity_includes_section_and_text(self):
+        record={"section":"42 CFR 447.26","path":"/section/P[15]"}
+        link={"section":"42 CFR 447.26","text_sha256":fc.sha("One clause"),"method":"example",
+              "case":"one scenario","lean":"Rules.Example.example","scope":"One selected condition.",
+              "reviewed_on":"2026-12-09"}
+        self.assertEqual(fc.checked_links([link],record,"One clause")[0]["case"],"one scenario")
+        for wrong in [link | {"text_sha256":fc.sha("Another clause")},link | {"section":"42 CFR 447.25"}]:
+            with self.assertRaisesRegex(ValueError,"text or section"):
+                fc.checked_links([wrong],record,"One clause")
+        self.assertEqual(fc.checked_links([],record,"One clause"),[])
+
+    def test_an_earlier_public_edition_does_not_backdate_the_projects_mapping(self):
+        source=next(s for s in json.loads((fc.ROOT/"docs/source-collections.json").read_text())
+                    if s["id"]=="govinfo-ssa-19")
+        self.assertEqual(dict(fc.node_links([source],"2026-12-08")),{})
+        self.assertEqual(len(fc.node_links([source],"2026-12-09")[source["id"]]),2)
+
+    @unittest.skipUnless(os.environ.get("PAYMENT_EVIDENCE_DIR"),"Requires verified GovInfo XML")
+    def test_sibling_and_ancestor_links_remain_independent(self):
+        args=[sys.executable,str(fc.ROOT/"scripts/federal_corpus.py"),"--cache",os.environ["PAYMENT_EVIDENCE_DIR"],
+              "--source","govinfo-ssa-19","--as-of","2026-12-09","--section","SSA § 1902","--node-status","scoped-case-linked"]
+        result=[json.loads(line) for line in subprocess.check_output(args,text=True).splitlines()]
+        self.assertEqual({r["label"] for r in result},{"(n)(2)","(n)(3)(B)"})
+        self.assertTrue(all(r["section"]=="SSA § 1902" and r["event_applicability"]=="unassessed" for r in result))
+        for r in result:
+            self.assertEqual(r["exact_node_links"][0]["method"],"ia-medicaid-qmb-99213")

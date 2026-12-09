@@ -1,0 +1,383 @@
+{
+  "sources": [
+    {
+      "id": "hh-noa-cr12227",
+      "edition": "CMS R10977OTN, CR 12227",
+      "issuer": "CMS",
+      "role": "operational guidance and correction",
+      "pinpoint": "BR 12227.2.4–.2.4.2. For From dates starting 2022, transmit the accepted receipt date for all payable claims and adjustments, including matching CCN and admission when From differs. The original age-of-file substitute uses From. Design began 2021-10-04; additional CWF HICR implementation was 2022-04-04.",
+      "url": "https://www.cms.gov/files/document/r10977otn.pdf",
+      "sha256": "26de5bf57921e6d0190f012bc94ae3cb5f515efa36ed8895b7bbc42737266c69",
+      "issued_on": "2021-08-19",
+      "effective_from": "2022-01-01",
+      "effective_until": null,
+      "implementation_date": "2022-01-03",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 service window. CR13684 uses the separate claim-received event and permits reviewed receipts during 2025 and 2026. Validation-only historical transmittals explain their own implementation and never impose 2021 RAP rules on a 2025 NOA.",
+      "public_by": {
+        "date": "2021-08-19",
+        "evidence": "Issue date printed on the official CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the official PDF and verified its SHA-256 on this date."
+      }
+    },
+    {
+      "id": "hh-noa-cr12256",
+      "edition": "CMS R10839CP, CR 12256",
+      "issuer": "CMS",
+      "role": "operational guidance and correction",
+      "pinpoint": "Chapter 10 §§10.1.10.3, 40.2, 40.4. Establishes the one-time NOA, five-calendar-day admission deadline, QF, KX, dark days, and provider liability.",
+      "url": "https://www.cms.gov/files/document/r10839cp.pdf",
+      "sha256": "ed3726d0aba6844bbdfb5e629714c61650cf3cb9e302d86a46cdf44dd18e13f0",
+      "issued_on": "2021-06-09",
+      "effective_from": "2022-01-01",
+      "effective_until": null,
+      "implementation_date": "2021-08-11",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 service window. CR13684 uses the separate claim-received event and permits reviewed receipts during 2025 and 2026. Validation-only historical transmittals explain their own implementation and never impose 2021 RAP rules on a 2025 NOA.",
+      "public_by": {
+        "date": "2021-06-09",
+        "evidence": "Issue date printed on the official CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the official PDF and verified its SHA-256 on this date."
+      }
+    },
+    {
+      "id": "hh-noa-cr13684",
+      "edition": "CMS R12723OTN, CR 13684",
+      "issuer": "CMS",
+      "role": "operational guidance and correction",
+      "pinpoint": "BR 13684.1 corrects FISS error 19963 for missing NOA on 0329 claims spanning the 24-month boundary. Applies by claim-received date. Through must be greater than the 24-month anniversary when From is earlier.",
+      "url": "https://www.cms.gov/files/document/r12723otn.pdf",
+      "sha256": "b8d1e94dba452f4bf1a27411f6cb77846af13ca4ee93fc023a86042548027e07",
+      "issued_on": "2024-07-18",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "implementation_date": "2025-01-06",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2027-01-01",
+      "window_note": "CY2025 service window. CR13684 uses the separate claim-received event and permits reviewed receipts during 2025 and 2026. Validation-only historical transmittals explain their own implementation and never impose 2021 RAP rules on a 2025 NOA.",
+      "public_by": {
+        "date": "2024-07-18",
+        "evidence": "Issue date printed on the official CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the official PDF and verified its SHA-256 on this date."
+      }
+    },
+    {
+      "id": "hh-noa-cr12461",
+      "edition": "CMS R11155OTN, CR 12461",
+      "issuer": "CMS",
+      "role": "operational guidance and correction",
+      "pinpoint": "BR 12461.1–.5. FISS held zero payments with late RAP under edit 39910. The instruction addresses RAP or NOA, zero-Pricer-payment disposition, separate fee-schedule revenue lines and beneficiary notices.",
+      "url": "https://www.cms.gov/files/document/r11155otn.pdf",
+      "sha256": "1b7c9d24ddb4db2af29d97fdbcdade7d4e25d1b15f11e484b0fc55b7d9bb17e1",
+      "issued_on": "2021-12-10",
+      "effective_from": "2021-01-01",
+      "effective_until": null,
+      "implementation_date": "2022-04-04",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 service window. CR13684 uses the separate claim-received event and permits reviewed receipts during 2025 and 2026. Validation-only historical transmittals explain their own implementation and never impose 2021 RAP rules on a 2025 NOA.",
+      "public_by": {
+        "date": "2021-12-10",
+        "evidence": "Issue date printed on the official CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the official PDF and verified its SHA-256 on this date."
+      }
+    },
+    {
+      "id": "hh-noa-cr13543",
+      "edition": "CMS R12577CP, CR 13543",
+      "issuer": "CMS",
+      "role": "operational guidance and correction",
+      "pinpoint": "Chapter 10 §10.1.10.3 documents the two-business-day correction windows, the exception restrictions and older MBI changes. CR 13543 itself added county edits by claims processing date.",
+      "url": "https://www.cms.gov/files/document/r12577cp.pdf",
+      "sha256": "cc4b6708cb2363632c5fbc27aeb181cbba867ee509152bc80cac790b3d984acf",
+      "issued_on": "2024-04-11",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "implementation_date": "2024-10-07",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 service window. CR13684 uses the separate claim-received event and permits reviewed receipts during 2025 and 2026. Validation-only historical transmittals explain their own implementation and never impose 2021 RAP rules on a 2025 NOA.",
+      "public_by": {
+        "date": "2024-04-11",
+        "evidence": "Issue date printed on the official CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the official PDF and verified its SHA-256 on this date."
+      }
+    },
+    {
+      "id": "hh-noa-cr13225",
+      "edition": "CMS R12106CP, CR 13225",
+      "issuer": "CMS",
+      "role": "operational guidance and correction",
+      "pinpoint": "Chapter 10 §10.1.10.3 documents the rule for MBI changes available more than two weeks before admission. CR 13225 itself concerns OASIS and admission-source claims processing edits.",
+      "url": "https://www.cms.gov/files/document/r12106cp.pdf",
+      "sha256": "9f749e8385f00e0fa2b0b69657ee83b27e2d518e071a3590e631751ff6e2daaf",
+      "issued_on": "2023-06-29",
+      "effective_from": "2024-01-01",
+      "effective_until": null,
+      "implementation_date": "2024-01-02",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 service window. CR13684 uses the separate claim-received event and permits reviewed receipts during 2025 and 2026. Validation-only historical transmittals explain their own implementation and never impose 2021 RAP rules on a 2025 NOA.",
+      "public_by": {
+        "date": "2023-06-29",
+        "evidence": "Issue date printed on the official CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the official PDF and verified its SHA-256 on this date."
+      }
+    },
+    {
+      "id": "hh-noa-cr11855",
+      "edition": "CMS R10696CP, CR 11855",
+      "issuer": "CMS",
+      "role": "operational guidance and correction",
+      "pinpoint": "BR 11855.13–.13.2 establish a FISS post-Pricer line reduction including first-visit add-on, then reporting QF. Historical RAP instruction; see corrected criterion in CR 12199 and current NOA manuals.",
+      "url": "https://www.cms.gov/files/document/r10696cp.pdf",
+      "sha256": "9ba4a7b093eb9e9d7c769acfdda1402ddb2c6e61707bb9cad635f6ad40e6e9d6",
+      "issued_on": "2021-03-31",
+      "effective_from": "2021-01-01",
+      "effective_until": null,
+      "implementation_date": "2021-01-04",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 service window. CR13684 uses the separate claim-received event and permits reviewed receipts during 2025 and 2026. Validation-only historical transmittals explain their own implementation and never impose 2021 RAP rules on a 2025 NOA.",
+      "public_by": {
+        "date": "2021-03-31",
+        "evidence": "Issue date printed on the official CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the official PDF and verified its SHA-256 on this date."
+      }
+    },
+    {
+      "id": "hh-noa-cr12199",
+      "edition": "CMS R10763OTN, CR 12199",
+      "issuer": "CMS",
+      "role": "operational guidance and correction",
+      "pinpoint": "BR 12199.3 and supporting information document erroneous denials of timely 2021 RAP LUPA lines. February 10 From/February 15 or 16 receipt example. Historical comparator, by claim receipt.",
+      "url": "https://www.cms.gov/files/document/r10763otn.pdf",
+      "sha256": "16b2ea99154c036fe5e0770f06f130b8cbc7091a90d2bdde56d323c0c1fcf62c",
+      "issued_on": "2021-05-11",
+      "effective_from": "2021-10-01",
+      "effective_until": null,
+      "implementation_date": "2021-10-04",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 service window. CR13684 uses the separate claim-received event and permits reviewed receipts during 2025 and 2026. Validation-only historical transmittals explain their own implementation and never impose 2021 RAP rules on a 2025 NOA.",
+      "public_by": {
+        "date": "2021-05-11",
+        "evidence": "Issue date printed on the official CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the official PDF and verified its SHA-256 on this date."
+      }
+    },
+    {
+      "id": "hh-noa-fr1711f",
+      "edition": "CMS-1711-FC, 84 FR 60478 (November 8, 2019)",
+      "issuer": "CMS / Federal Register",
+      "role": "final regulation",
+      "pinpoint": "84 FR 60645, amendment to 42 CFR 484.205(j). The final rule generally took effect January 1, 2020. The NOA provision applies to periods beginning January 1, 2022.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2019-11-08/pdf/2019-24026.pdf",
+      "sha256": "a59195ddc09eac03496b0691046d01b1efb56600fbe515565d868a464899622a",
+      "effective_from": "2022-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Project review of the notice provisions for CY2025 care; inception of the NOA service-date scheme is independent of the earlier Federal Register publication.",
+      "public_by": {
+        "date": "2019-11-08",
+        "evidence": "Official Federal Register publication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed and hash-verified on retrieval."
+      },
+      "issued_on": "2019-11-08"
+    },
+    {
+      "id": "hh-noa-cgs-20230119",
+      "edition": "Late Notice of Admission – The Exception Process",
+      "issuer": "CGS Administrators, CMS home health MAC",
+      "role": "contractor guidance",
+      "pinpoint": "A late NOA can span multiple periods. Each affected period can incur a reduction and requires its own exception request. Originally published December 1, 2022, article updated January 19, 2023.",
+      "url": "https://www.cgsmedicare.com/hhh/pubs/news/2022/12/cope3767.html",
+      "sha256": "ecf6fb1e4302bf00ed62f7ba797bf0639e886cffb0caf7913d2bc776e996ac71",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Project review of the notice provisions for CY2025 care; inception of the NOA service-date scheme is independent of the earlier Federal Register publication.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer observed this exact HTML (article marked updated January 19, 2023) on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed and hash-verified on retrieval."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-home-health-notice-2025",
+      "title": "CY 2025 home health notice of admission and claim-level late filing reduction",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HomeHealthNotice.price",
+      "requirements": [
+        {
+          "source": "hh-ssa1895-2024",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-cfr484-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-fr1803f-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-cr13838",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-pdgm-weights-2025",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-wage-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-pricer-260-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-iom104ch10",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-iom102ch7",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-ssa1115a",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-fr1747f",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-pdc-apr-20250423",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-historical-psf-20261209",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-psf-field30",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-2024-apr-guide",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-noa-cr12227",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-noa-cr12256",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-noa-cr13684",
+          "event": "claim_receipt"
+        },
+        {
+          "source": "hh-noa-cr12461",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-noa-fr1711f",
+          "event": "period_start"
+        }
+      ],
+      "validation_sources": [
+        "hh-pricer-executable-260",
+        "hh-value-psf-october2025",
+        "hh-value-faq-202612",
+        "hh-noa-cr13543",
+        "hh-noa-cr13225",
+        "hh-noa-cr11855",
+        "hh-noa-cr12199",
+        "hh-noa-cgs-20230119"
+      ],
+      "lean_date_arguments": [
+        "period_start",
+        "period_end",
+        "claim_receipt"
+      ],
+      "inputs": [
+        "admission",
+        "bill_type",
+        "notice_mode",
+        "receipt",
+        "notice_record",
+        "decision",
+        "decision_record",
+        "line_allocations",
+        "allocation_record",
+        "claim_ccn",
+        "public_ccn",
+        "psf_ccn",
+        "adjustment_status",
+        "public_factor_100000",
+        "psf_factor_100000",
+        "performance_year",
+        "payment_year",
+        "factor_known",
+        "eligibility",
+        "quality",
+        "weight_10000",
+        "lupa_threshold",
+        "wage_10000",
+        "visit_lines",
+        "first_visit",
+        "period_class",
+        "span_days",
+        "claim_record",
+        "agency_record",
+        "prior_payments",
+        "prior_outliers"
+      ],
+      "scope": "Calculate the CY2025 original Medicare primary HH PPS component using a verified admission notice or documented 24-month missing-file substitute, dated exception decision, actual payable outlier, matched HHVBP factor, and covered visit lines. Withhold disputed continuing-period results and mixed LUPA lines without reconciled FISS allocations. The linked case review independently checks exception documentation.",
+      "lean_access_cutoff_argument": true
+    }
+  ]
+}

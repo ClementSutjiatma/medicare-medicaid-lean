@@ -164,6 +164,34 @@
       {
         "method": "tn-qmb-professional-2015",
         "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "wy-fqhc-before-march-2020",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "wy-fqhc-processing-march-2020",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "hi-qmb-part-b-provider",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "dc-qmb-part-b-crossover",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "dc-qmb-part-a-coinsurance",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "mo-qmb-outpatient-hospital",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "la-qmb-pharmacy-may-2009",
+        "scope": "§1902(n), selected Part A or Part B crossover."
       }
     ],
     "SSA § 1848": [
@@ -218,6 +246,10 @@
       {
         "method": "medicare-ipf-pps-fy2025",
         "scope": "FY 2025 final IPF PPS claim including clinical and facility adjustments and high-cost outlier."
+      },
+      {
+        "method": "medicare-ltch-pps-fy2025",
+        "scope": "FY 2025 qualified LTCH discharge, site-neutral and standard pricing including short stays and high-cost outliers."
       }
     ],
     "42 CFR 412.64": [
@@ -714,6 +746,10 @@
       {
         "method": "medicare-home-health-history-2025",
         "scope": "Case-mix payment based on sequence of covered periods and eligible preceding inpatient discharges."
+      },
+      {
+        "method": "medicare-home-health-notice-2025",
+        "scope": "HH PPS reductions associated with notice of admission, conditional on existing eligibility and coverage."
       }
     ],
     "42 CFR 484.205": [
@@ -728,6 +764,10 @@
       {
         "method": "medicare-home-health-history-2025",
         "scope": "Home health PDGM timing and admission source for a covered period."
+      },
+      {
+        "method": "medicare-home-health-notice-2025",
+        "scope": "One admission filing deadline, the late-notice payment reduction, eligibility for exception and liability under paragraph (j)."
       }
     ],
     "42 CFR 484.215": [
@@ -740,6 +780,10 @@
       {
         "method": "medicare-home-health-pdgm-2025",
         "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      },
+      {
+        "method": "medicare-home-health-notice-2025",
+        "scope": "Post-Pricer LUPA line treatment for covered visits preceding a late home health admission notice."
       }
     ],
     "42 CFR 484.235": [
@@ -784,6 +828,10 @@
       {
         "method": "medicare-home-health-outlier-2025",
         "scope": "§484.240(b)–(d), non-LUPA imputed costs above the case-mix or partial-period threshold."
+      },
+      {
+        "method": "medicare-home-health-notice-2025",
+        "scope": "Apply the verified late-notice reduction to the payable outlier before HHVBP."
       }
     ],
     "42 CFR 447.26": [
@@ -917,6 +965,30 @@
         "method": "medicare-1990-opening-benefits",
         "scope": "Reports the January 1 opening counters, regardless of a later service in 1990, and the continued posthospitalization exception for a confirmed continuous covered SNF period. Other current-day coverage and deductible exceptions require separate review."
       }
+    ],
+    "42 CFR 412.522": [
+      {
+        "method": "medicare-ltch-pps-fy2025",
+        "scope": "FY 2025 qualified LTCH discharge, site-neutral and standard pricing including short stays and high-cost outliers."
+      }
+    ],
+    "42 CFR 412.525": [
+      {
+        "method": "medicare-ltch-pps-fy2025",
+        "scope": "FY 2025 qualified LTCH discharge, site-neutral and standard pricing including short stays and high-cost outliers."
+      }
+    ],
+    "42 CFR 412.529": [
+      {
+        "method": "medicare-ltch-pps-fy2025",
+        "scope": "FY 2025 qualified LTCH discharge, site-neutral and standard pricing including short stays and high-cost outliers."
+      }
+    ],
+    "42 CFR 422.514": [
+      {
+        "method": "medicare-dsnp-territory-one-plan-2027",
+        "scope": "CY2027 territorial exception §422.514(h)(3)(iv) for the audited final edition."
+      }
     ]
   },
   "jurisdictions": {
@@ -963,7 +1035,14 @@
     "ok-qmb-part-b-crossover": "Oklahoma",
     "ok-qmb-dialysis-2016": "Oklahoma",
     "or-qmb-part-b-crossover": "Oregon",
-    "tn-qmb-professional-2015": "Tennessee"
+    "tn-qmb-professional-2015": "Tennessee",
+    "wy-fqhc-before-march-2020": "Wyoming",
+    "wy-fqhc-processing-march-2020": "Wyoming",
+    "hi-qmb-part-b-provider": "Hawaii",
+    "dc-qmb-part-b-crossover": "District of Columbia",
+    "dc-qmb-part-a-coinsurance": "District of Columbia",
+    "mo-qmb-outpatient-hospital": "Missouri",
+    "la-qmb-pharmacy-may-2009": "Louisiana"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -1369,7 +1448,51 @@
     "cost-mcca1988": "statutes",
     "cost-repeal1989": "statutes",
     "cost-trustee1989": "federal-rules",
-    "cost-oig9101590": "operational"
+    "cost-oig9101590": "operational",
+    "hh-noa-cr12227": "operational",
+    "hh-noa-cr12256": "operational",
+    "hh-noa-cr13684": "operational",
+    "hh-noa-cr12461": "operational",
+    "hh-noa-cr13543": "operational",
+    "hh-noa-cr13225": "operational",
+    "hh-noa-cr11855": "operational",
+    "hh-noa-cr12199": "operational",
+    "ltch-1886m": "statutes",
+    "ltch-412o": "federal-rules",
+    "ltch-final-fy25": "federal-rules",
+    "ltch-cn-fy25": "federal-rules",
+    "ltch-cn-inspection": "federal-rules",
+    "ltch-ifc-fy25": "federal-rules",
+    "ltch-cr13734": "operational",
+    "ltch-cr9015": "operational",
+    "ltch-clinical-manual": "operational",
+    "ltch-grouper-editions": "operational",
+    "ltch-table11-fy25": "federal-rules",
+    "ltch-table5-fy25": "federal-rules",
+    "ltch-capped-index-fy25": "federal-rules",
+    "ltch-table8c-fy25": "federal-rules",
+    "ltch-psf-20251001": "operational",
+    "ltch-pricer-source-fy25": "operational",
+    "ltch-pricer-binary-fy25": "operational",
+    "hh-noa-fr1711f": "federal-rules",
+    "hh-noa-cgs-20230119": "operational",
+    "clinic-crossover-usc-2019": "statutes",
+    "clinic-crossover-usc-2008": "statutes",
+    "wy-spa-16-0013-crossovers": "state-materials",
+    "wy-fqhc-reported-interim-pricing": "state-materials",
+    "wy-fqhc-march-2020-processing": "state-materials",
+    "hi-spa-08-007-crossover": "state-materials",
+    "hi-08-007-cms-directory": "state-materials",
+    "dc-spa-95-04-crossover": "state-materials",
+    "dc-dhcf-qmb-2015-policy": "state-materials",
+    "dc-state-plan-directory-202612": "state-materials",
+    "mo-spa-10-11-outpatient-crossover": "state-materials",
+    "mo-spa-10-11-approval-letter": "state-materials",
+    "mo-hospital-manual-202608": "state-materials",
+    "la-lac-50-8303-crossover": "state-materials",
+    "la-pharmacy-200811-part-b": "state-materials",
+    "territorial-dsnp-cy27-fr": "federal-rules",
+    "territorial-msp-cms-faq-april2026": "operational"
   },
   "topics": {
     "qmb_crossover": [
@@ -1404,7 +1527,14 @@
       "ok-qmb-part-b-crossover",
       "ok-qmb-dialysis-2016",
       "or-qmb-part-b-crossover",
-      "tn-qmb-professional-2015"
+      "tn-qmb-professional-2015",
+      "wy-fqhc-before-march-2020",
+      "wy-fqhc-processing-march-2020",
+      "hi-qmb-part-b-provider",
+      "dc-qmb-part-b-crossover",
+      "dc-qmb-part-a-coinsurance",
+      "mo-qmb-outpatient-hospital",
+      "la-qmb-pharmacy-may-2009"
     ]
   }
 }

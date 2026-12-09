@@ -89,6 +89,8 @@ def read_registry(directory=REGISTRY):
     for method in methods.values():
         if len(method["inputs"]) != len(set(method["inputs"])):
             raise ValueError(f"{method['id']}: duplicated payment input")
+        if not set(method.get("input_defaults", {})) <= set(method["inputs"]):
+            raise ValueError(f"{method['id']}: unknown input with a default")
         for key in method.get("validation_sources", []):
             if key not in sources:
                 raise ValueError(f"{method['id']}: unknown validation source {key}")
@@ -311,6 +313,7 @@ def main():
         result["calculations"] = []
         for label, facts in scenarios.items():
             fields = methods[name]["inputs"]
+            facts = methods[name].get("input_defaults", {}) | facts
             if set(fields) != set(facts):
                 raise ValueError("Supply exactly these inputs: " + ", ".join(fields))
             context = json.dumps({"as_of": args.as_of, "events": events, "audience": args.audience})

@@ -39,3 +39,17 @@ The older SSA source paths omit XVIII §§1822, 1860D-14B, 1860D-14C, 1860D-14D,
 The local eCFR extraction is dated December 7, 2026. Within these parts it contains 3,757 distinct citation labels, including 89 absent from the 2025 annual section labels. One label in the annual inventory is absent from the later index. The summary compares labels and identifies the older index’s edition path. The two texts may differ even when their labels match. [Local federal provision shards](federal-provisions)
 
 A section receives `related-section-has-scoped-model` only when its normalized citation appears in the baseline coverage map or has a named scoped method in the project’s links. All other section citations receive `no-section-model-link`. A child node carries the section’s related methods for navigation and `exact_node_model: unassessed`. Breadth of indexing alone establishes neither executable policy coverage nor service-date applicability of this edition. [Baseline model scopes](coverage.json) · [Method-to-provision links](policy-links.json)
+
+## Trace a provision to a runnable case
+
+Nineteen exact XML nodes have a reviewed link to a Lean method and a named replay. They comprise five statutory subdivisions and fourteen CFR paragraphs. Each link pins the edition digest, structural path and normalized text digest and explains which decision the example exercises. A link to a parent section does not propagate to its children. An unlinked record can still have related section-level work. The corpus command reports that distinction. The status of rule applicability for an individual service remains unassessed until the payment review selects an appropriate rule edition for that event. [Reviewed node-to-case mappings](federal-node-links.json)
+
+For example, the Iowa QMB scenario is linked directly to the statutory payment-limit and patient-protection subdivisions. The other subdivisions of §1902(n) retain their own status. The day on which this project reviewed each link is independent of when an audience could obtain the source. Before that review date the inventory withholds the case annotation. A changed edition, changed text or missing path fails validation.
+
+```sh
+python3 scripts/federal_corpus.py --cache "$PAYMENT_EVIDENCE_DIR" --as-of 2026-12-09 \
+  --source govinfo-ssa-19 --section 'SSA § 1902' --node-status scoped-case-linked
+python3 scripts/federal_corpus.py --cache "$PAYMENT_EVIDENCE_DIR" --as-of 2026-12-09 \
+  --source govinfo-cfr42-2025-vol4 --section '42 CFR 447.26' --node-status unassessed
+python3 scripts/payment_review.py replay ia-medicaid-qmb-99213 --as-of 2026-12-09
+```

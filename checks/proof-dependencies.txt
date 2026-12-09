@@ -93,3 +93,36 @@
 'Rules.LaboratoryPricing.pap_year_boundary' does not depend on any axioms
 'Rules.LaboratoryPricing.pap_payment_capped_by_charge' depends on axioms: [propext]
 'Rules.LaboratoryPricing.pap_missing_prices' depends on axioms: [propext]
+'Rules.ThirdParty.prenatal_boundary' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.secondary_limited' does not depend on any axioms
+'Rules.ThirdParty.pediatric_clock' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.override_requires_record' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.recovery_thresholds' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.primary_satisfies_state_ceiling' depends on axioms: [propext, Quot.sound]
+'Rules.LabCollection.collection_year_witness' does not depend on any axioms
+'Rules.LabCollection.no_travel_without_paid_collection' depends on axioms: [propext]
+'Rules.LabCollection.travel_threshold_witness' does not depend on any axioms
+'Rules.LabCollection.proration_conserves_trip_amount' depends on axioms: [propext]
+'Rules.StateCrossover.july_editions_change_payment' does not depend on any axioms
+'Rules.StateCrossover.service_class_changes_payment' does not depend on any axioms
+'Rules.StateCrossover.drug_correction_preserves_full_coinsurance' does not depend on any axioms
+'Rules.Hospice.combined_visits_capped' depends on axioms: [propext]
+'Rules.Hospice.eighth_day_no_add_on' depends on axioms: [propext]
+'Rules.Hospice.autauga_payment' does not depend on any axioms
+'Rules.Hospice.new_tier' does not depend on any axioms
+'Rules.Hospice.future_death_withheld' depends on axioms: [propext, Quot.sound]
+'Rules.Dialysis.adult_age_boundaries' does not depend on any axioms
+'Rules.Dialysis.quarterly_post_tdapa' does not depend on any axioms
+'Rules.Dialysis.payment_balances' depends on axioms: [propext, Quot.sound]
+'Rules.Dialysis.alabama_illustration' does not depend on any axioms
+'Rules.EPSDT.state_listing_independent' depends on axioms: [propext, Quot.sound]
+'Rules.EPSDT.independent_need_survives_previous_screen' does not depend on any axioms
+'Rules.EPSDT.no_rendered_service_no_tpl' does not depend on any axioms
+'Rules.EPSDT.annual_and_age_boundary' depends on axioms: [propext, Quot.sound]
+'Rules.EPSDT.optional_service_required' depends on axioms: [propext, Quot.sound]
+'Rules.Dialysis.correction_delta' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.unpaid_through_processing_required' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.early_override_does_not_mature' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.unpaid_primary_liability_bars_collection' depends on axioms: [propext, Quot.sound]
+'Rules.EPSDT.treatment_requires_line_classification' does not depend on any axioms
+'Rules.EPSDT.scheduling_independent_of_clinical_review' does not depend on any axioms

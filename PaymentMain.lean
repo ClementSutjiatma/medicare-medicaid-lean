@@ -1,3 +1,9 @@
+import Rules.EPSDTCLI
+import Rules.DialysisCLI
+import Rules.HospiceCLI
+import Rules.StateCrossoverCLI
+import Rules.LabCollectionCLI
+import Rules.ThirdPartyCLI
 import Rules.AdvantageRiskCLI
 import Rules.OutpatientAPCCLI
 import Rules.PharmacyClaimCLI
@@ -62,6 +68,12 @@ private def resources : String → IO FederalCare.AlternateResources
 
 private def calculate (args : List String) : IO Unit := do
   match args with
+  | "ma-medicaid-epsdt-screen" :: _ | "medicaid-epsdt-followup" :: _ => runEPSDT args
+  | "medicare-esrd-pps-2025" :: _ | "medicare-esrd-post-tdapa-comparison" :: _ => runDialysis args
+  | "medicare-hospice-day-fy2025" :: _ => runHospice args
+  | "ny-qmb-part-b-coinsurance" :: _ | "ny-qmb-physician-drug-correction" :: _ => runStateCrossover args
+  | "medicare-clfs-specimen-collection" :: _ | "medicare-clfs-specimen-travel" :: _ => runLabCollection args
+  | "medicaid-prenatal-tpl-transition" :: _ | "medicaid-ffs-third-party" :: _ | "ms-medicaid-tpl-override" :: _ | "ms-medicaid-tpl-recovery" :: _ | "ms-medicaid-tpl-patient-limit" :: _ => runThirdParty args
   | "ma-partc-risk-2025" :: _ | "ma-local-basic-payment-2025" :: _ => runAdvantageRisk args
   | "medicare-opps-apc-q1-2025" :: _ => runOutpatientAPC args
   | "ca-medi-cal-retail-rx-20250723" :: _ => runPharmacyClaim args

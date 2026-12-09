@@ -65,6 +65,9 @@ class RateParsing(unittest.TestCase):
             self.assertNotIn("fee_cents", result)
 
     def test_positive_special_rows_retain_evidence_without_ordinary_allowance(self):
+        _, methods = read_registry()
+        routes = {"Specimen collection": "medicare-clfs-specimen-collection",
+                  "travel": "medicare-clfs-specimen-travel", "Pap": "medicare-clfs-pap-minimum"}
         for code, route in [
             ("36415", "Specimen collection"), ("G0471", "Specimen collection"),
             ("P9612", "Specimen collection"), ("P9615", "Specimen collection"),
@@ -76,6 +79,8 @@ class RateParsing(unittest.TestCase):
                 row = lookup(io.StringIO(data), code, "", date(2025, 7, 1))
                 self.assertEqual((row["status"], row["published_fee_cents"]), ("unresolved", 1109))
                 self.assertIn(route, row["reason"])
+                self.assertEqual(row["separate_method"], routes[route])
+                self.assertIn(row["separate_method"], methods)
                 self.assertNotIn("fee_cents", row)
 
     def test_withholds_local_unknown_zero_and_missing_values(self):

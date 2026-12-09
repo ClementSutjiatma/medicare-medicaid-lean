@@ -1,0 +1,292 @@
+{
+  "sources": [
+    {
+      "id": "epsdt-obra89-6403",
+      "edition": "Public Law 101-239 \u00a76403, December 19, 1989",
+      "issuer": "United States Congress",
+      "role": "enacting statute",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-103/pdf/STATUTE-103-Pg2106.pdf",
+      "pinpoint": "103 Stat. 2262\u201364, \u00a76403(a), (d), (e). Added \u00a71905(r) and set April 1, 1990 for these amendments regardless of later implementing regulations.",
+      "sha256": "ef366fa24f43e926217a13cbd454b64a076eaef9d43e8127a868fc2dd3c2699e",
+      "effective_from": "1990-04-01",
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Finite review of the cited provisions in Q4 2025. An edition or receipt date supplies no inferred original effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review verified public retrieval of the exact edition at its official endpoint."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified edition and verified its SHA-256 and cited provisions or report findings."
+      }
+    },
+    {
+      "id": "epsdt-1902a43",
+      "edition": "42 USC 1396a, 2024 U.S. Code",
+      "issuer": "United States Congress / GovInfo",
+      "role": "federal statute",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXIX-sec1396a.pdf",
+      "pinpoint": "\u00a71396a(a)(43)(A)\u2013(D): inform eligible individuals, provide/arrange requested screening, arrange for corrective treatment, report.",
+      "sha256": "cffdff2f51631553f379c4cc539eda3eeddf3d4c5f51b3911d38f491a028ea5e",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Finite review of the cited provisions in Q4 2025. An edition or receipt date supplies no inferred original effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review verified public retrieval of the exact edition at its official endpoint."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified edition and verified its SHA-256 and cited provisions or report findings."
+      }
+    },
+    {
+      "id": "epsdt-1905ar",
+      "edition": "42 USC 1396d, 2024 U.S. Code",
+      "issuer": "United States Congress / GovInfo",
+      "role": "federal statute",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXIX-sec1396d.pdf",
+      "pinpoint": "\u00a71396d(a)(4)(B), (r)(1)\u2013(5): under 21, periodic and additional medically necessary screens, and any section 1905(a) care necessary to correct or ameliorate, independent of ordinary plan listing.",
+      "sha256": "827ef2024e3230d3aae3c49229a82522525fe8ef93933dcbe39c3a1e9df5f085",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Finite review of the cited provisions in Q4 2025. An edition or receipt date supplies no inferred original effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review verified public retrieval of the exact edition at its official endpoint."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified edition and verified its SHA-256 and cited provisions or report findings."
+      }
+    },
+    {
+      "id": "epsdt-441b-2025",
+      "edition": "42 CFR, 2025 annual edition, part 441 subpart B",
+      "issuer": "CMS / GovInfo",
+      "role": "federal regulation",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-part441.pdf",
+      "pinpoint": "\u00a7\u00a7441.55, .56, .58, .59 and .62. Processes for screening, timeliness, written evidence of previous screening, transportation and scheduling requests.",
+      "sha256": "edf56c0a1ff7cef481911ed7b9f1dc76a82d87c72c77e86f240109ac1c4b8231",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Finite review of the cited provisions in Q4 2025. An edition or receipt date supplies no inferred original effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review verified public retrieval of the exact edition at its official endpoint."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified edition and verified its SHA-256 and cited provisions or report findings."
+      }
+    },
+    {
+      "id": "epsdt-smm5",
+      "edition": "State Medicaid Manual part 5, CMS chapter five download",
+      "issuer": "CMS",
+      "role": "CMS manual",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/p45_05.zip",
+      "pinpoint": "Member sm 05 5 5010 to 5360.doc. \u00a7\u00a75123, 5124, 5140.B\u2013C, 5150 and 5310ff. Initial screens, professionals indicating need between visits, diagnostic referral, support and participation. Used only as consistent with current law.",
+      "sha256": "4002260c9dfed7ea6bea09caee86cb20a2f1b13b5ff44c761cbbaaf3d44bab63",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Finite review of the cited provisions in Q4 2025. An edition or receipt date supplies no inferred original effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review verified public retrieval of the exact edition at its official endpoint."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified edition and verified its SHA-256 and cited provisions or report findings."
+      }
+    },
+    {
+      "id": "epsdt-sho24005",
+      "edition": "State Health Official letter 24-005, September 26, 2024",
+      "issuer": "CMS",
+      "role": "CMS interpretive guidance",
+      "url": "https://www.medicaid.gov/sites/default/files/2024-09/sho24005_1.pdf",
+      "pinpoint": "Pages 1\u20137, eligibility and access, state obligations, coverable categories and appropriate case-by-case necessity, including maintenance or prevention of deterioration.",
+      "sha256": "012281eb74f76e58a5fbebaf2eee2ff5e4a26c3376c8637dd6985464e3d496c8",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Finite review of the cited provisions in Q4 2025. An edition or receipt date supplies no inferred original effective date.",
+      "public_by": {
+        "date": "2024-09-26",
+        "evidence": "CMS federal policy guidance catalog dated September 26, 2024 links the letter."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified edition and verified its SHA-256 and cited provisions or report findings."
+      }
+    },
+    {
+      "id": "epsdt-ma-all252",
+      "edition": "MassHealth All Provider Manual transmittal ALL-252, Appendix W",
+      "issuer": "Massachusetts Executive Office of Health and Human Services",
+      "role": "state provider manual",
+      "url": "https://www.mass.gov/doc/all-252-updates-to-appendices-w-and-z-0/download",
+      "pinpoint": "Transmittal p. 1 and Appendix W-1 (medical visit frequencies and documented clinical deviations). Dates of service beginning August 19, 2025.",
+      "sha256": "f246564322454a08a570a85a5d95703fa77130b01c2aa78bbca6c76931e69942",
+      "effective_from": "2025-08-19",
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Finite review of the cited provisions in Q4 2025. An edition or receipt date supplies no inferred original effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review verified public retrieval of the exact edition at its official endpoint."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified edition and verified its SHA-256 and cited provisions or report findings."
+      }
+    },
+    {
+      "id": "epsdt-oig-2007-nine-states",
+      "edition": "HHS OIG OEI-05-08-00520, May 2010",
+      "issuer": "HHS Office of Inspector General",
+      "role": "retrospective oversight report",
+      "url": "https://oig.hhs.gov/documents/evaluation/2539/OEI-05-08-00520-Complete%20Report.pdf",
+      "pinpoint": "Executive summary pp. i\u2013ii, sample of 345 Medicaid children in nine selected states in 2007, medical/vision/hearing receipt and medical screen completeness.",
+      "sha256": "04d583373c1097b1868b4d6dbc02758de0ae9c6ee43936a3e9813bf69840a343",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2007-01-01",
+      "reviewed_until": "2008-01-01",
+      "window_note": "The interval represents the audited 2007 service cohort and supplies no payment-effective date.",
+      "public_by": {
+        "date": "2010-05-20",
+        "evidence": "The HHS OIG catalog lists publication on May 20, 2010."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified edition and verified its SHA-256 and cited provisions or report findings."
+      },
+      "reported_history": {
+        "period": "2007",
+        "finding": "OIG estimated that 76% of enrolled children in nine selected states missed at least one required medical, vision, or hearing screen, and 59% of those receiving medical screenings missed at least one required component.",
+        "relation": "Historical screen delivery and completeness evidence. It cannot establish the reason or payment status of this Q4 2025 case."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ma-medicaid-epsdt-screen",
+      "title": "MassHealth periodic and medically necessary interperiodic screening",
+      "lean": "Rules.EPSDT.screen",
+      "families": [
+        "Medicaid"
+      ],
+      "scope": "Ordinary MassHealth under-21 EPSDT medical visit, state schedule, known screening participation, age-appropriate prior visit evidence, individualized interperiodic need, and scheduling or transportation assistance. No provider amount is inferred.",
+      "inputs": [
+        "birth_date",
+        "enrollment",
+        "request",
+        "prior_screen",
+        "interperiodic_need",
+        "assistance",
+        "facts_record"
+      ],
+      "requirements": [
+        {
+          "source": "epsdt-obra89-6403",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-1902a43",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-1905ar",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-441b-2025",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-smm5",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-sho24005",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-ma-all252",
+          "event": "service"
+        }
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "epsdt-oig-2007-nine-states"
+      ]
+    },
+    {
+      "id": "medicaid-epsdt-followup",
+      "title": "Federal Medicaid EPSDT diagnostic and corrective treatment duty",
+      "lean": "Rules.EPSDT.followup",
+      "families": [
+        "Medicaid"
+      ],
+      "scope": "Ordinary under-21 EPSDT package, identified concern or condition, section 1905(a) service category and a documented individual medical necessity determination. Distinguishes prompt diagnostic referral, treatment and other-benefit review. No line pricing or TPL classification is inferred.",
+      "inputs": [
+        "birth_date",
+        "enrollment",
+        "purpose",
+        "identified_need",
+        "federal_category",
+        "necessity",
+        "state_plan_lists",
+        "assistance",
+        "facts_record"
+      ],
+      "requirements": [
+        {
+          "source": "epsdt-obra89-6403",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-1902a43",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-1905ar",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-441b-2025",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-smm5",
+          "event": "service"
+        },
+        {
+          "source": "epsdt-sho24005",
+          "event": "service"
+        }
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    }
+  ]
+}

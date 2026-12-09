@@ -26,11 +26,11 @@ PAP_MINIMUM_CODES = {
 
 def separate_method(code):
     if code in COLLECTION_CODES:
-        return "Specimen collection uses separate encounter, setting and payment rules."
+        return "medicare-clfs-specimen-collection", "Specimen collection requires encounter, setting and technician evidence."
     if code in TRAVEL_CODES:
-        return "Specimen collection travel requires the mileage or flat-rate travel method."
+        return "medicare-clfs-specimen-travel", "Specimen collection travel requires the paid collection, trip and beneficiary counts."
     if code in PAP_MINIMUM_CODES:
-        return "Use medicare-clfs-pap-minimum with the independently established local fee and national limitation for the Pap service."
+        return "medicare-clfs-pap-minimum", "Pap pricing requires the independently established local fee and national limitation."
     return None
 
 
@@ -69,10 +69,15 @@ def lookup(stream, code, modifier, service):
                 match["reason"] = "A positive national price is required."
     special = separate_method(code)
     if match is None:
-        return {"status": "unresolved", "reason": special or "Code and modifier absent from the selected release."}
-    if special and match["status"] == "matched":
-        match["published_fee_cents"] = match.pop("fee_cents")
-        match.update(status="unresolved", reason=special)
+        match = {"status": "unresolved", "reason": "Code and modifier absent from the selected release."}
+    if special:
+        next_method, explanation = special
+        match["separate_method"] = next_method
+        if match["status"] == "matched":
+            match["published_fee_cents"] = match.pop("fee_cents")
+            match.update(status="unresolved", reason=explanation)
+        elif "row" not in match:
+            match["reason"] = explanation
     return match
 
 

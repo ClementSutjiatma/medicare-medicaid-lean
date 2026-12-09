@@ -2,7 +2,7 @@
 
 This repository implements selected payment rules across eight U.S. public coverage and care families in Lean 4.19.0, with a broader Medicare and Medicaid research inventory. It pairs the executable definitions with a larger collection of public source documents covering the federal programs and all 50 states. The source snapshot was assembled December 9, 2026. Each historical rule and table retains its own edition.
 
-The registry has **40 executable Medicare and Medicaid methods** and **47 across the eight program families**. Start with a dual-eligible patient in Iowa, then follow hospital, physician, laboratory, drug, plan and federal matching payments through their dated sources. The federal text inventory covers both full Social Security Act title compilations and the 2025 annual edition of 42 CFR parts 400–456. The workflow guide records which provisions yield a decision, which inputs a reviewer must establish, and where the current implementation stops. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal inventory by edition](docs/FEDERAL-CORPUS.md) · [Four-layer coverage audit](docs/PAYMENT-SOURCE-COVERAGE.md)
+The registry has **54 executable Medicare and Medicaid methods** and **61 across the eight program families**. Start with a dual-eligible patient in Iowa, then follow hospital, physician, laboratory, drug, plan and federal matching payments through their dated sources. The federal text inventory covers both full Social Security Act title compilations and the 2025 annual edition of 42 CFR parts 400–456. The workflow guide records which provisions yield a decision, which inputs a reviewer must establish, and where the current implementation stops. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal inventory by edition](docs/FEDERAL-CORPUS.md) · [Four-layer coverage audit](docs/PAYMENT-SOURCE-COVERAGE.md)
 
 ## Start here
 
@@ -14,7 +14,7 @@ lake env lean --run Main.lean
 lake env lean checks/ProofDependencies.lean
 ```
 
-The retrospective cases include a CMS presentation that used a different boundary at an exact 4% Medicaid rate reduction, a published Iowa schedule correction, Medicare readmission cost sharing and a North Dakota waiver amendment. Each case distinguishes the source language, the modeled consequence and the available evidence about operational outcomes. [Findings](docs/FINDINGS.md) · [Iowa agency report](docs/payment-models/medicaid-claim.md#retrospective-evidence-of-a-2024-error)
+The new retrospective cases trace CMS’s corrected 2025 dialysis add-on, New York’s reported crossover drug underpayments, and GAO’s review of delayed implementation of Medicaid third-party billing changes. Earlier cases include a CMS presentation that used a different boundary at an exact 4% Medicaid rate reduction, a published Iowa schedule correction, Medicare readmission cost sharing and a North Dakota waiver amendment. Each case distinguishes the source language, the modeled consequence and the available evidence about operational outcomes. [Findings](docs/FINDINGS.md) · [Iowa agency report](docs/payment-models/medicaid-claim.md#retrospective-evidence-of-a-2024-error)
 
 ## Payment review
 
@@ -39,8 +39,8 @@ Amounts supplied to the crossover command are in whole cents. Omit `--medicaid-f
 
 | Program family | Payment methods implemented in this review |
 |---|---|
-| Medicare | Inpatient and outpatient rates, physician and national lab schedules, national and local coverage editions, Part A cost sharing, MA and Part D plan payments. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
-| Medicaid | Iowa fee and QMB claims, South Carolina inpatient and California pharmacy payments, federal matching, rebates, managed care, SPA access analysis and a California §1115 expenditure window. [Workflow assumptions and examples](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
+| Medicare | Inpatient, outpatient, hospice and adult dialysis payment, physician fees, national lab schedules, specimen collection and travel, coverage editions, Part A cost sharing, and selected MA and Part D plan payments. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
+| Medicaid | Iowa and New York crossovers, Mississippi third-party billing, Massachusetts EPSDT screening and federal follow-up duties, South Carolina inpatient and California pharmacy payments, federal matching, rebates, managed care, SPA review and a California §1115 expenditure window. [Workflow assumptions and examples](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
 | CHIP | Additional permissible whole-cent family charge under the separate CHIP cumulative cap. [CHIP method](docs/payment-models/state-programs.md) |
 | Basic Health Program | Federal enrollee-month rate component in 2015 and funding at the poverty threshold for a specified 2026 cohort. [BHP methods](docs/payment-models/state-programs.md) |
 | Military Health System and TRICARE | TRICARE secondary benefit for an ordinary purchased service covered by both Medicare and TRICARE. [Coordination method](docs/payment-models/federal-care.md) |
@@ -49,6 +49,15 @@ Amounts supplied to the crossover command are in whole cents. Omit `--medicaid-f
 | Independent state, territorial and local programs | Washington WA Cares provider payment from a beneficiary’s remaining full 2026 lifetime benefit. [Washington method](docs/payment-models/state-programs.md) |
 
 Each method specifies jurisdiction, population, service, dated sources and inputs. The January 2025 Iowa pathway uses overlapping Medicare and Medicaid editions. The 2017 draft comparison has its own service window. [Four-layer source audit](docs/PAYMENT-SOURCE-COVERAGE.md)
+
+### Reconstruct a published correction
+
+For the same February 2025 dialysis treatment, the first command returns the $0.4601 add-on originally published for Korsuva. The second returns the documented $0.4684 correction. The change is $0.0083 per base treatment, before patient adjustments or rounding. The query follows explicit supersession links among the publications accessible to the selected audience. Claim pricing has its own evidence requirements. [CMS account of the calculation error, 90 FR 29353](https://www.govinfo.gov/content/pkg/FR-2025-07-02/pdf/2025-12368.pdf) · [Dialysis calculation and source editions](docs/payment-models/dialysis.md)
+
+```sh
+python3 scripts/payment_review.py editions medicare-esrd-pps-2025 --event service=2025-02-20 --as-of 2025-02-20 --audience public
+python3 scripts/payment_review.py editions medicare-esrd-pps-2025 --event service=2025-02-20 --as-of 2025-07-02 --audience public
+```
 
 ### Historical source selection
 

@@ -1,9 +1,13 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **40** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **54** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
 
 | Policy | What the expanded implementation can decide |
 |---|---|
+| New York Medicare–Medicaid crossover | On an otherwise identical QMB physician service, June 30, 2015 yields $4 of state coinsurance and July 1 yields $0. The covered physician-administered drug example yields $20 state payment and $0 patient liability. New York later reported that some of these drugs had been underpaid. Stated coinsurance and Medicare cash after sequestration are separate inputs. [New York methods and reported error](payment-models/state-crossover.md) |
+| Medicaid third-party liability | Tracks the February 2018 prenatal law change, the Q4 2025 preventive pediatric filing clock and general secondary payment. Mississippi's approved plan adds the provider's no-response override, patient collection ceiling, and monthly trauma recovery or preventive-claim invoice thresholds. [Dated claim and recovery paths](payment-models/third-party.md) |
+| Pediatric Medicaid coverage | Massachusetts screening decisions combine Appendix W with enrollment, requests, prior screening and interperiodic needs. The federal follow-up method applies to medically necessary diagnostic and corrective services for qualifying people under 21. A payment route requires a rendered, classified service. [EPSDT reviews](payment-models/epsdt.md) |
+| Medicare hospice, dialysis and laboratory collection | FY2025 hospice pricing covers four care levels, geographically adjusted payments and the last-week service intensity add-on. CY2025 adult dialysis uses the case mix, facility factors and applicable drug add-on, including a dated correction. Lab specimen collection and qualifying travel have separate 2024–25 allowances. [Hospice](payment-models/hospice.md) · [Dialysis](payment-models/dialysis.md) · [Specimen collection and travel](payment-models/lab-collection.md) |
 | Medicare–Medicaid crossover | Uses the January 2025 Iowa physician schedule for 1,910 codes. Of those, 1,872 match at least one supported Medicare setting. A qualifying $80 office charge for 99214 yields $64 gross Medicare, $2.80 Iowa, $0 owed by the beneficiary and $13.20 protected from collection. [Iowa schedule and both payer amounts](payment-models/state-fees.md) |
 | Medicare inpatient and outpatient hospitals | Prices the FY2025 IPPS operating component with the hospital wage index, MS-DRG and transfer branch. Prices 1,638 Q1 2025 outpatient service codes across 78 APCs under standard separate-payment conditions. Calculates covered Part A hospital and SNF cost sharing across 2024–26 annual boundaries. [IPPS](payment-models/hospital-pricing.md) · [OPPS](payment-models/outpatient-apc.md) · [Beneficiary cost sharing](payment-models/part-a-cost.md) |
 | Medicare laboratory and coverage | Selects all eight 2024–25 national lab releases, including Q3 2025 V2. A separate method computes the statutory Pap payment minimum for 22 listed codes when the local fee and national limitation are evidenced. The Medicare Coverage Database lookup covers 357 NCD, 1,030 LCD and 2,188 article records in the captured exports. The acupuncture method applies the chronic lower back pain exception, visit limits and provider requirements. [Lab lookup](payment-models/laboratory-pricing.md) · [Coverage editions and clinical example](payment-models/coverage-editions.md) |
@@ -51,6 +55,13 @@ python3 scripts/policy_inventory.py jurisdictions --jurisdiction Iowa
 ```
 
 ## Scope remaining
+
+| Area | Remaining work |
+|---|---|
+| Original Medicare facility and ancillary payment | Extend coverage to home health, inpatient rehabilitation and other distinct PPSs, additional rate years, and claim-level edits. Hospice caps, nonstandard dialysis treatments and final remittance adjustments require additional evidence and rules. |
+| Medicaid state payments | Extend state-specific crossover, institutional, outpatient, pharmacy and long-term care methods across the other jurisdictions. Review each approved page, its amendments, the state code or contract and the applicable rates. |
+| Coverage, settlement and evidence | Other clinical criteria and historical decisions, plan-specific contracts, waiver expenditure terms, and verification against actual remittance and recovery records remain open. |
+
 
 The original section index contains 3,931 federal records for this scope. A separate edition-specific inventory covers the two complete GovInfo statutory compilations and the 3,669 section nodes of the 2025 annual CFR in scope. [Complete federal text inventory and edition differences](FEDERAL-CORPUS.md)
 

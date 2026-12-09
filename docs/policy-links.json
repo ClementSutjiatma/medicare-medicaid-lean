@@ -20,6 +20,42 @@
       {
         "method": "ca-medi-cal-retail-rx-20250723",
         "scope": "California Medi-Cal FFS ingredient cost, dispensing fee and total charge limits."
+      },
+      {
+        "method": "medicaid-prenatal-tpl-transition",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "medicaid-ffs-third-party",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "ms-medicaid-tpl-override",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "ms-medicaid-tpl-recovery",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "ms-medicaid-tpl-patient-limit",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "ny-qmb-part-b-coinsurance",
+        "scope": "New York Part B crossover and federal QMB collection protections, historical editions."
+      },
+      {
+        "method": "ny-qmb-physician-drug-correction",
+        "scope": "New York Part B crossover and federal QMB collection protections, historical editions."
+      },
+      {
+        "method": "ma-medicaid-epsdt-screen",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "medicaid-epsdt-followup",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
       }
     ],
     "SSA § 1848": [
@@ -132,6 +168,14 @@
       {
         "method": "medicare-clfs-pap-minimum",
         "scope": "Selected Pap payment under §1833(h)(7), annual national minimum, independently established local fee and national limitation, and actual-charge ceiling."
+      },
+      {
+        "method": "medicare-clfs-specimen-collection",
+        "scope": "Separately payable specimen collection and eligible prorated travel in CY2024 and CY2025."
+      },
+      {
+        "method": "medicare-clfs-specimen-travel",
+        "scope": "Separately payable specimen collection and eligible prorated travel in CY2024 and CY2025."
       }
     ],
     "SSA § 1834": [
@@ -206,6 +250,14 @@
       {
         "method": "medicaid-fmap-fy2025",
         "scope": "FY2025 federal share on classified expenditures."
+      },
+      {
+        "method": "ma-medicaid-epsdt-screen",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "medicaid-epsdt-followup",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
       }
     ],
     "42 CFR 433.10": [
@@ -353,6 +405,114 @@
         "method": "part-d-four-party-allocation",
         "scope": "CY2025 manufacturer discount and qualifying phase-in classifications under the represented Part D benefit."
       }
+    ],
+    "42 CFR 433.139": [
+      {
+        "method": "medicaid-prenatal-tpl-transition",
+        "scope": "Selected fee-for-service claim routing and state recovery provisions."
+      },
+      {
+        "method": "medicaid-ffs-third-party",
+        "scope": "Selected fee-for-service claim routing and state recovery provisions."
+      },
+      {
+        "method": "ms-medicaid-tpl-override",
+        "scope": "Selected fee-for-service claim routing and state recovery provisions."
+      },
+      {
+        "method": "ms-medicaid-tpl-recovery",
+        "scope": "Selected fee-for-service claim routing and state recovery provisions."
+      }
+    ],
+    "42 CFR 414.523": [
+      {
+        "method": "medicare-clfs-specimen-collection",
+        "scope": "Separately payable specimen collection and eligible prorated travel in CY2024 and CY2025."
+      },
+      {
+        "method": "medicare-clfs-specimen-travel",
+        "scope": "Separately payable specimen collection and eligible prorated travel in CY2024 and CY2025."
+      }
+    ],
+    "SSA § 1834A": [
+      {
+        "method": "medicare-clfs-specimen-collection",
+        "scope": "Supplement to the qualifying collection fee."
+      }
+    ],
+    "SSA § 1814": [
+      {
+        "method": "medicare-hospice-day-fy2025",
+        "scope": "FY2025 hospice per-diem, level of care, wage adjustment and service intensity supplement under verified benefit and patient facts."
+      }
+    ],
+    "42 CFR 418.302": [
+      {
+        "method": "medicare-hospice-day-fy2025",
+        "scope": "FY2025 hospice per-diem, level of care, wage adjustment and service intensity supplement under verified benefit and patient facts."
+      }
+    ],
+    "SSA § 1881": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 413.230": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 413.231": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 413.232": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 413.234": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      },
+      {
+        "method": "medicare-esrd-post-tdapa-comparison",
+        "scope": "Same-service comparison of CMS-reported initial and corrected post-TDAPA figures."
+      }
+    ],
+    "42 CFR 413.235": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 441.56": [
+      {
+        "method": "ma-medicaid-epsdt-screen",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "medicaid-epsdt-followup",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      }
+    ],
+    "42 CFR 441.58": [
+      {
+        "method": "ma-medicaid-epsdt-screen",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      }
+    ],
+    "42 CFR 441.61": [
+      {
+        "method": "medicaid-epsdt-followup",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      }
     ]
   },
   "jurisdictions": {
@@ -365,7 +525,13 @@
     "ca-calaim-prerelease-90d": "California",
     "ia-md-schedule-ffs": "Iowa",
     "ia-md-schedule-qmb": "Iowa",
-    "ca-medi-cal-retail-rx-20250723": "California"
+    "ca-medi-cal-retail-rx-20250723": "California",
+    "ms-medicaid-tpl-override": "Mississippi",
+    "ms-medicaid-tpl-recovery": "Mississippi",
+    "ms-medicaid-tpl-patient-limit": "Mississippi",
+    "ny-qmb-part-b-coinsurance": "New York",
+    "ny-qmb-physician-drug-correction": "New York",
+    "ma-medicaid-epsdt-screen": "Massachusetts"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -497,6 +663,58 @@
     "ma-risk-cfr-304-2025": "federal-rules",
     "clfs-special-cr13467-2024": "operational",
     "clfs-special-cr13889-2025": "operational",
-    "clfs-special-iom16-2025": "operational"
+    "clfs-special-iom16-2025": "operational",
+    "hospice-1814i-2024": "statutes",
+    "hospice-418302-2024": "federal-rules",
+    "hospice-bp-188": "operational",
+    "hospice-cp-13089-pricer": "operational",
+    "hospice-cp-3326": "operational",
+    "hospice-cp-4393-pricer": "operational",
+    "hospice-fy25-correction": "federal-rules",
+    "hospice-fy25-county-wages": "federal-rules",
+    "hospice-fy25-final": "federal-rules",
+    "hospice-fy25-rate-tables": "federal-rules",
+    "hospice-java-fy25-v271": "operational",
+    "hospice-oig-gip-2012": "operational",
+    "clfs-collection-1395l-h3": "statutes",
+    "clfs-collection-1395m1-b5": "statutes",
+    "clfs-collection-414523-2024": "federal-rules",
+    "clfs-collection-414523-2025": "federal-rules",
+    "clfs-special-iom16-2024": "operational",
+    "ny-apr16-crossover-correction": "state-materials",
+    "ny-osc-17s36-crossover": "state-materials",
+    "ny-provider-jun15-crossover": "state-materials",
+    "ny-qmb-1396an-2014": "statutes",
+    "ny-spa-11-32-coinsurance": "state-materials",
+    "ny-spa-15-38-coinsurance": "state-materials",
+    "tpl-cfr17": "federal-rules",
+    "tpl-gao19": "operational",
+    "tpl-june18": "operational",
+    "tpl-law13": "statutes",
+    "tpl-law18": "statutes",
+    "tpl-nov19": "operational",
+    "tpl-usc16": "statutes",
+    "tpl-aug21": "operational",
+    "tpl-cfr25": "federal-rules",
+    "tpl-usc24": "statutes",
+    "tpl-ms20": "state-materials",
+    "dialysis-1881-2024": "statutes",
+    "dialysis-413230-2025": "federal-rules",
+    "dialysis-cr13865-corrected": "operational",
+    "dialysis-cr13865-march": "operational",
+    "dialysis-facility-addendum-b-2025": "federal-rules",
+    "dialysis-fr-1805f": "federal-rules",
+    "dialysis-fr-29353-error-report": "federal-rules",
+    "dialysis-iom8": "operational",
+    "dialysis-pricer-py2025": "operational",
+    "epsdt-1902a43": "statutes",
+    "epsdt-1905ar": "statutes",
+    "epsdt-441b-2025": "federal-rules",
+    "epsdt-ma-all252": "state-materials",
+    "epsdt-obra89-6403": "statutes",
+    "epsdt-oig-2007-nine-states": "operational",
+    "epsdt-sho24005": "operational",
+    "epsdt-smm5": "operational",
+    "tpl-cfr20-secondary": "federal-rules"
   }
 }

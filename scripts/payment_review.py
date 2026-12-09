@@ -20,6 +20,34 @@ def civil_day(value):
     return parsed
 
 
+def validate_edition_history(method, sources):
+    names = set()
+    events = {link["event"] for link in [*method["requirements"], *method.get("source_series", [])]}
+    for series in method.get("edition_history", []):
+        name, entries = series["name"], series["entries"]
+        if not name or name in names or series["event"] not in events or not entries:
+            raise ValueError(f"{method['id']}: invalid historical series {name!r}")
+        names.add(name)
+        parents = {}
+        for entry in entries:
+            key = entry["source"]
+            if key in parents or key not in sources:
+                raise ValueError(f"{name}: duplicate or unknown edition {key}")
+            if civil_day(entry["applicable_from"]) >= civil_day(entry["applicable_until"]):
+                raise ValueError(f"{name}: invalid applicability interval")
+            if any(not isinstance(entry[k], str) or not entry[k].strip()
+                   for k in ("value", "unit", "publication_status")):
+                raise ValueError(f"{name}: historical value, unit and publication status required")
+            parents[key] = entry.get("supersedes")
+        for key in parents:
+            visited = set()
+            while key is not None:
+                if key in visited or key not in parents:
+                    raise ValueError(f"{name}: invalid supersession chain at {key}")
+                visited.add(key)
+                key = parents[key]
+
+
 def read_registry(directory=REGISTRY):
     sources, methods = {}, {}
     for path in sorted(directory.glob("*.json")):
@@ -74,6 +102,7 @@ def read_registry(directory=REGISTRY):
             periods = sorted((sources[k]["reviewed_from"], sources[k]["reviewed_until"]) for k in ids)
             if any(later[0] < earlier[1] for earlier, later in zip(periods, periods[1:])):
                 raise ValueError(f"{method['id']}: ambiguous overlapping release intervals")
+        validate_edition_history(method, sources)
     return sources, methods
 
 
@@ -120,6 +149,48 @@ def select(method, sources, events, as_of, audience="reviewer"):
             "status": "sources_selected" if ready else "unresolved",
             "required_sources_without_access_evidence_at_cutoff": missing,
             "sources_without_a_reviewed_interval_for_event": outside, "unresolved_release_series": unresolved_series, "basis": basis}
+
+
+def published_editions(method, sources, events, as_of, audience):
+    """Return accessible publications for this event, following documented replacements."""
+    history = method.get("edition_history", [])
+    if not history:
+        raise ValueError(f"No publication history registered for {method['id']}")
+    if audience not in ("public", "reviewer"):
+        raise ValueError("Choose the reviewer or public evidence record")
+    cutoff = civil_day(as_of)
+    triggers = {series["event"] for series in history}
+    if set(events) != triggers:
+        raise ValueError("Supply exactly these event dates: " + ", ".join(sorted(triggers)))
+    days = {k: civil_day(v) for k, v in events.items()}
+    reports = []
+    for series in history:
+        visible = {}
+        for entry in series["entries"]:
+            key = entry["source"]
+            source = sources[key]
+            known = source[audience + "_by"]
+            if known is None or civil_day(known["date"]) > cutoff:
+                continue
+            if not civil_day(entry["applicable_from"]) <= days[series["event"]] < civil_day(entry["applicable_until"]):
+                continue
+            visible[key] = {k: entry[k] for k in ("source", "applicable_from", "applicable_until",
+                                                  "publication_status", "value", "unit")}
+            visible[key].update(edition=source["edition"], url=source["url"], sha256=source["sha256"],
+                                available_by=known["date"])
+        superseded = set()
+        for entry in series["entries"]:
+            key, parent = entry["source"], entry.get("supersedes")
+            if key in visible and parent in visible:
+                visible[key]["supersedes"] = parent
+                superseded.add(parent)
+        candidates = visible.keys() - superseded
+        selected = next(iter(candidates)) if len(candidates) == 1 else None
+        reports.append(dict(series=series["name"], event=series["event"], editions=list(visible.values()),
+                            selected_source=selected))
+    return dict(method=method["id"], audience=audience, knowledge_cutoff=as_of, events=events,
+                status="editions_selected" if all(r["selected_source"] for r in reports) else "unresolved",
+                history=reports)
 
 
 def corroboration(method, sources, as_of, audience):
@@ -174,7 +245,7 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("list", help="List modeled methods, families and registered case dates")
     sub.add_parser("legacy", help="Export historical source inventory with unassessed dates")
-    for command in ("review", "replay", "crossover", "calculate", "corroboration"):
+    for command in ("review", "replay", "crossover", "calculate", "corroboration", "editions"):
         p = sub.add_parser(command)
         p.add_argument("--as-of", required=True, help="Latest evidenced source access allowed (YYYY-MM-DD)")
         p.add_argument("--audience", choices=("reviewer", "public"), default="reviewer")
@@ -182,7 +253,7 @@ def main():
             p.add_argument("method")
         if command == "calculate":
             p.add_argument("--input", action="append", required=True, help="NAME=VALUE (repeatable)")
-        if command in ("review", "calculate"):
+        if command in ("review", "calculate", "editions"):
             p.add_argument("--event", action="append", required=True, help="EVENT=YYYY-MM-DD (repeatable)")
         if command == "crossover":
             p.add_argument("--service", required=True)
@@ -203,6 +274,10 @@ def main():
     name = "qmb-crossover" if args.command == "crossover" else args.method
     if name not in methods:
         raise ValueError(f"Unknown method {name}")
+    if args.command == "editions":
+        packet = published_editions(methods[name], sources, parse_events(args.event), args.as_of, args.audience)
+        print(json.dumps(packet, indent=2))
+        return 0 if packet["status"] == "editions_selected" else 3
     if args.command == "corroboration":
         print(json.dumps(corroboration(methods[name], sources, args.as_of, args.audience), indent=2))
         return 0

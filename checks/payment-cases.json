@@ -981,5 +981,397 @@
         "standard_line": "yes"
       }
     }
+  },
+  "medicaid-prenatal-tpl-transition": {
+    "events": {
+      "same_day": "2018-02-09"
+    },
+    "examples": {
+      "new prenatal rule": {
+        "fee_cents": 10000,
+        "primary": "probable-unresolved",
+        "standard_facts": "yes"
+      },
+      "primary paid 70 dollars": {
+        "fee_cents": 10000,
+        "primary": 7000,
+        "standard_facts": "yes"
+      }
+    }
+  },
+  "medicaid-ffs-third-party": {
+    "events": {
+      "processing": "2025-12-31"
+    },
+    "examples": {
+      "past ninety days": {
+        "fee_cents": 10000,
+        "primary": "probable-unresolved",
+        "standard_facts": "yes",
+        "service_class": "preventive-pediatric",
+        "pediatric_policy": "verified-90-day-election",
+        "billed_first": "2025-10-01",
+        "unpaid_through_processing": "yes"
+      },
+      "ordinary primary paid seventy dollars": {
+        "fee_cents": 10000,
+        "primary": 7000,
+        "standard_facts": "yes",
+        "service_class": "ordinary",
+        "pediatric_policy": "verified-90-day-election",
+        "billed_first": "2025-10-01",
+        "unpaid_through_processing": "unknown"
+      },
+      "state election unknown": {
+        "fee_cents": 10000,
+        "primary": "probable-unresolved",
+        "standard_facts": "yes",
+        "service_class": "preventive-pediatric",
+        "pediatric_policy": "unknown",
+        "billed_first": "2025-10-01",
+        "unpaid_through_processing": "yes"
+      }
+    }
+  },
+  "ms-medicaid-tpl-override": {
+    "events": {
+      "processing": "2021-02-01"
+    },
+    "examples": {
+      "complete override": {
+        "first_primary_bill": "2020-12-01",
+        "written_inquiry": "2021-01-04",
+        "fee_cents": 10000,
+        "no_response": "yes",
+        "form_filed": "2021-02-01",
+        "standard_facts": "yes"
+      },
+      "missing inquiry evidence": {
+        "first_primary_bill": "2020-12-01",
+        "written_inquiry": "unknown",
+        "fee_cents": 10000,
+        "no_response": "yes",
+        "form_filed": "2021-02-01",
+        "standard_facts": "yes"
+      },
+      "ready to file": {
+        "first_primary_bill": "2020-12-01",
+        "written_inquiry": "2021-01-04",
+        "fee_cents": 10000,
+        "no_response": "yes",
+        "form_filed": "no",
+        "standard_facts": "yes"
+      }
+    }
+  },
+  "ms-medicaid-tpl-recovery": {
+    "events": {
+      "month_close": "2021-01-31"
+    },
+    "examples": {
+      "trauma at threshold": {
+        "group": "trauma",
+        "paid_cents": "15000,10000",
+        "complete_month": "yes",
+        "flags_and_no_amount": "unknown"
+      },
+      "pediatric invoice threshold": {
+        "group": "pediatric-or-title-iv-d",
+        "paid_cents": "6000,4000",
+        "complete_month": "yes",
+        "flags_and_no_amount": "yes"
+      }
+    }
+  },
+  "ms-medicaid-tpl-patient-limit": {
+    "events": {
+      "processing": "2021-02-01"
+    },
+    "examples": {
+      "remaining four dollars": {
+        "schedule_cents": 10000,
+        "primary_cents": 9600,
+        "approved_sharing_cents": 500,
+        "standard_facts": "yes",
+        "primary_liability_cents": 9600
+      },
+      "zero approved sharing": {
+        "schedule_cents": 10000,
+        "primary_cents": 9600,
+        "approved_sharing_cents": 0,
+        "standard_facts": "yes",
+        "primary_liability_cents": 9600
+      },
+      "primary above plan": {
+        "schedule_cents": 10000,
+        "primary_cents": 10200,
+        "approved_sharing_cents": 500,
+        "standard_facts": "yes",
+        "primary_liability_cents": 10200
+      }
+    }
+  },
+  "medicare-clfs-specimen-collection": {
+    "events": {
+      "service": "2025-07-01"
+    },
+    "examples": {
+      "skilled nursing facility": {
+        "setting": "snf-no-staff",
+        "specimen": "venous-blood",
+        "clfs_test_paid": "yes",
+        "trained_personal_draw": "yes",
+        "medically_necessary": "yes",
+        "encounter": "first"
+      },
+      "homebound": {
+        "setting": "homebound",
+        "specimen": "venous-blood",
+        "clfs_test_paid": "yes",
+        "trained_personal_draw": "yes",
+        "medically_necessary": "yes",
+        "encounter": "first"
+      },
+      "duplicate encounter": {
+        "setting": "snf-no-staff",
+        "specimen": "venous-blood",
+        "clfs_test_paid": "yes",
+        "trained_personal_draw": "yes",
+        "medically_necessary": "yes",
+        "encounter": "duplicate"
+      }
+    }
+  },
+  "medicare-clfs-specimen-travel": {
+    "events": {
+      "service": "2025-07-01"
+    },
+    "examples": {
+      "flat trip across three beneficiaries": {
+        "collection_fee_paid": "yes",
+        "trip": "first",
+        "eligible_miles": 14,
+        "paid_locations": 1,
+        "paid_beneficiaries": 3
+      },
+      "mileage across two locations": {
+        "collection_fee_paid": "yes",
+        "trip": "first",
+        "eligible_miles": 80,
+        "paid_locations": 2,
+        "paid_beneficiaries": 3
+      }
+    }
+  },
+  "ny-qmb-part-b-coinsurance": {
+    "events": {
+      "service": "2015-07-01"
+    },
+    "examples": {
+      "physician July change": {
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2016-12-31",
+        "program": "ny-qmb",
+        "service_class": "physician",
+        "ordinary_facts": "yes",
+        "medicare_approved": 10000,
+        "coinsurance": 2000,
+        "deductible": 0,
+        "medicare_for_ny": 8000,
+        "medicare_cash": 7840,
+        "medicaid_rate": 7000
+      },
+      "Article 28 facility below Medicaid fee": {
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2016-12-31",
+        "program": "ny-qmb",
+        "service_class": "article28",
+        "ordinary_facts": "yes",
+        "medicare_approved": 10000,
+        "coinsurance": 2000,
+        "deductible": 0,
+        "medicare_for_ny": 8000,
+        "medicare_cash": 7840,
+        "medicaid_rate": 9000
+      },
+      "ambulance full coinsurance": {
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2016-12-31",
+        "program": "ny-qmb",
+        "service_class": "ambulance",
+        "ordinary_facts": "yes",
+        "medicare_approved": 10000,
+        "coinsurance": 2000,
+        "deductible": 0,
+        "medicare_for_ny": 8000,
+        "medicare_cash": 7840,
+        "medicaid_rate": 7000
+      }
+    }
+  },
+  "ny-qmb-physician-drug-correction": {
+    "events": {
+      "service": "2015-07-01"
+    },
+    "examples": {
+      "drug correction at verified coinsurance": {
+        "coverage_from": "2015-01-01",
+        "coverage_through": "2016-12-31",
+        "program": "ny-qmb",
+        "service_class": "physician-drug",
+        "ordinary_facts": "yes",
+        "medicare_approved": 10000,
+        "coinsurance": 2000,
+        "deductible": 0,
+        "medicare_for_ny": 8000,
+        "medicare_cash": 7840,
+        "medicaid_rate": 7000
+      }
+    }
+  },
+  "medicare-hospice-day-fy2025": {
+    "events": {
+      "service": "2025-01-15"
+    },
+    "examples": {
+      "routine day and capped service intensity add-on": {
+        "level": "routine",
+        "quality": "submitted",
+        "stay_day": 60,
+        "quarter_units": 0,
+        "nursing_units": 0,
+        "respite_day": 0,
+        "days_to_death": 6,
+        "rn_units": 12,
+        "social_worker_units": 8,
+        "wage_10000": 8475,
+        "facts_record": "2025-01-22/demo",
+        "ordinary_facts": "yes"
+      },
+      "late tier without supplement": {
+        "level": "routine",
+        "quality": "submitted",
+        "stay_day": 61,
+        "quarter_units": 0,
+        "nursing_units": 0,
+        "respite_day": 0,
+        "days_to_death": "no-death",
+        "rn_units": 0,
+        "social_worker_units": 0,
+        "wage_10000": 8475,
+        "facts_record": "2025-01-22/demo",
+        "ordinary_facts": "yes"
+      },
+      "general inpatient per diem": {
+        "level": "general-inpatient",
+        "quality": "submitted",
+        "stay_day": 60,
+        "quarter_units": 0,
+        "nursing_units": 0,
+        "respite_day": 0,
+        "days_to_death": "no-death",
+        "rn_units": 0,
+        "social_worker_units": 0,
+        "wage_10000": 8475,
+        "facts_record": "2025-01-22/demo",
+        "ordinary_facts": "yes"
+      }
+    }
+  },
+  "medicare-esrd-pps-2025": {
+    "events": {
+      "service": "2025-07-01"
+    },
+    "examples": {
+      "Alabama facility with standard adult case": {
+        "eligibility": "standard",
+        "wage_10000": 8400,
+        "age": 74,
+        "bsa_factor_10000": 10000,
+        "bmi_tenths": 240,
+        "onset": "maintenance",
+        "comorbidity": "none",
+        "volume": "ordinary",
+        "area": "urban"
+      },
+      "missing wage index": {
+        "eligibility": "standard",
+        "wage_10000": "unknown",
+        "age": 74,
+        "bsa_factor_10000": 10000,
+        "bmi_tenths": 240,
+        "onset": "maintenance",
+        "comorbidity": "none",
+        "volume": "ordinary",
+        "area": "urban"
+      }
+    }
+  },
+  "medicare-esrd-post-tdapa-comparison": {
+    "events": {
+      "service": "2025-07-01"
+    },
+    "examples": {
+      "unit case mix": {
+        "patient_case_mix_10000": 10000
+      },
+      "case mix of 1.25": {
+        "patient_case_mix_10000": 12500
+      }
+    }
+  },
+  "ma-medicaid-epsdt-screen": {
+    "events": {
+      "service": "2025-10-15"
+    },
+    "examples": {
+      "periodic screen due": {
+        "birth_date": "2015-10-15",
+        "enrollment": "full",
+        "assistance": "scheduling",
+        "facts_record": "2025-10-15/demo",
+        "request": "requested",
+        "prior_screen": "not-done",
+        "interperiodic_need": "no"
+      },
+      "documented independent need": {
+        "birth_date": "2015-10-15",
+        "enrollment": "full",
+        "assistance": "scheduling",
+        "facts_record": "2025-10-15/demo",
+        "request": "requested",
+        "prior_screen": "not-done",
+        "interperiodic_need": "yes"
+      }
+    }
+  },
+  "medicaid-epsdt-followup": {
+    "events": {
+      "service": "2025-10-15"
+    },
+    "examples": {
+      "necessary unlisted state-plan service": {
+        "birth_date": "2015-10-15",
+        "enrollment": "full",
+        "assistance": "scheduling",
+        "facts_record": "2025-10-15/demo",
+        "purpose": "treatment",
+        "identified_need": "yes",
+        "federal_category": "yes",
+        "necessity": "yes",
+        "state_plan_lists": "no"
+      },
+      "unestablished individual necessity": {
+        "birth_date": "2015-10-15",
+        "enrollment": "full",
+        "assistance": "scheduling",
+        "facts_record": "2025-10-15/demo",
+        "purpose": "treatment",
+        "identified_need": "yes",
+        "federal_category": "yes",
+        "necessity": "unknown",
+        "state_plan_lists": "no"
+      }
+    }
   }
 }

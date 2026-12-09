@@ -90,6 +90,8 @@ def main():
         ids = {r["source"] for r in method["requirements"]} | set(method.get("validation_sources", []))
         for series in method.get("source_series", []):
             ids.update(series["editions"])
+        for history in method.get("edition_history", []):
+            ids.update(entry["source"] for entry in history["entries"])
     args.directory.mkdir(parents=True, exist_ok=True)
     errors = 0
     with (args.directory / "receipts.jsonl").open("a") as log:

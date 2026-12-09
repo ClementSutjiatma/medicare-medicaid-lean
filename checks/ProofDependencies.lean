@@ -289,3 +289,13 @@ import Rules
 #print axioms Rules.DSHAllotment.ffy2023_phased_match
 #print axioms Rules.DSHAllotment.tennessee_split_sums_to_annual
 #print axioms Rules.DSHAllotment.amendment_removes_fy2027_national_cut
+#print axioms Rules.CrossoverLedgers.later_rate_preserves_georgia_ceiling
+#print axioms Rules.CrossoverLedgers.north_dakota_calendar_boundaries
+#print axioms Rules.CrossoverLedgers.georgia_base_and_outpatient_product
+#print axioms Rules.CrossoverLedgers.maine_different_candidates_not_payable
+#print axioms Rules.ExpeditedDrug.modern_missing_statement
+#print axioms Rules.ExpeditedDrug.exact_forwarding_boundary
+#print axioms Rules.ExpeditedDrug.no_full_extra_day
+#print axioms Rules.DSHExpenditure.signed_rows_reduce_reported_total
+#print axioms Rules.DSHExpenditure.equal_printed_amounts_do_not_trigger_screen
+#print axioms Rules.DSHExpenditure.missing_federal_detail_stays_unknown

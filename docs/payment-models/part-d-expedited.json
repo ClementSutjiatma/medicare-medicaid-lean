@@ -1,0 +1,194 @@
+{
+  "methods": [
+    {
+      "id": "medicare-partd-expedited-determination-2009",
+      "title": "Medicare Part D expedited initial benefit determination, 2009 edition",
+      "lean": "Rules.ExpeditedDrug.outsideLimit",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "record",
+        "scope",
+        "clock",
+        "receipt_minute",
+        "reviewed_through_minute",
+        "kind",
+        "statement_minute",
+        "medical_deadline_minute",
+        "decision_minute",
+        "notice_minute",
+        "outcome",
+        "ire_forwarded_minute"
+      ],
+      "requirements": [
+        {
+          "source": "partd-expedited-cfr09",
+          "event": "request"
+        },
+        {
+          "source": "partd-expedited-original09",
+          "event": "request"
+        }
+      ],
+      "lean_date_arguments": [
+        "request"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Conditional on an approved expedited request for an initial drug benefit and a complete dated sponsor file. Computes hard notice and independent-review referral limits on a documented fixed local offset, with any earlier established medical deadline. The 2026 comparison reports the CMS guidance on late fully favorable decisions. Excludes reimbursement requests, standard cases, partial recipient histories, reconsiderations and merits or payment."
+    },
+    {
+      "id": "medicare-partd-expedited-determination-2026",
+      "title": "Medicare Part D expedited initial benefit determination, 2026 edition",
+      "lean": "Rules.ExpeditedDrug.outsideLimit",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "record",
+        "scope",
+        "clock",
+        "receipt_minute",
+        "reviewed_through_minute",
+        "kind",
+        "statement_minute",
+        "medical_deadline_minute",
+        "decision_minute",
+        "notice_minute",
+        "outcome",
+        "ire_forwarded_minute"
+      ],
+      "requirements": [
+        {
+          "source": "partd-expedited-cfr25",
+          "event": "request"
+        },
+        {
+          "source": "partd-expedited-rule19",
+          "event": "request"
+        },
+        {
+          "source": "partd-expedited-manual",
+          "event": "request"
+        }
+      ],
+      "lean_date_arguments": [
+        "request"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Conditional on an approved expedited request for an initial drug benefit and a complete dated sponsor file. Computes hard notice and independent-review referral limits on a documented fixed local offset, with any earlier established medical deadline. The 2026 comparison reports the CMS guidance on late fully favorable decisions. Excludes reimbursement requests, standard cases, partial recipient histories, reconsiderations and merits or payment."
+    }
+  ],
+  "sources": [
+    {
+      "id": "partd-expedited-cfr09",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol3/xml/CFR-2009-title42-vol3-sec423-572.xml",
+      "sha256": "7f7ea0702d6a32403b0339bf0e73796a77231b386c2d13d1572e837560e4201b",
+      "issuer": "CMS and GovInfo",
+      "edition": "Annual CFR 2009, 42 CFR 423.572",
+      "role": "annual regulation",
+      "pinpoint": "Paragraphs (a) and (d).",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2009-10-01",
+      "reviewed_until": "2010-01-01",
+      "window_note": "Selected request and subsequent event window for this edition. Annual publication and project observation are independent of legal applicability.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the registered bytes at the recorded UTC time."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The registered rendition was available at the public publisher endpoint on observation."
+      }
+    },
+    {
+      "id": "partd-expedited-original09",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2009-01-12/pdf/E9-148.pdf",
+      "sha256": "bf5d13bb57cacb394abbe54f3bc897bdbb95151a42081232020c52dd4730587b",
+      "issuer": "CMS and GovInfo",
+      "edition": "74 FR 1494 (Jan. 12, 2009)",
+      "role": "amending regulation",
+      "pinpoint": "P. 1546, instruction 34. Effective March 13, 2009.",
+      "effective_from": "2009-03-13",
+      "effective_until": null,
+      "reviewed_from": "2009-10-01",
+      "reviewed_until": "2010-01-01",
+      "window_note": "Selected request and subsequent event window for this edition. Annual publication and project observation are independent of legal applicability.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the registered bytes at the recorded UTC time."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The registered rendition was available at the public publisher endpoint on observation."
+      }
+    },
+    {
+      "id": "partd-expedited-cfr25",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/xml/CFR-2025-title42-vol3-sec423-572.xml",
+      "sha256": "e3d9deec0165f4bd0022ab68602c156c39095d76ec62eed549695537957bbeaa",
+      "issuer": "CMS and GovInfo",
+      "edition": "Annual CFR 2025, 42 CFR 423.572",
+      "role": "annual regulation",
+      "pinpoint": "Section 423.572(a),(d), cross-checked to the December 7, 2026 section in the project federal index.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-07-06",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Selected request and subsequent event window for this edition. Annual publication and project observation are independent of legal applicability.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the registered bytes at the recorded UTC time."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The registered rendition was available at the public publisher endpoint on observation."
+      }
+    },
+    {
+      "id": "partd-expedited-rule19",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2019-04-16/pdf/2019-06822.pdf",
+      "sha256": "cc542dcb092e53318602337d253f044c7122cad7e06534b2de86b17d9ed04b3e",
+      "issuer": "CMS and GovInfo",
+      "edition": "84 FR 15680 (Apr. 16, 2019)",
+      "role": "amending regulation",
+      "pinpoint": "Section 423.572(a) at 84 FR 15843 and preamble on 14-day maximum for missing supporting statements, applicable January 1, 2020.",
+      "effective_from": "2020-01-01",
+      "effective_until": null,
+      "reviewed_from": "2026-07-06",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Selected request and subsequent event window for this edition. Annual publication and project observation are independent of legal applicability.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the registered bytes at the recorded UTC time."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The registered rendition was available at the public publisher endpoint on observation."
+      }
+    },
+    {
+      "id": "partd-expedited-manual",
+      "url": "https://www.cms.gov/Medicare/Appeals-and-Grievances/MMCAG/Downloads/Parts-C-and-D-Enrollee-Grievances-Organization-Coverage-Determinations-and-Appeals-Guidance.pdf",
+      "sha256": "ec94980a00a8b482984d117065f5f0ba6f8c0599fcb36e75ed4ecbed8de0a46f",
+      "issuer": "CMS",
+      "edition": "CMS Parts C & D enrollee appeals guidance, effective July 6, 2026",
+      "role": "operational guidance",
+      "pinpoint": "Sections 10.5.1 and 40.11, including the late fully favorable initial decision note. Sections 40.5.3–4 address the supporting statement.",
+      "effective_from": "2026-07-06",
+      "effective_until": null,
+      "reviewed_from": "2026-07-06",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Selected request and subsequent event window for this edition. Annual publication and project observation are independent of legal applicability.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the registered bytes at the recorded UTC time."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The registered rendition was available at the public publisher endpoint on observation."
+      }
+    }
+  ]
+}

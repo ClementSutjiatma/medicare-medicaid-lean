@@ -1,7 +1,10 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **205** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **215** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
 
+- Reconstruct Medicare Part D expedited initial determinations and independent-review forwarding in two editions. A late fully favorable decision receives separate regulatory and operational outputs. [Notice and forwarding clocks](payment-models/part-d-expedited.md)
+- Review Georgia, Maine, New Mexico, North Dakota and West Virginia crossover rules, including the court-documented Maine remittance failure. [State authorities and observed history](payment-models/crossover-ledgers.md)
+- Reconcile reported federal and state DSH spending and previous-period adjustments across 29 reporting years. [Original financial reports and the Minnesota discrepancy](payment-models/medicaid-dsh-fmr.md)
 - Compare Kansas, Mississippi, New Hampshire and South Carolina crossover payment instructions by service, form and processing date. [Approved state plans and billing instructions](payment-models/crossover-comparisons.md)
 - Look up state DSH allotments and reconstruct the applicable federal limits, the nationwide statutory reduction schedule and the distinct Tennessee allotment. [Four fiscal years and 204 state rows](payment-models/medicaid-dsh-allotments.md)
 - Review a pediatric out-of-state Medicaid provider’s eligibility for the streamlined enrollment process beginning February 3, 2029. [Federal screening paths and enrollment term](payment-models/interstate-provider.md)

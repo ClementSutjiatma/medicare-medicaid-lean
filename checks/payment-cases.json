@@ -8753,5 +8753,638 @@
         "state_allocation_record": "2026-12-09/synthetic-assignment-for-scenario"
       }
     }
+  },
+  "ga-qmb-facility-ledger": {
+    "events": {
+      "service": "2026-12-03",
+      "payment": "2026-12-04"
+    },
+    "examples": {
+      "DRG 85.6 percent": {
+        "program": "ga-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-inpatient-hospital-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "10000",
+        "second_comparator": "15000",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "outpatient rate limited": {
+        "program": "ga-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "outpatient-hospital-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "10000",
+        "second_comparator": "12000",
+        "payment_date_percent_bps": "4250",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "two hospital caps disagree": {
+        "program": "ga-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "outpatient-hospital-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "1000",
+        "second_comparator": "10000",
+        "payment_date_percent_bps": "8000",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "SNF later rate": {
+        "program": "ga-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "nursing-coinsurance-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "18500",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "20200",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "me-qmb-listed-providers": {
+    "events": {
+      "service": "2026-12-03",
+      "payment": "2026-12-04"
+    },
+    "examples": {
+      "listed physician": {
+        "program": "me-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-physician-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "unknown",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "verified other provider": {
+        "program": "me-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "confirmed-unlisted-assignment-required-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "9000",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "QMB-only hospital divergent": {
+        "program": "me-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "qmb-only-hospital-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "8500",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "same under both alternatives": {
+        "program": "me-qmb-only",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "qmb-only-hospital-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "11000",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "nm-qmb-office-hospital": {
+    "events": {
+      "service": "2026-12-03",
+      "payment": "2026-12-04"
+    },
+    "examples": {
+      "ordinary assigned": {
+        "program": "nm-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-physician-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "8700",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "DRG limited by bill": {
+        "program": "nm-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "state-DRG-inpatient-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "9500",
+        "second_comparator": "8500",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "DRG exceeds actual sharing": {
+        "program": "nm-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "state-DRG-inpatient-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "15000",
+        "second_comparator": "14500",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "nd-qmb-professional-filing": {
+    "events": {
+      "service": "2026-06-01",
+      "state_receipt": "2026-12-02"
+    },
+    "examples": {
+      "180th day full": {
+        "program": "nd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-physician-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "11000",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "failed-auto-absent-from-RA-no-exception",
+        "original_eomb_issue": "2026-06-05",
+        "provider_submission": "2026-08-04",
+        "observed_medicaid": "unknown"
+      },
+      "primary exceeds state rate": {
+        "program": "nd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-physician-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "7000",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "failed-auto-absent-from-RA-no-exception",
+        "original_eomb_issue": "2026-06-05",
+        "provider_submission": "2026-08-04",
+        "observed_medicaid": "unknown"
+      },
+      "partial gap requires clarification": {
+        "program": "nd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-physician-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "9000",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "failed-auto-absent-from-RA-no-exception",
+        "original_eomb_issue": "2026-06-05",
+        "provider_submission": "2026-08-04",
+        "observed_medicaid": "unknown"
+      },
+      "equal rate requires clarification": {
+        "program": "nd-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-physician-B",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "8000",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "failed-auto-absent-from-RA-no-exception",
+        "original_eomb_issue": "2026-06-05",
+        "provider_submission": "2026-08-04",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "wv-qmb-third-party-payment": {
+    "events": {
+      "service": "2026-12-03",
+      "payment": "2026-12-04"
+    },
+    "examples": {
+      "published $30 illustration with QMB assumptions": {
+        "program": "wv-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-physician-B",
+        "medicare_approved": "8000",
+        "medicare_paid": "5000",
+        "deductible": "1000",
+        "coinsurance": "2000",
+        "state_amount": "10000",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "published zero illustration with QMB assumptions": {
+        "program": "wv-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-physician-B",
+        "medicare_approved": "5000",
+        "medicare_paid": "5000",
+        "deductible": "0",
+        "coinsurance": "0",
+        "state_amount": "10000",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      },
+      "state gap caps hospital": {
+        "program": "wv-qmb-plus",
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "membership_record": "2026-12-09/synthetic-membership",
+        "remittance_record": "2026-12-09/synthetic-EOMB",
+        "classification_record": "2026-12-09/synthetic-classification",
+        "facts_verified": "yes",
+        "service_class": "assigned-inpatient-hospital-A",
+        "medicare_approved": "10000",
+        "medicare_paid": "8000",
+        "deductible": "0",
+        "coinsurance": "2000",
+        "state_amount": "8800",
+        "second_comparator": "unknown",
+        "payment_date_percent_bps": "unknown",
+        "subsequent_state_amount": "unknown",
+        "filing_status": "not-applicable",
+        "original_eomb_issue": "not-applicable",
+        "provider_submission": "not-applicable",
+        "observed_medicaid": "unknown"
+      }
+    }
+  },
+  "me-crossover-failed-remittances-2001-2003": {
+    "events": {
+      "failure_start": "2001-11-15",
+      "failure_end": "2003-08-21"
+    },
+    "examples": {
+      "published First Circuit finding": {
+        "judicial_record": "first-circuit-14-1557"
+      }
+    }
+  },
+  "medicare-partd-expedited-determination-2009": {
+    "events": {
+      "request": "2009-10-02"
+    },
+    "examples": {
+      "ordinary notice exactly at 24 elapsed hours": {
+        "record": "2009-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 4000,
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": 1439,
+        "notice_minute": 1440,
+        "outcome": "fully-favorable",
+        "ire_forwarded_minute": "none-through-review"
+      },
+      "late favorable after the notice limit": {
+        "record": "2009-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 4000,
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": 1450,
+        "notice_minute": 1460,
+        "outcome": "fully-favorable",
+        "ire_forwarded_minute": "none-through-review"
+      },
+      "documented earlier clinical deadline": {
+        "record": "2009-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 4000,
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": 900,
+        "decision_minute": 1439,
+        "notice_minute": 1440,
+        "outcome": "fully-favorable",
+        "ire_forwarded_minute": 2200
+      },
+      "exception with a supporting statement": {
+        "record": "2009-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 4000,
+        "kind": "exception",
+        "statement_minute": 2000,
+        "medical_deadline_minute": "unknown",
+        "decision_minute": 3400,
+        "notice_minute": 3440,
+        "outcome": "fully-favorable",
+        "ire_forwarded_minute": "none-through-review"
+      },
+      "no supporting statement through the review": {
+        "record": "2009-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 24500,
+        "kind": "exception",
+        "statement_minute": "none-through-review",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "none-through-review",
+        "notice_minute": "none-through-review",
+        "outcome": "no-decision",
+        "ire_forwarded_minute": "none-through-review"
+      }
+    }
+  },
+  "medicare-partd-expedited-determination-2026": {
+    "events": {
+      "request": "2026-07-10"
+    },
+    "examples": {
+      "ordinary notice exactly at 24 elapsed hours": {
+        "record": "2026-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 4000,
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": 1439,
+        "notice_minute": 1440,
+        "outcome": "fully-favorable",
+        "ire_forwarded_minute": "none-through-review"
+      },
+      "late favorable after the notice limit": {
+        "record": "2026-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 4000,
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": 1450,
+        "notice_minute": 1460,
+        "outcome": "fully-favorable",
+        "ire_forwarded_minute": "none-through-review"
+      },
+      "documented earlier clinical deadline": {
+        "record": "2026-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 4000,
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": 900,
+        "decision_minute": 1439,
+        "notice_minute": 1440,
+        "outcome": "fully-favorable",
+        "ire_forwarded_minute": 2200
+      },
+      "exception with a supporting statement": {
+        "record": "2026-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 4000,
+        "kind": "exception",
+        "statement_minute": 2000,
+        "medical_deadline_minute": "unknown",
+        "decision_minute": 3400,
+        "notice_minute": 3440,
+        "outcome": "fully-favorable",
+        "ire_forwarded_minute": "none-through-review"
+      },
+      "no supporting statement through the review": {
+        "record": "2026-11-10/synthetic-file",
+        "scope": "approved-expedited-initial-benefit",
+        "clock": "fixed-local-offset",
+        "receipt_minute": 600,
+        "reviewed_through_minute": 24500,
+        "kind": "exception",
+        "statement_minute": "none-through-review",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "none-through-review",
+        "notice_minute": "none-through-review",
+        "outcome": "no-decision",
+        "ire_forwarded_minute": "none-through-review"
+      }
+    }
+  },
+  "medicaid-dsh-reported-net-expenditure": {
+    "events": {
+      "reporting_period": "2011-09-30"
+    },
+    "examples": {
+      "Minnesota 2011 inpatient": {
+        "reporting_unit": "MN",
+        "category": "inpatient"
+      },
+      "2011 national inpatient": {
+        "reporting_unit": "US",
+        "category": "inpatient"
+      },
+      "2011 territorial reporting": {
+        "reporting_unit": "GU",
+        "category": "inpatient"
+      }
+    }
+  },
+  "medicaid-dsh-allotment-report-screen": {
+    "events": {
+      "reporting_period": "2020-09-30"
+    },
+    "examples": {
+      "Michigan reporting year above displayed ceiling": {
+        "reporting_unit": "MI"
+      },
+      "Alabama reporting-year comparison": {
+        "reporting_unit": "AL"
+      }
+    }
   }
 }

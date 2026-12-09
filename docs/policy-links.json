@@ -336,6 +336,30 @@
       {
         "method": "sc-qmb-august-2011-processing",
         "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "ga-qmb-facility-ledger",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "me-qmb-listed-providers",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nm-qmb-office-hospital",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nd-qmb-professional-filing",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "wv-qmb-third-party-payment",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "me-crossover-failed-remittances-2001-2003",
+        "scope": "Court-reported crossover processing failure; individual QMB eligibility is undisclosed."
       }
     ],
     "SSA § 1848": [
@@ -1382,6 +1406,24 @@
       {
         "method": "medicaid-dsh-assigned-quarterly-reduction",
         "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-reported-net-expenditure",
+        "scope": "Actual reported state Medicaid DSH expenditures and financial reconciliation for source-identified years."
+      },
+      {
+        "method": "medicaid-dsh-allotment-report-screen",
+        "scope": "Actual reported state Medicaid DSH expenditures and financial reconciliation for source-identified years."
+      }
+    ],
+    "42 CFR 423.572": [
+      {
+        "method": "medicare-partd-expedited-determination-2009",
+        "scope": "§423.572(a),(d), request, notice and separate IRE forwarding clocks."
+      },
+      {
+        "method": "medicare-partd-expedited-determination-2026",
+        "scope": "§423.572(a),(d), request, notice and separate IRE forwarding clocks."
       }
     ]
   },
@@ -1474,7 +1516,13 @@
     "nh-qmb-form-and-facility": "New Hampshire",
     "sc-qmb-comparison-base": "South Carolina",
     "sc-qmb-august-2011-processing": "South Carolina",
-    "medicaid-dsh-tennessee-statutory-allotment": "Tennessee"
+    "medicaid-dsh-tennessee-statutory-allotment": "Tennessee",
+    "ga-qmb-facility-ledger": "Georgia",
+    "me-qmb-listed-providers": "Maine",
+    "nm-qmb-office-hospital": "New Mexico",
+    "nd-qmb-professional-filing": "North Dakota",
+    "wv-qmb-third-party-payment": "West Virginia",
+    "me-crossover-failed-remittances-2001-2003": "Maine"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -2069,8 +2117,8 @@
     "ambulance-pl118-158": "statutes",
     "ambulance-pl119-4": "statutes",
     "ambulance-pl119-37": "statutes",
-    "ambulance-cfr414610": "regulations",
-    "ambulance-cfr41040": "regulations",
+    "ambulance-cfr414610": "federal-rules",
+    "ambulance-cfr41040": "federal-rules",
     "ambulance-benefit-ch10": "operational",
     "ambulance-claims-ch15": "operational",
     "ambulance-cr13837": "operational",
@@ -2166,7 +2214,44 @@
     "medicaid-dsh-allot-pl1194": "statutes",
     "medicaid-dsh-allot-pl11937": "statutes",
     "medicaid-dsh-allot-pl11975": "statutes",
-    "medicaid-dsh-allot-pl11975-funding-period": "statutes"
+    "medicaid-dsh-allot-pl11975-funding-period": "statutes",
+    "ga-spa22-0009-nf-ceiling": "state-materials",
+    "ga-oct2026-nursing-crossover": "state-materials",
+    "ga-oct2026-hospital-crossover": "state-materials",
+    "me-mbm-ch1-sec107-costsharing": "state-materials",
+    "me-ca1-14-1557-failure-start": "operational",
+    "me-ca1-14-1557-failure-end": "operational",
+    "nm-nmac-8302212-duals": "state-materials",
+    "nm-nmac-8302310-tpl": "state-materials",
+    "cms-r60gi-psych-phaseout": "operational",
+    "nd-jan2026-original-crossover": "state-materials",
+    "nd-jan2026-tpl-filing": "state-materials",
+    "nd-usc2024-qmb-credit": "statutes",
+    "wv-spa9306-medicare-coverage": "state-materials",
+    "wv-chapter600-coordination": "state-materials",
+    "partd-expedited-cfr09": "federal-rules",
+    "partd-expedited-original09": "federal-rules",
+    "partd-expedited-cfr25": "federal-rules",
+    "partd-expedited-rule19": "federal-rules",
+    "partd-expedited-manual": "operational",
+    "medicaid-dsh-fmr-index": "operational",
+    "medicaid-dsh-fmr-spry2011-archive": "operational",
+    "medicaid-dsh-fmr-mn-oig-2015": "operational",
+    "medicaid-dsh-fmr-2025": "operational",
+    "medicaid-dsh-fmr-2024": "operational",
+    "medicaid-dsh-fmr-2023": "operational",
+    "medicaid-dsh-fmr-2022": "operational",
+    "medicaid-dsh-fmr-2021": "operational",
+    "medicaid-dsh-fmr-2020": "operational",
+    "medicaid-dsh-fmr-2019": "operational",
+    "medicaid-dsh-fmr-2018": "operational",
+    "medicaid-dsh-fmr-2017": "operational",
+    "medicaid-dsh-fmr-2016": "operational",
+    "medicaid-dsh-fmr-2015": "operational",
+    "medicaid-dsh-fmr-2014": "operational",
+    "medicaid-dsh-fmr-2012-2013": "operational",
+    "medicaid-dsh-fmr-2002-2011": "operational",
+    "medicaid-dsh-fmr-1997-2001": "operational"
   },
   "topics": {
     "qmb_crossover": [
@@ -2239,7 +2324,13 @@
       "ms-qmb-part-a-b-sharing",
       "nh-qmb-form-and-facility",
       "sc-qmb-comparison-base",
-      "sc-qmb-august-2011-processing"
+      "sc-qmb-august-2011-processing",
+      "ga-qmb-facility-ledger",
+      "me-qmb-listed-providers",
+      "nm-qmb-office-hospital",
+      "nd-qmb-professional-filing",
+      "wv-qmb-third-party-payment",
+      "me-crossover-failed-remittances-2001-2003"
     ]
   }
 }

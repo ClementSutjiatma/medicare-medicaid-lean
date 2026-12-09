@@ -21,3 +21,5 @@ python3 scripts/cfr_history.py --cache "$CFR_EVIDENCE_DIR" --as-of 2026-12-09 --
 ```
 
 The 2025 CFR citation audit checks 2,442 printed Federal Register coordinates and traces seven verified differences to original amending pages. [Federal Register sources and edition history](FEDERAL-REGISTER-CITATIONS.md)
+
+The original-page review classifies all 35 date disagreements found by the 2025 scan, including two effective dates and a disagreement between a bound issue and the printed leaf. [Date-by-date ledger](CFR-DATE-WITNESSES.md)

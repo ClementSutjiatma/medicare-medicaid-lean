@@ -1,3 +1,6 @@
+import Rules.DSHExpenditureCLI
+import Rules.ExpeditedDrugCLI
+import Rules.CrossoverLedgersCLI
 import Rules.DSHAllotmentCLI
 import Rules.CrossoverComparisonsCLI
 import Rules.InterstateProviderCLI
@@ -140,6 +143,9 @@ private def calculate (args : List String) : IO Unit := do
   | "medicaid-interstate-provider-enrollment-2029" :: _ => runInterstateProvider args
   | "ks-qmb-spa17-012" :: _ | "ms-qmb-part-a-b-sharing" :: _ | "nh-qmb-form-and-facility" :: _ | "sc-qmb-comparison-base" :: _ | "sc-qmb-august-2011-processing" :: _ => runCrossoverComparisons args
   | "medicaid-dsh-federal-published-allotment" :: _ | "medicaid-dsh-earlier-preliminary-allotment" :: _ | "medicaid-dsh-quarterly-match-and-allotment" :: _ | "medicaid-dsh-national-reduction-schedule" :: _ | "medicaid-dsh-tennessee-statutory-allotment" :: _ | "medicaid-dsh-assigned-quarterly-reduction" :: _ => runDSHAllotment args
+  | "ga-qmb-facility-ledger" :: _ | "me-qmb-listed-providers" :: _ | "nm-qmb-office-hospital" :: _ | "nd-qmb-professional-filing" :: _ | "wv-qmb-third-party-payment" :: _ | "me-crossover-failed-remittances-2001-2003" :: _ => runCrossoverLedgers args
+  | "medicare-partd-expedited-determination-2009" :: _ | "medicare-partd-expedited-determination-2026" :: _ => runExpeditedDrug args
+  | "medicaid-dsh-reported-net-expenditure" :: _ | "medicaid-dsh-allotment-report-screen" :: _ => runDSHExpenditure args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
   | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args

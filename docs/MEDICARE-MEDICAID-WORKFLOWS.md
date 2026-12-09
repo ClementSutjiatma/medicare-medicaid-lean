@@ -1,9 +1,12 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **54** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **61** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
 
 | Policy | What the expanded implementation can decide |
 |---|---|
+| Medicare home health, CY2025 | In Autauga County, Alabama, four skilled-nursing visits reach the selected group's threshold and pay $1,988.55 gross. Three visits including a qualifying initial nursing visit pay $569.18. Covered visits have $0 patient cost sharing. [HIPPS, wage and visit logic](payment-models/home-health.md) |
+| Medicare inpatient rehabilitation, FY2025 | Using the same facility and initial assessment, a three-day qualifying transfer pays $5,553.46 and a three-day home discharge pays $2,935.64 before additional claim settlement. [Facility and case-mix lookups](payment-models/inpatient-rehab.md) |
+| Other state QMB crossovers | California and Washington distinguish ordinary Part B services from selected institutional claims. Texas and Florida treat the same $80 remaining Part B deductible differently. Texas also prices an inpatient hospital Part A crossover from a verified remittance. Each route specifies its service month, claim class and state fee requirements. [California and Washington](payment-models/pacific-crossover.md) · [Texas and Florida](payment-models/southern-crossover.md) |
 | New York Medicare–Medicaid crossover | On an otherwise identical QMB physician service, June 30, 2015 yields $4 of state coinsurance and July 1 yields $0. The covered physician-administered drug example yields $20 state payment and $0 patient liability. New York later reported that some of these drugs had been underpaid. Stated coinsurance and Medicare cash after sequestration are separate inputs. [New York methods and reported error](payment-models/state-crossover.md) |
 | Medicaid third-party liability | Tracks the February 2018 prenatal law change, the Q4 2025 preventive pediatric filing clock and general secondary payment. Mississippi's approved plan adds the provider's no-response override, patient collection ceiling, and monthly trauma recovery or preventive-claim invoice thresholds. [Dated claim and recovery paths](payment-models/third-party.md) |
 | Pediatric Medicaid coverage | Massachusetts screening decisions combine Appendix W with enrollment, requests, prior screening and interperiodic needs. The federal follow-up method applies to medically necessary diagnostic and corrective services for qualifying people under 21. A payment route requires a rendered, classified service. [EPSDT reviews](payment-models/epsdt.md) |
@@ -58,7 +61,7 @@ python3 scripts/policy_inventory.py jurisdictions --jurisdiction Iowa
 
 | Area | Remaining work |
 |---|---|
-| Original Medicare facility and ancillary payment | Extend coverage to home health, inpatient rehabilitation and other distinct PPSs, additional rate years, and claim-level edits. Hospice caps, nonstandard dialysis treatments and final remittance adjustments require additional evidence and rules. |
+| Original Medicare facility and ancillary payment | Extend home health to assessment-to-HIPPS grouping, HHVBP and outliers. Extend IRF to impairment coding, high-cost outliers and full remittance. Other PPSs, rate years and claim-level edits also remain. Hospice caps, nonstandard dialysis treatments and final remittance adjustments require additional evidence and rules. |
 | Medicaid state payments | Extend state-specific crossover, institutional, outpatient, pharmacy and long-term care methods across the other jurisdictions. Review each approved page, its amendments, the state code or contract and the applicable rates. |
 | Coverage, settlement and evidence | Other clinical criteria and historical decisions, plan-specific contracts, waiver expenditure terms, and verification against actual remittance and recovery records remain open. |
 

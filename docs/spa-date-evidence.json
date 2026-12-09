@@ -1,0 +1,156 @@
+{
+  "snapshot": {
+    "path": "docs/amendments.csv",
+    "sha256": "a30a894b11f6e591d04c941cc906d4989245d86a64abcdb8d461c25e0ebc7fdd",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project inspected this repository snapshot on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The public repository contains this directory snapshot on the observed review date."
+    }
+  },
+  "editions": [
+    {
+      "node": "110186",
+      "directory_transmittal": "WV-21-0008",
+      "approved_transmittal": "WV-21-0008-A",
+      "subject": "Adult alternative-benefit-plan dental coverage",
+      "legal_effective": "2021-01-01",
+      "approval_date": "2021-07-21",
+      "approval_letter_pdf_page": 2,
+      "approval": {
+        "url": "https://www.medicaid.gov/medicaid/spa/downloads/WV-21-0008.pdf",
+        "sha256": "8723f0b5cbb11c63de2f7d9b635a2b8650ce3f9fefa49937f3d592eb67df722f",
+        "public_by": {
+          "date": "2026-12-09",
+          "evidence": "The original CMS public endpoint returned this exact edition to the project."
+        },
+        "reviewer_by": {
+          "date": "2026-12-09",
+          "evidence": "The project acquired and inspected this edition on the recorded date."
+        },
+        "retrieved_at_utc": "2026-12-09T20:05:31.726519+00:00"
+      },
+      "listing": {
+        "url": "https://www.medicaid.gov/medicaid-spa/2021-07-22/110186",
+        "sha256": "81b6f4382c60cb71c908b90757d6ae50465d85d78967c0977d69a8170416df54",
+        "public_by": {
+          "date": "2026-12-09",
+          "evidence": "The original CMS public endpoint returned this exact edition to the project."
+        },
+        "reviewer_by": {
+          "date": "2026-12-09",
+          "evidence": "The project acquired and inspected this edition on the recorded date."
+        },
+        "retrieved_at_utc": "2026-12-09T20:05:31.967841+00:00"
+      }
+    },
+    {
+      "node": "129061",
+      "directory_transmittal": "MA-21-0028",
+      "approved_transmittal": "MA-21-0028",
+      "subject": "Psychiatric day treatment provider rates",
+      "legal_effective": "2021-07-01",
+      "approval_date": "2021-12-17",
+      "approval_letter_pdf_page": 2,
+      "approval": {
+        "url": "https://www.medicaid.gov/Medicaid/spa/downloads/MA-21-0028",
+        "sha256": "b4f02afe11ccf4df251f17f3a54e1251d7b46753727d937866b29ae4cf12e1e5",
+        "public_by": {
+          "date": "2026-12-09",
+          "evidence": "The original CMS public endpoint returned this exact edition to the project."
+        },
+        "reviewer_by": {
+          "date": "2026-12-09",
+          "evidence": "The project acquired and inspected this edition on the recorded date."
+        },
+        "retrieved_at_utc": "2026-12-09T20:05:31.695562+00:00"
+      },
+      "listing": {
+        "url": "https://www.medicaid.gov/medicaid-spa/2021-12-22/129061",
+        "sha256": "ffb86bd909c1b1b38767a53953346897d795dc025c4a1c48f7d806b5c0fcfafa",
+        "public_by": {
+          "date": "2026-12-09",
+          "evidence": "The original CMS public endpoint returned this exact edition to the project."
+        },
+        "reviewer_by": {
+          "date": "2026-12-09",
+          "evidence": "The project acquired and inspected this edition on the recorded date."
+        },
+        "retrieved_at_utc": "2026-12-09T20:05:32.136640+00:00"
+      }
+    },
+    {
+      "node": "149196",
+      "directory_transmittal": "PR-23-0005",
+      "approved_transmittal": "PR-23-0005",
+      "subject": "COVID-19 benefits and reimbursement during the emergency",
+      "legal_effective": "2021-03-11",
+      "approval_date": "2023-06-21",
+      "approval_letter_pdf_page": 2,
+      "approval": {
+        "url": "https://www.medicaid.gov/medicaid/spa/downloads/PR-23-0005.pdf",
+        "sha256": "2da6dc646de56caef84715fc4655ddb0506dec98bd5283fe778dea9c9bbed839",
+        "public_by": {
+          "date": "2026-12-09",
+          "evidence": "The original CMS public endpoint returned this exact edition to the project."
+        },
+        "reviewer_by": {
+          "date": "2026-12-09",
+          "evidence": "The project acquired and inspected this edition on the recorded date."
+        },
+        "retrieved_at_utc": "2026-12-09T20:05:31.860357+00:00"
+      },
+      "listing": {
+        "url": "https://www.medicaid.gov/medicaid-spa/2023-06-21/149196",
+        "sha256": "17cf2cb24da41e8124b11f35af541aa1574b9ba17f094f3faa871f9d7bf29331",
+        "public_by": {
+          "date": "2026-12-09",
+          "evidence": "The original CMS public endpoint returned this exact edition to the project."
+        },
+        "reviewer_by": {
+          "date": "2026-12-09",
+          "evidence": "The project acquired and inspected this edition on the recorded date."
+        },
+        "retrieved_at_utc": "2026-12-09T20:05:32.238742+00:00"
+      }
+    },
+    {
+      "node": "171431",
+      "directory_transmittal": "LA-24-0019",
+      "approved_transmittal": "LA-24-0019",
+      "subject": "Drug coverage during shortages",
+      "legal_effective": "2024-10-20",
+      "approval_date": "2024-10-30",
+      "approval_letter_pdf_page": 2,
+      "approval": {
+        "url": "https://www.medicaid.gov/medicaid/spa/downloads/LA-24-0019.pdf",
+        "sha256": "f1cb29c2a18fa2fd6772842b7f0789c770788c951b44f2a246cbf3c71a05d6cf",
+        "public_by": {
+          "date": "2026-12-09",
+          "evidence": "The original CMS public endpoint returned this exact edition to the project."
+        },
+        "reviewer_by": {
+          "date": "2026-12-09",
+          "evidence": "The project acquired and inspected this edition on the recorded date."
+        },
+        "retrieved_at_utc": "2026-12-09T20:05:31.857902+00:00"
+      },
+      "listing": {
+        "url": "https://www.medicaid.gov/medicaid-spa/2024-10-31/171431",
+        "sha256": "3a33329da58ec9ab8f43a2a6cf20483b7c13579a1df98eebe6adfd015ef282ac",
+        "public_by": {
+          "date": "2026-12-09",
+          "evidence": "The original CMS public endpoint returned this exact edition to the project."
+        },
+        "reviewer_by": {
+          "date": "2026-12-09",
+          "evidence": "The project acquired and inspected this edition on the recorded date."
+        },
+        "retrieved_at_utc": "2026-12-09T20:05:32.354767+00:00"
+      }
+    }
+  ]
+}

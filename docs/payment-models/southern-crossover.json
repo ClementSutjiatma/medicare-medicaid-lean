@@ -1,0 +1,272 @@
+{
+  "sources": [
+    {
+      "id": "qmb-south-1396an",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXIX-sec1396a.pdf",
+      "edition": "2024 U.S. Code, §1396a",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "§1396a(n)(1)–(3), state payment limitation and protection against QMB liability for unpaid Medicare cost sharing.",
+      "sha256": "cffdff2f51631553f379c4cc539eda3eeddf3d4c5f51b3911d38f491a028ea5e",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-05-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed for April 2025 service only. The end of this review is independent of any legal end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved from the public agency or its administering contractor and hashed. Earlier public access to these bytes is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected and hashed this edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "tx-spa-13-001-crossover",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-13-01.pdf",
+      "edition": "Texas SPA 13-001, approved plan pages",
+      "issuer": "Texas HHSC / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 to Attachment 4.19-B page 3 (PDF p. 7), inpatient hospital Part A ceiling and Part B deductible floor and coinsurance comparison. Page 4 exceptions have a successor in 13-25. Cover letter PDF p. 2.",
+      "sha256": "3f234c0d26173834211264d5ffcc22e6e2a5e959941611f9081308d178bf298c",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-05-01",
+      "effective_from": "2013-01-01",
+      "effective_until": null,
+      "window_note": "Reviewed for April 2025 service only. The end of this review is independent of any legal end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved from the public agency or its administering contractor and hashed. Earlier public access to these bytes is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected and hashed this edition on December 9, 2026."
+      },
+      "approved_on": "2013-06-12"
+    },
+    {
+      "id": "tx-spa-13-025-exceptions",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-13-25-MSPA.pdf",
+      "edition": "Texas SPA 13-25, amended page 4",
+      "issuer": "Texas HHSC / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 to Attachment 4.19-B page 4 (PDF p. 4), renal dialysis facility, specified clinician groups, portable equipment transport and ambulance exceptions.",
+      "sha256": "0f158637992b8c83251a09ed37bef93a4077c15f080f6a0251cbad46b3995435",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-05-01",
+      "effective_from": "2013-09-01",
+      "effective_until": null,
+      "window_note": "Reviewed for April 2025 service only. The end of this review is independent of any legal end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved from the public agency or its administering contractor and hashed. Earlier public access to these bytes is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected and hashed this edition on December 9, 2026."
+      },
+      "approved_on": "2013-11-19"
+    },
+    {
+      "id": "tx-tmppm-202504-crossover",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/pdf-chapters/2025/2025-04-april/1_02_texas_medicaid_reimbursement.pdf",
+      "edition": "Texas Medicaid Provider Procedures Manual, April 2025, volume 1, section 2",
+      "issuer": "Texas Medicaid & Healthcare Partnership for HHSC",
+      "role": "state_provider_instruction",
+      "pinpoint": "§§2.7.2–2.7.3 and 2.7.5, printed pp. 11–12. Assigned claims, covered Medicaid Qualified Medicare Beneficiary (MQMB) services, deductible floor and service-specific exceptions.",
+      "sha256": "c65e721c865ad7ff0ce49d0489fdecdc0cbfad1824be92ae2be44c8862035367",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-05-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed for April 2025 service only. The end of this review is independent of any legal end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved from the public agency or its administering contractor and hashed. Earlier public access to these bytes is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected and hashed this edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "fl-plan-4-19b-202504-crossover",
+      "url": "https://ahca.myflorida.com/content/download/4927/file/Attachment%204.19-B%20%28202504%29.pdf",
+      "edition": "Florida consolidated Attachment 4.19-B, April 2025, Supplement 1",
+      "issuer": "Florida Agency for Health Care Administration",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 pp. 2–4, especially ¶¶6–8,10 on p. 4 (TN 10-015). Reconciliation includes billed/allowed limits and, when relevant, the state rate floor.",
+      "sha256": "d6c97a39df00eea3ff51955f1a05dbd3b7dd21971538c79e54c27eeb20043626",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-05-01",
+      "effective_from": "2010-10-01",
+      "effective_until": null,
+      "window_note": "Reviewed for April 2025 service only. The end of this review is independent of any legal end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved from the public agency or its administering contractor and hashed. Earlier public access to these bytes is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected and hashed this edition on December 9, 2026."
+      },
+      "approved_on": "2011-03-17"
+    },
+    {
+      "id": "fl-spa-10-015-approval",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/FL/FL-10-015-ltr.pdf",
+      "edition": "Florida SPA 10-015 approval letter, March 17, 2011",
+      "issuer": "CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Approval letter, p. 1. Describes the reduction in the noncovered-service ceiling and confirms the effective date preceded submission and approval.",
+      "sha256": "5640f0669ead27a30b94638b5b51cc15b722592d8a7ce14f94eec86bd14e20c7",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-05-01",
+      "effective_from": "2010-10-01",
+      "effective_until": null,
+      "window_note": "Reviewed for April 2025 service only. The end of this review is independent of any legal end date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact edition retrieved from the public agency or its administering contractor and hashed. Earlier public access to these bytes is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected and hashed this edition on December 9, 2026."
+      },
+      "approved_on": "2011-03-17"
+    }
+  ],
+  "methods": [
+    {
+      "id": "tx-qmb-inpatient-crossover",
+      "title": "Texas hospital inpatient Part A crossover",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.SouthernCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-south-1396an",
+          "event": "service"
+        },
+        {
+          "source": "tx-spa-13-001-crossover",
+          "event": "service"
+        },
+        {
+          "source": "tx-tmppm-202504-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "medicaid_fee"
+      ],
+      "scope": "April 2025. One assigned and paid/adjudicated Original Medicare claim with documented state QMB enrollment, Medicaid FFS, no other payer, nominal copay, spenddown, denial, separate adjustment or unresolved billing limit. A dated fact record supports all amounts, eligibility and service classification. Medicaid Qualified Medicare Beneficiary (MQMB), covered inpatient hospital claim. Uses the Medicaid-only payment for the matching stay. Other Part A provider classes require separate rules.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "tx-qmb-part-b-crossover",
+      "title": "Texas Part B deductible floor, coinsurance and exceptions",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.SouthernCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-south-1396an",
+          "event": "service"
+        },
+        {
+          "source": "tx-spa-13-001-crossover",
+          "event": "service"
+        },
+        {
+          "source": "tx-spa-13-025-exceptions",
+          "event": "service"
+        },
+        {
+          "source": "tx-tmppm-202504-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "medicaid_fee"
+      ],
+      "scope": "April 2025. One assigned and paid/adjudicated Original Medicare claim with documented state QMB enrollment, Medicaid FFS, no other payer, nominal copay, spenddown, denial, separate adjustment or unresolved billing limit. A dated fact record supports all amounts, eligibility and service classification. MQMB, covered professional service, ground/air ambulance, psychiatrist/psychologist/licensed clinical social worker, or qualifying renal dialysis facility. The supplied deductible is the amount applied by Medicare within the annual limit. Other exceptions, including portable x-ray equipment transport, licensed marriage and family therapists, licensed professional counselors and separately billed nephrology services, require distinct classification and review.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "fl-qmb-part-b-crossover",
+      "title": "Florida Part B covered and noncovered services and exceptions",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.SouthernCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-south-1396an",
+          "event": "service"
+        },
+        {
+          "source": "fl-plan-4-19b-202504-crossover",
+          "event": "service"
+        },
+        {
+          "source": "fl-spa-10-015-approval",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "medicaid_fee"
+      ],
+      "scope": "April 2025. One assigned and paid/adjudicated Original Medicare claim with documented state QMB enrollment, Medicaid FFS, no other payer, nominal copay, spenddown, denial, separate adjustment or unresolved billing limit. A dated fact record supports all amounts, eligibility and service classification. QMB or QMB Plus. Existing billed and allowed ceilings are verified, charge at least the Medicare allowable, and the state fee supplied is the verified Medicaid-only allowance after limits. The noncovered route requires verification that no separate Medicaid-established rate or special provider exception applies. Exception branches require freestanding ESRD, emergency transportation or portable x-ray.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    }
+  ]
+}

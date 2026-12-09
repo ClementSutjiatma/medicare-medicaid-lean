@@ -1,5 +1,33 @@
 # Findings from the published rules
 
+## What the December 9, 2026 build exposes
+
+CMS left one hospital’s wages out of the FY2025 rural Missouri inpatient rehabilitation wage index. In the replay, changing only that index from 0.7887 to 0.7941 changes a ten-day stay from **$13,775.89 to $13,841.57**, a $65.68 difference in the prospective payment component. CMS identifies hospital 260163 as the omitted wage-data contributor. The simulated stay uses a different provider, 26T025. Establishing an actual underpayment would require the provider’s original remittance, the wage table its contractor used and any later adjustment. [CMS correction, effective October 1 and published October 2, 2024](https://www.govinfo.gov/content/pkg/FR-2024-10-02/pdf/2024-22497.pdf) · [Inputs, calculations and evidence](payment-models/inpatient-rehab.md)
+
+| Finding | Evidence and limits |
+|---|---|
+| Four state-plan directory entries give effective years in the first millennium. | The corresponding CMS approval documents put the effective dates in 2021 or 2024. Reading the directory literally would select the wrong historical window. The discrepancy can be reproduced against the archived entries and approved pages. [Four source comparisons](SPA-DATE-AUDIT.md) |
+| A retroactive New York payment change underpaid some physician-administered drug crossovers. | The state reported the eMedNY problem. July 1, 2015 dates the affected services, January 2016 dates the reported implementation month, and April 2016 dates the public correction report. The first faulty system edit and individual adjusted claims remain unknown. [State notice](https://healthweb-back.health.ny.gov/health_care/medicaid/program/update/2016/2016-04.htm) |
+| A CMS teaching slide and the Medicaid regulation send an exact 4.00% cut down different review paths. | Given the other qualifying facts, the regulation permits the initial analysis at exactly 4%. The slide's wording calls for additional analysis. The witness establishes a documentation discrepancy. Showing that a state was sent down the wrong path requires an actual submission and CMS decision. [Comparison and replay](#exactly-4-changes-which-medicaid-access-analysis-a-teaching-slide-suggests) |
+| A generic Medicare cost-sharing formula gives the wrong amount for at least one state. | In an April 2025 scenario with $80 deductible, $4 coinsurance, $16 paid by Medicare and a $50 Medicaid allowance, Texas owes $80 and Florida owes $34. Both protect the QMB from collection. This is lawful state variation. An error would arise if an implementation applied the wrong state's formula. [Approved plans and calculations](payment-models/southern-crossover.md) |
+
+### What the build still cannot establish
+
+- **Historical knowledge.** All 61 Medicare/Medicaid methods select their required edition set for their checked-in example dates at the December 9, 2026 reviewer cutoff. At the *latest legal event in each example*, **0 of 61** have evidence of access to every required edition by this project reviewer. Only **2 of 61** have complete public-access evidence by those event dates. Agencies and reviewers may have had earlier access. Missing proof in this archive prevents the project from attributing that knowledge to them. Some individual documents and published corrections have earlier access evidence even when the complete set is unavailable.
+- **Current jurisdictional reach.** Six of the 56 indexed Medicaid jurisdictions have an executable QMB crossover method for some historical claims. All ten of those methods are outside their reviewed service windows for a service on December 9, 2026. A state can have multiple provider, benefit, payer and contract exceptions within one month. [Jurisdiction inventory](../scripts/policy_inventory.py) · [Scope by service and state](MEDICARE-MEDICAID-WORKFLOWS.md)
+- **Unimplemented provisions.** Of the 3,931 federal section records in the original section index, 72 have a partial model link and 3,859 are indexed only. Those counts describe links to sections. A partially linked section can still have many unencoded clauses. The edition-specific GovInfo XML inventory has a different denominator. [Source layers](PAYMENT-SOURCE-COVERAGE.md) · [Edition counts](FEDERAL-CORPUS.md)
+- **Actual claims and causation.** The new home health method needs an established patient group. Home health value-based adjustments, high-cost outliers and full IRF remittance settlement remain open. For a beneficiary-level finding the project needs dated eligibility, classification, rates and the original and corrected adjudications. An agency admission of a table error can establish its existence even when the number of affected claims and total loss remain unknown.
+
+Run the following after installing the repository toolchain. The source-packet audit counts each method once, on its checked-in example events. It separately evaluates rule editions, access audience and cutoff. It does not measure how many individual claims were paid correctly.
+
+```sh
+lake build
+lake env lean --run Main.lean
+python3 scripts/payment_gap_audit.py --as-of 2026-12-09 --crossover-service 2026-12-09 --details
+python3 scripts/policy_inventory.py summary
+python3 scripts/policy_inventory.py jurisdictions
+```
+
 ## A Medicare benefit period can cross January 1
 
 The CMS Blue Button description for BENE_TOT_COINSRNC_DAYS_CNT associates a benefit period with a calendar year. Under 42 CFR 409.60(b), a benefit period ends following at least 60 consecutive days outside the specified inpatient settings. Section 409.61 ties the regular hospital-day count to the benefit period. These descriptions differ if implemented literally.

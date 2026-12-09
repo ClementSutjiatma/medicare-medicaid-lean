@@ -1,0 +1,291 @@
+{
+  "sources": [
+    {
+      "id": "hh-ssa1895-2024",
+      "edition": "42 U.S.C. § 1395fff, 2024 U.S. Code edition",
+      "issuer": "Congress / GovInfo",
+      "role": "statutory authority",
+      "pinpoint": "Social Security Act §1895(b)(2)–(5), 30-day payment unit, standardized amounts and quality reporting, case mix, geographic adjustment, partial payments and outliers.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395fff.pdf",
+      "sha256": "6cf5a58a82e17c45977e38ed960de87cc3a6574b739a3784b50cdf3f0c93ca3d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was retrieved and its SHA-256 verified on this date. An earlier documented public availability of these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-cfr484-2025",
+      "edition": "42 CFR Part 484, October 1, 2025 annual edition",
+      "issuer": "CMS / GovInfo",
+      "role": "governing regulation",
+      "pinpoint": "42 CFR §§484.205, .215, .220, .225, .230(b), .235(b) and .240. Part 484 subpart F governs the expanded Home Health Value-Based Purchasing Model.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part484.pdf",
+      "sha256": "43bc2da2b2f9917733a90f7fccf2378b8722538b63c6a257a398f2fd343d0504",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was retrieved and its SHA-256 verified on this date. An earlier documented public availability of these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-fr1803f-2025",
+      "edition": "CMS-1803-F, 89 FR 88354, November 7, 2024",
+      "issuer": "CMS",
+      "role": "annual final rule",
+      "pinpoint": "CY 2025 HH PPS payment update, section II.C, case mix, threshold, final county wage changes, national rates and first-visit LUPA factors. Section IV addresses the expanded HHVBP model.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-07/pdf/2024-25441.pdf",
+      "sha256": "0a7d27e79983cdf62dfd5599d4c06833497e8b76ec44883489f6db62b3852e55",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2024-11-07",
+        "evidence": "This edition appeared in the November 7, 2024 Federal Register."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-cr13838",
+      "edition": "Pub. 100-04, CR 13838, Transmittal 12911",
+      "issuer": "CMS",
+      "role": "annual claims processing instruction",
+      "pinpoint": "Requirements 13838.1–.2 select annual rates by statement Through date. Tables 1–4 and 7 supply base/per-visit rates and initial-LUPA factors. Issued October 24, 2024, implementation January 6, 2025.",
+      "url": "https://www.cms.gov/files/document/r12911cp.pdf",
+      "sha256": "53574a8b503392ff3a1e3953a343d95993c6af2f7c8e78925ba60fdbd69d9853",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2024-11-12",
+        "evidence": "The cover records Internet posting clearance on November 7. CMS provider education article MM13838 links this edition, and the transmittal record gives a provider education release date of November 12. https://www.cms.gov/files/document/mm13838-home-health-prospective-payment-system-cy-2025-rate-update.pdf and https://www.cms.gov/medicare/regulations-guidance/transmittals/2024-transmittals/r12911cp"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-pdgm-weights-2025",
+      "edition": "CY 2025 Final HH PDGM Case Mix Weights and LUPA Thresholds ZIP",
+      "issuer": "CMS",
+      "role": "official annual group payment file",
+      "pinpoint": "The 508 CSV pairs each assigned five-character HIPPS with a four-decimal weight and threshold. All 432 case-mix groups are present.",
+      "url": "https://www.cms.gov/files/zip/cy-2025-final-hh-pdgm-case-mix-weights-and-lupa-thresholds.zip",
+      "sha256": "f7e2b80af587dbab3c23070d6a8467ea3b2553bc03ee5e0d301544b6fb3feb66",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was retrieved and its SHA-256 verified on this date. An earlier documented public availability of these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-wage-2025",
+      "edition": "CY 2025 Final HH PPS Wage Index ZIP",
+      "issuer": "CMS",
+      "role": "official annual site-of-service wage file",
+      "pinpoint": "Final CY2025 county CSV, final capped index and CBSA/transition column. Connecticut uses the final planning-region FIPS column of the CT crosswalk.",
+      "url": "https://www.cms.gov/files/zip/cy-2025-final-hh-pps-wage-index.zip",
+      "sha256": "cdeb3202c5c912ce9cd576ebda9fbc6e8310ec256e3b49b8666d2142e3f8488b",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was retrieved and its SHA-256 verified on this date. An earlier documented public availability of these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-pricer-260-2025",
+      "edition": "HHA Pricer v2.6.0 source archive, CY 2025 branch",
+      "issuer": "CMS",
+      "role": "payment software implementation",
+      "pinpoint": "Hha2025RulePricer, Hha2025PricerContext, HhaPricerContext, CalculatePartialEpisodePayment, CalculateAddOnVisit2022, CheckLupaPaymentValues, CalculateLupaPayment and AdjustLupaPayment. See hrg-2025.csv and rev-2025.csv.",
+      "url": "https://www.cms.gov/files/zip/hha-pricer-20251-v250-java-source-code.zip",
+      "sha256": "da4bea1b6b6ddd62d886ca03f4ed338298d1c9ec10ce172159fbeab727487f03",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was retrieved and its SHA-256 verified on this date. An earlier documented public availability of these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-iom104ch10",
+      "edition": "Medicare Claims Processing Manual, Pub. 100-04 ch. 10, Rev. 13089, Feb 21 2025",
+      "issuer": "CMS",
+      "role": "claims processing manual",
+      "pinpoint": "§§10.1.13–17, .19 and 40.2. Sequence and first skilled visit, recognized transfers and readmissions, inclusive payable span, HIPPS/OASIS processing and end-of-period service locality.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/clm104c10.pdf",
+      "sha256": "9fac4786be8af36ba5fb6a26f4f3c86092b6166737ff0e203e207619d34ebc6c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was retrieved and its SHA-256 verified on this date. An earlier documented public availability of these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-iom102ch7",
+      "edition": "Medicare Benefit Policy Manual, Pub. 100-02 ch. 7, Dec 2023 compiled edition",
+      "issuer": "CMS",
+      "role": "benefit and cost-sharing manual",
+      "pinpoint": "§§20–40, qualified coverage, and §60.4 (effective January 1, 2017), no beneficiary cost sharing for covered HHA visits. Device and drug exceptions are excluded.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/bp102c07.pdf",
+      "sha256": "a0777bd2428a9a1140b89ae3c2264260696dd07fa38c1a3f8c514d3a7297177f",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was retrieved and its SHA-256 verified on this date. An earlier documented public availability of these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    },
+    {
+      "id": "hh-fr1803cn-2025",
+      "edition": "CMS-1803-CN, 89 FR 104064, Dec 20, 2024",
+      "issuer": "CMS",
+      "role": "retrospective correction notice",
+      "pinpoint": "Sections II and IV document column-heading errors in Tables 7–8, Table 9 comorbidity entries and note, and HHQRP years. The payment function accepts an already assigned HIPPS.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-20/pdf/2024-30169.pdf",
+      "sha256": "914368de5e76866e5bb13c311989487cff56b1f08a7489c1afedc71af352370f",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed for periods beginning and ending in CY 2025. CR 13838 controls annual payment by the claim Through date. January 1, 2026 is the exclusive review boundary. For continuing authorities and implementation artifacts, a missing legal bound is unknown or inapplicable to the compilation.",
+      "public_by": {
+        "date": "2024-12-20",
+        "evidence": "The December 20 Federal Register published this correction, effective January 1, 2025."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the official resource, preserved its exact bytes and inspected the cited payment provisions or data."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-home-health-pdgm-2025",
+      "title": "CY 2025 Original Medicare 30-day PDGM, LUPA and partial-period home health payments",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HomeHealth.price",
+      "requirements": [
+        {
+          "source": "hh-ssa1895-2024",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-cfr484-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-fr1803f-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-cr13838",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-pdgm-weights-2025",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-wage-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-pricer-260-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-iom104ch10",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-iom102ch7",
+          "event": "period_end"
+        }
+      ],
+      "validation_sources": [
+        "hh-fr1803cn-2025"
+      ],
+      "lean_date_arguments": [
+        "period_start",
+        "period_end"
+      ],
+      "inputs": [
+        "eligibility",
+        "quality",
+        "weight_10000",
+        "lupa_threshold",
+        "wage_10000",
+        "visits",
+        "first_visit",
+        "period_class",
+        "span_days"
+      ],
+      "scope": "Original Medicare certified HHA covered visits, reconciled HIPPS/OASIS, FIPS of final site, QRP reporting classification. Includes per-discipline LUPA, eligible first skilled visit and recognized partial-period payment. Requires timely or excused NOA, a verified neutral HHVBP adjustment and absence of outliers, separate items and other adjustments. Outputs gross agency payment before sequestration and covered visit cost sharing."
+    }
+  ]
+}

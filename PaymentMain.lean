@@ -1,3 +1,7 @@
+import Rules.PacificCrossoverCLI
+import Rules.InpatientRehabCLI
+import Rules.HomeHealthCLI
+import Rules.SouthernCrossoverCLI
 import Rules.EPSDTCLI
 import Rules.DialysisCLI
 import Rules.HospiceCLI
@@ -68,6 +72,10 @@ private def resources : String → IO FederalCare.AlternateResources
 
 private def calculate (args : List String) : IO Unit := do
   match args with
+  | "ca-qmb-part-b-crossover" :: _ | "wa-qmb-part-b-crossover" :: _ => runPacificCrossover args
+  | "medicare-irf-pps-fy2025" :: _ => runInpatientRehab args
+  | "medicare-home-health-pdgm-2025" :: _ => runHomeHealth args
+  | "tx-qmb-inpatient-crossover" :: _ | "tx-qmb-part-b-crossover" :: _ | "fl-qmb-part-b-crossover" :: _ => runSouthernCrossover args
   | "ma-medicaid-epsdt-screen" :: _ | "medicaid-epsdt-followup" :: _ => runEPSDT args
   | "medicare-esrd-pps-2025" :: _ | "medicare-esrd-post-tdapa-comparison" :: _ => runDialysis args
   | "medicare-hospice-day-fy2025" :: _ => runHospice args

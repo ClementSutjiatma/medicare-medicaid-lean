@@ -127,3 +127,16 @@ import Rules
 #print axioms Rules.ThirdParty.unpaid_primary_liability_bars_collection
 #print axioms Rules.EPSDT.treatment_requires_line_classification
 #print axioms Rules.EPSDT.scheduling_independent_of_clinical_review
+#print axioms Rules.SouthernCrossover.same_remittance_different_state_amounts
+#print axioms Rules.SouthernCrossover.part_a_and_part_b_deductibles_differ
+#print axioms Rules.SouthernCrossover.early_record_withheld
+#print axioms Rules.HomeHealth.threshold_boundary
+#print axioms Rules.HomeHealth.initial_lupa_premium
+#print axioms Rules.HomeHealth.partial_period_prorated
+#print axioms Rules.HomeHealth.unknown_quality_withholds
+#print axioms Rules.InpatientRehab.transfer_at_average_is_full
+#print axioms Rules.InpatientRehab.short_transfer_retains_submitted
+#print axioms Rules.PacificCrossover.ca_published_nursing_example
+#print axioms Rules.PacificCrossover.professional_ceiling_and_zero
+#print axioms Rules.PacificCrossover.wa_fqhc_coinsurance
+#print axioms Rules.InpatientRehab.rural_missouri_correction_witness

@@ -1,0 +1,127 @@
+"""Price a CY 2025 home health period using its assigned HIPPS and end-of-period site FIPS."""
+import argparse
+import csv
+import hashlib
+import io
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+from zipfile import BadZipFile, ZipFile
+
+from payment_review import ROOT, read_registry, select
+
+METHOD = "medicare-home-health-pdgm-2025"
+WEIGHTS = "hh-pdgm-weights-2025"
+WAGES = "hh-wage-2025"
+GROUP_MEMBER = "508 VERSION CY 2025 FINAL CASE-MIX WEIGHTS AND LUPA THRESHOLDS.csv"
+COUNTY_MEMBER = "508_version_Final_CY2025_HH_wageindex.csv"
+CT_MEMBER = "508_version_CT_Counties.csv"
+
+
+def records(archive, member):
+    with archive.open(member) as raw, io.TextIOWrapper(raw, encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        for row in reader:
+            yield reader.line_num, {k: v.strip() for k, v in row.items()}
+
+
+def four_places(value):
+    if not re.fullmatch(r"[0-9]+(?:\.[0-9]{1,4})?", value):
+        return None
+    integral, _, fraction = value.partition(".")
+    scaled = int(integral) * 10000 + int(fraction.ljust(4, "0"))
+    return scaled if scaled > 0 else None
+
+
+def group(archive, hipps):
+    rows = [(line, row) for line, row in records(archive, GROUP_MEMBER) if row["HIPPS"] == hipps]
+    if len(rows) != 1:
+        return {"status": "unresolved", "reason": "Expected one exact HIPPS match.", "hipps": hipps}
+    line, row = rows[0]
+    w = four_places(row["Recalibrated Weight for 2025"])
+    threshold = row["LUPA Visit Threshold (LUPAs have fewer visits than the threshold)"]
+    if w is None or threshold not in {"2", "3", "4", "5"}:
+        return {"status": "unresolved", "reason": "Missing or invalid paired weight/threshold."}
+    return {"status": "matched", "hipps": hipps, "member": GROUP_MEMBER, "record_end_line": line,
+            "weight_10000": w, "lupa_threshold": int(threshold), "clinical_group": row["Clinical Group and Functional Level"],
+            "admission_source_timing": row["Admission Source and Timing"]}
+
+
+def county(archive, fips):
+    if fips.startswith("09"):
+        member, key, code_key = CT_MEMBER, "Final CY 2025 FIPS", "Final CY 2025 CBSA/ Transition Code"
+    else:
+        member, key, code_key = COUNTY_MEMBER, "FIPS Code", "Final CY 2025 CBSA / Transition Code"
+    # Multiple crosswalk rows can name the same new CT planning region. The national file also
+    # duplicates one LA row. Preserve citations to every match and require the final values to agree.
+    matches = [(line, row[code_key], row["CY 2025 Wage Index with 5% Cap"])
+               for line, row in records(archive, member) if row[key] == fips]
+    values = {(code, wage) for _, code, wage in matches}
+    if len(values) != 1:
+        return {"status": "unresolved", "fips": fips, "reason": "Missing or ambiguous end-of-period county wage."}
+    code, wage = values.pop()
+    scaled = four_places(wage)
+    if not re.fullmatch(r"[0-9]{5}", code) or scaled is None:
+        return {"status": "unresolved", "fips": fips, "reason": "County lacks an established final rate or area code."}
+    return {"status": "matched", "fips": fips, "member": member, "record_end_lines": [m[0] for m in matches],
+            "area_or_transition_code": code, "final_capped_wage": wage, "wage_10000": scaled}
+
+
+def verified_lookup(cache, source, lookup, key):
+    digest = source["sha256"]
+    with (cache / digest).open("rb") as raw:
+        if hashlib.file_digest(raw, "sha256").hexdigest() != digest:
+            raise ValueError("Cached rate file differs from the registered edition.")
+        raw.seek(0)
+        with ZipFile(raw) as archive:
+            return lookup(archive, key) | {"source": source["id"], "sha256": digest}
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--cache", type=Path, required=True)
+    parser.add_argument("--audience", choices=["reviewer", "public"], default="reviewer")
+    for key in ("period-start", "period-end", "as-of", "hipps", "fips", "eligibility", "quality",
+                "visits", "first-visit", "period-class", "span-days"):
+        parser.add_argument("--" + key, required=True)
+    args = parser.parse_args(argv)
+    if not re.fullmatch(r"[0-9A-Z]{5}", args.hipps) or not re.fullmatch(r"[0-9]{5}", args.fips):
+        parser.error("Supply the assigned five-character HIPPS and five-digit end-of-period service FIPS.")
+    events = {"period_start": args.period_start, "period_end": args.period_end}
+    sources, methods = read_registry()
+    packet = select(methods[METHOD], sources, events, args.as_of, args.audience)
+    if packet["status"] != "sources_selected":
+        print(json.dumps(packet, indent=2))
+        return 3
+    selected = {s["id"]: s for s in packet["basis"]}
+    g = verified_lookup(args.cache, selected[WEIGHTS], group, args.hipps)
+    w = verified_lookup(args.cache, selected[WAGES], county, args.fips)
+    provenance = {"official_group_row": g, "official_site_wage_row": w,
+                  "lookup_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+    if g["status"] != "matched" or w["status"] != "matched":
+        print(json.dumps(packet | provenance | {"calculation_status": "unresolved"}, indent=2))
+        return 3
+    if args.first_visit.startswith("initial-") and g["admission_source_timing"].startswith("Late"):
+        print(json.dumps(packet | provenance | {"calculation_status": "unresolved",
+                         "reason": "Late period classification conflicts with an initial/only period."}, indent=2))
+        return 3
+    facts = {k: getattr(args, k) for k in ("eligibility", "quality", "visits", "first_visit", "period_class", "span_days")}
+    facts.update(weight_10000=g["weight_10000"], lupa_threshold=g["lupa_threshold"], wage_10000=w["wage_10000"])
+    command = [sys.executable, str(ROOT / "scripts/payment_review.py"), "calculate", METHOD,
+               "--as-of", args.as_of, "--audience", args.audience]
+    for key, value in events.items():
+        command.extend(["--event", f"{key}={value}"])
+    for key, value in facts.items():
+        command.extend(["--input", f"{key}={value}"])
+    result = json.loads(subprocess.check_output(command, cwd=ROOT, text=True))
+    print(json.dumps(result | provenance, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except (KeyError, ValueError, OSError, BadZipFile, subprocess.CalledProcessError) as exc:
+        sys.exit(f"Home health source review failed: {exc}")

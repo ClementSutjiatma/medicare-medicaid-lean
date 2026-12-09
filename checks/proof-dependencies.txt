@@ -126,3 +126,16 @@
 'Rules.ThirdParty.unpaid_primary_liability_bars_collection' depends on axioms: [propext, Quot.sound]
 'Rules.EPSDT.treatment_requires_line_classification' does not depend on any axioms
 'Rules.EPSDT.scheduling_independent_of_clinical_review' does not depend on any axioms
+'Rules.SouthernCrossover.same_remittance_different_state_amounts' does not depend on any axioms
+'Rules.SouthernCrossover.part_a_and_part_b_deductibles_differ' does not depend on any axioms
+'Rules.SouthernCrossover.early_record_withheld' does not depend on any axioms
+'Rules.HomeHealth.threshold_boundary' does not depend on any axioms
+'Rules.HomeHealth.initial_lupa_premium' does not depend on any axioms
+'Rules.HomeHealth.partial_period_prorated' does not depend on any axioms
+'Rules.HomeHealth.unknown_quality_withholds' does not depend on any axioms
+'Rules.InpatientRehab.transfer_at_average_is_full' depends on axioms: [propext]
+'Rules.InpatientRehab.short_transfer_retains_submitted' depends on axioms: [propext]
+'Rules.PacificCrossover.ca_published_nursing_example' does not depend on any axioms
+'Rules.PacificCrossover.professional_ceiling_and_zero' does not depend on any axioms
+'Rules.PacificCrossover.wa_fqhc_coinsurance' does not depend on any axioms
+'Rules.InpatientRehab.rural_missouri_correction_witness' does not depend on any axioms

@@ -40,3 +40,7 @@ import Rules.StateCrossover
 import Rules.Hospice
 import Rules.Dialysis
 import Rules.EPSDT
+import Rules.SouthernCrossover
+import Rules.HomeHealth
+import Rules.InpatientRehab
+import Rules.PacificCrossover

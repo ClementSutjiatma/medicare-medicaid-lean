@@ -1373,5 +1373,312 @@
         "state_plan_lists": "no"
       }
     }
+  },
+  "tx-qmb-inpatient-crossover": {
+    "events": {
+      "service": "2025-04-15"
+    },
+    "examples": {
+      "Part A inpatient hospital with room under the state rate": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "tx-mqmb",
+        "service_class": "inpatient",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 800000,
+        "deductible": 167600,
+        "coinsurance": 0,
+        "medicare_for_state": 632400,
+        "medicare_cash": 632400,
+        "medicaid_fee": 700000
+      },
+      "Medicare already equals the state inpatient rate": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "tx-mqmb",
+        "service_class": "inpatient",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 800000,
+        "deductible": 167600,
+        "coinsurance": 0,
+        "medicare_for_state": 632400,
+        "medicare_cash": 632400,
+        "medicaid_fee": 632400
+      }
+    }
+  },
+  "tx-qmb-part-b-crossover": {
+    "events": {
+      "service": "2025-04-15"
+    },
+    "examples": {
+      "professional deductible floor": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "tx-mqmb",
+        "service_class": "professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 10000,
+        "deductible": 8000,
+        "coinsurance": 400,
+        "medicare_for_state": 1600,
+        "medicare_cash": 1600,
+        "medicaid_fee": 5000
+      },
+      "ambulance exception": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "tx-mqmb",
+        "service_class": "ambulance",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 10000,
+        "deductible": 8000,
+        "coinsurance": 400,
+        "medicare_for_state": 1600,
+        "medicare_cash": 1600,
+        "medicaid_fee": "unknown"
+      },
+      "renal dialysis facility": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "tx-mqmb",
+        "service_class": "renal-facility",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 10000,
+        "deductible": 8000,
+        "coinsurance": 400,
+        "medicare_for_state": 1600,
+        "medicare_cash": 1600,
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "fl-qmb-part-b-crossover": {
+    "events": {
+      "service": "2025-04-15"
+    },
+    "examples": {
+      "ordinary professional comparison": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "fl-qmb",
+        "service_class": "professional",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 10000,
+        "deductible": 8000,
+        "coinsurance": 400,
+        "medicare_for_state": 1600,
+        "medicare_cash": 1600,
+        "medicaid_fee": 5000
+      },
+      "noncovered Medicare service": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "fl-qmb",
+        "service_class": "noncovered",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 10000,
+        "deductible": 8000,
+        "coinsurance": 400,
+        "medicare_for_state": 1600,
+        "medicare_cash": 1600,
+        "medicaid_fee": "no-established-rate"
+      },
+      "freestanding dialysis exception": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "fl-qmb",
+        "service_class": "renal-facility",
+        "ordinary_facts": "yes",
+        "facts_record": "2025-05-02/synthetic-RA",
+        "medicare_allowed": 10000,
+        "deductible": 8000,
+        "coinsurance": 400,
+        "medicare_for_state": 1600,
+        "medicare_cash": 1600,
+        "medicaid_fee": "unknown"
+      }
+    }
+  },
+  "medicare-home-health-pdgm-2025": {
+    "events": {
+      "period_start": "2025-05-01",
+      "period_end": "2025-05-30"
+    },
+    "examples": {
+      "four visits at the threshold": {
+        "eligibility": "standard",
+        "quality": "met",
+        "weight_10000": 10912,
+        "lupa_threshold": 4,
+        "wage_10000": 8475,
+        "visits": "0/0/0/0/4/0",
+        "first_visit": "subsequent",
+        "period_class": "standard",
+        "span_days": 30
+      },
+      "three visits with an eligible initial nursing visit": {
+        "eligibility": "standard",
+        "quality": "met",
+        "weight_10000": 10912,
+        "lupa_threshold": 4,
+        "wage_10000": 8475,
+        "visits": "0/0/0/0/3/0",
+        "first_visit": "initial-sn",
+        "period_class": "standard",
+        "span_days": 30
+      },
+      "transfer after eleven payable days": {
+        "eligibility": "standard",
+        "quality": "met",
+        "weight_10000": 10912,
+        "lupa_threshold": 4,
+        "wage_10000": 8475,
+        "visits": "0/0/0/0/4/0",
+        "first_visit": "subsequent",
+        "period_class": "transfer",
+        "span_days": 11
+      }
+    }
+  },
+  "medicare-irf-pps-fy2025": {
+    "events": {
+      "discharge": "2025-01-15"
+    },
+    "examples": {
+      "ten-day home discharge": {
+        "admission": "2025-01-05",
+        "disposition": "home",
+        "interruption": "none",
+        "cmg": "0101",
+        "weight_10000": 7394,
+        "alos": 8,
+        "quality": "full",
+        "wage_10000": 8025,
+        "rural_10000": 10000,
+        "lip_10000": 644,
+        "teaching_10000": 0,
+        "facts_record": "2025-01-15/demo",
+        "ordinary_facts": "yes"
+      },
+      "three-day qualifying transfer": {
+        "admission": "2025-01-12",
+        "disposition": "transfer",
+        "interruption": "none",
+        "cmg": "0101",
+        "weight_10000": 7394,
+        "alos": 8,
+        "quality": "full",
+        "wage_10000": 8025,
+        "rural_10000": 10000,
+        "lip_10000": 644,
+        "teaching_10000": 0,
+        "facts_record": "2025-01-15/demo",
+        "ordinary_facts": "yes"
+      },
+      "three-day home discharge": {
+        "admission": "2025-01-12",
+        "disposition": "home",
+        "interruption": "none",
+        "cmg": "0101",
+        "weight_10000": 7394,
+        "alos": 8,
+        "quality": "full",
+        "wage_10000": 8025,
+        "rural_10000": 10000,
+        "lip_10000": 644,
+        "teaching_10000": 0,
+        "facts_record": "2025-01-15/demo",
+        "ordinary_facts": "yes"
+      },
+      "sixteen-day nonorthopedic death": {
+        "admission": "2024-12-30",
+        "disposition": "expired",
+        "interruption": "none",
+        "cmg": "0101",
+        "weight_10000": 7394,
+        "alos": 8,
+        "quality": "full",
+        "wage_10000": 8025,
+        "rural_10000": 10000,
+        "lip_10000": 644,
+        "teaching_10000": 0,
+        "facts_record": "2025-01-15/demo",
+        "ordinary_facts": "yes"
+      }
+    }
+  },
+  "ca-qmb-part-b-crossover": {
+    "events": {
+      "service": "2025-02-14"
+    },
+    "examples": {
+      "ordinary physician": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "ca-qmb",
+        "service_class": "professional",
+        "ordinary_facts": "yes",
+        "medicare_allowed": 10000,
+        "deductible": 0,
+        "coinsurance": 2000,
+        "medicare_for_state": 8000,
+        "medicare_cash": 7840,
+        "medicaid_allowed": 9000
+      },
+      "DHCS nursing-facility training example": {
+        "coverage_from": "2025-01-01",
+        "coverage_through": "2025-12-31",
+        "program": "ca-qmb",
+        "service_class": "nursing-facility",
+        "ordinary_facts": "yes",
+        "medicare_allowed": 293917,
+        "deductible": 10000,
+        "coinsurance": 53422,
+        "medicare_for_state": 230495,
+        "medicare_cash": 222739,
+        "medicaid_allowed": "unknown"
+      }
+    }
+  },
+  "wa-qmb-part-b-crossover": {
+    "events": {
+      "service": "2026-11-16"
+    },
+    "examples": {
+      "ordinary physician": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "wa-qmb",
+        "service_class": "professional",
+        "ordinary_facts": "yes",
+        "medicare_allowed": 10000,
+        "deductible": 0,
+        "coinsurance": 2000,
+        "medicare_for_state": 8000,
+        "medicare_cash": 7840,
+        "medicaid_allowed": 9000
+      },
+      "FQHC encounter line": {
+        "coverage_from": "2026-01-01",
+        "coverage_through": "2026-12-31",
+        "program": "wa-qmb",
+        "service_class": "fqhc",
+        "ordinary_facts": "yes",
+        "medicare_allowed": 10000,
+        "deductible": 0,
+        "coinsurance": 2000,
+        "medicare_for_state": 8000,
+        "medicare_cash": 7840,
+        "medicaid_allowed": "unknown"
+      }
+    }
   }
 }

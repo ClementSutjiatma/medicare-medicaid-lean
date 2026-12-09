@@ -56,6 +56,26 @@
       {
         "method": "medicaid-epsdt-followup",
         "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "tx-qmb-inpatient-crossover",
+        "scope": "Texas hospital inpatient Part A crossover"
+      },
+      {
+        "method": "tx-qmb-part-b-crossover",
+        "scope": "Texas Part B deductible floor, coinsurance and exceptions"
+      },
+      {
+        "method": "fl-qmb-part-b-crossover",
+        "scope": "Florida Part B covered and noncovered services and exceptions"
+      },
+      {
+        "method": "ca-qmb-part-b-crossover",
+        "scope": "QMB protection and the state-specific Part B liability for a supported service."
+      },
+      {
+        "method": "wa-qmb-part-b-crossover",
+        "scope": "QMB protection and the state-specific Part B liability for a supported service."
       }
     ],
     "SSA § 1848": [
@@ -86,6 +106,10 @@
       {
         "method": "medicare-ipps-table-pricing-fy2025",
         "scope": "FY2025 IPPS operating base, transfer fraction and capped exception comparison for the represented hospital and MS-DRG."
+      },
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
       }
     ],
     "42 CFR 412.64": [
@@ -513,6 +537,60 @@
         "method": "medicaid-epsdt-followup",
         "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
       }
+    ],
+    "SSA § 1895": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      }
+    ],
+    "42 CFR 484.205": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      }
+    ],
+    "42 CFR 484.215": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      }
+    ],
+    "42 CFR 484.230": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      }
+    ],
+    "42 CFR 484.235": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      }
+    ],
+    "42 CFR 412.602": [
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      }
+    ],
+    "42 CFR 412.620": [
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      }
+    ],
+    "42 CFR 412.622": [
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      }
+    ],
+    "42 CFR 412.624": [
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      }
     ]
   },
   "jurisdictions": {
@@ -531,7 +609,12 @@
     "ms-medicaid-tpl-patient-limit": "Mississippi",
     "ny-qmb-part-b-coinsurance": "New York",
     "ny-qmb-physician-drug-correction": "New York",
-    "ma-medicaid-epsdt-screen": "Massachusetts"
+    "ma-medicaid-epsdt-screen": "Massachusetts",
+    "tx-qmb-inpatient-crossover": "Texas",
+    "tx-qmb-part-b-crossover": "Texas",
+    "fl-qmb-part-b-crossover": "Florida",
+    "ca-qmb-part-b-crossover": "California",
+    "wa-qmb-part-b-crossover": "Washington"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -715,6 +798,60 @@
     "epsdt-oig-2007-nine-states": "operational",
     "epsdt-sho24005": "operational",
     "epsdt-smm5": "operational",
-    "tpl-cfr20-secondary": "federal-rules"
+    "tpl-cfr20-secondary": "federal-rules",
+    "hh-cfr484-2025": "federal-rules",
+    "hh-cr13838": "operational",
+    "hh-fr1803cn-2025": "federal-rules",
+    "hh-fr1803f-2025": "federal-rules",
+    "hh-iom102ch7": "operational",
+    "hh-iom104ch10": "operational",
+    "hh-pdgm-weights-2025": "federal-rules",
+    "hh-pricer-260-2025": "operational",
+    "hh-ssa1895-2024": "statutes",
+    "hh-wage-2025": "federal-rules",
+    "irf-412p-2024": "federal-rules",
+    "irf-cp-2673": "operational",
+    "irf-cr13699": "operational",
+    "irf-fy25-cmg": "federal-rules",
+    "irf-fy25-corrected-wages": "federal-rules",
+    "irf-fy25-correction": "federal-rules",
+    "irf-fy25-final": "federal-rules",
+    "irf-pricer-binary-fy25": "operational",
+    "irf-pricer-source-fy25": "operational",
+    "irf-psf-guide": "operational",
+    "irf-psf-oct2025": "operational",
+    "irf-ssa1886j-2024": "statutes",
+    "pacific-ca-1396an-2024": "statutes",
+    "pacific-ca-audit-p566": "state-materials",
+    "pacific-ca-cms1500": "state-materials",
+    "pacific-ca-crossover-overview": "state-materials",
+    "pacific-ca-ltc-partb": "state-materials",
+    "pacific-ca-spa24-0011": "state-materials",
+    "pacific-wa-182-502-0110": "state-materials",
+    "pacific-wa-1902n": "statutes",
+    "pacific-wa-appendix-j": "state-materials",
+    "pacific-wa-resource-guide-202611": "state-materials",
+    "pacific-wa-spa03-019": "state-materials",
+    "qmb-south-1396an": "statutes",
+    "tx-spa-13-001-crossover": "state-materials",
+    "tx-tmppm-202504-crossover": "state-materials",
+    "tx-spa-13-025-exceptions": "state-materials",
+    "fl-plan-4-19b-202504-crossover": "state-materials",
+    "fl-spa-10-015-approval": "state-materials",
+    "irf-fy25-correction-inspection": "federal-rules"
+  },
+  "topics": {
+    "qmb_crossover": [
+      "qmb-crossover",
+      "ia-medicaid-qmb-99213",
+      "ia-md-schedule-qmb",
+      "ny-qmb-part-b-coinsurance",
+      "ny-qmb-physician-drug-correction",
+      "ca-qmb-part-b-crossover",
+      "wa-qmb-part-b-crossover",
+      "tx-qmb-inpatient-crossover",
+      "tx-qmb-part-b-crossover",
+      "fl-qmb-part-b-crossover"
+    ]
   }
 }

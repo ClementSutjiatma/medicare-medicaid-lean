@@ -1,0 +1,152 @@
+{
+  "qmb-crossover": {
+    "events": {
+      "service": "2017-07-01"
+    },
+    "examples": {
+      "protected Part B line": {
+        "approved": 12000,
+        "medicare": 9600,
+        "coinsurance": 2400,
+        "medicaid_fee": 10500
+      }
+    }
+  },
+  "chip-family-cost-sharing": {
+    "events": {
+      "charge": "2025-10-01"
+    },
+    "examples": {
+      "one cent remaining": {
+        "period_income": 2000019,
+        "previous_charges": 99999,
+        "otherwise_allowed": 500
+      }
+    }
+  },
+  "bhp-2015-rate-cell": {
+    "events": {
+      "coverage_month": "2015-01-01"
+    },
+    "examples": {
+      "one covered enrollee-month": {
+        "adjusted_ptc": 30000,
+        "adjusted_csr": 2000
+      }
+    }
+  },
+  "bhp-2026-federal-funding": {
+    "events": {
+      "tax_year_start": "2026-01-01",
+      "coverage_month": "2026-02-01"
+    },
+    "examples": {
+      "one cent below threshold": {
+        "annual_income": 1999999,
+        "annual_fpl": 2000000,
+        "adjusted_ptc": 30000
+      },
+      "at threshold": {
+        "annual_income": 2000000,
+        "annual_fpl": 2000000,
+        "adjusted_ptc": 30000
+      }
+    }
+  },
+  "tricare-medicare-secondary": {
+    "events": {
+      "service": "2025-07-01"
+    },
+    "examples": {
+      "Medicare primary": {
+        "gross_liability": 12000,
+        "medicare": 9600,
+        "other_payers": 500,
+        "tricare_alone": 8000
+      }
+    }
+  },
+  "va-community-rate": {
+    "events": {
+      "service": "2025-07-01"
+    },
+    "examples": {
+      "Alaska schedule fallback": {
+        "service_type": "alaska",
+        "contract_rate": "absent",
+        "medicare_rate": "absent",
+        "alaska_rate": 10500
+      },
+      "contract unknown": {
+        "service_type": "alaska",
+        "contract_rate": "unknown",
+        "medicare_rate": "absent",
+        "alaska_rate": 10500
+      }
+    }
+  },
+  "ihs-purchased-outpatient": {
+    "events": {
+      "service": "2025-10-01"
+    },
+    "examples": {
+      "65 percent fallback": {
+        "resources": "no-other-payer",
+        "charges": 10001,
+        "negotiated": "absent",
+        "medicare": "absent",
+        "repriced": "absent",
+        "mfc": "absent"
+      },
+      "same item previously paid by Medicaid": {
+        "resources": "medicaid-paid",
+        "charges": 10001,
+        "negotiated": "unknown",
+        "medicare": "unknown",
+        "repriced": "unknown",
+        "mfc": "unknown"
+      }
+    }
+  },
+  "wa-cares-lifetime-balance": {
+    "events": {
+      "service": "2026-08-01"
+    },
+    "examples": {
+      "first provider": {
+        "remaining": 15000,
+        "approved": 12001
+      },
+      "second provider with carried balance": {
+        "remaining": 2999,
+        "approved": 10000
+      }
+    }
+  },
+  "medicare-ia-99213": {
+    "events": {
+      "service": "2025-01-15"
+    },
+    "examples": {
+      "Iowa office": {
+        "place_of_service": 11,
+        "actual_charge_cents": 10000
+      },
+      "Iowa outpatient professional service": {
+        "place_of_service": 22,
+        "actual_charge_cents": 10000
+      }
+    }
+  },
+  "medicare-ipps-operating-fy2025": {
+    "events": {
+      "discharge": "2025-02-01"
+    },
+    "examples": {
+      "DRG 195 with wage index 1.0000": {
+        "ms_drg": 195,
+        "wage_index_10000": 10000
+      }
+    }
+  }
+}

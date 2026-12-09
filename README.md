@@ -1,6 +1,6 @@
-# Medicare and Medicaid rules in Lean
+# Public health payment rules in Lean
 
-This repository implements a subset of US Medicare and Medicaid policy in Lean 4.19.0. It pairs the executable definitions with a larger collection of public source documents covering the federal programs and all 50 states. The source snapshot was assembled December 9, 2026. Each historical rule and table retains its own edition.
+This repository implements selected payment rules across eight U.S. public coverage and care families in Lean 4.19.0, with a broader Medicare and Medicaid research inventory. It pairs the executable definitions with a larger collection of public source documents covering the federal programs and all 50 states. The source snapshot was assembled December 9, 2026. Each historical rule and table retains its own edition.
 
 ## Start here
 
@@ -8,11 +8,65 @@ Run these commands from this directory with the pinned Lean toolchain installed.
 
 ```sh
 lake build
-lake exe examples
+lake env lean --run Main.lean
 lake env lean checks/ProofDependencies.lean
 ```
 
 [Findings](docs/FINDINGS.md) explains two discrepancies that change a modeled result. In Medicare, a calendar-year reading of a CMS data dictionary gives the wrong coinsurance tier for a January readmission. In North Dakota, the age limit for one Medicaid waiver changes across two approved editions bundled under the same CMS directory entry. The live claims systems were outside the scope of this work.
+
+## Payment review
+
+Start with a Medicare–Medicaid crossover. For a historical Iowa Part B claim for a Qualified Medicare Beneficiary (QMB), the example uses $120 approved, $96 already paid by Medicare, $24 coinsurance and a $105 state fee. Medicaid owes the provider $9. The invented collection clause directs the provider to collect the residual $15. Federal protection leaves the patient's liability for that cost sharing at $0. The revised clause restores the baseline on every modeled input. [Clause comparison and legal premises](docs/payment-models/crossover.md)
+
+With Python 3.11+ and the pinned Lean toolchain, run these commands from the repository root.
+
+```sh
+lake build
+python3 scripts/payment_review.py replay qmb-crossover --as-of 2026-12-09
+python3 scripts/payment_review.py crossover --service 2017-07-01 --as-of 2026-12-09 \
+  --approved 12000 --medicare 9600 --coinsurance 2400 --medicaid-fee 10500
+python3 scripts/payment_review.py list
+python3 -m unittest discover -s checks -v
+```
+
+Amounts supplied to the crossover command are in whole cents. Omit `--medicaid-fee` when the fee is unknown. The model then returns the protected patient amount and leaves the state payment unresolved. The command assumes the Iowa QMB professional-service premises listed in the packet.
+
+| Program family | Payment methods implemented in this review |
+|---|---|
+| Medicare | Iowa Part B professional fee for 99213 in January 2025, FY2025 inpatient operating base for three pneumonia MS-DRGs, and the Medicare side of the QMB crossover. [Physician fee](docs/payment-models/physician-fee.md) · [Inpatient payment](docs/payment-models/inpatient.md) |
+| Medicaid | Iowa’s 2017 QMB crossover method for selected Medicaid-covered professional services. The original federal matching and claims-timeliness models are listed below. [Crossover](docs/payment-models/crossover.md) |
+| CHIP | Additional permissible whole-cent family charge under the separate CHIP cumulative cap. [CHIP method](docs/payment-models/state-programs.md) |
+| Basic Health Program | Federal enrollee-month rate component in 2015 and funding at the poverty threshold for a specified 2026 cohort. [BHP methods](docs/payment-models/state-programs.md) |
+| Military Health System and TRICARE | TRICARE secondary benefit for an ordinary purchased service covered by both Medicare and TRICARE. [Coordination method](docs/payment-models/federal-care.md) |
+| Veterans Affairs | Contract rate selection and ordinary Medicare ceiling for authorized community care, including the Alaska schedule fallback. [VA method](docs/payment-models/federal-care.md) |
+| Indian Health Service and tribal programs | Authorized outpatient Purchased/Referred Care payment hierarchy, participating tribal programs and the same-item Medicaid payment rule. [Indian health method](docs/payment-models/federal-care.md) |
+| Independent state, territorial and local programs | Washington WA Cares provider payment from a beneficiary’s remaining full 2026 lifetime benefit. [Washington method](docs/payment-models/state-programs.md) |
+
+Each method is scoped to the named jurisdiction, population, service, dated sources and inputs. For example, the Iowa physician fee and the Iowa crossover represent different years. The repo provides no supported joint service window for chaining those two particular editions. The [four-layer source audit](docs/PAYMENT-SOURCE-COVERAGE.md) maps statutes, regulations, state instruments and manuals or coverage determinations against the implemented methods and remaining gaps.
+
+### Historical source selection
+
+Every new payment method declares its required source editions and the event that selects each one. An inpatient discharge, a professional service and a tax-year start use different event keys. The registry records date bounds independently:
+
+| Registry field | Meaning |
+|---|---|
+| `effective_from`, `effective_until` | Legal applicability boundaries when evidenced. A null value means unknown. Approval, where recorded, is its own event. |
+| `reviewed_from`, `reviewed_until` | Finite interval for which the project checked that edition. Both kinds of interval include the start and exclude the end. |
+| `public_by`, `reviewer_by` | Dated evidence that the version was accessible by that day to the public or the project reviewer. An observation gives an upper bound on first access. |
+| `sha256` | Digest of the exact source file. The evidence downloader separately records acquisition and verification timestamps. |
+
+For the July 1 Iowa service, a reviewer cutoff of October 13, 2017 returns `unresolved` (exit 3) because the evidence does not establish that reviewer's access then. Holding the service date fixed and advancing the cutoff to December 9, 2026 returns the reconstructed payment. Unknown dates remain unknown. A source with unestablished access at cutoff contributes no title, text, rates or results through the review command. The public-audience option uses separately evidenced public availability. This is an edition selector for the declared method. A blinded discovery evaluation also needs a separately frozen model, objective and case set.
+
+```sh
+python3 scripts/payment_review.py review qmb-crossover --event service=2017-07-01 --as-of 2017-10-13
+python3 scripts/payment_review.py calculate chip-family-cost-sharing --as-of 2026-12-09 \
+  --event charge=2025-10-01 --input period_income=2000019 \
+  --input previous_charges=99999 --input otherwise_allowed=500
+```
+
+`list` displays required inputs, relevant dates and runnable examples for every new method. `review` checks editions. `replay` and `calculate` apply that same check before invoking Lean on example or supplied facts. Amounts retain the units named in each result, including fractional cents before a disbursement rule has applied. Successful packets identify the Lean definition, toolchain, source hashes and a digest of the model and registry files. Rates supplied by the caller still require evidence for a real claim.
+
+With curl installed, `python3 scripts/payment_evidence.py /path/to/archive` captures and checks the registered official files. Use `--method qmb-crossover` for just the first case and `--offline` to verify saved bytes. Preserve the archive if the publisher later replaces a file. The new source receipts distinguish a fresh download from a later observation of a cached copy. `python3 scripts/payment_review.py legacy` exports the original manifest with unassessed legal and access dates for each item. Existing Lean modules remain directly callable under their original edition assumptions.
 
 ## Executable coverage
 
@@ -26,7 +80,7 @@ lake env lean checks/ProofDependencies.lean
 | [Waivers.lean](Rules/Waivers.lean) | Age conditions from 170 CMS waiver summaries across 46 jurisdictions. Each entry concerns the group named in that summary. Some conditions differ across editions within the same CMS record. [Evidence and remaining conditions](docs/waiver-age-sources.csv). |
 | [NorthDakota.lean](Rules/NorthDakota.lean) | A date-sensitive age test from two approved autism waiver applications, including the November 2025 amendment. |
 
-The [coverage map](docs/coverage.json) identifies specific paragraphs translated from 18 federal regulatory sections and lists the additional state sources. It records the scope of each definition. The executable coverage is partial. State-specific statutes, administrative codes, full approved plans, waivers, managed-care contracts and provider manuals still require source acquisition, interpretation and implementation. The broader collection has no designation as a complete body of law for any jurisdiction.
+The [original coverage map](docs/coverage.json) identifies specific paragraphs translated from 18 federal regulatory sections and lists the additional state sources. It records the scope of each definition. The executable coverage is partial. State-specific statutes, administrative codes, full approved plans, waivers, managed-care contracts and provider manuals still require source acquisition, interpretation and implementation. The broader collection has no designation as a complete body of law for any jurisdiction.
 
 ## Documents and inventory
 
@@ -41,7 +95,7 @@ Unzip the code archive and all document archives into the same parent directory.
 | Waivers | 711 directory records with downloaded detail pages, 8,804 linked-document entries, 48 jurisdiction-level description pages, and approved application archives where located for the age conditions. |
 | Provider material | Selected state Medicaid provider references and publisher directories. State references vary by year, scope and format. The [unavailable list](docs/unavailable-sources.csv) records attempted files that could not be captured. |
 
-The 5,408 records in [the federal index](docs/federal-provisions) include the Chapter IV sections, an appendix and SSA section records. The index preserves text for finding and reading provisions. Only the Lean modules listed above express executable decisions. The amendment and waiver directories are moving publisher lists with records deduplicated by CMS node ID. Some entries have no attached document URL. The archive excludes most individual amendment attachments, most providers’ specialty manuals, and the full Medicare local coverage and billing-article corpora.
+The 5,408 records in [the federal index](docs/federal-provisions) include the Chapter IV sections, an appendix and SSA section records. The index preserves text for finding and reading provisions. The Lean modules and payment methods listed above express executable decisions. The amendment and waiver directories are moving publisher lists with records deduplicated by CMS node ID. Some entries have no attached document URL. The archive excludes most individual amendment attachments, most providers’ specialty manuals, and the full Medicare local coverage and billing-article corpora.
 
 ## Trace and reproduce
 
@@ -53,7 +107,7 @@ python3 scripts/sources.py verify
 
 The first two commands use the code archive alone. Verification needs all four source archives. [The manifest](docs/manifest.json) gives the SHA-256 and byte count for every bundled source. [The source URL list](docs/sources.json) identifies its publisher. A historical source snapshot can differ from the publisher’s latest response.
 
-The ordinary build requires Lean only. To reproduce the extraction, use Python 3.11+, lxml and Poppler’s `pdftotext`. With the source archives in place, run the following commands.
+The Lean build requires only the pinned toolchain. On macOS, setting `MACOSX_DEPLOYMENT_TARGET` to a supported version (for example, 14.0 on Apple silicon) before a clean build also permits running native executables. The review CLI uses the Lean interpreter after the build. To reproduce the extraction, use Python 3.11+, lxml and Poppler’s `pdftotext`. With the source archives in place, run the following commands.
 
 ```sh
 python3 scripts/index_law.py

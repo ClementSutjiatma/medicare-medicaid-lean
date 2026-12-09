@@ -1,0 +1,214 @@
+"""Review scoped payment methods against event dates and a separate knowledge cutoff."""
+import argparse
+import hashlib
+from datetime import date
+import json
+import re
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+REGISTRY = ROOT / "docs" / "payment-models"
+FAMILIES = {"Medicare", "Medicaid", "CHIP", "BHP", "TRICARE", "VA", "IHS/Tribal", "Independent"}
+
+
+def civil_day(value):
+    parsed = date.fromisoformat(value)
+    if parsed.isoformat() != value:
+        raise ValueError(f"Use YYYY-MM-DD for dates: {value}")
+    return parsed
+
+
+def read_registry(directory=REGISTRY):
+    sources, methods = {}, {}
+    for path in sorted(directory.glob("*.json")):
+        document = json.loads(path.read_text())
+        for row in document["sources"]:
+            key = row["id"]
+            if key in sources:
+                raise ValueError(f"Duplicate source edition {key}")
+            for field in ("edition", "issuer", "role", "pinpoint", "url", "window_note"):
+                if not row[field]:
+                    raise ValueError(f"{key}: missing {field}")
+            if not re.fullmatch(r"[0-9a-f]{64}", row["sha256"]):
+                raise ValueError(f"{key}: invalid source SHA-256")
+            start, end = row["effective_from"], row["effective_until"]
+            first, stop = row["reviewed_from"], row["reviewed_until"]
+            for bound in (start, end, first, stop, row.get("approved_on")):
+                if bound is not None:
+                    civil_day(bound)
+            if start and end and start >= end:
+                raise ValueError(f"{key}: empty or reversed effective interval")
+            if not first or not stop or first >= stop:
+                raise ValueError(f"{key}: an evidenced review window must be finite and nonempty")
+            if (start and first < start) or (end and stop > end):
+                raise ValueError(f"{key}: review exceeds the legal interval")
+            for field in ("reviewer_by", "public_by"):
+                observation = row[field]
+                if observation is not None:
+                    civil_day(observation["date"])
+                    if not observation["evidence"].strip():
+                        raise ValueError(f"{key}: {field} requires dated evidence")
+            sources[key] = row
+        for method in document["methods"]:
+            key = method["id"]
+            if key in methods or not method["families"] or not set(method["families"]) <= FAMILIES:
+                raise ValueError(f"{key}: duplicate method or invalid program family")
+            if not method["requirements"] or not method["scope"] or not method["lean"]:
+                raise ValueError(f"{key}: missing method scope or dependencies")
+            methods[key] = method
+    for method in methods.values():
+        if len(method["inputs"]) != len(set(method["inputs"])):
+            raise ValueError(f"{method['id']}: duplicated payment input")
+        for key in method.get("validation_sources", []):
+            if key not in sources:
+                raise ValueError(f"{method['id']}: unknown validation source {key}")
+        for dep in method["requirements"]:
+            if dep["source"] not in sources or not dep["event"]:
+                raise ValueError(f"{method['id']}: invalid source or event {dep}")
+    return sources, methods
+
+
+def select(method, sources, events, as_of, audience="reviewer"):
+    cutoff = civil_day(as_of)
+    if audience not in ("reviewer", "public"):
+        raise ValueError("Choose the reviewer or public evidence record")
+    triggers = {r["event"] for r in method["requirements"]}
+    if set(events) != triggers:
+        raise ValueError("Supply exactly these event dates: " + ", ".join(sorted(triggers)))
+    event_days = {k: civil_day(v) for k, v in events.items()}
+    basis = []
+    missing = 0
+    outside = []
+    for requirement in method["requirements"]:
+        source = sources[requirement["source"]]
+        observation = source[audience + "_by"]
+        if observation is None or civil_day(observation["date"]) > cutoff:
+            # Never return titles, bounds or text of withheld editions.
+            missing += 1
+            continue
+        event = requirement["event"]
+        start, end = source["reviewed_from"], source["reviewed_until"]
+        if not start or not end or not civil_day(start) <= event_days[event] < civil_day(end):
+            outside.append(source["id"])
+            continue
+        # Project only the selected audience's dated evidence. Acquisition or approval
+        # may be known later than the evidence used in a historical reconstruction.
+        basis.append({k: source[k] for k in ("id", "edition", "issuer", "role", "url", "pinpoint",
+                                             "effective_from", "effective_until", "reviewed_from", "reviewed_until", "sha256")}
+                     | {"event": event, "available_by": observation})
+    ready = not missing and not outside
+    return {"method": method["id"], "events": events, "knowledge_cutoff": as_of, "audience": audience,
+            "status": "sources_selected" if ready else "unresolved",
+            "required_sources_without_access_evidence_at_cutoff": missing,
+            "sources_without_a_reviewed_interval_for_event": outside, "basis": basis}
+
+
+def legacy_inventory():
+    urls = json.loads((ROOT / "docs/sources.json").read_text())
+    manifest = json.loads((ROOT / "docs/manifest.json").read_text())
+    if urls.keys() != manifest.keys():
+        raise ValueError("Legacy source catalogue and manifest have different paths")
+    return [{"path": path, "url": urls[path], **manifest[path], "effective_from": None,
+             "effective_until": None, "reviewer_by": None, "public_by": None}
+            for path in sorted(manifest)]
+
+
+def assignments(items):
+    values = {}
+    for item in items:
+        name, equal, value = item.partition("=")
+        if not equal or not name or not value or name in values:
+            raise ValueError(f"Invalid or repeated argument: {item}")
+        values[name] = value
+    return values
+
+
+def parse_events(items):
+    events = assignments(items)
+    for value in events.values():
+        civil_day(value)
+    return events
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("list", help="List modeled methods, families and registered case dates")
+    sub.add_parser("legacy", help="Export historical source inventory with unassessed dates")
+    for command in ("review", "replay", "crossover", "calculate"):
+        p = sub.add_parser(command)
+        p.add_argument("--as-of", required=True, help="Latest evidenced source access allowed (YYYY-MM-DD)")
+        p.add_argument("--audience", choices=("reviewer", "public"), default="reviewer")
+        if command != "crossover":
+            p.add_argument("method")
+        if command == "calculate":
+            p.add_argument("--input", action="append", required=True, help="NAME=VALUE (repeatable)")
+        if command in ("review", "calculate"):
+            p.add_argument("--event", action="append", required=True, help="EVENT=YYYY-MM-DD (repeatable)")
+        if command == "crossover":
+            p.add_argument("--service", required=True)
+            p.add_argument("--medicaid-fee", type=int, help="State fee in cents. Omit for an unknown fee.")
+            for option in ("approved", "medicare", "coinsurance"):
+                p.add_argument("--" + option, type=int, required=True, help="Amount in whole US cents")
+    args = parser.parse_args()
+    if args.command == "legacy":
+        print(json.dumps(legacy_inventory(), indent=2))
+        return 0
+    sources, methods = read_registry()
+    cases = json.loads((ROOT / "checks/payment-cases.json").read_text())
+    if methods.keys() != cases.keys():
+        raise ValueError("Every registered method needs a replayable case")
+    if args.command == "list":
+        print(json.dumps([m | {"case": cases[m["id"]]} for m in methods.values()], indent=2))
+        return 0
+    name = "qmb-crossover" if args.command == "crossover" else args.method
+    if name not in methods:
+        raise ValueError(f"Unknown method {name}")
+    if args.command in ("review", "calculate"):
+        events = parse_events(args.event)
+    elif args.command == "crossover":
+        events = {"service": args.service}
+    else:
+        events = cases[name]["events"]
+    result = select(methods[name], sources, events, args.as_of, args.audience)
+    if result["status"] == "sources_selected":
+        result["scope"] = methods[name]["scope"]
+        result["lean_definition"] = methods[name]["lean"]
+        result["toolchain"] = (ROOT / "lean-toolchain").read_text().strip()
+        version = hashlib.sha256()
+        files = [ROOT / "PaymentMain.lean", Path(__file__), *sorted((ROOT / "Rules").glob("*.lean")),
+                 *sorted(REGISTRY.glob("*.json")), ROOT / "checks/payment-cases.json", ROOT / "lean-toolchain"]
+        for file in files:
+            version.update(file.name.encode() + b"\0" + hashlib.sha256(file.read_bytes()).digest())
+        result["model_and_registry_sha256"] = version.hexdigest()
+    if result["status"] == "sources_selected" and args.command != "review":
+        if args.command == "calculate":
+            scenarios = {"supplied facts": assignments(args.input)}
+        elif args.command == "crossover":
+            scenarios = {"supplied facts": {"approved": args.approved, "medicare": args.medicare,
+                         "coinsurance": args.coinsurance,
+                         "medicaid_fee": "unknown" if args.medicaid_fee is None else args.medicaid_fee}}
+        else:
+            scenarios = cases[name]["examples"]
+        result["calculations"] = []
+        for label, facts in scenarios.items():
+            fields = methods[name]["inputs"]
+            if set(fields) != set(facts):
+                raise ValueError("Supply exactly these inputs: " + ", ".join(fields))
+            cmd = ["lake", "env", "lean", "--run", "PaymentMain.lean", name]
+            if name == "qmb-crossover":
+                cmd.extend(events["service"].split("-"))
+            cmd.extend(str(facts[field]) for field in fields)
+            run = subprocess.run(cmd, cwd=ROOT, stdout=subprocess.PIPE, text=True, check=True)
+            result["calculations"].append({"case": label, "inputs": facts, "lean_output": run.stdout.strip()})
+    print(json.dumps(result, indent=2))
+    return 0 if result["status"] == "sources_selected" else 3
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except (ValueError, KeyError, OSError, subprocess.CalledProcessError) as error:
+        sys.exit(f"Payment review failed: {error}")

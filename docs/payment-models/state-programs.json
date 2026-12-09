@@ -1,0 +1,224 @@
+{
+  "sources": [
+    {
+      "id": "chip-457-560-fr-2001",
+      "edition": "66 FR 33810, June 25, 2001, document 01-15910",
+      "issuer": "Health Care Financing Administration, HHS",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 457.560(a), amendment at 66 FR 33824 and effective-date notice at 33810",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2001-06-25/pdf/01-15910.pdf",
+      "effective_from": "2001-08-24",
+      "effective_until": null,
+      "window_note": "The amended text took effect August 24, 2001. The same text and amendment history are in the repository's December 7, 2026 eCFR index. December 8 ends this review window and does not denote repeal.",
+      "public_by": {
+        "date": "2001-06-25",
+        "evidence": "The June 25, 2001 Federal Register issue prints this amendment."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This project review inspected the GovInfo Federal Register PDF including the effective-date provision and revised paragraph 457.560(a)."
+      },
+      "sha256": "fab833ab81b08e4e3a718c9582aed5cb2cd8e8c32d14118f0fb038bc33718811",
+      "reviewed_from": "2001-08-24",
+      "reviewed_until": "2026-12-08"
+    },
+    {
+      "id": "bhp-2015-final-notice",
+      "edition": "79 FR 13887, March 12, 2014, document 2014-05257",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "final federal payment methodology",
+      "pinpoint": "2015 final notice, Sections II.B and III.B, especially pp. 13896–13897",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2014-03-12/html/2014-05257.htm",
+      "effective_from": "2015-01-01",
+      "effective_until": "2016-01-01",
+      "window_note": "The notice specifies January 1, 2015 as its effective date and identifies its period as program year 2015.",
+      "public_by": {
+        "date": "2014-03-12",
+        "evidence": "Publication of the final funding methodology in the March 12, 2014 Federal Register issue."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This project review inspected the GovInfo edition of the final 2015 funding notice, including the payment shares and rate-cell definition."
+      },
+      "sha256": "1e05fe42043b0146e825ae851670f7b547220bc73ce470192ae5a655d4628fc7",
+      "reviewed_from": "2015-01-01",
+      "reviewed_until": "2016-01-01"
+    },
+    {
+      "id": "wa-cares-2025-ch380",
+      "edition": "Washington Laws of 2025, chapter 380, ESSB 5291",
+      "issuer": "Washington State Legislature",
+      "role": "state session law",
+      "pinpoint": "Sections 5 and 8 (RCW 50B.04.050 and .060) and section 51",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5291-S.SL.pdf",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "window_note": "Section 51 sets the January effective date for sections 5 and 8. Section 8 makes in-state benefits payable beginning July 1. This review covers events through December 9 inclusive.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The certified session law was publicly retrievable from the legislature during this review. May 2025 signature and filing dates are recorded in the law but have not been used to establish first public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This project review inspected the legislature's certified 2025 chapter 380, including sections 8 and 51."
+      },
+      "sha256": "f4c8eebf70d4b1b10e5377bcac97ed98abbe6335b5fe96bbb83931afe3ff337c",
+      "reviewed_from": "2026-01-01",
+      "reviewed_until": "2026-12-10"
+    },
+    {
+      "id": "wa-cares-2026-launch",
+      "edition": "WA Cares Basics, July 2026 PDF",
+      "issuer": "Washington State WA Cares Fund",
+      "role": "agency benefit amount guidance",
+      "pinpoint": "Page 6, How it works, steps 2–3",
+      "url": "https://wacaresfund.wa.gov/sites/default/files/2026-07/WA%20Cares%20Basics.pdf",
+      "effective_from": "2026-07-01",
+      "effective_until": null,
+      "window_note": "In-state benefits are payable from July 1 under the 2025 session law. The July 2026 program guide identifies the full award. The reviewed interval ends December 10 exclusive.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The agency-hosted edition PDF was downloaded and hashed during the project review."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer inspected page 6 of the agency PDF and captured its SHA-256 on this date."
+      },
+      "sha256": "52736c70fa8d902e5f2b6149509750d29e9d20159dd848d710d488ab855a26c3",
+      "reviewed_from": "2026-07-01",
+      "reviewed_until": "2026-12-10"
+    },
+    {
+      "id": "pl-119-21-s71302",
+      "edition": "Public Law 119-21, July 4, 2025",
+      "issuer": "United States Congress",
+      "role": "federal statute",
+      "pinpoint": "§ 71302(a) and (b), 139 Stat. 322–323",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "window_note": "Applies to taxable years beginning after December 31, 2025. The coverage in this method is limited to the 2026 calendar-year cohort.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official GovInfo slip law was publicly retrieved at review. The statutory enactment date is not used to date access to this specific edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed section 71302 of the GovInfo slip law including the distinct taxable-year effective date."
+      },
+      "sha256": "84000b07c382db50ead04ce65b70983e2dcd699a931d80cd3d2edac584e9004d",
+      "reviewed_from": "2026-01-01",
+      "reviewed_until": "2026-01-02"
+    },
+    {
+      "id": "bhp-2026-bulletin",
+      "edition": "CMCS Informational Bulletin, December 10, 2025",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "agency payment guidance",
+      "pinpoint": "Basic Health Program Federal Funding Methodology for Program Year 2026, pp. 2–3 including notes 1–2",
+      "url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib12102025.pdf",
+      "effective_from": "2026-01-01",
+      "effective_until": "2027-01-01",
+      "window_note": "The bulletin expressly specifies funding for program year 2026, including the January 1 PTC change and the zero CSR component.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The dated 2025 bulletin PDF was publicly retrieved at review. Earlier availability of these exact bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the dated CMCS bulletin, especially the under-100%-of-FPL rule, the 95% share and footnote 2 on the CSR component."
+      },
+      "sha256": "a5657bc5f1511af06fac8c0adcf8862fee429e0194efd43b21094f07c2b9a83d",
+      "reviewed_from": "2026-01-01",
+      "reviewed_until": "2027-01-01"
+    }
+  ],
+  "methods": [
+    {
+      "id": "chip-family-cost-sharing",
+      "families": [
+        "CHIP"
+      ],
+      "title": "Separate CHIP cumulative family cost-sharing ceiling",
+      "lean": "Rules.StatePrograms.chipCharge",
+      "requirements": [
+        {
+          "source": "chip-457-560-fr-2001",
+          "event": "charge"
+        }
+      ],
+      "scope": "Maximum additional whole-cent charge for the same family and eligibility period after state-plan limits and exemptions. A prior ledger above the cap requires review.",
+      "inputs": [
+        "period_income",
+        "previous_charges",
+        "otherwise_allowed"
+      ]
+    },
+    {
+      "id": "bhp-2015-rate-cell",
+      "families": [
+        "BHP"
+      ],
+      "title": "2015 Basic Health Program federal payment rate per enrollee-month",
+      "lean": "Rules.StatePrograms.bhp2015RateTwentiethCents",
+      "requirements": [
+        {
+          "source": "bhp-2015-final-notice",
+          "event": "coverage_month"
+        }
+      ],
+      "scope": "Final 95 percent share of precomputed adjusted PTC and CSR estimates for an ordinary payment cell under the approved health program. Inputs in whole cents. Result in twentieths of a cent.",
+      "inputs": [
+        "adjusted_ptc",
+        "adjusted_csr"
+      ]
+    },
+    {
+      "id": "wa-cares-lifetime-balance",
+      "families": [
+        "Independent"
+      ],
+      "title": "Washington WA Cares full-benefit provider payment and lifetime balance",
+      "lean": "Rules.StatePrograms.waCaresPayment",
+      "requirements": [
+        {
+          "source": "wa-cares-2025-ch380",
+          "event": "service"
+        },
+        {
+          "source": "wa-cares-2026-launch",
+          "event": "service"
+        }
+      ],
+      "scope": "Washington residents awarded the full 2026 benefit, approved services and providers, same beneficiary ledger across providers. The preapproved payable amount and opening balance are inputs. Only the lifetime balance limit is applied here.",
+      "inputs": [
+        "remaining",
+        "approved"
+      ]
+    },
+    {
+      "id": "bhp-2026-federal-funding",
+      "families": [
+        "BHP"
+      ],
+      "title": "2026 federal BHP payment below and at the poverty threshold",
+      "lean": "Rules.StatePrograms.bhp2026RateTwentiethCents",
+      "requirements": [
+        {
+          "source": "pl-119-21-s71302",
+          "event": "tax_year_start"
+        },
+        {
+          "source": "bhp-2026-bulletin",
+          "event": "coverage_month"
+        }
+      ],
+      "scope": "Lawfully present BHP enrollees ineligible for Medicaid due to immigration status, within the 2026 calendar tax and program year. Estimated household income and FPL must match in basis. At or above FPL the ordinary rate cell and adjusted unscaled PTC are independently established. Output is federal funding to the state, in twentieths of a cent.",
+      "inputs": [
+        "annual_income",
+        "annual_fpl",
+        "adjusted_ptc"
+      ]
+    }
+  ]
+}

@@ -7,3 +7,18 @@
 'Rules.States.no_child_threshold_after_19' depends on axioms: [propext, Quot.sound]
 'Rules.Waivers.below_published_minimum' depends on axioms: [propext]
 'Rules.NorthDakota.amendment_changes_age_result' does not depend on any axioms
+'Rules.Crossover.crossover_witness' does not depend on any axioms
+'Rules.Crossover.payment_within_limits' depends on axioms: [propext]
+'Rules.Crossover.draft_conflict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules.Crossover.revision_preserves_baseline' does not depend on any axioms
+'Rules.StatePrograms.chip_preserves_family_cap' depends on axioms: [propext, Quot.sound]
+'Rules.StatePrograms.bhp_csr_increment' depends on axioms: [propext, Quot.sound]
+'Rules.StatePrograms.bhp_below_fpl_zero' depends on axioms: [propext, Quot.sound]
+'Rules.StatePrograms.wa_payment_conserves_balance' depends on axioms: [propext, Quot.sound]
+'Rules.FederalCare.tricare_secondary_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules.FederalCare.alaska_contract_controls' does not depend on any axioms
+'Rules.FederalCare.medicaid_payment_exhausts_prc' does not depend on any axioms
+'Rules.PhysicianFee.published_iowa_99213_rates' does not depend on any axioms
+'Rules.PhysicianFee.iowa_payment_bounds' depends on axioms: [propext, Quot.sound]
+'Rules.InpatientPayment.unit_wage_restores_standard_amount' depends on axioms: [propext, Quot.sound]
+'Rules.InpatientPayment.pneumonia_without_cc_case' does not depend on any axioms

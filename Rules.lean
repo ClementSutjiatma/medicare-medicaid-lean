@@ -6,3 +6,8 @@ import Rules.ChildCoverage
 import Rules.Waivers
 import Rules.WaiverChecks
 import Rules.NorthDakota
+import Rules.Crossover
+import Rules.StatePrograms
+import Rules.FederalCare
+import Rules.PhysicianFee
+import Rules.InpatientPayment

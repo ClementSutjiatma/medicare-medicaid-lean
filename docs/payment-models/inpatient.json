@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "id": "cms-ipps-fy25-ifc-1ab",
+      "edition": "FY 2025 interim final action, CMS-1808-IFC, 89 FR 80405",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "interim final federal rule and fiscal-year rates",
+      "pinpoint": "Effective date and calculation at pp. 80405–80406; pp. 80413–80414, Tables 1A and 1B (full-update row).",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-03/pdf/2024-22765.pdf",
+      "sha256": "33404d1f002ff09a5c48ed815036a2fdfab7774b005844ec835c4a10f2463de8",
+      "effective_from": "2024-09-30",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "The action took effect September 30, 2024. These rates apply to FY 2025 discharges. The reviewed discharge interval stops before grouper v42.1.",
+      "public_by": {
+        "date": "2024-10-03",
+        "evidence": "The October 3, 2024 Federal Register issue prints this action and the two rate tables."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the listed edition from its official public endpoint, checked the cited text or table and calculated the SHA-256 of the downloaded bytes."
+      }
+    },
+    {
+      "id": "cms-ipps-fy25-corrected-weights",
+      "edition": "CMS FY 2025 IPPS Final Rule and Correction Notice, Table 5 ZIP",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "federal payment weight table",
+      "pinpoint": "FY2025 IPPS Correction Notice Table 5.txt, MS-DRG 193–195, Weights - 10% Cap Applied column.",
+      "url": "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-5.zip",
+      "sha256": "d5e0a0bd231412e1828ee3d1629cc1da2c0731b93fad1585a1aaa3ade9f798ed",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "Table 5 reports FY 2025 weights for discharges in that fiscal year; the model uses the version 42.0 interval. April 1, 2025 introduced the version 42.1 grouper.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact archive was publicly accessible from the CMS FY 2025 final-rule tables during this review. Earlier access to these ZIP bytes is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the listed edition from its official public endpoint, checked the cited text or table and calculated the SHA-256 of the downloaded bytes."
+      }
+    },
+    {
+      "id": "cms-ipps-fy25-ifc-wages",
+      "edition": "CMS FY 2025 IPPS IFR with comment period, wage tables ZIP",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "federal hospital wage index table",
+      "pinpoint": "Inner CMS-1808-IFC Tables 2, 3, 4A, 4B.zip, member CMS-1808-IFC Tables 2.txt. CCN 270003, FY 2025 Wage Index With Cap, and transitional exception column.",
+      "url": "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-tables-2-3-and-4a-and-4b.zip",
+      "sha256": "3619bef84c6e8d93cf067a45b6ecb64d93282dcf41bf733a38e562fe53b12172",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "The interim final action applies these hospital wage indices to FY 2025 discharges. The reviewed interval is limited to v42.0.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact archive was publicly accessible from the CMS FY 2025 final-rule tables during this review. Earlier access to these ZIP bytes is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the listed edition from its official public endpoint, checked the cited text or table and calculated the SHA-256 of the downloaded bytes."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-ipps-operating-fy2025",
+      "families": [
+        "Medicare"
+      ],
+      "title": "FY 2025 acute inpatient operating base for pneumonia MS-DRGs",
+      "lean": "Rules.InpatientPayment.fy2025Base",
+      "requirements": [
+        {
+          "source": "cms-ipps-fy25-ifc-1ab",
+          "event": "discharge"
+        },
+        {
+          "source": "cms-ipps-fy25-corrected-weights",
+          "event": "discharge"
+        },
+        {
+          "source": "cms-ipps-fy25-ifc-wages",
+          "event": "discharge"
+        }
+      ],
+      "scope": "Full national operating-rate discharge from a contiguous-US acute IPPS hospital with the full quality/EHR update. Assigned MS-DRG 193, 194, or 195 and a final hospital wage index in ten-thousandths. Excludes transfer per diems, special hospital rates, capital, add-ons, quality adjustments, and remittance rounding. The result is in hundred-millionths of a cent.",
+      "inputs": [
+        "ms_drg",
+        "wage_index_10000"
+      ]
+    }
+  ]
+}

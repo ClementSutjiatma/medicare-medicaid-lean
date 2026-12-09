@@ -1,0 +1,82 @@
+"""Capture or verify the exact official files used by the payment review methods.
+
+The user supplies the destination directory. This command appends acquisition or
+verification receipts. It never sets a rule-effective date or historical access date.
+"""
+import argparse
+from datetime import datetime, timezone
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+from payment_review import read_registry
+
+
+def verify(path, expected):
+    with path.open("rb") as stream:
+        actual = hashlib.file_digest(stream, "sha256").hexdigest()
+    if actual != expected:
+        raise ValueError(f"Expected SHA-256 {expected}, received {actual}")
+
+
+def capture(source, directory, offline):
+    digest = source["sha256"]
+    final_path = directory / digest
+    receipt = {"source": source["id"], "sha256": digest, "url": source["url"],
+               "acquired_at_utc": None, "observed_at_utc": None}
+    if final_path.exists() or offline:
+        verify(final_path, digest)
+    else:
+        with tempfile.NamedTemporaryFile(dir=directory, delete=False) as temp:
+            temporary_path = Path(temp.name)
+        try:
+            run = subprocess.run(["curl", "--fail", "--silent", "--show-error", "--location",
+                                  "--proto", "=https", "--proto-redir", "=https",
+                                  "--max-time", "180", "--retry", "2", "--output", str(temporary_path),
+                                  "--write-out", "%{url_effective}", source["url"]],
+                                 check=True, capture_output=True, text=True)
+            receipt["retrieved_url"] = run.stdout
+            verify(temporary_path, digest)
+            temporary_path.replace(final_path)
+            receipt["acquired_at_utc"] = datetime.now(timezone.utc).isoformat()
+        finally:
+            temporary_path.unlink(missing_ok=True)
+    receipt["observed_at_utc"] = datetime.now(timezone.utc).isoformat()
+    return receipt
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("directory", type=Path)
+    parser.add_argument("--method", help="Only fetch the sources required by this method")
+    parser.add_argument("--offline", action="store_true", help="Verify existing files and record observation")
+    args = parser.parse_args()
+    sources, methods = read_registry()
+    if args.method and args.method not in methods:
+        parser.error("Unknown payment method")
+    ids = set(sources)
+    if args.method:
+        method = methods[args.method]
+        ids = {r["source"] for r in method["requirements"]} | set(method.get("validation_sources", []))
+    args.directory.mkdir(parents=True, exist_ok=True)
+    errors = 0
+    with (args.directory / "receipts.jsonl").open("a") as log:
+        for key in sorted(ids):
+            try:
+                row = capture(sources[key], args.directory, args.offline)
+            except (OSError, ValueError, subprocess.CalledProcessError) as error:
+                row = {"source": key, "url": sources[key]["url"], "error": str(error),
+                       "checked_at_utc": datetime.now(timezone.utc).isoformat()}
+                print(f"{key}: {error}", file=sys.stderr)
+                errors += 1
+            log.write(json.dumps(row) + "\n")
+            log.flush()
+    print(f"{len(ids)-errors}/{len(ids)} source versions verified")
+    return int(errors > 0)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

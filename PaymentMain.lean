@@ -1,3 +1,16 @@
+import Rules.AdvantageRiskCLI
+import Rules.OutpatientAPCCLI
+import Rules.PharmacyClaimCLI
+import Rules.MedicalLossCLI
+import Rules.AccessReviewCLI
+import Rules.PartACostCLI
+import Rules.LaboratoryPricing
+import Rules.DrugBenefitCLI
+import Rules.DrugRebateCLI
+import Rules.FederalMatchCLI
+import Rules.StateFeeCLI
+import Rules.CoverageEditionCLI
+import Rules.HospitalPricingCLI
 import Rules.ClaimsPublishedFeeCLI
 import Rules.ClaimsDemonstrationCLI
 import Rules.ClaimsNursingCLI
@@ -49,6 +62,19 @@ private def resources : String → IO FederalCare.AlternateResources
 
 private def calculate (args : List String) : IO Unit := do
   match args with
+  | "ma-partc-risk-2025" :: _ | "ma-local-basic-payment-2025" :: _ => runAdvantageRisk args
+  | "medicare-opps-apc-q1-2025" :: _ => runOutpatientAPC args
+  | "ca-medi-cal-retail-rx-20250723" :: _ => runPharmacyClaim args
+  | "medicaid-managed-care-mlr" :: _ => runMedicalLoss args
+  | "medicaid-spa-access-review" :: _ => runAccessReview args
+  | "medicare-part-a-cost-2024" :: _ | "medicare-part-a-cost-2025" :: _ | "medicare-part-a-cost-2026" :: _ => runPartACost args
+  | "medicare-national-clfs" :: _ | "medicare-clfs-pap-minimum" :: _ => runLaboratoryPricing args
+  | "part-d-four-party-allocation" :: _ | "part-d-manufacturer-discount" :: _ | "part-d-risk-corridor" :: _ => runDrugBenefit args
+  | "medicaid-drug-quarterly-rebate" :: _ => runDrugRebate args
+  | "medicaid-fmap-fy2025" :: _ | "medicaid-ffs-family-planning-fy2025" :: _ => runFederalMatch args
+  | "ia-md-schedule-ffs" :: _ | "ia-md-schedule-qmb" :: _ => runStateFee args
+  | "medicare-mcd-ncd-edition" :: _ | "medicare-mcd-lcd-edition" :: _ | "medicare-mcd-article-edition" :: _ | "medicare-acupuncture-national" :: _ => runCoverageEdition args
+  | "medicare-ipps-table-pricing-fy2025" :: _ => runHospitalPricing args
   | "ia-medicaid-ffs-99213" :: _ | "ia-medicaid-qmb-99213" :: _ => runMedicaidClaim args
   | "medicare-pfs-published-2025-jan" :: _ => runPublishedFee args
   | "ca-calaim-prerelease-90d" :: _ => runDemonstration args

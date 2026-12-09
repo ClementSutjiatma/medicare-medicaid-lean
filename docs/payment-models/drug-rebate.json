@@ -1,0 +1,163 @@
+{
+  "sources": [
+    {
+      "id": "mdrp-usc-2024",
+      "edition": "42 USC 1396r-8, 2024 edition",
+      "issuer": "US Congress; Office of the Law Revision Counsel, GPO",
+      "role": "federal_statute",
+      "pinpoint": "\u00a71927(a), (b), (c)(1)-(3), (k); special percentages, inflation, quarterly utilization, no AMP ceiling after 2023.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396r-8.htm",
+      "sha256": "6115a975ce71720ed7d11161272ee26c8a732381a0cdb25c32bf390fe7d25c0a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2023-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The 2023 and 2024 codifications include the express pre-2024 limit, ARPA \u00a79816, and the percentages in this interval. The model covers five quarter starts.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was publicly retrievable in this review. Earlier access to the hash-identified copy is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The official source was inspected and hashed in the December 9, 2026 review."
+      }
+    },
+    {
+      "id": "mdrp-release119",
+      "edition": "Medicaid Drug Rebate Program Manufacturer Release 119",
+      "issuer": "CMS, Center for Medicaid and CHIP Services",
+      "role": "implementation_guidance",
+      "pinpoint": "Q2, Q5 and footnotes 2-4, Q7, Q18-Q19. Quarterly eligibility of initial drugs, ratio, 2024 cap removal.",
+      "url": "https://www.medicaid.gov/prescription-drugs/downloads/mfr-rel-119.pdf",
+      "sha256": "54c5a3e5a82c7baf2bf3ecc54845a193631a4919dd0fa091f3579c7c7679c7eb",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2023-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "CMS explains ongoing 2022+ line extension reporting and specifically distinguishes pre-2024 capped quarters from 2024 onward.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was publicly retrievable in this review. Earlier access to the hash-identified copy is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The official source was inspected and hashed in the December 9, 2026 review."
+      }
+    },
+    {
+      "id": "mdrp-ura-example",
+      "edition": "CMS Unit Rebate Amount Calculation for Line Extension Drugs with example",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "calculation_guidance",
+      "pinpoint": "PDF pp. 1-5, Steps 1-3; decimal precision, truncation of each original strength ratio, maximum and $283.5857 worked example.",
+      "url": "https://www.medicaid.gov/medicaid/prescription-drugs/downloads/ura-calc-line-ext-drugs-ex.pdf",
+      "sha256": "fce0cd69e40409771372cb2d562d9afe3b38f1b11254baa5f91360ad8ac3e105",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2023-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "Use the worked calculation and precision. Its historical Step 4 cap applies only where \u00a71927 limits the rebate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was publicly retrievable in this review. Earlier access to the hash-identified copy is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The official source was inspected and hashed in the December 9, 2026 review."
+      }
+    },
+    {
+      "id": "mdrp-ura-low-amp",
+      "edition": "Medicaid Drug Rebate Program Manufacturer Release 78, June 26, 2007",
+      "issuer": "CMS, Center for Medicaid and State Operations",
+      "role": "implementation_guidance",
+      "pinpoint": "p. 3, Exception to URA rounding. Positive small-AMP amounts which round to zero require the unrounded URA.",
+      "url": "https://www.medicaid.gov/medicaid-chip-program-information/by-topics/prescription-drugs/downloads/rx-releases/mfr-releases/mfr-rel-078.pdf",
+      "sha256": "35d1e5d39005b77208b80d801981ed0578f4e4df7a07f3f0d9c97b7da8e4c0a5",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2023-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The stated exception began with Q2 2007; both sides of the reviewed cap boundary are later.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was publicly retrievable in this review. Earlier access to the hash-identified copy is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The official source was inspected and hashed in the December 9, 2026 review."
+      }
+    },
+    {
+      "id": "mdrp-invoice-r144",
+      "edition": "CMS-R-144 state invoice data definitions, July 2021",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "invoice_specification",
+      "pinpoint": "Page 2. URA, Units Reimbursed and Rebate Amount Claimed for one 11-digit NDC and utilization class.",
+      "url": "https://www.medicaid.gov/medicaid/prescription-drugs/downloads/cms-r-144-state-invoice-data-definitions-jul-2021.pdf",
+      "sha256": "229578675884d445f0d0aeec8bb1410301b03d5053a193c353d9437084d7297d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2023-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The format records six URA decimal places and three utilization decimal places. The model returns the exact product before currency presentation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official edition was publicly retrievable in this review. Earlier access to the hash-identified copy is unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The official source was inspected and hashed in the December 9, 2026 review."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-drug-quarterly-rebate",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "Federal quarterly manufacturer rebate for Medicaid covered outpatient drug units",
+      "lean": "Rules.DrugRebate.calculate",
+      "lean_date_arguments": [
+        "rebate_quarter"
+      ],
+      "requirements": [
+        {
+          "source": "mdrp-usc-2024",
+          "event": "rebate_quarter"
+        },
+        {
+          "source": "mdrp-release119",
+          "event": "rebate_quarter"
+        },
+        {
+          "source": "mdrp-ura-example",
+          "event": "rebate_quarter"
+        },
+        {
+          "source": "mdrp-ura-low-amp",
+          "event": "rebate_quarter"
+        },
+        {
+          "source": "mdrp-invoice-r144",
+          "event": "rebate_quarter"
+        }
+      ],
+      "scope": "Q4 2023 and 2024 rebate quarter starts. One covered outpatient NDC and FFS/MCO utilization class. Includes verified ordinary/CF/EP innovator, noninnovator and eligible line extensions, positive post-baseline pricing, independently documented eligible utilization and historical AMP ceiling. Excludes supplemental rebates, dispensing reimbursement, current-quarter baseline exceptions, multiple best-price arrangements, small URAs rounded to zero and missing private records. Arithmetic results are per unit and exact before aggregate invoice presentation.",
+      "inputs": [
+        "drug_class",
+        "amp_micro",
+        "best_price_micro",
+        "base_amp_micro",
+        "base_cpi_milli",
+        "quarter_cpi_milli",
+        "initial_strengths",
+        "units_milli",
+        "input_record",
+        "verified_inputs"
+      ],
+      "lean_access_cutoff_argument": true
+    }
+  ]
+}

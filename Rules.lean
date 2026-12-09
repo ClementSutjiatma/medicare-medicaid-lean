@@ -21,3 +21,16 @@ import Rules.PublishedFee
 import Rules.Demonstration
 import Rules.SkilledNursing
 import Rules.StateInpatient
+import Rules.HospitalPricing
+import Rules.CoverageEdition
+import Rules.StateFee
+import Rules.FederalMatch
+import Rules.DrugRebate
+import Rules.DrugBenefit
+import Rules.LaboratoryPricing
+import Rules.PartACost
+import Rules.AccessReview
+import Rules.MedicalLoss
+import Rules.PharmacyClaim
+import Rules.OutpatientAPC
+import Rules.AdvantageRisk

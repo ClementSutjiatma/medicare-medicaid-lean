@@ -1,0 +1,165 @@
+{
+  "sources": [
+    {
+      "id": "partd-dec24-manufacturer",
+      "edition": "Revised December 2024 Medicare Part D Manufacturer Discount Program Final Guidance",
+      "issuer": "CMS",
+      "role": "federal operational guidance",
+      "pinpoint": "\u00a7\u00a750\u201350.1.2, 130: eligible price, discounts and phase-in populations.",
+      "url": "https://www.cms.gov/files/document/revised-manufacturer-discount-programfinal-guidance122024.pdf",
+      "sha256": "d1031aeff2cb009290bc5c9eec99b9cbb15b12dc0080063bcb6c9f2d9cc33d97",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Selected CY2025 benefit year, including the July 2024 announced demonstration. Compilation dates do not supply enactment dates.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed the linked official PDF, checked its cited text and hashed the bytes on the review date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed the linked official PDF, checked its cited text and hashed the bytes on the review date."
+      }
+    },
+    {
+      "id": "partd-2025-pdp-demo",
+      "edition": "CY2025 Part C/D July 29, 2024 bid information and premium stabilization demonstration",
+      "issuer": "CMS",
+      "role": "federal demonstration instructions",
+      "pinpoint": "Pages 8\u20139: individual participating PDP upper corridor thresholds and sharing; EGWP exclusion.",
+      "url": "https://www.cms.gov/files/document/july-29-2024-parts-c-d-announcement.pdf",
+      "sha256": "a565109cf8aba19925f32325fc44bdf46869580c0c561a2dc5852c6eca6fb7ca",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Selected CY2025 benefit year, including the July 2024 announced demonstration. Compilation dates do not supply enactment dates.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed the linked official PDF, checked its cited text and hashed the bytes on the review date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed the linked official PDF, checked its cited text and hashed the bytes on the review date."
+      }
+    },
+    {
+      "id": "partd-risk-423336",
+      "edition": "2025 annual 42 CFR \u00a7423.336",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "role": "federal regulation",
+      "pinpoint": "Risk-sharing fundamentals, adjusted allowable costs and asymmetric sign of settlement.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec423-336.pdf",
+      "sha256": "3d06f8f9e4528bb9a784b11cef4b5acf72a2a9934c84bbd3aed644240afa013a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Selected CY2025 benefit year, including the July 2024 announced demonstration. Compilation dates do not supply enactment dates.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed the linked official PDF, checked its cited text and hashed the bytes on the review date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project observed the linked official PDF, checked its cited text and hashed the bytes on the review date."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "part-d-four-party-allocation",
+      "title": "Standard Part D phases across applicable and non-applicable drugs",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.DrugBenefit.allocate",
+      "scope": "Covered CY2025 non-LIS defined-standard, deductible-subject drugs with no plan or external TrOOP subsidy and no prior rounding discrepancy. Classification includes verification of phase-in and agreement where applicable. Reports beneficiary, manufacturer, sponsor and gross reinsurance before DIR and operational rounding.",
+      "inputs": [
+        "drug",
+        "prior_gross_cents",
+        "fill_cents"
+      ],
+      "requirements": [
+        {
+          "source": "ira11201",
+          "event": "fill"
+        },
+        {
+          "source": "partd-final-redesign",
+          "event": "fill"
+        },
+        {
+          "source": "partd-final-parameters",
+          "event": "fill"
+        },
+        {
+          "source": "partd-dec24-manufacturer",
+          "event": "fill"
+        }
+      ]
+    },
+    {
+      "id": "part-d-manufacturer-discount",
+      "title": "Part D manufacturer discount including LIS and small-manufacturer phase-ins",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.DrugBenefit.discounts",
+      "scope": "CY2025 eligible negotiated price already apportioned to benefit phases after the threshold for discounts. Drug, agreement, marketing-date and manufacturer designations and subsidy are verified inputs. Computes only the manufacturer share; no imputed LIS beneficiary payment.",
+      "inputs": [
+        "drug",
+        "subsidy",
+        "initial_eligible_cents",
+        "catastrophic_eligible_cents"
+      ],
+      "requirements": [
+        {
+          "source": "ira11201",
+          "event": "fill"
+        },
+        {
+          "source": "partd-final-redesign",
+          "event": "fill"
+        },
+        {
+          "source": "partd-final-parameters",
+          "event": "fill"
+        },
+        {
+          "source": "partd-dec24-manufacturer",
+          "event": "fill"
+        }
+      ]
+    },
+    {
+      "id": "part-d-risk-corridor",
+      "title": "Federal risk corridor settlement for the ordinary and participating individual PDP groups",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.DrugBenefit.riskShare",
+      "scope": "Reconciliation for CY2025 bid-submitting Part D plans with a verified ordinary corridor or individual standalone PDP participation in the premium stabilization demonstration. Excludes EGWPs. Target and actual adjusted net allowable costs must be independently reconciled for the same plan and benefit year. Exact signed transfer only.",
+      "inputs": [
+        "corridor",
+        "target_cents",
+        "adjusted_cost_cents"
+      ],
+      "requirements": [
+        {
+          "source": "partd-final-redesign",
+          "event": "benefit_year_day"
+        },
+        {
+          "source": "partd-2025-pdp-demo",
+          "event": "benefit_year_day"
+        },
+        {
+          "source": "partd-risk-423336",
+          "event": "benefit_year_day"
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 This repository implements selected payment rules across eight U.S. public coverage and care families in Lean 4.19.0, with a broader Medicare and Medicaid research inventory. It pairs the executable definitions with a larger collection of public source documents covering the federal programs and all 50 states. The source snapshot was assembled December 9, 2026. Each historical rule and table retains its own edition.
 
-The [Medicare and Medicaid workflow guide](docs/MEDICARE-MEDICAID-WORKFLOWS.md) covers 16 historical review methods, beginning with an Iowa crossover that computes both payer amounts on the same service date. Across the eight families the registry contains 23 methods. The guide distinguishes full claim examples, conditional payment components, and checks of individual coverage or rate requirements.
+The registry has **40 executable Medicare and Medicaid methods** and **47 across the eight program families**. Start with a dual-eligible patient in Iowa, then follow hospital, physician, laboratory, drug, plan and federal matching payments through their dated sources. The federal text inventory covers both full Social Security Act title compilations and the 2025 annual edition of 42 CFR parts 400–456. The workflow guide records which provisions yield a decision, which inputs a reviewer must establish, and where the current implementation stops. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal inventory by edition](docs/FEDERAL-CORPUS.md) · [Four-layer coverage audit](docs/PAYMENT-SOURCE-COVERAGE.md)
 
 ## Start here
 
@@ -14,11 +14,13 @@ lake env lean --run Main.lean
 lake env lean checks/ProofDependencies.lean
 ```
 
-[Findings](docs/FINDINGS.md) explains two discrepancies that change a modeled result. In Medicare, a calendar-year reading of a CMS data dictionary gives the wrong coinsurance tier for a January readmission. In North Dakota, the age limit for one Medicaid waiver changes across two approved editions bundled under the same CMS directory entry. The live claims systems were outside the scope of this work.
+The retrospective cases include a CMS presentation that used a different boundary at an exact 4% Medicaid rate reduction, a published Iowa schedule correction, Medicare readmission cost sharing and a North Dakota waiver amendment. Each case distinguishes the source language, the modeled consequence and the available evidence about operational outcomes. [Findings](docs/FINDINGS.md) · [Iowa agency report](docs/payment-models/medicaid-claim.md#retrospective-evidence-of-a-2024-error)
 
 ## Payment review
 
-Start with a Medicare–Medicaid crossover. For a historical Iowa Part B claim for a Qualified Medicare Beneficiary (QMB), the example uses $120 approved, $96 already paid by Medicare, $24 coinsurance and a $105 state fee. Medicaid owes the provider $9. The invented collection clause directs the provider to collect the residual $15. Federal protection leaves the patient's liability for that cost sharing at $0. The revised clause restores the baseline on every modeled input. [Clause comparison and legal premises](docs/payment-models/crossover.md)
+The January 2025 schedule lookup covers 1,910 Iowa physician codes with positive state fees, including 1,872 that match a supported Medicare setting. For a qualifying $80 office charge for 99214, Medicare pays $64 gross, Iowa pays $2.80 and the patient owes $0. The provider absorbs the remaining $13.20. [Reproduce the crossover from both official schedules](docs/payment-models/state-fees.md)
+
+For a historical Iowa Part B claim for a Qualified Medicare Beneficiary (QMB), the example uses $120 approved, $96 already paid by Medicare, $24 coinsurance and a $105 state fee. Medicaid owes the provider $9. The invented collection clause directs the provider to collect the residual $15. Federal protection leaves the patient's liability for that cost sharing at $0. The revised clause restores the baseline on every modeled input. [Clause comparison and legal premises](docs/payment-models/crossover.md)
 
 With Python 3.11+ and the pinned Lean toolchain, run these commands from the repository root.
 
@@ -37,8 +39,8 @@ Amounts supplied to the crossover command are in whole cents. Omit `--medicaid-f
 
 | Program family | Payment methods implemented in this review |
 |---|---|
-| Medicare | Parts A and B facility, physician, lab, and post-acute decisions, a local MA rebate, and two Part D determinations. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
-| Medicaid | Iowa outpatient and QMB claims, a South Carolina inpatient claim, hospital UPL and capitation range checks, and a California §1115 expenditure window. [Workflow assumptions and examples](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
+| Medicare | Inpatient and outpatient rates, physician and national lab schedules, national and local coverage editions, Part A cost sharing, MA and Part D plan payments. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
+| Medicaid | Iowa fee and QMB claims, South Carolina inpatient and California pharmacy payments, federal matching, rebates, managed care, SPA access analysis and a California §1115 expenditure window. [Workflow assumptions and examples](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
 | CHIP | Additional permissible whole-cent family charge under the separate CHIP cumulative cap. [CHIP method](docs/payment-models/state-programs.md) |
 | Basic Health Program | Federal enrollee-month rate component in 2015 and funding at the poverty threshold for a specified 2026 cohort. [BHP methods](docs/payment-models/state-programs.md) |
 | Military Health System and TRICARE | TRICARE secondary benefit for an ordinary purchased service covered by both Medicare and TRICARE. [Coordination method](docs/payment-models/federal-care.md) |
@@ -70,7 +72,7 @@ python3 scripts/payment_review.py calculate chip-family-cost-sharing --as-of 202
 
 `list` displays required inputs, relevant dates and runnable examples for every new method. `review` checks editions. `replay` and `calculate` apply that same check before invoking Lean on example or supplied facts. Amounts retain the units named in each result, including fractional cents before a disbursement rule has applied. Successful packets identify the Lean definition, toolchain, source hashes and a digest of the model and registry files. Rates supplied by the caller still require evidence for a real claim.
 
-With curl installed, `python3 scripts/payment_evidence.py /path/to/archive` captures and checks the registered official files and the separately indexed historical PFS proposal. Use `--method qmb-crossover` for just the first case and `--offline` to verify saved bytes. Preserve the archive if the publisher later replaces a file. The new source receipts distinguish a fresh download from a later observation of a cached copy. `python3 scripts/payment_review.py legacy` exports the original manifest with unassessed legal and access dates for each item. Existing Lean modules remain directly callable under their original edition assumptions.
+With curl installed, `python3 scripts/payment_evidence.py /path/to/archive` captures and checks the registered official editions, federal XML collections and historical PFS proposal. For a CMS download requiring acceptance of terms, save the authorized publisher file under its original name and add `--from-downloads /path/to/downloads`. The importer verifies the exact version by SHA-256. Use `--method qmb-crossover` for just the first case and `--offline` to verify saved bytes. Preserve the archive if the publisher later replaces a file. The new source receipts distinguish a fresh download from a later observation of a cached copy. `python3 scripts/payment_review.py legacy` exports the original manifest with unassessed legal and access dates for each item. Existing Lean modules remain directly callable under their original edition assumptions.
 
 ## Executable coverage
 
@@ -132,4 +134,4 @@ python3 scripts/fetch_state_material.py amendments --jurisdiction 'New York' --o
 python3 scripts/fetch_state_material.py waivers --all --out extra-waiver-sources
 ```
 
-Lean checks the definitions, examples and proofs in this repository. Source interpretation, missing inputs, date selection and correspondence with production systems require separate verification. Build output, example output and the dependency check for selected proofs are in `checks/`.
+Lean checks the definitions, examples and proofs in this repository. Source interpretation, missing inputs, date selection and correspondence with production systems require separate verification. The original build log and example output, plus the current dependency check for selected proofs, are in `checks/`.

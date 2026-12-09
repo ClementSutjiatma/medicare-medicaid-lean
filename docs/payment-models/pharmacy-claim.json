@@ -1,0 +1,259 @@
+{
+  "sources": [
+    {
+      "id": "ca-spa-17-002-retail",
+      "edition": "California Medicaid State Plan Amendment CA-17-002",
+      "issuer": "California Department of Health Care Services and CMS",
+      "role": "approved state plan payment methodology",
+      "pinpoint": "Supplement 2 to Attachment 4.19-B, pp. 1–2, paragraphs 1, 4–7. Retail ingredient, components, two professional fees, separate 340B route.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/CA/CA-17-002.pdf",
+      "sha256": "f4cf527cfe63281fa443b631af674316a647cb187b43edde2d6fadb0db288cdb",
+      "effective_from": "2017-04-01",
+      "effective_until": null,
+      "reviewed_from": "2025-07-23",
+      "reviewed_until": "2025-07-24",
+      "window_note": "CMS approved this amendment on August 25, 2017 effective April 1, 2017. The 2025 operational material corroborates application of the retail methodology on the reviewed day.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact file was available at the public endpoint during the review. The dated document or weekly data field alone does not prove earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the cited passage or price rows, retrieved this edition and verified its SHA-256."
+      },
+      "approved_on": "2017-08-25"
+    },
+    {
+      "id": "cfr-2024-447512-rx",
+      "edition": "42 CFR § 447.512, October 1, 2024 edition",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "federal Medicaid outpatient-drug payment limit",
+      "pinpoint": "§ 447.512(a) and (b). Federal aggregate limits for multiple-source and other drugs and the acquisition cost plus dispensing fee / usual-and-customary comparison.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/pdf/CFR-2024-title42-vol4-sec447-512.pdf",
+      "sha256": "83f3b18d2e6fcb75e6f28656c0444d9207274f44e36ef6bef965fec18944f44a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-07-23",
+      "reviewed_until": "2025-07-24",
+      "window_note": "The codified edition supplies the federal aggregate framework, and the approved California state plan supplies the individual retail calculation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact file was available at the public endpoint during the review. The dated document or weekly data field alone does not prove earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the cited passage or price rows, retrieved this edition and verified its SHA-256."
+      }
+    },
+    {
+      "id": "ca-medi-calrx-tier-2025",
+      "edition": "Medi-Cal Rx Pharmacy Provider Dispensing Fee Self-Attestation, March 1, 2025",
+      "issuer": "California Department of Health Care Services, Medi-Cal Rx",
+      "role": "dispensing fee billing bulletin",
+      "pinpoint": "March 2025 survey and total Medicaid plus non-Medicaid net claims for prior calendar year. Tier boundary is 90,000 prescriptions.",
+      "url": "https://medi-calrx.dhcs.ca.gov/cms/medicalrx/static-assets/documents/provider/publications/2025.03_A_Pharmacy_Provider_Dispensing_Fee_Self-Attestation.pdf",
+      "sha256": "a629698882456f3af935290076af4553633d2d38079b464a6219c379f599c36d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-07-23",
+      "reviewed_until": "2025-07-24",
+      "window_note": "The March 1–31, 2025 survey uses the preceding year’s volume. This model accepts the verified fee assignment in force on the service date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact file was available at the public endpoint during the review. The dated document or weekly data field alone does not prove earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the cited passage or price rows, retrieved this edition and verified its SHA-256."
+      }
+    },
+    {
+      "id": "ca-medi-calrx-uc-20250718",
+      "edition": "Medi-Cal Rx Now Active, U&C Charge Requirement, July 18, 2025",
+      "issuer": "California Department of Health Care Services, Medi-Cal Rx",
+      "role": "dated operational claims edit",
+      "pinpoint": "NCPDP field 426-DQ. Service dates on or after July 18, 2025 require positive U&C. A confirmed blank or zero receives reject DQ.",
+      "url": "https://medi-calrx.dhcs.ca.gov/cms/medicalrx/static-assets/documents/provider/publications/2025.07_A_Now_Active_Usual_Customary_Charge_Requirement.pdf",
+      "sha256": "9f7f535c8547699d21a4624a7a185478d6408e241ba1f777af08face9c8b4e88",
+      "effective_from": "2025-07-18",
+      "effective_until": null,
+      "reviewed_from": "2025-07-23",
+      "reviewed_until": "2025-07-24",
+      "window_note": "The bulletin explicitly applies to services on and after July 18, 2025; the model reviews the July 23 service snapshot only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact file was available at the public endpoint during the review. The dated document or weekly data field alone does not prove earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the cited passage or price rows, retrieved this edition and verified its SHA-256."
+      }
+    },
+    {
+      "id": "ca-medi-calrx-faq-20250718",
+      "edition": "Medi-Cal Rx Transitioning Pharmacy Services from Managed Care to FFS FAQs, July 18, 2025",
+      "issuer": "California Department of Health Care Services, Medi-Cal Rx",
+      "role": "operational claim payment instructions",
+      "pinpoint": "p. 19, question 44, three-way reimbursement comparison including GAD, acquisition pricing, both volume tiers and separate 340B policy.",
+      "url": "https://medi-calrx.dhcs.ca.gov/cms/medicalrx/static-assets/documents/faq/Medi-Cal_Rx_Transitioning_Medi-Cal_Pharmacy_Services_from_Managed_Care_to_FFS_FAQs.pdf",
+      "sha256": "ff0555ce50c284bea610adbd4ee4ff68c685bff55a4bd39a8582ff6f9b13c40d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-07-23",
+      "reviewed_until": "2025-07-24",
+      "window_note": "The dated FAQ corroborates the procedure on the July 23 service date; it does not establish the first effective date of all components.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact file was available at the public endpoint during the review. The dated document or weekly data field alone does not prove earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the cited passage or price rows, retrieved this edition and verified its SHA-256."
+      }
+    },
+    {
+      "id": "ca-medi-calrx-reminder-20250731",
+      "edition": "Medi-Cal Rx Reminder, Pharmacy Claim Reimbursement, July 31, 2025",
+      "issuer": "California Department of Health Care Services, Medi-Cal Rx",
+      "role": "subsequent operational clarification",
+      "pinpoint": "p. 1, U&C, GAD and maximum Medi-Cal reimbursement; worked three-way comparison, references July 18 U&C service trigger.",
+      "url": "https://medi-calrx.dhcs.ca.gov/cms/medicalrx/static-assets/documents/provider/publications/2025.07_A_Reminder_Pharmacy_Claim_Reimbursement.pdf",
+      "sha256": "d313d10a38cbcb5f4311aae842a511b04613799f9286bcd29cc925297d552597",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-07-23",
+      "reviewed_until": "2025-07-24",
+      "window_note": "Retrospective validation of the July 18 rule. The July 31 reminder postdates the service; retained separately from required authorities.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact file was available at the public endpoint during the review. The dated document or weekly data field alone does not prove earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the cited passage or price rows, retrieved this edition and verified its SHA-256."
+      }
+    },
+    {
+      "id": "ca-maic-list-20250701",
+      "edition": "Medi-Cal Rx Maximum Allowable Ingredient Cost Price List effective July 1, 2025, posted June 1, 2025",
+      "issuer": "California Medi-Cal Rx, published by rate administrator Mercer",
+      "role": "state ingredient price list",
+      "pinpoint": "p. 1, acarbose 25 mg oral tablet, per each, $0.07490. This source supports an example component; users must confirm any intervening update for the specific drug and service date.",
+      "url": "https://ca.main.mercerrx.us-east-1.prod.ext.oss2.mercer.com/api/v1/document/6839d21477c72890425afbe0/download",
+      "sha256": "9e665e686e19440be8069c0988219df8ac3af95ab3bda99ae7b240d03b452a7b",
+      "effective_from": "2025-07-01",
+      "effective_until": null,
+      "reviewed_from": "2025-07-23",
+      "reviewed_until": "2025-07-24",
+      "window_note": "The effective date appears on the list; the July 1 effective rate does not independently rule out later revisions or establish coverage. June 1 is the posted date stated in the file.",
+      "public_by": {
+        "date": "2025-06-01",
+        "evidence": "The state rate administrator labels this July 1 list “Posted: June 1, 2025”."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the cited passage or price rows, retrieved this edition and verified its SHA-256."
+      }
+    },
+    {
+      "id": "cms-nadac-cy2025-jul23",
+      "edition": "CMS annual 2025 NADAC CSV ending December 31, 2025; July 23 weekly snapshot",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "published acquisition-cost reference data",
+      "pinpoint": "Exact As of Date 07/23/2025, 30,374 rows; 11-digit NDC, C/I, EA, OTC N, rate setting B/G, no corresponding-generic comparison and valid individual rate effective date.",
+      "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+      "sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-07-23",
+      "reviewed_until": "2025-07-24",
+      "window_note": "The annual compilation contains many weekly snapshots and rate-effective dates. July 23 is the selected historical snapshot date. Record-level effective dates are checked independently; compilation availability is separately recorded.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact file was available at the public endpoint during the review. The dated document or weekly data field alone does not prove earlier public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer inspected the cited passage or price rows, retrieved this edition and verified its SHA-256."
+      }
+    },
+    {
+      "id": "ca-dwc-pharmfile-20261203",
+      "edition": "California DWC Pharmaceutical Fee Data, December 3, 2026 edition, pfs_20261203.txt",
+      "issuer": "California Department of Industrial Relations, Division of Workers’ Compensation",
+      "role": "retrospective cross-program validation of historical Medi-Cal-derived ingredient amounts",
+      "pinpoint": "Latest eligible effective-date rows on July 23, 2025 in pfs_20261203.txt. NDCs 00003089421 ($9.69129), 23155084101 ($0.01434) and 00054014025 ($0.07490), Lowest Cost column. Used only as a price cross-check.",
+      "url": "https://www.dir.ca.gov/ftproot/PFSandNPI.zip",
+      "sha256": "19531f391634bd73358d3705ed970d133c01f7a50c931a5bba0a2da78ec2a0d4",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-07-23",
+      "reviewed_until": "2025-07-24",
+      "window_note": "The file is dated December 3, 2026 and contains historical row-effective dates. The state replaces the file weekly at the same URL. Preserve the verified bytes for reproduction. This DWC file validates ingredient amounts only and does not govern Medi-Cal payment.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The December 3, 2026 ZIP was retrieved from the public California DWC endpoint on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer verified the ZIP SHA-256 and inspected all three historical NDC rows and their effective dates."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ca-medi-cal-retail-rx-20250723",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "California Medi-Cal Rx retail pharmacy, July 23, 2025 NADAC snapshot",
+      "lean": "Rules.PharmacyClaim.retail",
+      "requirements": [
+        {
+          "source": "ca-spa-17-002-retail",
+          "event": "service"
+        },
+        {
+          "source": "cfr-2024-447512-rx",
+          "event": "service"
+        },
+        {
+          "source": "ca-medi-calrx-tier-2025",
+          "event": "service"
+        },
+        {
+          "source": "ca-medi-calrx-uc-20250718",
+          "event": "service"
+        },
+        {
+          "source": "ca-medi-calrx-faq-20250718",
+          "event": "service"
+        },
+        {
+          "source": "cms-nadac-cy2025-jul23",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "ca-medi-calrx-reminder-20250731",
+        "ca-maic-list-20250701",
+        "ca-dwc-pharmfile-20261203"
+      ],
+      "scope": "Clean, covered, standard single-product, whole-EA non-340B community retail legend prescription; Medi-Cal primary, with no patient share, exemption or additional adjustment. Join exact NDC to the single reviewed CMS weekly snapshot. FUL, MAIC, wholesale cost when applicable, coverage/coordination, fee assignment and transaction charges require evidence. Group, unit or alternative pricing routes require separate review.",
+      "inputs": [
+        "ndc",
+        "quantity",
+        "pharmacy",
+        "tier",
+        "wac",
+        "ful",
+        "maic",
+        "usual_cents",
+        "gross_cents"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    }
+  ]
+}

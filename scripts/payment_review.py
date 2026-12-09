@@ -67,6 +67,13 @@ def read_registry(directory=REGISTRY):
         for dep in method["requirements"]:
             if dep["source"] not in sources or not dep["event"]:
                 raise ValueError(f"{method['id']}: invalid source or event {dep}")
+        for series in method.get("source_series", []):
+            ids = series["editions"]
+            if not series["event"] or not ids or len(set(ids)) != len(ids) or not set(ids) <= sources.keys():
+                raise ValueError(f"{method['id']}: invalid edition series")
+            periods = sorted((sources[k]["reviewed_from"], sources[k]["reviewed_until"]) for k in ids)
+            if any(later[0] < earlier[1] for earlier, later in zip(periods, periods[1:])):
+                raise ValueError(f"{method['id']}: ambiguous overlapping release intervals")
     return sources, methods
 
 
@@ -74,14 +81,24 @@ def select(method, sources, events, as_of, audience="reviewer"):
     cutoff = civil_day(as_of)
     if audience not in ("reviewer", "public"):
         raise ValueError("Choose the reviewer or public evidence record")
-    triggers = {r["event"] for r in method["requirements"]}
+    triggers = {r["event"] for r in [*method["requirements"], *method.get("source_series", [])]}
     if set(events) != triggers:
         raise ValueError("Supply exactly these event dates: " + ", ".join(sorted(triggers)))
     event_days = {k: civil_day(v) for k, v in events.items()}
     basis = []
     missing = 0
     outside = []
-    for requirement in method["requirements"]:
+    required = list(method["requirements"])
+    unresolved_series = 0
+    for series in method.get("source_series", []):
+        event = series["event"]
+        matches = [k for k in series["editions"]
+                   if sources[k]["reviewed_from"] <= events[event] < sources[k]["reviewed_until"]]
+        if len(matches) == 1:
+            required.append({"event": event, "source": matches[0]})
+        else:
+            unresolved_series += 1
+    for requirement in required:
         source = sources[requirement["source"]]
         observation = source[audience + "_by"]
         if observation is None or civil_day(observation["date"]) > cutoff:
@@ -98,11 +115,11 @@ def select(method, sources, events, as_of, audience="reviewer"):
         basis.append({k: source[k] for k in ("id", "edition", "issuer", "role", "url", "pinpoint",
                                              "effective_from", "effective_until", "reviewed_from", "reviewed_until", "sha256")}
                      | {"event": event, "available_by": observation})
-    ready = not missing and not outside
+    ready = not missing and not outside and not unresolved_series
     return {"method": method["id"], "events": events, "knowledge_cutoff": as_of, "audience": audience,
             "status": "sources_selected" if ready else "unresolved",
             "required_sources_without_access_evidence_at_cutoff": missing,
-            "sources_without_a_reviewed_interval_for_event": outside, "basis": basis}
+            "sources_without_a_reviewed_interval_for_event": outside, "unresolved_release_series": unresolved_series, "basis": basis}
 
 
 def corroboration(method, sources, as_of, audience):
@@ -201,7 +218,8 @@ def main():
         result["lean_definition"] = methods[name]["lean"]
         result["toolchain"] = (ROOT / "lean-toolchain").read_text().strip()
         version = hashlib.sha256()
-        files = [ROOT / "PaymentMain.lean", Path(__file__), *sorted((ROOT / "Rules").glob("*.lean")),
+        files = [ROOT / "PaymentMain.lean", *sorted((ROOT / "scripts").glob("*.py")),
+                 *sorted((ROOT / "Rules").glob("*.lean")),
                  *sorted(REGISTRY.glob("*.json")), ROOT / "checks/payment-cases.json", ROOT / "lean-toolchain"]
         for file in files:
             version.update(file.name.encode() + b"\0" + hashlib.sha256(file.read_bytes()).digest())

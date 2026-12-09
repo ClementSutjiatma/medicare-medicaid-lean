@@ -14,6 +14,26 @@ from payment_review import ROOT, read_registry
 LINKS = ROOT / "docs/policy-links.json"
 
 
+def jurisdiction_name(label):
+    return "U.S. Virgin Islands" if label.casefold() in {"us virgin islands", "u.s. virgin islands"} else label
+
+
+def jurisdiction_summary(rows):
+    """Count directory records and distinct jurisdiction-specific registry methods."""
+    places = {}
+    for row in rows:
+        if row["kind"] not in {"directory-record", "method-source-link"} or row["jurisdiction"] == "federal":
+            continue
+        place = jurisdiction_name(row["jurisdiction"])
+        result = places.setdefault(place, dict(amendments=0, waivers=0, methods=set()))
+        if row["kind"] == "method-source-link":
+            result["methods"].add(row["collection"])
+        else:
+            result[row["collection"]] += 1
+    return [dict(jurisdiction=name, amendment_listings=r["amendments"], waiver_listings=r["waivers"],
+                 state_specific_methods=sorted(r["methods"])) for name, r in sorted(places.items())]
+
+
 def catalog():
     legacy = json.loads((ROOT / "docs/coverage.json").read_text())
     links = json.loads(LINKS.read_text())
@@ -70,7 +90,10 @@ def catalog():
     for key, method in methods.items():
         if not set(method["families"]) & {"Medicare", "Medicaid"}:
             continue
-        for src in method["requirements"]:
+        dependencies = list(method["requirements"])
+        for series in method.get("source_series", []):
+            dependencies.extend({"source": k, "event": series["event"]} for k in series["editions"])
+        for src in dependencies:
             s = sources[src["source"]]
             yield dict(kind="method-source-link", id=f"{key}/{s['id']}", programs=method["families"],
                        layer=links["source_layers"].get(s["id"], "unclassified"), collection=method["id"],
@@ -84,7 +107,7 @@ def catalog():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("summary", "list"))
+    parser.add_argument("action", choices=("summary", "list", "jurisdictions"))
     parser.add_argument("--program", choices=("Medicare", "Medicaid"))
     parser.add_argument("--layer", choices=("statutes", "federal-rules", "state-materials", "operational", "unclassified"))
     parser.add_argument("--jurisdiction", help="Exact label, e.g. Iowa or federal")
@@ -94,6 +117,16 @@ def main():
     args = parser.parse_args()
     if args.limit is not None and (args.limit < 0 or args.action != "list"):
         parser.error("--limit requires list and a nonnegative integer")
+    if args.action == "jurisdictions":
+        if args.layer or args.status or args.match:
+            parser.error("Use list or summary to filter by layer, status or text.")
+        rows = (row for row in catalog() if not args.program or args.program in row["programs"])
+        places = jurisdiction_summary(rows)
+        if args.jurisdiction:
+            name = jurisdiction_name(args.jurisdiction).casefold()
+            places = [r for r in places if r["jurisdiction"].casefold() == name]
+        print(json.dumps(places, ensure_ascii=False, indent=2))
+        return
     counts = Counter()
     for row in catalog():
         if args.program and args.program not in row["programs"]:

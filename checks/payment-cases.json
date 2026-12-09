@@ -406,5 +406,580 @@
         "ordinary_claim": "yes"
       }
     }
+  },
+  "medicare-ipps-table-pricing-fy2025": {
+    "events": {
+      "discharge": "2025-02-01"
+    },
+    "examples": {
+      "one-day postacute transfer": {
+        "ms_drg": 291,
+        "weight_10000": 13048,
+        "wage_10000": 7742,
+        "exception_wage_10000": 7764,
+        "geometric_los_10": 39,
+        "postacute_drg": "yes",
+        "special_pay_drg": "no",
+        "update": "quality-ehr",
+        "disposition": "postacute",
+        "stay_days": 1,
+        "standard_case": "yes"
+      },
+      "ordinary discharge": {
+        "ms_drg": 291,
+        "weight_10000": 13048,
+        "wage_10000": 7742,
+        "exception_wage_10000": 7764,
+        "geometric_los_10": 39,
+        "postacute_drg": "yes",
+        "special_pay_drg": "no",
+        "update": "quality-ehr",
+        "disposition": "ordinary",
+        "stay_days": 1,
+        "standard_case": "yes"
+      }
+    }
+  },
+  "medicare-mcd-ncd-edition": {
+    "events": {
+      "service": "2026-11-01"
+    },
+    "examples": {
+      "supplied published fields": {
+        "edition_start": "2020-01-21",
+        "boundary": "open",
+        "final_status": "final",
+        "jurisdiction": "national",
+        "coverage_level": 3
+      }
+    }
+  },
+  "medicare-mcd-lcd-edition": {
+    "events": {
+      "service": "2026-11-01"
+    },
+    "examples": {
+      "supplied published fields": {
+        "edition_start": "2026-01-01",
+        "boundary": "open",
+        "final_status": "final",
+        "jurisdiction": "match",
+        "coverage_level": 0
+      }
+    }
+  },
+  "medicare-mcd-article-edition": {
+    "events": {
+      "service": "2026-11-01"
+    },
+    "examples": {
+      "supplied published fields": {
+        "edition_start": "2023-10-01",
+        "boundary": "open",
+        "final_status": "final",
+        "jurisdiction": "match",
+        "coverage_level": 0
+      }
+    }
+  },
+  "medicare-acupuncture-national": {
+    "events": {
+      "service": "2025-01-15"
+    },
+    "examples": {
+      "qualifying thirteenth treatment": {
+        "course_start": "2024-11-01",
+        "pain_weeks": 12,
+        "systemic_cause": "no",
+        "surgery_related": "no",
+        "pregnancy_related": "no",
+        "provider": "physician",
+        "state_authorized": "yes",
+        "qualifying_degree": "unknown",
+        "unrestricted_license": "unknown",
+        "proper_supervision": "unknown",
+        "prior_annual": 12,
+        "prior_initial": 12,
+        "prior_additional": 0,
+        "course": "additional",
+        "response": "improving"
+      },
+      "fewer than twelve weeks": {
+        "course_start": "2024-11-01",
+        "pain_weeks": 11,
+        "systemic_cause": "no",
+        "surgery_related": "no",
+        "pregnancy_related": "no",
+        "provider": "physician",
+        "state_authorized": "yes",
+        "qualifying_degree": "unknown",
+        "unrestricted_license": "unknown",
+        "proper_supervision": "unknown",
+        "prior_annual": 12,
+        "prior_initial": 12,
+        "prior_additional": 0,
+        "course": "additional",
+        "response": "improving"
+      },
+      "unconfirmed auxiliary credentials": {
+        "course_start": "2024-11-01",
+        "pain_weeks": 12,
+        "systemic_cause": "no",
+        "surgery_related": "no",
+        "pregnancy_related": "no",
+        "provider": "auxiliary",
+        "state_authorized": "yes",
+        "qualifying_degree": "unknown",
+        "unrestricted_license": "unknown",
+        "proper_supervision": "unknown",
+        "prior_annual": 12,
+        "prior_initial": 12,
+        "prior_additional": 0,
+        "course": "additional",
+        "response": "improving"
+      },
+      "annual limit": {
+        "course_start": "2024-11-01",
+        "pain_weeks": 12,
+        "systemic_cause": "no",
+        "surgery_related": "no",
+        "pregnancy_related": "no",
+        "provider": "physician",
+        "state_authorized": "yes",
+        "qualifying_degree": "unknown",
+        "unrestricted_license": "unknown",
+        "proper_supervision": "unknown",
+        "prior_annual": 20,
+        "prior_initial": 12,
+        "prior_additional": 0,
+        "course": "additional",
+        "response": "improving"
+      }
+    }
+  },
+  "ia-md-schedule-ffs": {
+    "events": {
+      "service": "2025-01-15"
+    },
+    "examples": {
+      "qualified Iowa primary visit": {
+        "coverage_from": 20250101,
+        "coverage_through": 20250131,
+        "coverage_program": "medicaid-only",
+        "age_years": 17,
+        "place_of_service": 11,
+        "enrolled_md": "yes",
+        "clinical_coverage": "yes",
+        "ordinary_billing": "yes",
+        "coordination_clear": "yes",
+        "charge_cents": 8000,
+        "state_fee_cents": 6680
+      }
+    }
+  },
+  "ia-md-schedule-qmb": {
+    "events": {
+      "service": "2025-01-15"
+    },
+    "examples": {
+      "qualified crossover visit": {
+        "coverage_from": 20250101,
+        "coverage_through": 20250131,
+        "coverage_program": "full-qmb",
+        "age_years": 17,
+        "place_of_service": 11,
+        "enrolled_md": "yes",
+        "clinical_coverage": "yes",
+        "ordinary_billing": "yes",
+        "coordination_clear": "yes",
+        "charge_cents": 8000,
+        "state_fee_cents": 6680,
+        "medicare_fee_cents": 11748,
+        "medicare_status": "assigned-deductible-met"
+      }
+    }
+  },
+  "medicaid-fmap-fy2025": {
+    "events": {
+      "expenditure": "2025-03-01"
+    },
+    "examples": {
+      "Arizona adjusted rate": {
+        "jurisdiction": "AZ",
+        "category": "ordinary",
+        "expenditure_cents": 10000,
+        "territory_remaining": "na"
+      }
+    }
+  },
+  "medicaid-ffs-family-planning-fy2025": {
+    "events": {
+      "service": "2025-03-01",
+      "expenditure": "2025-03-01"
+    },
+    "examples": {
+      "Iowa eligible service": {
+        "jurisdiction": "IA",
+        "service_class": "covered-family-planning",
+        "expenditure_cents": 6000
+      }
+    }
+  },
+  "medicaid-drug-quarterly-rebate": {
+    "events": {
+      "rebate_quarter": "2024-01-01"
+    },
+    "examples": {
+      "post-cap ordinary innovator": {
+        "drug_class": "innovator",
+        "amp_micro": 100000000,
+        "best_price_micro": 100000000,
+        "base_amp_micro": 1000000,
+        "base_cpi_milli": 100000,
+        "quarter_cpi_milli": 100000,
+        "initial_strengths": "none",
+        "units_milli": 2000,
+        "input_record": "2026-12-09/illustrative-cap-boundary",
+        "verified_inputs": "yes"
+      },
+      "unverified pricing": {
+        "drug_class": "innovator",
+        "amp_micro": 100000000,
+        "best_price_micro": 100000000,
+        "base_amp_micro": 1000000,
+        "base_cpi_milli": 100000,
+        "quarter_cpi_milli": 100000,
+        "initial_strengths": "none",
+        "units_milli": 2000,
+        "input_record": "2026-12-09/illustrative-cap-boundary",
+        "verified_inputs": "no"
+      }
+    }
+  },
+  "part-d-four-party-allocation": {
+    "events": {
+      "fill": "2025-07-01"
+    },
+    "examples": {
+      "mixed history and ordinary applicable fill": {
+        "drug": "ordinary",
+        "prior_gross_cents": 58000,
+        "fill_cents": 570000
+      },
+      "qualifying small manufacturer": {
+        "drug": "specified-small",
+        "prior_gross_cents": 58000,
+        "fill_cents": 570000
+      },
+      "unclassified drug": {
+        "drug": "unknown",
+        "prior_gross_cents": 58000,
+        "fill_cents": 570000
+      }
+    }
+  },
+  "part-d-manufacturer-discount": {
+    "events": {
+      "fill": "2025-07-01"
+    },
+    "examples": {
+      "specified drug with LIS": {
+        "drug": "specified",
+        "subsidy": "lis",
+        "initial_eligible_cents": 10000,
+        "catastrophic_eligible_cents": 0
+      },
+      "specified drug without LIS": {
+        "drug": "specified",
+        "subsidy": "non-lis",
+        "initial_eligible_cents": 10000,
+        "catastrophic_eligible_cents": 0
+      }
+    }
+  },
+  "part-d-risk-corridor": {
+    "events": {
+      "benefit_year_day": "2025-12-31"
+    },
+    "examples": {
+      "ordinary loss": {
+        "corridor": "ordinary",
+        "target_cents": 100000,
+        "adjusted_cost_cents": 112000
+      },
+      "participating PDP loss": {
+        "corridor": "individual-pdp-demo",
+        "target_cents": 100000,
+        "adjusted_cost_cents": 112000
+      },
+      "participating PDP gain": {
+        "corridor": "individual-pdp-demo",
+        "target_cents": 100000,
+        "adjusted_cost_cents": 88000
+      }
+    }
+  },
+  "medicare-national-clfs": {
+    "events": {
+      "service": "2025-10-01"
+    },
+    "examples": {
+      "assigned serum test": {
+        "fee_cents": 2960,
+        "charge_cents": 4500,
+        "standard_line": "yes"
+      }
+    }
+  },
+  "medicare-part-a-cost-2024": {
+    "events": {
+      "first_service_day": "2024-02-01",
+      "last_service_day": "2024-02-02"
+    },
+    "examples": {
+      "two countable hospital coinsurance days": {
+        "setting": "hospital",
+        "regular_used": 60,
+        "reserve_used": 0,
+        "snf_used": 0,
+        "deductible_assessed": "yes",
+        "reserve_election": "use",
+        "daily_charge_cents": 200000,
+        "ordinary_facts": "yes"
+      }
+    }
+  },
+  "medicare-part-a-cost-2025": {
+    "events": {
+      "first_service_day": "2024-12-31",
+      "last_service_day": "2025-01-01"
+    },
+    "examples": {
+      "two countable hospital coinsurance days": {
+        "setting": "hospital",
+        "regular_used": 60,
+        "reserve_used": 0,
+        "snf_used": 0,
+        "deductible_assessed": "yes",
+        "reserve_election": "use",
+        "daily_charge_cents": 200000,
+        "ordinary_facts": "yes"
+      }
+    }
+  },
+  "medicare-part-a-cost-2026": {
+    "events": {
+      "first_service_day": "2025-12-31",
+      "last_service_day": "2026-01-01"
+    },
+    "examples": {
+      "two countable hospital coinsurance days": {
+        "setting": "hospital",
+        "regular_used": 60,
+        "reserve_used": 0,
+        "snf_used": 0,
+        "deductible_assessed": "yes",
+        "reserve_election": "use",
+        "daily_charge_cents": 200000,
+        "ordinary_facts": "yes"
+      }
+    }
+  },
+  "medicaid-spa-access-review": {
+    "events": {
+      "submission": "2025-10-15"
+    },
+    "examples": {
+      "exactly four percent": {
+        "in_scope": "yes",
+        "categories_complete": "yes",
+        "concerns_addressed": "yes",
+        "categories": "professional/7500/500/10000/10000/9600"
+      },
+      "one cent beyond": {
+        "in_scope": "yes",
+        "categories_complete": "yes",
+        "concerns_addressed": "yes",
+        "categories": "professional/7500/500/10000/10000/9599"
+      }
+    }
+  },
+  "medicaid-managed-care-mlr": {
+    "events": {
+      "report_start": "2022-10-01",
+      "report_end": "2023-09-30"
+    },
+    "examples": {
+      "CMS LTSS example": {
+        "gross_incurred_claims": 81100,
+        "provider_recoveries": 0,
+        "drug_rebates": 0,
+        "fraud_recoveries": 0,
+        "fraud_reduction_expense": 0,
+        "quality_activities": 0,
+        "premium_revenue": 100000,
+        "eligible_taxes_fees": 0,
+        "classification_verified": "yes",
+        "plan_type": "ltss-only",
+        "member_months": 1475,
+        "apply_adjustment": "yes",
+        "state_minimum_bps": 8500,
+        "remittance_terms": "unknown"
+      },
+      "fully credible ordinary plan": {
+        "gross_incurred_claims": 81100,
+        "provider_recoveries": 0,
+        "drug_rebates": 0,
+        "fraud_recoveries": 0,
+        "fraud_reduction_expense": 0,
+        "quality_activities": 0,
+        "premium_revenue": 100000,
+        "eligible_taxes_fees": 0,
+        "classification_verified": "yes",
+        "plan_type": "standard",
+        "member_months": 400000,
+        "apply_adjustment": "no",
+        "state_minimum_bps": 8500,
+        "remittance_terms": "absent"
+      }
+    }
+  },
+  "ca-medi-cal-retail-rx-20250723": {
+    "events": {
+      "service": "2025-07-23"
+    },
+    "examples": {
+      "ordinary pharmacy and supplied price limits": {
+        "ndc": "00003089421",
+        "quantity": 60,
+        "pharmacy": "ordinary-retail",
+        "tier": "attested-low",
+        "wac": "unknown",
+        "ful": "nonbinding",
+        "maic": "nonbinding",
+        "usual_cents": 55000,
+        "gross_cents": 60000
+      },
+      "unknown state maximum": {
+        "ndc": "00003089421",
+        "quantity": 60,
+        "pharmacy": "ordinary-retail",
+        "tier": "attested-low",
+        "wac": "unknown",
+        "ful": "none",
+        "maic": "unknown",
+        "usual_cents": 55000,
+        "gross_cents": 60000
+      },
+      "retail generic with binding MAIC": {
+        "ndc": "00054014025",
+        "quantity": 100,
+        "pharmacy": "ordinary-retail",
+        "tier": "attested:89999",
+        "wac": "unknown",
+        "ful": "nonbinding",
+        "maic": "0.07490",
+        "usual_cents": 3500,
+        "gross_cents": 4000
+      }
+    }
+  },
+  "medicare-opps-apc-q1-2025": {
+    "events": {
+      "service": "2025-02-01"
+    },
+    "examples": {
+      "standard separately payable line": {
+        "status": "S",
+        "national_cents": 54830,
+        "wage_10000": 8376,
+        "copay_basis": "minimum",
+        "standard_line": "yes"
+      },
+      "packaged status": {
+        "status": "N",
+        "national_cents": 54830,
+        "wage_10000": 8376,
+        "copay_basis": "minimum",
+        "standard_line": "yes"
+      }
+    }
+  },
+  "ma-partc-risk-2025": {
+    "events": {
+      "payment": "2025-07-01"
+    },
+    "examples": {
+      "unit normalization control": {
+        "population": "community-continuing",
+        "raw2020": "1.1530",
+        "raw2024": "1.0450"
+      },
+      "ESRD requires separate model": {
+        "population": "esrd",
+        "raw2020": "0.4000",
+        "raw2024": "0.4100"
+      },
+      "illustrative independently supplied scores": {
+        "population": "community-continuing",
+        "raw2020": "0.4000",
+        "raw2024": "0.4100"
+      }
+    }
+  },
+  "ma-local-basic-payment-2025": {
+    "events": {
+      "payment": "2025-07-01"
+    },
+    "examples": {
+      "at-benchmark normalized unit pair": {
+        "population": "community-continuing",
+        "raw2020": "1.1530",
+        "raw2024": "1.0450",
+        "plan": "single-county-standard",
+        "bid_cents": 100000,
+        "benchmark_cents": 100000,
+        "rebate_cents": 0,
+        "partb_credit_cents": 0
+      },
+      "retained rebate": {
+        "population": "community-continuing",
+        "raw2020": "1.1530",
+        "raw2024": "1.0450",
+        "plan": "single-county-standard",
+        "bid_cents": 90000,
+        "benchmark_cents": 100000,
+        "rebate_cents": 5000,
+        "partb_credit_cents": 2000
+      }
+    }
+  },
+  "medicare-clfs-pap-minimum": {
+    "events": {
+      "service": "2025-01-01"
+    },
+    "examples": {
+      "2025 minimum for a covered line": {
+        "code": "G0123",
+        "local_fee_cents": 1500,
+        "national_limit_cents": 2000,
+        "charge_cents": 4000,
+        "standard_line": "yes"
+      },
+      "charge below the minimum": {
+        "code": "G0123",
+        "local_fee_cents": 1500,
+        "national_limit_cents": 2000,
+        "charge_cents": 500,
+        "standard_line": "yes"
+      },
+      "unavailable local fee": {
+        "code": "G0123",
+        "local_fee_cents": "unknown",
+        "national_limit_cents": 2000,
+        "charge_cents": 4000,
+        "standard_line": "yes"
+      }
+    }
   }
 }

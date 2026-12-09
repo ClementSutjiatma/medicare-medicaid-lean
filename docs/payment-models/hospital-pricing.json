@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "id": "ipps-transfer-4124-2024",
+      "edition": "42 CFR 412.4 in the October 1, 2024 annual edition",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS; Office of the Federal Register, GPO",
+      "role": "federal_regulation",
+      "pinpoint": "Section 412.4(a)-(f), pp. 612-615, especially (b), (c), (e), (f)(1)-(3), and (f)(6).",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-sec412-4.pdf",
+      "sha256": "b83596f5a75e87a53685b42272b23b9196cb842cb828794d18a0062bdb6c3b41",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "The October 2024 annual CFR sets out the discharge/transfer provisions. The October 2025 edition retains the same governing subsections and cites the same last amendment in August 2018. The review interval is the v42.0 discharge window; neither annual edition date is asserted to be the law's original effective date.",
+      "public_by": {"date":"2026-12-09", "evidence":"The exact GPO annual-edition PDF was publicly retrievable in this review. The edition's October 1 date describes the codification."},
+      "reviewer_by": {"date":"2026-12-09", "evidence":"This review downloaded the GPO section PDF, checked the published transfer provisions against the following annual edition and recorded the file digest."}
+    }
+  ],
+  "methods":[
+    {
+      "id":"medicare-ipps-table-pricing-fy2025",
+      "families":["Medicare"],
+      "title":"Hospital and MS-DRG operating base, discharge and transfer components under FY 2025 v42.0",
+      "lean":"Rules.HospitalPricing.calculate",
+      "requirements":[
+        {"source":"cms-ipps-fy25-ifc-1ab","event":"discharge"},
+        {"source":"cms-ipps-fy25-corrected-weights","event":"discharge"},
+        {"source":"cms-ipps-fy25-ifc-wages","event":"discharge"},
+        {"source":"ipps-transfer-4124-2024","event":"discharge"}
+      ],
+      "scope":"Standard national operating-rate component for an otherwise covered, v42.0-grouped Original Medicare acute IPPS stay in the contiguous states/DC, excluding Maryland. Lookup uses all corrected Table 5 and IFC Table 2 keys, all four Table 1A/B reporting columns and applicable transfer and transitional components. An ordinary national base and no claim-specific weight exception must be established. Excludes special hospital rates, outliers, capital, supplemental payments, final adjustments and remittance rounding. The source-row workflow uses scripts/hospital_pricing.py. Direct arithmetic is conditional on supplied table and case facts.",
+      "inputs":["ms_drg","weight_10000","wage_10000","exception_wage_10000","geometric_los_10","postacute_drg","special_pay_drg","update","disposition","stay_days","standard_case"]
+    }
+  ]
+}

@@ -39,3 +39,57 @@
 'Rules.Demonstration.past_ninety_is_too_early' depends on axioms: [propext, Quot.sound]
 'Rules.Demonstration.positive_day_within_ninety' depends on axioms: [propext, Quot.sound]
 'Rules.SkilledNursing.unknown_facts_require_review' depends on axioms: [propext, Quot.sound]
+'Rules.HospitalPricing.transfer_fraction_bounded' depends on axioms: [propext, Quot.sound]
+'Rules.HospitalPricing.table_quality_unit' depends on axioms: [propext]
+'Rules.HospitalPricing.transition_example' does not depend on any axioms
+'Rules.HospitalPricing.special_only_postacute' does not depend on any axioms
+'Rules.HospitalPricing.neonatal_transfer_full' does not depend on any axioms
+'Rules.CoverageEdition.proposal_never_operative' does not depend on any axioms
+'Rules.CoverageEdition.twenty_treatments_stop' does not depend on any axioms
+'Rules.StateFee.official_99214_primary' does not depend on any axioms
+'Rules.StateFee.official_99214_crossover' does not depend on any axioms
+'Rules.StateFee.primary_payer_conservation' depends on axioms: [propext]
+'Rules.FederalMatch.split_conserves' depends on axioms: [propext]
+'Rules.FederalMatch.remainder_after_limit' depends on axioms: [propext, Quot.sound]
+'Rules.FederalMatch.family_planning_cost_sharing_zero' depends on axioms: [propext]
+'Rules.FederalMatch.table_has_56_unique_jurisdictions' does not depend on any axioms
+'Rules.FederalMatch.table_rates_within_statutory_bounds' does not depend on any axioms
+'Rules.DrugRebate.prior_quarter_never_exceeds_amp' depends on axioms: [propext]
+'Rules.DrugRebate.later_pricing_packet_withheld' depends on axioms: [propext, Quot.sound]
+'Rules.DrugRebate.cap_change' does not depend on any axioms
+'Rules.DrugRebate.special_minimum_and_generic' does not depend on any axioms
+'Rules.DrugRebate.cms_line_extension_example' does not depend on any axioms
+'Rules.DrugRebate.generic_inflation_example' does not depend on any axioms
+'Rules.DrugBenefit.shares_conserved' depends on axioms: [propext, Quot.sound]
+'Rules.DrugBenefit.corridor_witness' does not depend on any axioms
+'Rules.LaboratoryPricing.lab_payment_capped_by_charge' depends on axioms: [propext]
+'Rules.PartACost.new_year_coinsurance' depends on axioms: [propext, Quot.sound]
+'Rules.PartACost.new_year_first_deductible_once' depends on axioms: [propext, Quot.sound]
+'Rules.PartACost.reserve_boundary' does not depend on any axioms
+'Rules.PartACost.snf_day_twenty_one' depends on axioms: [propext, Quot.sound]
+'Rules.AccessReview.four_percent_witness' does not depend on any axioms
+'Rules.AccessReview.exact_four_percent' depends on axioms: [propext]
+'Rules.MedicalLoss.cms_ltss_example' does not depend on any axioms
+'Rules.MedicalLoss.noncredible_presumption' does not depend on any axioms
+'Rules.MedicalLoss.no_automatic_remittance' does not depend on any axioms
+'Rules.CoverageEdition.eleven_weeks_excluded' does not depend on any axioms
+'Rules.CoverageEdition.physician_does_not_require_auxiliary_credentials' does not depend on any axioms
+'Rules.OutpatientAPC.covered_shares_sum' depends on axioms: [propext, Quot.sound]
+'Rules.OutpatientAPC.capped_copayment' depends on axioms: [propext]
+'Rules.OutpatientAPC.hospital_010011_example' does not depend on any axioms
+'Rules.OutpatientAPC.packaged_redirects' does not depend on any axioms
+'Rules.PharmacyClaim.allowed_le_formula' depends on axioms: [propext]
+'Rules.PharmacyClaim.allowed_le_usual' depends on axioms: [propext]
+'Rules.PharmacyClaim.allowed_le_gross' depends on axioms: [propext]
+'Rules.PharmacyClaim.fee_boundary' does not depend on any axioms
+'Rules.AdvantageRisk.normalization_unit_pair' does not depend on any axioms
+'Rules.AdvantageRisk.demographic_example_exact' does not depend on any axioms
+'Rules.AdvantageRisk.raw_score_monotone' does not depend on any axioms
+'Rules.AdvantageRisk.retained_rebate_added_in_full' depends on axioms: [propext]
+'Rules.CoverageEdition.future_additional_requires_review' depends on axioms: [propext, Quot.sound]
+'Rules.CoverageEdition.inconsistent_same_year_counts_require_review' depends on axioms: [propext, Quot.sound]
+'Rules.CoverageEdition.ncd_termination_day_is_outside' does not depend on any axioms
+'Rules.AccessReview.failed_threshold_preserves_concern_evidence' does not depend on any axioms
+'Rules.LaboratoryPricing.pap_year_boundary' does not depend on any axioms
+'Rules.LaboratoryPricing.pap_payment_capped_by_charge' depends on axioms: [propext]
+'Rules.LaboratoryPricing.pap_missing_prices' depends on axioms: [propext]

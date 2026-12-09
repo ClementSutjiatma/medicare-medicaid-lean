@@ -8,6 +8,18 @@
       {
         "method": "ia-medicaid-qmb-99213",
         "scope": "§1902(n) protection applied to the January 2025 Iowa professional line"
+      },
+      {
+        "method": "ia-md-schedule-qmb",
+        "scope": "Approved Iowa Medicaid coordination for an eligible full-benefit QMB."
+      },
+      {
+        "method": "medicaid-spa-access-review",
+        "scope": "§447.203(c) proposed rate reduction analysis and public input. Comparative rates and cumulative spending are checked per affected category."
+      },
+      {
+        "method": "ca-medi-cal-retail-rx-20250723",
+        "scope": "California Medi-Cal FFS ingredient cost, dispensing fee and total charge limits."
       }
     ],
     "SSA § 1848": [
@@ -34,18 +46,30 @@
       {
         "method": "medicare-ipps-operating-fy2025",
         "scope": "DRG-weighted national operating base for three selected groups"
+      },
+      {
+        "method": "medicare-ipps-table-pricing-fy2025",
+        "scope": "FY2025 IPPS operating base, transfer fraction and capped exception comparison for the represented hospital and MS-DRG."
       }
     ],
     "42 CFR 412.64": [
       {
         "method": "medicare-ipps-operating-fy2025",
         "scope": "DRG-weighted national operating base for three selected groups"
+      },
+      {
+        "method": "medicare-ipps-table-pricing-fy2025",
+        "scope": "FY2025 IPPS operating base, transfer fraction and capped exception comparison for the represented hospital and MS-DRG."
       }
     ],
     "SSA § 1854": [
       {
         "method": "ma-local-rebate",
         "scope": "Ordinary local-plan rebate; qualifying new-plan exception"
+      },
+      {
+        "method": "ma-local-basic-payment-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
       }
     ],
     "42 CFR 422.264": [
@@ -64,12 +88,28 @@
       {
         "method": "part-d-standard-nonapplicable",
         "scope": "CY2025 non-LIS defined-standard claim, deductible-through-catastrophic allocation"
+      },
+      {
+        "method": "part-d-four-party-allocation",
+        "scope": "Standard Part D phases across applicable and non-applicable drugs (CY2025 scope)."
+      },
+      {
+        "method": "part-d-manufacturer-discount",
+        "scope": "Part D manufacturer discount including LIS and small-manufacturer phase-ins (CY2025 scope)."
       }
     ],
     "SSA § 1860D-15": [
       {
         "method": "part-d-reinsurance",
         "scope": "CY2025 reinsurance DIR allocation and net settlement"
+      },
+      {
+        "method": "part-d-four-party-allocation",
+        "scope": "Standard Part D phases across applicable and non-applicable drugs (CY2025 scope)."
+      },
+      {
+        "method": "part-d-risk-corridor",
+        "scope": "Federal risk corridor settlement for the ordinary and participating individual PDP groups (CY2025 scope)."
       }
     ],
     "SSA § 1833": [
@@ -80,6 +120,18 @@
       {
         "method": "medicare-palmetto-vitamin-d",
         "scope": "Alabama local coverage/assigned lab test slice; national determination precedence"
+      },
+      {
+        "method": "medicare-national-clfs",
+        "scope": "Assigned lab gross payment and beneficiary cost sharing."
+      },
+      {
+        "method": "medicare-opps-apc-q1-2025",
+        "scope": "Selected separately payable facility APC, geographic adjustment and standard coinsurance."
+      },
+      {
+        "method": "medicare-clfs-pap-minimum",
+        "scope": "Selected Pap payment under §1833(h)(7), annual national minimum, independently established local fee and national limitation, and actual-charge ceiling."
       }
     ],
     "SSA § 1834": [
@@ -128,6 +180,178 @@
       {
         "method": "sc-medicaid-short-term-psychiatric",
         "scope": "Selected cost-sharing exemption for a child enrolled under §435.118."
+      },
+      {
+        "method": "medicaid-ffs-family-planning-fy2025",
+        "scope": "Eligible family planning expenditures and beneficiary cost-sharing exemption."
+      }
+    ],
+    "42 CFR 412.4": [
+      {
+        "method": "medicare-ipps-table-pricing-fy2025",
+        "scope": "FY2025 IPPS operating base, transfer fraction and capped exception comparison for the represented hospital and MS-DRG."
+      }
+    ],
+    "SSA § 1903": [
+      {
+        "method": "medicaid-fmap-fy2025",
+        "scope": "FY2025 federal share on classified expenditures."
+      },
+      {
+        "method": "medicaid-ffs-family-planning-fy2025",
+        "scope": "Eligible family planning expenditures and beneficiary cost-sharing exemption."
+      }
+    ],
+    "SSA § 1905": [
+      {
+        "method": "medicaid-fmap-fy2025",
+        "scope": "FY2025 federal share on classified expenditures."
+      }
+    ],
+    "42 CFR 433.10": [
+      {
+        "method": "medicaid-fmap-fy2025",
+        "scope": "FY2025 federal share on classified expenditures."
+      },
+      {
+        "method": "medicaid-ffs-family-planning-fy2025",
+        "scope": "Eligible family planning expenditures and beneficiary cost-sharing exemption."
+      }
+    ],
+    "SSA § 1927": [
+      {
+        "method": "medicaid-drug-quarterly-rebate",
+        "scope": "Class-specific per-unit rebates, inflation, line extensions and removal of the AMP ceiling."
+      }
+    ],
+    "42 CFR 423.336": [
+      {
+        "method": "part-d-risk-corridor",
+        "scope": "Federal risk corridor settlement for the ordinary and participating individual PDP groups (CY2025 scope)."
+      }
+    ],
+    "42 CFR 414.507": [
+      {
+        "method": "medicare-national-clfs",
+        "scope": "National CLFS pricing for in-scope ordinary assigned tests using exact release rows."
+      }
+    ],
+    "42 CFR 409.61": [
+      {
+        "method": "medicare-part-a-cost-2024",
+        "scope": "2024 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2025",
+        "scope": "2025 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2026",
+        "scope": "2026 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      }
+    ],
+    "42 CFR 409.83": [
+      {
+        "method": "medicare-part-a-cost-2024",
+        "scope": "2024 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2025",
+        "scope": "2025 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2026",
+        "scope": "2026 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      }
+    ],
+    "42 CFR 409.85": [
+      {
+        "method": "medicare-part-a-cost-2024",
+        "scope": "2024 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2025",
+        "scope": "2025 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2026",
+        "scope": "2026 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      }
+    ],
+    "SSA § 1813": [
+      {
+        "method": "medicare-part-a-cost-2024",
+        "scope": "2024 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2025",
+        "scope": "2025 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2026",
+        "scope": "2026 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      }
+    ],
+    "42 CFR 447.203": [
+      {
+        "method": "medicaid-spa-access-review",
+        "scope": "§447.203(c) proposed rate reduction analysis and public input. Comparative rates and cumulative spending are checked per affected category."
+      }
+    ],
+    "42 CFR 447.204": [
+      {
+        "method": "medicaid-spa-access-review",
+        "scope": "§447.203(c) proposed rate reduction analysis and public input. Comparative rates and cumulative spending are checked per affected category."
+      }
+    ],
+    "42 CFR 438.8": [
+      {
+        "method": "medicaid-managed-care-mlr",
+        "scope": "Annual Medicaid managed-care MLR, credibility and conditional remittance."
+      }
+    ],
+    "42 CFR 447.512": [
+      {
+        "method": "ca-medi-cal-retail-rx-20250723",
+        "scope": "California Medi-Cal FFS ingredient cost, dispensing fee and total charge limits."
+      }
+    ],
+    "42 CFR 419.43": [
+      {
+        "method": "medicare-opps-apc-q1-2025",
+        "scope": "Selected separately payable facility APC, geographic adjustment and standard coinsurance."
+      }
+    ],
+    "SSA § 1853": [
+      {
+        "method": "ma-partc-risk-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
+      },
+      {
+        "method": "ma-local-basic-payment-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
+      }
+    ],
+    "42 CFR 422.308": [
+      {
+        "method": "ma-partc-risk-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
+      }
+    ],
+    "42 CFR 422.304": [
+      {
+        "method": "ma-local-basic-payment-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
+      }
+    ],
+    "SSA § 1860D-14C": [
+      {
+        "method": "part-d-manufacturer-discount",
+        "scope": "CY2025 manufacturer discount and qualifying phase-in classifications under the represented Part D benefit."
+      },
+      {
+        "method": "part-d-four-party-allocation",
+        "scope": "CY2025 manufacturer discount and qualifying phase-in classifications under the represented Part D benefit."
       }
     ]
   },
@@ -138,7 +362,10 @@
     "medicare-ia-99213": "Iowa",
     "medicare-palmetto-vitamin-d": "Alabama",
     "sc-medicaid-short-term-psychiatric": "South Carolina",
-    "ca-calaim-prerelease-90d": "California"
+    "ca-calaim-prerelease-90d": "California",
+    "ia-md-schedule-ffs": "Iowa",
+    "ia-md-schedule-qmb": "Iowa",
+    "ca-medi-cal-retail-rx-20250723": "California"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -199,6 +426,77 @@
     "mpfs-2025-jan-rvu": "federal-rules",
     "mpfs-2025-jan-prices": "federal-rules",
     "mpfs-basis-usc-2024": "statutes",
-    "mpfs-partb-410152-2024": "federal-rules"
+    "mpfs-partb-410152-2024": "federal-rules",
+    "mcd-20261129-ncd": "operational",
+    "mcd-20261129-lcd": "operational",
+    "mcd-20261129-article": "operational",
+    "acupuncture-r10128ncd": "operational",
+    "ipps-transfer-4124-2024": "federal-rules",
+    "access-203": "federal-rules",
+    "access-204": "federal-rules",
+    "access-final": "federal-rules",
+    "access-slides": "operational",
+    "partd-dec24-manufacturer": "operational",
+    "partd-2025-pdp-demo": "operational",
+    "partd-risk-423336": "federal-rules",
+    "mdrp-invoice-r144": "operational",
+    "mdrp-release119": "operational",
+    "mdrp-ura-example": "operational",
+    "mdrp-ura-low-amp": "operational",
+    "mdrp-usc-2024": "statutes",
+    "cfr-2024-95-13-medicaid-paid": "federal-rules",
+    "cms-9814-fy2025": "operational",
+    "cms-9814-octdec2024": "operational",
+    "hhs-fmap-az-disaster-fy2025": "federal-rules",
+    "hhs-fmap-table-fy2025": "federal-rules",
+    "usc-2024-1308-territories": "statutes",
+    "usc-2024-1396b-match": "statutes",
+    "usc-2024-1396d-match": "statutes",
+    "cfr-2024-433-10-familyplan": "federal-rules",
+    "cfr-2024-447-56-familyplan": "federal-rules",
+    "usc-2024-1396o-familyplan": "statutes",
+    "clfs-2024-q3-national": "federal-rules",
+    "clfs-2025-q2-national": "federal-rules",
+    "clfs-2025-q4-national": "federal-rules",
+    "clfs-414507": "federal-rules",
+    "clfs-414507-2024": "federal-rules",
+    "clfs-assigned-1395l-2024-25": "statutes",
+    "cms-2017-mlr-credibility": "operational",
+    "us-43874-fy2023": "federal-rules",
+    "us-4388-fy2023": "federal-rules",
+    "part-a-benefits-409": "federal-rules",
+    "part-a-cost-notice-2024": "federal-rules",
+    "part-a-cost-notice-2025": "federal-rules",
+    "part-a-cost-notice-2026": "federal-rules",
+    "ca-dwc-pharmfile-20261203": "state-materials",
+    "ca-maic-list-20250701": "state-materials",
+    "ca-medi-calrx-faq-20250718": "state-materials",
+    "ca-medi-calrx-reminder-20250731": "state-materials",
+    "ca-medi-calrx-tier-2025": "state-materials",
+    "ca-medi-calrx-uc-20250718": "state-materials",
+    "ca-spa-17-002-retail": "state-materials",
+    "cfr-2024-447512-rx": "federal-rules",
+    "cms-nadac-cy2025-jul23": "federal-rules",
+    "ia-md-schedule-2025-jan": "state-materials",
+    "opps-25q1-add-a": "federal-rules",
+    "opps-25q1-add-b": "federal-rules",
+    "opps-cr13933": "operational",
+    "opps-fr-2025": "federal-rules",
+    "clfs-2024-q2-national": "federal-rules",
+    "clfs-2025-q1-national": "federal-rules",
+    "clfs-2025-q3-national": "federal-rules",
+    "ma-risk-1853-2023": "statutes",
+    "ma-risk-1853-2024": "statutes",
+    "ma-risk-cfr-308-2024": "federal-rules",
+    "ma-risk-cfr-308-2025": "federal-rules",
+    "ma-risk-cms-coefficients-2025": "operational",
+    "ma-risk-final-cy2025": "federal-rules",
+    "ma-risk-hpms-bids-2025": "operational",
+    "ma-risk-normalization-explanation": "operational",
+    "ma-risk-cfr-304-2024": "federal-rules",
+    "ma-risk-cfr-304-2025": "federal-rules",
+    "clfs-special-cr13467-2024": "operational",
+    "clfs-special-cr13889-2025": "operational",
+    "clfs-special-iom16-2025": "operational"
   }
 }

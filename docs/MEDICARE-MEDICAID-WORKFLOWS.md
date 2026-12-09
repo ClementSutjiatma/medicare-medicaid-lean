@@ -1,6 +1,18 @@
 # Medicare and Medicaid policy workflows
 
-The review registry contains 16 methods involving Medicare or Medicaid. Each row below identifies a decision, the factual evidence it assumes, and the stage at which its answer stops. The larger federal index and state directories support research into the remaining policies.
+The registry contains **40** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+
+| Policy | What the expanded implementation can decide |
+|---|---|
+| Medicare–Medicaid crossover | Uses the January 2025 Iowa physician schedule for 1,910 codes. Of those, 1,872 match at least one supported Medicare setting. A qualifying $80 office charge for 99214 yields $64 gross Medicare, $2.80 Iowa, $0 owed by the beneficiary and $13.20 protected from collection. [Iowa schedule and both payer amounts](payment-models/state-fees.md) |
+| Medicare inpatient and outpatient hospitals | Prices the FY2025 IPPS operating component with the hospital wage index, MS-DRG and transfer branch. Prices 1,638 Q1 2025 outpatient service codes across 78 APCs under standard separate-payment conditions. Calculates covered Part A hospital and SNF cost sharing across 2024–26 annual boundaries. [IPPS](payment-models/hospital-pricing.md) · [OPPS](payment-models/outpatient-apc.md) · [Beneficiary cost sharing](payment-models/part-a-cost.md) |
+| Medicare laboratory and coverage | Selects all eight 2024–25 national lab releases, including Q3 2025 V2. A separate method computes the statutory Pap payment minimum for 22 listed codes when the local fee and national limitation are evidenced. The Medicare Coverage Database lookup covers 357 NCD, 1,030 LCD and 2,188 article records in the captured exports. The acupuncture method applies the chronic lower back pain exception, visit limits and provider requirements. [Lab lookup](payment-models/laboratory-pricing.md) · [Coverage editions and clinical example](payment-models/coverage-editions.md) |
+| Medicare Advantage and Part D | Computes a CY2025 community continuing-enrollee Part C risk factor from the two raw scores, and a local monthly payment component from an approved bid. Part D methods allocate covered standard fills across four parties, apply manufacturer discount phase-ins and settle the annual risk corridor for ordinary and participating demonstration plans. [MA risk adjustment](payment-models/advantage-risk.md) · [Part D](payment-models/drug-benefit.md) |
+| Medicaid federal participation | Matches an eligible paid expenditure using all 56 FY2025 regular FMAP rows and applicable adjustments. Applies the separate 90% federal match for qualifying family planning. Territorial caps require separate evidence. [Matching and beneficiary amounts](payment-models/federal-match.md) |
+| Medicaid drug payment and rebates | Calculates California retail pharmacy payment using July 23, 2025 NADAC, applicable state and federal caps, dispensing fee and submitted prices. Separately computes quarterly statutory unit rebates from evidenced manufacturer prices, including the 2024 AMP-cap transition. [California claim](payment-models/pharmacy-claim.md) · [Quarterly rebates](payment-models/drug-rebate.md) |
+| Medicaid payment oversight | Reviews a rate-reduction SPA against the comparative-payment, expenditure and public-process requirements. Computes a managed-care medical loss ratio with credibility adjustments, with remittance depending on the contract. [SPA access analysis](payment-models/access-review.md) · [Managed-care loss ratio](payment-models/medical-loss.md) |
+
+### Earlier claim and review cases
 
 | Decision | Executable result and boundary |
 |---|---|
@@ -35,8 +47,11 @@ python3 scripts/rule_history.py --service 2025-01-15 --as-of 2024-08-01 --audien
 python3 scripts/provision.py '42 CFR 447.272'
 python3 scripts/policy_inventory.py list --program Medicaid --status indexed-only --limit 5
 python3 scripts/policy_inventory.py summary
+python3 scripts/policy_inventory.py jurisdictions --jurisdiction Iowa
 ```
 
 ## Scope remaining
 
-The scoped index contains 3,931 federal section records. The inventory marks a section partially modeled when it has an identified provision-level implementation. It also contains 16,808 SPA and 711 waiver directory records, some with no attached text. A fee-table row can supply a price once coverage and billing conditions are known. A state directory record can identify a document for acquisition. Neither establishes that an entire policy has been formalized. The four-layer audit gives the remaining work by authority. [Source coverage](PAYMENT-SOURCE-COVERAGE.md) · [Machine-readable links](policy-links.json)
+The original section index contains 3,931 federal records for this scope. A separate edition-specific inventory covers the two complete GovInfo statutory compilations and the 3,669 section nodes of the 2025 annual CFR in scope. [Complete federal text inventory and edition differences](FEDERAL-CORPUS.md)
+
+The inventory marks a section partially modeled when it has an identified provision-level implementation. It also contains 16,808 SPA and 711 waiver directory records, some with no attached text. A fee-table row can supply a price once coverage and billing conditions are known. A state directory record can identify a document for acquisition. Neither establishes that an entire policy has been formalized. The four-layer audit gives the remaining work by authority. [Source coverage](PAYMENT-SOURCE-COVERAGE.md) · [Machine-readable links](policy-links.json)

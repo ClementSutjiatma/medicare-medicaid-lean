@@ -1,0 +1,87 @@
+[
+  {
+    "id": "govinfo-ssa-18",
+    "url": "https://www.govinfo.gov/bulkdata/COMPS/COMPS-8768.xml",
+    "sha256": "e6b7e4a40579c4a7813c99a6ab5df25dc36878b80fc76139e6275ae25ef65b64",
+    "edition": "Social Security Act, Title XVIII, GovInfo USLM XML, COMPS-8768",
+    "issuer": "GovInfo / Office of the Legislative Counsel",
+    "role": "statutory source collection",
+    "pinpoint": "USLM title and its identified sections and subdivisions.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  },
+  {
+    "id": "govinfo-ssa-19",
+    "url": "https://www.govinfo.gov/bulkdata/COMPS/COMPS-8765.xml",
+    "sha256": "b378c42b9e79255a14f862fefd000ab845c96c21decc3aa4929bc1bb1eb70dde",
+    "edition": "Social Security Act, Title XIX, GovInfo USLM XML, COMPS-8765",
+    "issuer": "GovInfo / Office of the Legislative Counsel",
+    "role": "statutory source collection",
+    "pinpoint": "USLM title and its identified sections and subdivisions.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  },
+  {
+    "id": "govinfo-cfr42-2025-vol2",
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-42/CFR-2025-title42-vol2.xml",
+    "sha256": "6e343d2b0fbb7812c6d137f22b152b47cc03eab30073af25e991ac6370de7185",
+    "edition": "2025 annual Title 42 CFR, volume 2, revised October 1",
+    "issuer": "GovInfo / Office of the Federal Register",
+    "role": "regulatory source collection",
+    "pinpoint": "Annual edition, all section elements in published parts 400 through 456.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  },
+  {
+    "id": "govinfo-cfr42-2025-vol3",
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-42/CFR-2025-title42-vol3.xml",
+    "sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "edition": "2025 annual Title 42 CFR, volume 3, revised October 1",
+    "issuer": "GovInfo / Office of the Federal Register",
+    "role": "regulatory source collection",
+    "pinpoint": "Annual edition, all section elements in published parts 400 through 456.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  },
+  {
+    "id": "govinfo-cfr42-2025-vol4",
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-42/CFR-2025-title42-vol4.xml",
+    "sha256": "4cf41a8e31c0078dd51b6cbbad7ebb23adbc7ccb3adda4f3c2ad8e234837340e",
+    "edition": "2025 annual Title 42 CFR, volume 4, revised October 1",
+    "issuer": "GovInfo / Office of the Federal Register",
+    "role": "regulatory source collection",
+    "pinpoint": "Annual edition, all section elements in published parts 400 through 456.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  }
+]

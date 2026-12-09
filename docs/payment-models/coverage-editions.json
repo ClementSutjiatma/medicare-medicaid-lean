@@ -1,0 +1,208 @@
+{
+  "sources": [
+    {
+      "id": "mcd-20261129-ncd",
+      "url": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/ncd.zip",
+      "sha256": "0d5c20c1011249183e5bafbe3b4df922e61686ba8fecb72183dec3eb9416123c",
+      "edition": "CMS NCD export, data as of November 29, 2026",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "coverage determination database",
+      "pinpoint": "Nested ncd_csv.zip, ncd_trkg.csv and data dictionary. Local records use the corresponding contractor cross-reference.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+      },
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1966-01-01",
+      "reviewed_until": "2026-11-30",
+      "window_note": "Source is a retrospective export. Applicable service days must also satisfy the individual document/version dates. Reviewed history ends at the snapshot date. Unavailable editions require independent evidence."
+    },
+    {
+      "id": "mcd-20261129-lcd",
+      "url": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/all_lcd.zip",
+      "sha256": "b9a38b2153c6a9177395b7ea08dd7862b87da4a80915785476d2cd7aadb94d9c",
+      "edition": "CMS LCD export, data as of November 29, 2026",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "coverage determination database",
+      "pinpoint": "Nested all_lcd_csv.zip, lcd.csv and data dictionary. Local records use the corresponding contractor cross-reference.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+      },
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1966-01-01",
+      "reviewed_until": "2026-11-30",
+      "window_note": "Source is a retrospective export. Applicable service days must also satisfy the individual document/version dates. Reviewed history ends at the snapshot date. Unavailable editions require independent evidence."
+    },
+    {
+      "id": "mcd-20261129-article",
+      "url": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/all_article.zip",
+      "sha256": "930a540ffa5c3f84abbf60f17292b8d066aec24fad44d93bf5c8ef3326ca25ad",
+      "edition": "CMS article export, data as of November 29, 2026",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "coverage determination database",
+      "pinpoint": "Nested all_article_csv.zip, article.csv and data dictionary. Local records use the corresponding contractor cross-reference.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+      },
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1966-01-01",
+      "reviewed_until": "2026-11-30",
+      "window_note": "Source is a retrospective export. Applicable service days must also satisfy the individual document/version dates. Reviewed history ends at the snapshot date. Unavailable editions require independent evidence."
+    },
+    {
+      "id": "acupuncture-r10128ncd",
+      "url": "https://www.cms.gov/files/document/r10128NCD.pdf",
+      "sha256": "631b07622356e49092706c8346c60bf62cabdba33d9a726f9770a5d9da9f2e43",
+      "edition": "CMS Transmittal 10128, CR 11755, Pub. 100-03",
+      "issuer": "CMS",
+      "role": "national coverage determination",
+      "pinpoint": "Manual \u00a7\u00a730.3 and 30.3.3: covered exception, qualifications and session limits.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+      },
+      "effective_from": "2020-01-21",
+      "effective_until": null,
+      "reviewed_from": "2020-01-21",
+      "reviewed_until": "2026-11-30",
+      "window_note": "Service-day effective date of the NCD. Release date and implementation dates are distinct."
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-mcd-ncd-edition",
+      "families": [
+        "Medicare"
+      ],
+      "title": "CMS NCD exported version eligibility",
+      "lean": "Rules.CoverageEdition.route",
+      "requirements": [
+        {
+          "source": "mcd-20261129-ncd",
+          "event": "service"
+        }
+      ],
+      "scope": "Version routing for a specific document in this CMS release. A local decision or article additionally needs the linked CMS contractor. This method cannot infer an individual coverage or payment determination from a category alone. Use scripts/mcd_review.py for verified records.",
+      "inputs": [
+        "edition_start",
+        "boundary",
+        "final_status",
+        "jurisdiction",
+        "coverage_level"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    },
+    {
+      "id": "medicare-mcd-lcd-edition",
+      "families": [
+        "Medicare"
+      ],
+      "title": "CMS LCD exported version eligibility",
+      "lean": "Rules.CoverageEdition.route",
+      "requirements": [
+        {
+          "source": "mcd-20261129-lcd",
+          "event": "service"
+        }
+      ],
+      "scope": "Version routing for a specific document in this CMS release. A local decision or article additionally needs the linked CMS contractor. This method cannot infer an individual coverage or payment determination from a category alone. Use scripts/mcd_review.py for verified records.",
+      "inputs": [
+        "edition_start",
+        "boundary",
+        "final_status",
+        "jurisdiction",
+        "coverage_level"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    },
+    {
+      "id": "medicare-mcd-article-edition",
+      "families": [
+        "Medicare"
+      ],
+      "title": "CMS ARTICLE exported version eligibility",
+      "lean": "Rules.CoverageEdition.route",
+      "requirements": [
+        {
+          "source": "mcd-20261129-article",
+          "event": "service"
+        }
+      ],
+      "scope": "Version routing for a specific document in this CMS release. A local decision or article additionally needs the linked CMS contractor. This method cannot infer an individual coverage or payment determination from a category alone. Use scripts/mcd_review.py for verified records.",
+      "inputs": [
+        "edition_start",
+        "boundary",
+        "final_status",
+        "jurisdiction",
+        "coverage_level"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    },
+    {
+      "id": "medicare-acupuncture-national",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Acupuncture national exception for chronic lower back pain",
+      "lean": "Rules.CoverageEdition.visit",
+      "requirements": [
+        {
+          "source": "mcd-20261129-ncd",
+          "event": "service"
+        },
+        {
+          "source": "acupuncture-r10128ncd",
+          "event": "service"
+        }
+      ],
+      "scope": "NCD 30.3 read together with 30.3.3 for Original Medicare. The clinical diagnosis, provider qualifications, progression and audited counts are external evidence. Determines national coverage only; patient financial liability and fee pricing need separate rules.",
+      "inputs": [
+        "course_start",
+        "pain_weeks",
+        "systemic_cause",
+        "surgery_related",
+        "pregnancy_related",
+        "provider",
+        "state_authorized",
+        "qualifying_degree",
+        "unrestricted_license",
+        "proper_supervision",
+        "prior_annual",
+        "prior_initial",
+        "prior_additional",
+        "course",
+        "response"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    }
+  ]
+}

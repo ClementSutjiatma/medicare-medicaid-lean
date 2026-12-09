@@ -8,7 +8,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from policy_inventory import catalog
+from policy_inventory import catalog, jurisdiction_summary
 from payment_review import corroboration, read_registry
 
 
@@ -23,6 +23,16 @@ class Inventory(unittest.TestCase):
         self.assertEqual(reports[0]["first_affected_service"], "2024-03-01")
         self.assertIsNone(reports[0]["configuration_change_date"])
         self.assertFalse(reports[0]["individual_claim_identified"])
+
+    def test_state_directory_and_payment_model_coverage(self):
+        places = jurisdiction_summary(catalog())
+        self.assertEqual(len(places), 56)
+        self.assertEqual(sum(r["amendment_listings"] for r in places), 16808)
+        self.assertEqual(sum(r["waiver_listings"] for r in places), 711)
+        by_state = {r["jurisdiction"]: r for r in places}
+        self.assertIn("ia-md-schedule-qmb", by_state["Iowa"]["state_specific_methods"])
+        self.assertGreater(by_state["U.S. Virgin Islands"]["amendment_listings"], 0)
+        self.assertEqual(by_state["Guam"]["state_specific_methods"], [])
 
     def test_text_and_scoped_model_are_distinct(self):
         wanted = {"42 CFR 447.272", "SSA § 1860D-02", "42 CFR 400.200"}

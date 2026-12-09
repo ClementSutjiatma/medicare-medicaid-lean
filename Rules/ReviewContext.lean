@@ -45,7 +45,20 @@ def admitAndPrepare (context method : String) (facts : List String) : IO (List S
           selected := some row
   let some spec := selected | throw <| IO.userError "Unknown payment method."
   let mut required := []
-  for link in ← jsonValue (spec.getObjValAs? (Array Json) "requirements") do
+  let mut links ← jsonValue (spec.getObjValAs? (Array Json) "requirements")
+  if let .ok rawSeries := spec.getObjVal? "source_series" then
+    for series in ← jsonValue rawSeries.getArr? do
+      let event ← field series "event"
+      let service ← day (← field events event)
+      let mut candidates : List String := []
+      for id in ← jsonValue (series.getObjValAs? (List String) "editions") do
+        let some source := sources.get? id | throw <| IO.userError "Missing release record."
+        let start ← day (← field source "reviewed_from")
+        let stop ← day (← field source "reviewed_until")
+        if start ≤ service && service < stop then candidates := id :: candidates
+      let [id] := candidates | throw <| IO.userError "Unresolved release series for that event."
+      links := links.push (Json.mkObj [("source", toJson id), ("event", toJson event)])
+  for link in links do
     let some source := sources.get? (← field link "source")
       | throw <| IO.userError "Missing required source edition."
     let eDay : EventDay := ⟨← day (← field events (← field link "event"))⟩
@@ -66,6 +79,10 @@ def admitAndPrepare (context method : String) (facts : List String) : IO (List S
     let value ← field events key
     let _ ← day value
     prefixArgs := prefixArgs ++ value.splitOn "-"
+  let needsCutoff ← match spec.getObjVal? "lean_access_cutoff_argument" with
+    | .ok value => jsonValue (fromJson? (α := Bool) value)
+    | .error _ => pure false
+  if needsCutoff then prefixArgs := prefixArgs ++ [← field query "as_of"]
   return method :: (prefixArgs ++ facts)
 
 end Rules.ReviewContext

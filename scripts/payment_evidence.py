@@ -8,11 +8,13 @@ from datetime import datetime, timezone
 import hashlib
 import json
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
+from urllib.parse import unquote, urlparse
 
-from payment_review import read_registry
+from payment_review import ROOT, read_registry
 from rule_history import load_series
 
 
@@ -23,7 +25,7 @@ def verify(path, expected):
         raise ValueError(f"Expected SHA-256 {expected}, received {actual}")
 
 
-def capture(source, directory, offline):
+def capture(source, directory, offline, downloads=None):
     digest = source["sha256"]
     final_path = directory / digest
     receipt = {"source": source["id"], "sha256": digest, "url": source["url"],
@@ -34,15 +36,27 @@ def capture(source, directory, offline):
         with tempfile.NamedTemporaryFile(dir=directory, delete=False) as temp:
             temporary_path = Path(temp.name)
         try:
-            run = subprocess.run(["curl", "--fail", "--silent", "--show-error", "--location",
-                                  "--proto", "=https", "--proto-redir", "=https",
-                                  "--max-time", "180", "--retry", "2", "--output", str(temporary_path),
-                                  "--write-out", "%{url_effective}", source["url"]],
-                                 check=True, capture_output=True, text=True)
-            receipt["retrieved_url"] = run.stdout
+            filename = unquote(Path(urlparse(source["url"]).path).name)
+            supplied = downloads / filename if downloads else None
+            if supplied and supplied.is_file():
+                shutil.copyfile(supplied, temporary_path)
+                receipt["imported_filename"] = filename
+            elif source.get("license_url"):
+                page = source.get("publisher_download_page") or source["license_url"]
+                raise ValueError(f"Download {filename} from {page}, then rerun with --from-downloads DIRECTORY.")
+            else:
+                run = subprocess.run(["curl", "--fail", "--silent", "--show-error", "--location",
+                                      "--proto", "=https", "--proto-redir", "=https",
+                                      "--max-time", "180", "--retry", "2", "--output", str(temporary_path),
+                                      "--write-out", "%{url_effective}", source["url"]],
+                                     check=True, capture_output=True, text=True)
+                receipt["retrieved_url"] = run.stdout
             verify(temporary_path, digest)
             temporary_path.replace(final_path)
-            receipt["acquired_at_utc"] = datetime.now(timezone.utc).isoformat()
+            if "imported_filename" in receipt:
+                receipt["imported_at_utc"] = datetime.now(timezone.utc).isoformat()
+            else:
+                receipt["acquired_at_utc"] = datetime.now(timezone.utc).isoformat()
         finally:
             temporary_path.unlink(missing_ok=True)
     receipt["observed_at_utc"] = datetime.now(timezone.utc).isoformat()
@@ -54,7 +68,10 @@ def main():
     parser.add_argument("directory", type=Path)
     parser.add_argument("--method", help="Only fetch the sources required by this method")
     parser.add_argument("--offline", action="store_true", help="Verify existing files and record observation")
+    parser.add_argument("--from-downloads", type=Path, help="Import publisher-named files after verifying their registered checksums")
     args = parser.parse_args()
+    if args.from_downloads and not args.from_downloads.is_dir():
+        parser.error("--from-downloads requires an existing directory")
     sources, methods = read_registry()
     if args.method and args.method not in methods:
         parser.error("Unknown payment method")
@@ -63,16 +80,22 @@ def main():
         if proposal["id"] in sources:
             parser.error("Historical proposal ID collides with a payment source")
         sources[proposal["id"]] = proposal
+        for collection in json.loads((ROOT / "docs/source-collections.json").read_text()):
+            if collection["id"] in sources:
+                parser.error(f"Duplicate source collection {collection['id']}")
+            sources[collection["id"]] = collection
     ids = set(sources)
     if args.method:
         method = methods[args.method]
         ids = {r["source"] for r in method["requirements"]} | set(method.get("validation_sources", []))
+        for series in method.get("source_series", []):
+            ids.update(series["editions"])
     args.directory.mkdir(parents=True, exist_ok=True)
     errors = 0
     with (args.directory / "receipts.jsonl").open("a") as log:
         for key in sorted(ids):
             try:
-                row = capture(sources[key], args.directory, args.offline)
+                row = capture(sources[key], args.directory, args.offline, args.from_downloads)
             except (OSError, ValueError, subprocess.CalledProcessError) as error:
                 row = {"source": key, "url": sources[key]["url"], "error": str(error),
                        "checked_at_utc": datetime.now(timezone.utc).isoformat()}

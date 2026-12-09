@@ -1,0 +1,40 @@
+{
+  "series": "mpfs-2025-conversion-factor",
+  "scope": "Standard, non-anesthesia Medicare Physician Fee Schedule conversion factor. January 2025 is the reviewed service window.",
+  "reviewed_from": "2025-01-01",
+  "reviewed_until": "2025-02-01",
+  "proposed": {
+    "id": "mpfs-2025-proposed",
+    "edition": "CMS-1807-P, CY 2025 PFS proposed rule, 89 FR 61596",
+    "issuer": "Centers for Medicare & Medicaid Services, HHS",
+    "role": "proposed_rule",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2024-07-31/pdf/2024-14828.pdf",
+    "sha256": "d3aaf15f15f9f9c053fa4ff84f6ad01314ca118276500917ff46d71e8c336843",
+    "bytes": 69024540,
+    "pinpoint": "89 FR 61599, I.C, estimate of the CY 2025 PFS conversion factor (PDF p. 4)",
+    "target_from": "2025-01-01",
+    "target_until": "2026-01-01",
+    "effective_from": null,
+    "effective_until": null,
+    "factor_usd_1e4_per_rvu": 323562,
+    "edition_public_by": {
+      "date": "2024-07-31",
+      "evidence": "Published July 31 in the Federal Register. GPO records July 31 for both issuance and repository ingest of this issue edition.",
+      "url": "https://www.govinfo.gov/metadata/granule/FR-2024-07-31/2024-14828/mods.xml"
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project downloaded and hashed this PDF and checked page 61599 on December 9, 2026."
+    }
+  },
+  "final": {
+    "payment_source_id": "mpfs-2025-final",
+    "payment_source_file": "physician-fee.json",
+    "factor_usd_1e4_per_rvu": 323465,
+    "edition_public_by": {
+      "date": "2024-12-09",
+      "evidence": "Published December 9 in the Federal Register. GPO records repository ingest on December 7 and issuance on December 9. December 9 is the evidenced public bound used here.",
+      "url": "https://www.govinfo.gov/metadata/granule/FR-2024-12-09/2024-25382/mods.xml"
+    }
+  }
+}

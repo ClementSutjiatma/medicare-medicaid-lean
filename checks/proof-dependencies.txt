@@ -22,3 +22,20 @@
 'Rules.PhysicianFee.iowa_payment_bounds' depends on axioms: [propext, Quot.sound]
 'Rules.InpatientPayment.unit_wage_restores_standard_amount' depends on axioms: [propext, Quot.sound]
 'Rules.InpatientPayment.pneumonia_without_cc_case' does not depend on any axioms
+'Rules.SourceTime.unknown_access_withheld' depends on axioms: [propext]
+'Rules.SourceTime.future_access_withheld' depends on axioms: [propext]
+'Rules.SourceTime.packet_requires_each_edition' depends on axioms: [propext, Quot.sound]
+'Rules.PlanPayments.no_local_savings' depends on axioms: [propext, Quot.sound]
+'Rules.PlanPayments.drug_allocation_balances' depends on axioms: [propext, Quot.sound]
+'Rules.PlanPayments.out_of_pocket_stops' depends on axioms: [propext, Quot.sound]
+'Rules.PlanPayments.cms_reinsurance_example' does not depend on any axioms
+'Rules.MedicaidRateReview.hospital_group_witness' does not depend on any axioms
+'Rules.MedicaidRateReview.rate_range_witness' does not depend on any axioms
+'Rules.LocalCoverage.national_precedes_local' does not depend on any axioms
+'Rules.LocalCoverage.palmetto_lab_witness' does not depend on any axioms
+'Rules.MedicareClaim.payment_conservation' depends on axioms: [propext, Quot.sound]
+'Rules.MedicareClaim.assigned_lab_cost_sharing_zero' does not depend on any axioms
+'Rules.PublishedFee.published_fee_shares' depends on axioms: [propext]
+'Rules.Demonstration.past_ninety_is_too_early' depends on axioms: [propext, Quot.sound]
+'Rules.Demonstration.positive_day_within_ninety' depends on axioms: [propext, Quot.sound]
+'Rules.SkilledNursing.unknown_facts_require_review' depends on axioms: [propext, Quot.sound]

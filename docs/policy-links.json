@@ -1,0 +1,204 @@
+{
+  "sections": {
+    "SSA § 1902": [
+      {
+        "method": "qmb-crossover",
+        "scope": "§1902(n) QMB payment and balance protection under the selected Iowa instrument"
+      },
+      {
+        "method": "ia-medicaid-qmb-99213",
+        "scope": "§1902(n) protection applied to the January 2025 Iowa professional line"
+      }
+    ],
+    "SSA § 1848": [
+      {
+        "method": "medicare-ia-99213",
+        "scope": "Assigned professional fee and standard shares for one Iowa code and historical release"
+      },
+      {
+        "method": "medicare-pfs-published-2025-jan",
+        "scope": "January 2025 published participating physician price for an unmodified line."
+      }
+    ],
+    "42 CFR 410.152": [
+      {
+        "method": "medicare-ia-99213",
+        "scope": "Assigned professional fee and standard shares for one Iowa code and historical release"
+      },
+      {
+        "method": "medicare-pfs-published-2025-jan",
+        "scope": "Ordinary assigned professional line after the deductible is met."
+      }
+    ],
+    "SSA § 1886": [
+      {
+        "method": "medicare-ipps-operating-fy2025",
+        "scope": "DRG-weighted national operating base for three selected groups"
+      }
+    ],
+    "42 CFR 412.64": [
+      {
+        "method": "medicare-ipps-operating-fy2025",
+        "scope": "DRG-weighted national operating base for three selected groups"
+      }
+    ],
+    "SSA § 1854": [
+      {
+        "method": "ma-local-rebate",
+        "scope": "Ordinary local-plan rebate; qualifying new-plan exception"
+      }
+    ],
+    "42 CFR 422.264": [
+      {
+        "method": "ma-local-rebate",
+        "scope": "Ordinary local-plan rebate; qualifying new-plan exception"
+      }
+    ],
+    "42 CFR 422.266": [
+      {
+        "method": "ma-local-rebate",
+        "scope": "Ordinary local-plan rebate; qualifying new-plan exception"
+      }
+    ],
+    "SSA § 1860D-02": [
+      {
+        "method": "part-d-standard-nonapplicable",
+        "scope": "CY2025 non-LIS defined-standard claim, deductible-through-catastrophic allocation"
+      }
+    ],
+    "SSA § 1860D-15": [
+      {
+        "method": "part-d-reinsurance",
+        "scope": "CY2025 reinsurance DIR allocation and net settlement"
+      }
+    ],
+    "SSA § 1833": [
+      {
+        "method": "medicare-g0328-2024q4",
+        "scope": "Assigned independent-lab G0328 screening, permitted test, frequency and gross payment"
+      },
+      {
+        "method": "medicare-palmetto-vitamin-d",
+        "scope": "Alabama local coverage/assigned lab test slice; national determination precedence"
+      }
+    ],
+    "SSA § 1834": [
+      {
+        "method": "medicare-g0328-2024q4",
+        "scope": "Assigned independent-lab G0328 screening, permitted test, frequency and gross payment"
+      }
+    ],
+    "42 CFR 410.37": [
+      {
+        "method": "medicare-g0328-2024q4",
+        "scope": "Assigned independent-lab G0328 screening, permitted test, frequency and gross payment"
+      }
+    ],
+    "42 CFR 405.1060": [
+      {
+        "method": "medicare-palmetto-vitamin-d",
+        "scope": "Alabama local coverage/assigned lab test slice; national determination precedence"
+      }
+    ],
+    "42 CFR 447.272": [
+      {
+        "method": "medicaid-inpatient-hospital-upl",
+        "scope": "Ownership-group aggregate, exclusion of DSH and exempt facilities"
+      }
+    ],
+    "42 CFR 438.4": [
+      {
+        "method": "medicaid-capitation-rate-range",
+        "scope": "Selected initial capitation range width, endpoint and documentation conditions"
+      }
+    ],
+    "SSA § 1861": [
+      {
+        "method": "medicare-snf-ordinary-transfer",
+        "scope": "Subsection (i), ordinary post-hospital extended-care timing."
+      }
+    ],
+    "42 CFR 409.30": [
+      {
+        "method": "medicare-snf-ordinary-transfer",
+        "scope": "Ordinary three inpatient days and skilled care initiated on transfer within 30 days."
+      }
+    ],
+    "42 CFR 447.56": [
+      {
+        "method": "sc-medicaid-short-term-psychiatric",
+        "scope": "Selected cost-sharing exemption for a child enrolled under §435.118."
+      }
+    ]
+  },
+  "jurisdictions": {
+    "ia-medicaid-ffs-99213": "Iowa",
+    "ia-medicaid-qmb-99213": "Iowa",
+    "qmb-crossover": "Iowa",
+    "medicare-ia-99213": "Iowa",
+    "medicare-palmetto-vitamin-d": "Alabama",
+    "sc-medicaid-short-term-psychiatric": "South Carolina",
+    "ca-calaim-prerelease-90d": "California"
+  },
+  "source_layers": {
+    "sc-24-0015-short-term-psych": "state-materials",
+    "sc-june-2024-psych-admission": "state-materials",
+    "sc-202410-psychiatric-manual": "state-materials",
+    "sc-202410-hospital-covered-days": "state-materials",
+    "us-2024-costsharing-child-435118": "federal-rules",
+    "ma1854-rebate": "statutes",
+    "ma264-2025": "federal-rules",
+    "ma266-2025": "federal-rules",
+    "ira11201": "statutes",
+    "partd-final-redesign": "operational",
+    "partd-final-parameters": "operational",
+    "ia-physician-plan-5a": "state-materials",
+    "ia-20250108-physician-coverage": "state-materials",
+    "ia-20250108-physician-payment": "state-materials",
+    "ia-202501-physician-fees": "state-materials",
+    "ia-20240705-all-provider-manual": "state-materials",
+    "ia-office-site-factor": "state-materials",
+    "ia-qmb-plan-supplement": "state-materials",
+    "us-1396a-n-2024": "statutes",
+    "ia-2024-em-rate-error": "state-materials",
+    "cms-children-esrd-2024": "operational",
+    "us-1396a-n-2017": "statutes",
+    "ia-spa-17-004-qmb": "state-materials",
+    "usc-2024-1395l-labs": "statutes",
+    "usc-2024-1395m-fobt": "statutes",
+    "cfr-2024-41037-fobt": "federal-rules",
+    "cms-ncd2103-r12299": "operational",
+    "cms-fobt-order-r176": "operational",
+    "cms-cpm18-r12299": "operational",
+    "cms-clfs-2024q4-g0328": "federal-rules",
+    "usc-2024-906-assignment": "statutes",
+    "omb-fy24-medicare-sequester": "federal-rules",
+    "presidential-fy24-sequester": "federal-rules",
+    "crs-r48880-20260501": "operational",
+    "cms-ipps-fy25-ifc-1ab": "federal-rules",
+    "cms-ipps-fy25-corrected-weights": "federal-rules",
+    "cms-ipps-fy25-ifc-wages": "federal-rules",
+    "us-42cfr-447-272-2024": "federal-rules",
+    "us-42cfr-438-4-2024": "federal-rules",
+    "palmetto-l39391-v6": "operational",
+    "palmetto-a59170-v5": "operational",
+    "clfs-2024-q1-82306": "federal-rules",
+    "us-1395l-lab-2024": "statutes",
+    "cfr-405-1060-national-coverage": "federal-rules",
+    "snf-bp-10002-ch8": "operational",
+    "snf-40930-2024": "federal-rules",
+    "snf-1395x-2024": "statutes",
+    "usc-2024-1315-exp": "statutes",
+    "ca-calaim-2021-extension": "state-materials",
+    "ca-calaim-reentry-20230126": "state-materials",
+    "ca-calaim-reentry-20240306": "state-materials",
+    "ca-calaim-reentry-20241002": "state-materials",
+    "ca-calaim-2024-inyo": "state-materials",
+    "ca-calaim-accept-20230224": "state-materials",
+    "mpfs-2025-final": "federal-rules",
+    "mpfs-2025-jan-rvu": "federal-rules",
+    "mpfs-2025-jan-prices": "federal-rules",
+    "mpfs-basis-usc-2024": "statutes",
+    "mpfs-partb-410152-2024": "federal-rules"
+  }
+}

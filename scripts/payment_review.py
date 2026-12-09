@@ -105,6 +105,26 @@ def select(method, sources, events, as_of, audience="reviewer"):
             "sources_without_a_reviewed_interval_for_event": outside, "basis": basis}
 
 
+def corroboration(method, sources, as_of, audience):
+    """Show separately linked retrospective material accessible to this audience."""
+    cutoff = civil_day(as_of)
+    if audience not in ("reviewer", "public"):
+        raise ValueError("Choose the reviewer or public evidence record")
+    records = []
+    for key in method.get("validation_sources", []):
+        source = sources[key]
+        known = source[audience + "_by"]
+        if known is None or civil_day(known["date"]) > cutoff:
+            continue
+        record = {k: source[k] for k in ("id", "edition", "issuer", "role", "url", "pinpoint", "sha256")}
+        record["available_by"] = known
+        if "reported_history" in source:
+            record["reported_history"] = source["reported_history"]
+        records.append(record)
+    return {"method": method["id"], "audience": audience, "knowledge_cutoff": as_of,
+            "available_validation_sources": records}
+
+
 def legacy_inventory():
     urls = json.loads((ROOT / "docs/sources.json").read_text())
     manifest = json.loads((ROOT / "docs/manifest.json").read_text())
@@ -137,7 +157,7 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("list", help="List modeled methods, families and registered case dates")
     sub.add_parser("legacy", help="Export historical source inventory with unassessed dates")
-    for command in ("review", "replay", "crossover", "calculate"):
+    for command in ("review", "replay", "crossover", "calculate", "corroboration"):
         p = sub.add_parser(command)
         p.add_argument("--as-of", required=True, help="Latest evidenced source access allowed (YYYY-MM-DD)")
         p.add_argument("--audience", choices=("reviewer", "public"), default="reviewer")
@@ -166,6 +186,9 @@ def main():
     name = "qmb-crossover" if args.command == "crossover" else args.method
     if name not in methods:
         raise ValueError(f"Unknown method {name}")
+    if args.command == "corroboration":
+        print(json.dumps(corroboration(methods[name], sources, args.as_of, args.audience), indent=2))
+        return 0
     if args.command in ("review", "calculate"):
         events = parse_events(args.event)
     elif args.command == "crossover":
@@ -197,9 +220,8 @@ def main():
             fields = methods[name]["inputs"]
             if set(fields) != set(facts):
                 raise ValueError("Supply exactly these inputs: " + ", ".join(fields))
-            cmd = ["lake", "env", "lean", "--run", "PaymentMain.lean", name]
-            if name == "qmb-crossover":
-                cmd.extend(events["service"].split("-"))
+            context = json.dumps({"as_of": args.as_of, "events": events, "audience": args.audience})
+            cmd = ["lake", "env", "lean", "--run", "PaymentMain.lean", "review-context", context, name]
             cmd.extend(str(facts[field]) for field in fields)
             run = subprocess.run(cmd, cwd=ROOT, stdout=subprocess.PIPE, text=True, check=True)
             result["calculations"].append({"case": label, "inputs": facts, "lean_output": run.stdout.strip()})

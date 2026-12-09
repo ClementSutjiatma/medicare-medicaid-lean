@@ -13,6 +13,7 @@ import sys
 import tempfile
 
 from payment_review import read_registry
+from rule_history import load_series
 
 
 def verify(path, expected):
@@ -57,6 +58,11 @@ def main():
     sources, methods = read_registry()
     if args.method and args.method not in methods:
         parser.error("Unknown payment method")
+    if not args.method:
+        proposal = load_series()["proposed"]
+        if proposal["id"] in sources:
+            parser.error("Historical proposal ID collides with a payment source")
+        sources[proposal["id"]] = proposal
     ids = set(sources)
     if args.method:
         method = methods[args.method]

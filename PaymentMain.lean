@@ -1,11 +1,21 @@
+import Rules.ClaimsPublishedFeeCLI
+import Rules.ClaimsDemonstrationCLI
+import Rules.ClaimsNursingCLI
+import Rules.ClaimsStateInpatientCLI
+import Rules.ClaimsLocalCLI
+import Rules.ClaimsMedicaidCLI
+import Rules.ClaimsPlanCLI
+import Rules.ClaimsRateCLI
+import Rules.ClaimsMedicareCLI
+import Rules.ReviewContext
 import Rules.Crossover
 import Rules.FederalCare
 import Rules.StatePrograms
 import Rules.InpatientPayment
 import Rules.PhysicianFee
 
-/-! Evaluate payment arithmetic on supplied facts. The Python review command checks
-dated source dependencies before calling this executable. -/
+/-! Evaluate payment arithmetic on supplied facts. The historical review entry point checks
+dated source dependencies in Lean before running a method. -/
 open Rules
 
 private def printQmb (y m d : Nat) (line : Crossover.Line) : IO Unit := do
@@ -37,8 +47,17 @@ private def resources : String → IO FederalCare.AlternateResources
   | "pending" => pure .otherPayerOrPending
   | _ => throw <| IO.userError "Choose no-other-payer, medicaid-paid or pending."
 
-def main (args : List String) : IO Unit := do
+private def calculate (args : List String) : IO Unit := do
   match args with
+  | "ia-medicaid-ffs-99213" :: _ | "ia-medicaid-qmb-99213" :: _ => runMedicaidClaim args
+  | "medicare-pfs-published-2025-jan" :: _ => runPublishedFee args
+  | "ca-calaim-prerelease-90d" :: _ => runDemonstration args
+  | "medicare-snf-ordinary-transfer" :: _ => runSkilledNursing args
+  | "sc-medicaid-short-term-psychiatric" :: _ => runStateInpatient args
+  | "medicare-palmetto-vitamin-d" :: _ => runLocalCoverage args
+  | "ma-local-rebate" :: _ | "part-d-standard-nonapplicable" :: _ | "part-d-reinsurance" :: _ => runPlanClaim args
+  | "medicaid-inpatient-hospital-upl" :: _ | "medicaid-capitation-rate-range" :: _ => runRateReview args
+  | "medicare-g0328-2024q4" :: _ => runMedicareClaim args
   | ["qmb-crossover", y, m, d, a, p, s, fee] =>
     let f ← if fee == "unknown" then pure none else some <$> natural fee
     let line := { Crossover.sample with
@@ -78,3 +97,11 @@ def main (args : List String) : IO Unit := do
     let ledger := StatePrograms.waCaresPayment (← natural balance) (← natural approved)
     IO.println s!"Provider payment and remaining beneficiary balance (cents): {repr ledger}"
   | _ => throw <| IO.userError "List supported payment methods and inputs with python3 scripts/payment_review.py list."
+
+/-- The review entry point binds economic calculations to the event and source
+editions named by the registry. Bare arithmetic calls retain their original API. -/
+def main (args : List String) : IO Unit := do
+  match args with
+  | "review-context" :: context :: method :: inputs =>
+    calculate (← Rules.ReviewContext.admitAndPrepare context method inputs)
+  | _ => calculate args

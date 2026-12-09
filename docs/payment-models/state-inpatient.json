@@ -1,0 +1,166 @@
+{
+  "sources": [
+    {
+      "id": "sc-24-0015-short-term-psych",
+      "edition": "CMS-approved SC SPA 24-0015, Attachment 4.19-A, effective July 1, 2024",
+      "issuer": "South Carolina Department of Health and Human Services and Centers for Medicare & Medicaid Services",
+      "role": "approved_state_plan",
+      "pinpoint": "Approval letter and Attachment 4.19-A printed pp. 1 (I.C.1.b), 3 (items 8-10), 17 (2.B). $800 per member per day, possible facility adjustments, exclusion from special outlier/transfer/readmission rules.",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/SC-24-0015.pdf",
+      "sha256": "7810cb3f3572821403ba96955a5dc5823197754efdbfcaf1c604cb41d2fdf51e",
+      "effective_from": "2024-07-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "State plan approved December 19 with July 1 effective date. Both service endpoints are limited to October-December 2024 for this reconstruction; no legal ending date asserted.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed public file was retrieved during the project review. The printed issuance, approval or effective date does not establish the first availability of these exact bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project reviewer downloaded and hashed the cited official edition and inspected the indicated passages on December 9, 2026."
+      },
+      "approved_on": "2024-12-19"
+    },
+    {
+      "id": "sc-june-2024-psych-admission",
+      "edition": "June 24, 2024 provider bulletin, inpatient psychiatric rate change",
+      "issuer": "South Carolina Department of Health and Human Services",
+      "role": "state_provider_bulletin",
+      "pinpoint": "Inpatient Psychiatric Hospitals, p. 2: date of admission selects DRG or per diem for the entire stay. General hospital units and MCO arrangements addressed.",
+      "url": "https://www.scdhhs.gov/sites/dhhs/files/2024-6-24-Inpt-Psych-PRTF.pdf",
+      "sha256": "33eaec5f5417481dd7d348d85b5ce50c9c0b3e8a0ff424916fcd1875591f4e23",
+      "effective_from": "2024-07-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The rate transition applies to admissions on or after July 1. The printed June 24 issue date and under-review quarter have separate meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed public file was retrieved during the project review. The printed issuance, approval or effective date does not establish the first availability of these exact bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project reviewer downloaded and hashed the cited official edition and inspected the indicated passages on December 9, 2026."
+      }
+    },
+    {
+      "id": "sc-202410-psychiatric-manual",
+      "edition": "Psychiatric Hospital Services Provider Manual, October 1, 2024, Part II",
+      "issuer": "South Carolina Department of Health and Human Services",
+      "role": "provider_manual",
+      "pinpoint": "Part II pp. 48-52 (QIO, certification of need, population and admission criteria), 67-68 (prior authorization and review), 82 (per diem, FFS and MCO).",
+      "url": "https://provider.scdhhs.gov/internet/pdf/manuals/Psychiatric/Manual.pdf",
+      "sha256": "868265fffca07ddf173c486fdd8ea48db7d0d384f388b7214ea4e2de915de454",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "PDF cover gives October 1, 2024 for the edition. Applicable provisions were reviewed only for the final calendar quarter of 2024. Original legal start and supersession are unverified.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed public file was retrieved during the project review. The printed issuance, approval or effective date does not establish the first availability of these exact bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project reviewer downloaded and hashed the cited official edition and inspected the indicated passages on December 9, 2026."
+      }
+    },
+    {
+      "id": "sc-202410-hospital-covered-days",
+      "edition": "Hospital Services Provider Manual, October 1, 2024 cover",
+      "issuer": "South Carolina Department of Health and Human Services",
+      "role": "provider_manual",
+      "pinpoint": "Printed pp. 8-10, inpatient hospital population, covered days and admission/discharge criteria. Covered days in full-day units at midnight; exclude discharge day.",
+      "url": "https://www.scdhhs.gov/sites/dhhs/files/documents/Hospital%20Services%20Provider%20Manual.pdf",
+      "sha256": "fb9ed5b5d6618bca93fa755d3702021644b4f9c6f8111ed7abd35056e65e18d8",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The cited PDF cover identifies October 1, 2024. This is a bounded review of the general inpatient day-count rule and the service-specific manual. The date of original implementation is unknown.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed public file was retrieved during the project review. The printed issuance, approval or effective date does not establish the first availability of these exact bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project reviewer downloaded and hashed the cited official edition and inspected the indicated passages on December 9, 2026."
+      }
+    },
+    {
+      "id": "us-2024-costsharing-child-435118",
+      "edition": "42 CFR 447.56, October 1, 2024 annual edition",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "federal_regulation",
+      "pinpoint": "42 CFR 447.56(a)(1)(i), children age 1 through 17 eligible under 42 CFR 435.118 exempt from premiums and cost sharing.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/pdf/CFR-2024-title42-vol4-sec447-56.pdf",
+      "sha256": "1430014f59493f4c255807da90b0a1f733ab02646bedfbff21b30b0a3ff78b93",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The October 2024 annual edition supports the child exemption for the reviewed quarter. The model requires verified membership in the specified eligibility group.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed public file was retrieved during the project review. The printed issuance, approval or effective date does not establish the first availability of these exact bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project reviewer downloaded and hashed the cited official edition and inspected the indicated passages on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "sc-medicaid-short-term-psychiatric",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "South Carolina FFS inpatient per diem, contracted freestanding short-term psychiatric hospital",
+      "lean": "Rules.StateInpatient.shortTermPsychiatric",
+      "requirements": [
+        {
+          "source": "sc-24-0015-short-term-psych",
+          "event": "admission"
+        },
+        {
+          "source": "sc-june-2024-psych-admission",
+          "event": "admission"
+        },
+        {
+          "source": "sc-202410-psychiatric-manual",
+          "event": "admission"
+        },
+        {
+          "source": "sc-202410-hospital-covered-days",
+          "event": "discharge"
+        },
+        {
+          "source": "sc-202410-psychiatric-manual",
+          "event": "discharge"
+        },
+        {
+          "source": "us-2024-costsharing-child-435118",
+          "event": "discharge"
+        }
+      ],
+      "scope": "Covered ordinary nonemergency stay in an in-state contracted freestanding short-term psychiatric hospital. Verified child FFS enrollment under 42 CFR 435.118 and age 1 through 17 throughout the stay, authorized continuous days, all billing checks passed, zero TPL and facility-specific adjustments. October-December 2024. Includes the admission day and excludes discharge. Facility claim in cents; separate professional or supplemental payments are outside the calculation.",
+      "lean_date_arguments": [
+        "admission",
+        "discharge"
+      ],
+      "inputs": [
+        "coverage",
+        "age_years",
+        "hospital_type",
+        "certified_need",
+        "authorized_from",
+        "authorized_through",
+        "billed_days",
+        "ordinary_claim"
+      ]
+    }
+  ]
+}

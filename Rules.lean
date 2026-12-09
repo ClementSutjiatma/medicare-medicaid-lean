@@ -11,3 +11,13 @@ import Rules.StatePrograms
 import Rules.FederalCare
 import Rules.PhysicianFee
 import Rules.InpatientPayment
+import Rules.SourceTime
+import Rules.PlanPayments
+import Rules.MedicareClaim
+import Rules.MedicaidRateReview
+import Rules.MedicaidClaim
+import Rules.LocalCoverage
+import Rules.PublishedFee
+import Rules.Demonstration
+import Rules.SkilledNursing
+import Rules.StateInpatient

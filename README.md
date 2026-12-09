@@ -2,6 +2,8 @@
 
 This repository implements selected payment rules across eight U.S. public coverage and care families in Lean 4.19.0, with a broader Medicare and Medicaid research inventory. It pairs the executable definitions with a larger collection of public source documents covering the federal programs and all 50 states. The source snapshot was assembled December 9, 2026. Each historical rule and table retains its own edition.
 
+The [Medicare and Medicaid workflow guide](docs/MEDICARE-MEDICAID-WORKFLOWS.md) covers 16 historical review methods, beginning with an Iowa crossover that computes both payer amounts on the same service date. Across the eight families the registry contains 23 methods. The guide distinguishes full claim examples, conditional payment components, and checks of individual coverage or rate requirements.
+
 ## Start here
 
 Run these commands from this directory with the pinned Lean toolchain installed. Lean uses only its standard library. All examples and proofs build without access to the source-document ZIPs.
@@ -22,6 +24,8 @@ With Python 3.11+ and the pinned Lean toolchain, run these commands from the rep
 
 ```sh
 lake build
+python3 scripts/payment_review.py replay ia-medicaid-qmb-99213 --as-of 2026-12-09
+python3 scripts/payment_review.py replay medicare-g0328-2024q4 --as-of 2026-12-09
 python3 scripts/payment_review.py replay qmb-crossover --as-of 2026-12-09
 python3 scripts/payment_review.py crossover --service 2017-07-01 --as-of 2026-12-09 \
   --approved 12000 --medicare 9600 --coinsurance 2400 --medicaid-fee 10500
@@ -33,8 +37,8 @@ Amounts supplied to the crossover command are in whole cents. Omit `--medicaid-f
 
 | Program family | Payment methods implemented in this review |
 |---|---|
-| Medicare | Iowa Part B professional fee for 99213 in January 2025, FY2025 inpatient operating base for three pneumonia MS-DRGs, and the Medicare side of the QMB crossover. [Physician fee](docs/payment-models/physician-fee.md) · [Inpatient payment](docs/payment-models/inpatient.md) |
-| Medicaid | Iowa’s 2017 QMB crossover method for selected Medicaid-covered professional services. The original federal matching and claims-timeliness models are listed below. [Crossover](docs/payment-models/crossover.md) |
+| Medicare | Parts A and B facility, physician, lab, and post-acute decisions, a local MA rebate, and two Part D determinations. [Medicare and Medicaid workflows](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
+| Medicaid | Iowa outpatient and QMB claims, a South Carolina inpatient claim, hospital UPL and capitation range checks, and a California §1115 expenditure window. [Workflow assumptions and examples](docs/MEDICARE-MEDICAID-WORKFLOWS.md) |
 | CHIP | Additional permissible whole-cent family charge under the separate CHIP cumulative cap. [CHIP method](docs/payment-models/state-programs.md) |
 | Basic Health Program | Federal enrollee-month rate component in 2015 and funding at the poverty threshold for a specified 2026 cohort. [BHP methods](docs/payment-models/state-programs.md) |
 | Military Health System and TRICARE | TRICARE secondary benefit for an ordinary purchased service covered by both Medicare and TRICARE. [Coordination method](docs/payment-models/federal-care.md) |
@@ -42,7 +46,7 @@ Amounts supplied to the crossover command are in whole cents. Omit `--medicaid-f
 | Indian Health Service and tribal programs | Authorized outpatient Purchased/Referred Care payment hierarchy, participating tribal programs and the same-item Medicaid payment rule. [Indian health method](docs/payment-models/federal-care.md) |
 | Independent state, territorial and local programs | Washington WA Cares provider payment from a beneficiary’s remaining full 2026 lifetime benefit. [Washington method](docs/payment-models/state-programs.md) |
 
-Each method is scoped to the named jurisdiction, population, service, dated sources and inputs. For example, the Iowa physician fee and the Iowa crossover represent different years. The repo provides no supported joint service window for chaining those two particular editions. The [four-layer source audit](docs/PAYMENT-SOURCE-COVERAGE.md) maps statutes, regulations, state instruments and manuals or coverage determinations against the implemented methods and remaining gaps.
+Each method specifies jurisdiction, population, service, dated sources and inputs. The January 2025 Iowa pathway uses overlapping Medicare and Medicaid editions. The 2017 draft comparison has its own service window. [Four-layer source audit](docs/PAYMENT-SOURCE-COVERAGE.md)
 
 ### Historical source selection
 
@@ -55,7 +59,7 @@ Every new payment method declares its required source editions and the event tha
 | `public_by`, `reviewer_by` | Dated evidence that the version was accessible by that day to the public or the project reviewer. An observation gives an upper bound on first access. |
 | `sha256` | Digest of the exact source file. The evidence downloader separately records acquisition and verification timestamps. |
 
-For the July 1 Iowa service, a reviewer cutoff of October 13, 2017 returns `unresolved` (exit 3) because the evidence does not establish that reviewer's access then. Holding the service date fixed and advancing the cutoff to December 9, 2026 returns the reconstructed payment. Unknown dates remain unknown. A source with unestablished access at cutoff contributes no title, text, rates or results through the review command. The public-audience option uses separately evidenced public availability. This is an edition selector for the declared method. A blinded discovery evaluation also needs a separately frozen model, objective and case set.
+For the July 1 Iowa service, a reviewer cutoff of October 13, 2017 returns `unresolved` (exit 3) because the evidence does not establish that reviewer's access then. Holding the service date fixed and advancing the cutoff to December 9, 2026 returns the reconstructed payment. Unknown dates remain unknown. The review command withholds a required edition with unestablished access and suppresses the calculation. Lean repeats the eligibility check before evaluating the selected method. The corroboration command can separately retrieve later reports at a chosen audience cutoff. The public-audience option uses separately evidenced public availability. This is an edition selector for the declared method. A blinded discovery evaluation also needs a separately frozen model, objective and case set.
 
 ```sh
 python3 scripts/payment_review.py review qmb-crossover --event service=2017-07-01 --as-of 2017-10-13
@@ -66,7 +70,7 @@ python3 scripts/payment_review.py calculate chip-family-cost-sharing --as-of 202
 
 `list` displays required inputs, relevant dates and runnable examples for every new method. `review` checks editions. `replay` and `calculate` apply that same check before invoking Lean on example or supplied facts. Amounts retain the units named in each result, including fractional cents before a disbursement rule has applied. Successful packets identify the Lean definition, toolchain, source hashes and a digest of the model and registry files. Rates supplied by the caller still require evidence for a real claim.
 
-With curl installed, `python3 scripts/payment_evidence.py /path/to/archive` captures and checks the registered official files. Use `--method qmb-crossover` for just the first case and `--offline` to verify saved bytes. Preserve the archive if the publisher later replaces a file. The new source receipts distinguish a fresh download from a later observation of a cached copy. `python3 scripts/payment_review.py legacy` exports the original manifest with unassessed legal and access dates for each item. Existing Lean modules remain directly callable under their original edition assumptions.
+With curl installed, `python3 scripts/payment_evidence.py /path/to/archive` captures and checks the registered official files and the separately indexed historical PFS proposal. Use `--method qmb-crossover` for just the first case and `--offline` to verify saved bytes. Preserve the archive if the publisher later replaces a file. The new source receipts distinguish a fresh download from a later observation of a cached copy. `python3 scripts/payment_review.py legacy` exports the original manifest with unassessed legal and access dates for each item. Existing Lean modules remain directly callable under their original edition assumptions.
 
 ## Executable coverage
 

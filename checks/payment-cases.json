@@ -148,5 +148,263 @@
         "wage_index_10000": 10000
       }
     }
+  },
+  "ma-local-rebate": {
+    "events": {
+      "plan_month": "2025-10-01"
+    },
+    "examples": {
+      "risk-adjusted bid below benchmark": {
+        "risk_adjusted_bid": 90000,
+        "risk_adjusted_benchmark": 100000,
+        "rating_half_stars": 9,
+        "qualifying_new": "no"
+      }
+    }
+  },
+  "part-d-standard-nonapplicable": {
+    "events": {
+      "fill": "2025-05-01"
+    },
+    "examples": {
+      "one fill crossing deductible and catastrophic thresholds": {
+        "prior_gross_cents": 58000,
+        "fill_cents": 570000
+      }
+    }
+  },
+  "part-d-reinsurance": {
+    "events": {
+      "benefit_year_day": "2025-12-31"
+    },
+    "examples": {
+      "CMS worked example with illustrative 71-dollar advance": {
+        "allowed_applicable": 50000,
+        "allowed_other": 20000,
+        "catastrophic_applicable": 40000,
+        "catastrophic_other": 5000,
+        "total_dir": 21000,
+        "prospective_paid": 7100
+      }
+    }
+  },
+  "medicare-g0328-2024q4": {
+    "events": {
+      "service": "2024-11-01"
+    },
+    "examples": {
+      "lower billed charge": {
+        "age": 68,
+        "order": "written-attending",
+        "prior": "2023-11",
+        "assay": "qualifying",
+        "route": "assigned-independent",
+        "charge": 1800
+      },
+      "annual fee caps a higher charge": {
+        "age": 68,
+        "order": "written-attending",
+        "prior": "2023-11",
+        "assay": "qualifying",
+        "route": "assigned-independent",
+        "charge": 2500
+      }
+    }
+  },
+  "medicaid-inpatient-hospital-upl": {
+    "events": {
+      "demonstration_as_of": "2024-10-01"
+    },
+    "examples": {
+      "private ownership class at its aggregate limit": {
+        "ownership": "private",
+        "cohort_complete": "yes",
+        "medicare_principles_limit": 20000,
+        "providers": "A:private:included:12000:0,B:private:included:8000:0,C:local:included:70000:0"
+      }
+    }
+  },
+  "medicaid-capitation-rate-range": {
+    "events": {
+      "rating_period_start": "2024-10-01"
+    },
+    "examples": {
+      "upper endpoint, documentation confirmed": {
+        "lower": 10000,
+        "upper": 10500,
+        "selected": 10500,
+        "bound_methods_justified": "yes",
+        "both_bounds_certified": "yes",
+        "criteria_documented": "yes",
+        "permitted_criteria": "yes",
+        "selection_documented_before_start": "yes",
+        "disclosures_posted_before_contract": "yes"
+      }
+    }
+  },
+  "ia-medicaid-ffs-99213": {
+    "events": {
+      "service": "2025-01-15"
+    },
+    "examples": {
+      "minor, Medicaid primary": {
+        "coverage_from": 20250101,
+        "coverage_through": 20250131,
+        "coverage_program": "medicaid-only",
+        "age_years": 17,
+        "place_of_service": 11,
+        "enrolled_md": "yes",
+        "necessary_visit": "yes",
+        "billing_clear": "yes",
+        "coordination_clear": "yes",
+        "charge_cents": 10000
+      },
+      "missing documentation": {
+        "coverage_from": 20250101,
+        "coverage_through": 20250131,
+        "coverage_program": "medicaid-only",
+        "age_years": 17,
+        "place_of_service": 11,
+        "enrolled_md": "yes",
+        "necessary_visit": "unknown",
+        "billing_clear": "yes",
+        "coordination_clear": "yes",
+        "charge_cents": 10000
+      }
+    }
+  },
+  "ia-medicaid-qmb-99213": {
+    "events": {
+      "service": "2025-01-15"
+    },
+    "examples": {
+      "full QMB with $50 charge": {
+        "coverage_from": 20250101,
+        "coverage_through": 20250131,
+        "coverage_program": "full-qmb",
+        "age_years": 17,
+        "place_of_service": 11,
+        "enrolled_md": "yes",
+        "necessary_visit": "yes",
+        "billing_clear": "yes",
+        "coordination_clear": "yes",
+        "charge_cents": 5000,
+        "medicare_status": "assigned-deductible-met"
+      },
+      "full QMB at published fee": {
+        "coverage_from": 20250101,
+        "coverage_through": 20250131,
+        "coverage_program": "full-qmb",
+        "age_years": 17,
+        "place_of_service": 11,
+        "enrolled_md": "yes",
+        "necessary_visit": "yes",
+        "billing_clear": "yes",
+        "coordination_clear": "yes",
+        "charge_cents": 10000,
+        "medicare_status": "assigned-deductible-met"
+      }
+    }
+  },
+  "medicare-palmetto-vitamin-d": {
+    "events": {
+      "service": "2024-02-01"
+    },
+    "examples": {
+      "Alabama assigned test": {
+        "contract": "10112",
+        "national_route": "local",
+        "indication": "initial-at-risk-ckd3a",
+        "diagnosis": "N18.31",
+        "order_and_documentation": "yes",
+        "line_prerequisites": "yes",
+        "charge": 4500
+      },
+      "different contractor": {
+        "contract": "other",
+        "national_route": "local",
+        "indication": "initial-at-risk-ckd3a",
+        "diagnosis": "N18.31",
+        "order_and_documentation": "yes",
+        "line_prerequisites": "yes",
+        "charge": 4500
+      }
+    }
+  },
+  "medicare-pfs-published-2025-jan": {
+    "events": {
+      "service": "2025-01-15"
+    },
+    "examples": {
+      "Iowa office, verified price": {
+        "fee_cents": 8340,
+        "charge_cents": 10000,
+        "standard_line": "yes"
+      }
+    }
+  },
+  "ca-calaim-prerelease-90d": {
+    "events": {
+      "service": "2024-10-02"
+    },
+    "examples": {
+      "90 days before forecast release": {
+        "facility": "inyo-adult-jail",
+        "member": "enrolled-pregnant-adult-inmate",
+        "service_class": "reentry-case-management",
+        "provider": "qualified",
+        "expected_release": "2024-12-31"
+      },
+      "91 days before forecast release": {
+        "facility": "inyo-adult-jail",
+        "member": "enrolled-pregnant-adult-inmate",
+        "service_class": "reentry-case-management",
+        "provider": "qualified",
+        "expected_release": "2025-01-01"
+      }
+    }
+  },
+  "medicare-snf-ordinary-transfer": {
+    "events": {
+      "inpatient_admission": "2024-10-28",
+      "hospital_discharge": "2024-10-31",
+      "snf_admission": "2024-11-30"
+    },
+    "examples": {
+      "day 30 transfer": {
+        "ordinary_facts": "yes"
+      },
+      "unknown exception status": {
+        "ordinary_facts": "unknown"
+      }
+    }
+  },
+  "sc-medicaid-short-term-psychiatric": {
+    "events": {
+      "admission": "2024-10-21",
+      "discharge": "2024-10-24"
+    },
+    "examples": {
+      "three authorized inpatient days": {
+        "coverage": "child-ffs-435118",
+        "age_years": 15,
+        "hospital_type": "contracted-short-term",
+        "certified_need": "yes",
+        "authorized_from": 20241021,
+        "authorized_through": 20241023,
+        "billed_days": 3,
+        "ordinary_claim": "yes"
+      },
+      "authorization ends one day early": {
+        "coverage": "child-ffs-435118",
+        "age_years": 15,
+        "hospital_type": "contracted-short-term",
+        "certified_need": "yes",
+        "authorized_from": 20241021,
+        "authorized_through": 20241022,
+        "billed_days": 3,
+        "ordinary_claim": "yes"
+      }
+    }
   }
 }

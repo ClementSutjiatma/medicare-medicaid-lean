@@ -1,0 +1,313 @@
+{
+  "sources": [
+    {
+      "id": "usc-2024-1395l-labs",
+      "edition": "42 U.S.C. § 1395l, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "§ 1395l(a)(1)(D)(i), (b)(3) and (8), (h). Assigned clinical laboratory test amount, charges and deductible exceptions.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395l.pdf",
+      "sha256": "544c020cd855eb7067f8656d8f94ccc0e63125ef961d037e11f000ab3c5c11d9",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The codified edition supplies the historical text for this case. Its compilation year does not establish the enactment or repeal date of the clauses used here.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "usc-2024-1395m-fobt",
+      "edition": "42 U.S.C. § 1395m, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "§ 1395m(d)(1)(A) and (B), (n). Screening FOBT payment basis, statutory frequency and CMS authority to modify preventive services.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395m.pdf",
+      "sha256": "c938787ce4cec72a7a847a4a3a19d1c36ccee35f24b620cde1ed65790080fafc",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The codified edition supplies the historical text for this case. Its compilation year does not establish the enactment or repeal date of the clauses used here.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "cfr-2024-41037-fobt",
+      "edition": "42 CFR § 410.37, October 1, 2024 edition",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "coverage regulation",
+      "pinpoint": "§ 410.37(a)(1), (2) and (5), (b), (c). Purpose, NCD-approved alternative tests, written order, age and interval.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-sec410-37.pdf",
+      "sha256": "aa583d4525c73fac14093a8a8c9e7c97bad44fb2e0379b736eb52d43414416ba",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The October 1 compilation is the applicable 2024 CFR edition. The NCD and transmittal independently verify the January 2023 age change. The whole section has multiple amendments, so its original effective date is left open.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "cms-ncd2103-r12299",
+      "edition": "Medicare NCD Manual, Pub. 100-03, Transmittal 12299, October 12, 2023",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "national coverage determination",
+      "pinpoint": "Chapter 1, Part 4, § 210.3.B.1, colorectal screening FOBTs. Immunoassay, collection instructions, latest covered FOBT, amended age 45.",
+      "url": "https://www.cms.gov/files/document/r12299ncd.pdf",
+      "sha256": "71f2ff80a7f6027f349f00ee827396b5a21ee58af1469cefd60801fcd7c4d165",
+      "effective_from": "2023-01-01",
+      "effective_until": "2026-06-08",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The transmittal specifies January 1, 2023 service dates. The CMS MCD version table for NCD 210.3 shows version 8 starting June 8, 2026. See the version 7 link in the model note. November 13, 2023 is an implementation milestone for revised requirements.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "cms-fobt-order-r176",
+      "edition": "Medicare NCD Manual, Pub. 100-03, Transmittal 176, October 17, 2014",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "coverage implementation instruction",
+      "pinpoint": "CR 8881, p. 2 policy paragraph B and pp. 5–6, manual § 210.3.B.2. Written orders from the attending physician, PA, NP, or CNS.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/downloads/R176NCD.pdf",
+      "sha256": "81732d4362def02c75ef333f1821ba457d35ff7e4c19eef349077f7045ad55c5",
+      "effective_from": "2014-01-27",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "CR 8881 explicitly identifies January 27, 2014 service dates for the amended ordering requirement. The 2024 CFR confirms the same ordering rule.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "cms-cpm18-r12299",
+      "edition": "Medicare Claims Processing Manual, Pub. 100-04, Transmittal 12299, October 12, 2023",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "claims processing and billing instructions",
+      "pinpoint": "Chapter 18 §§ 60.1.1 and 60.2, G0328 cost sharing and billing code for 1–3 simultaneous determinations. CR 13017 directs MACs to implement the revised coverage.",
+      "url": "https://www.cms.gov/files/document/r12299cp.pdf",
+      "sha256": "869b7a6cc3293b89061fa4f199eb14c7e04f6190e9f61bad1dcdccb8e85cf41e",
+      "effective_from": "2023-01-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "CR 13017 applies to January 1, 2023 and later service dates. The October 2023 replacement transmittal gives distinct implementation milestones. The Q4 2024 case follows them.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "cms-clfs-2024q4-g0328",
+      "edition": "2024 Q4 Clinical Laboratory Fee Schedule, 24CLABQ4, version 1",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "national clinical laboratory fee table",
+      "pinpoint": "CLFS 2024 Q4V1.csv, row G0328 with blank modifier, effective date 20240101 and rate 18.05 USD.",
+      "url": "https://www.cms.gov/files/zip/24clabq4.zip",
+      "sha256": "5c3b1afa1a7b4d1a49beda1da7d13a4f01b4ea74c02e579189033ec8e9116a0b",
+      "effective_from": "2024-01-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The January 1 date is printed on the row. The quarterly file supplies the October through December reviewed period. The end of this quarter does not establish repeal of the rate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "usc-2024-906-assignment",
+      "edition": "2 U.S.C. § 906, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "§ 906(d)(1)–(5). Uniform reduction of payments under parts A and B, service date, timing of successive orders and payment in full on assigned Part B claims.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title2/pdf/USCODE-2024-title2-chap20-subchapI-sec906.pdf",
+      "sha256": "c217cb1dc9758c49b739ba3ead79a12896d922b4db6b5f89e7dd53dee1422fec",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The codified edition supplies the historical text for this case. Its compilation year does not establish the enactment or repeal date of the clauses used here.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "omb-fy24-medicare-sequester",
+      "edition": "OMB Report to the Congress on the BBEDCA 251A Sequestration for Fiscal Year 2024, March 13, 2023",
+      "issuer": "Office of Management and Budget",
+      "role": "mandatory sequestration calculation",
+      "pinpoint": "FY 2024 report pp. 3–4 and appendix, uniform 2.0% Medicare reduction. Apply to Part B using 2 U.S.C. § 906(d).",
+      "url": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/03/BBEDCA_Sequestration_Report_and_Letter_3-13-2024.pdf",
+      "sha256": "9377ebf2e4f3309ac4b1e35f26656fa112a15f3fad7ce3108fe9abd6d641fec2",
+      "effective_from": "2024-04-01",
+      "effective_until": "2025-04-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The obligation dated here is the FY 2024 order’s two-percent reduction to individual Medicare payments. Under 2 U.S.C. § 906(d)(1), (3) and (4) its Medicare service period is April 1, 2024 through March 31, 2025. CRS R48880, May 1, 2026, p. 13, documents this chronology.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "presidential-fy24-sequester",
+      "edition": "Sequestration Order for Fiscal Year 2024, 88 FR 16171",
+      "issuer": "President of the United States",
+      "role": "presidential order",
+      "pinpoint": "March 13, 2023 order implementing the OMB March 13 calculation. Medicare service dates are governed by 2 U.S.C. § 906(d).",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-03-16/pdf/2023-05511.pdf",
+      "sha256": "35ec4d519c8bd4c8a1d2b6d8ef6700335c2d08f63a55febe31eb318b33bfaa41",
+      "effective_from": "2024-04-01",
+      "effective_until": "2025-04-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The order addresses FY 2024 budget resources. These bounds identify its Medicare-service application under § 906(d), confirmed in CRS R48880.",
+      "public_by": {
+        "date": "2023-03-16",
+        "evidence": "Published in the March 16, 2023 Federal Register."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "crs-r48880-20260501",
+      "edition": "The Annual Mandatory Spending Sequester Through FY2033, R48880, May 1, 2026",
+      "issuer": "Congressional Research Service",
+      "role": "retrospective Congressional research on order chronology",
+      "pinpoint": "Printed p. 13 (PDF page 17), Medicare, paragraph identifying the FY 2024 service interval and the subsequent FY 2025 interval.",
+      "url": "https://www.congress.gov/crs_external_products/R/PDF/R48880/R48880.4.pdf",
+      "sha256": "a841dac689055511d5d04eaa16d8f2c5b7518f5e04235358667184d14fcba461",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The report retrospectively describes the selected service period. It creates no legal effective dates of its own. The review date limits when this particular confirmation can be used.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The May 1, 2026 report was publicly retrievable in this edition on the review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-g0328-2024q4",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Assigned Original Medicare Part B screening immunoassay FOBT, 2024 Q4",
+      "lean": "Rules.MedicareClaim.screeningClaim",
+      "requirements": [
+        {
+          "source": "usc-2024-1395l-labs",
+          "event": "service"
+        },
+        {
+          "source": "usc-2024-1395m-fobt",
+          "event": "service"
+        },
+        {
+          "source": "cfr-2024-41037-fobt",
+          "event": "service"
+        },
+        {
+          "source": "cms-ncd2103-r12299",
+          "event": "service"
+        },
+        {
+          "source": "cms-fobt-order-r176",
+          "event": "service"
+        },
+        {
+          "source": "cms-cpm18-r12299",
+          "event": "service"
+        },
+        {
+          "source": "cms-clfs-2024q4-g0328",
+          "event": "service"
+        },
+        {
+          "source": "usc-2024-906-assignment",
+          "event": "service"
+        },
+        {
+          "source": "omb-fy24-medicare-sequester",
+          "event": "service"
+        },
+        {
+          "source": "presidential-fy24-sequester",
+          "event": "service"
+        }
+      ],
+      "scope": "Clean single-line G0328, one unit without modifier, selected independent laboratory, Original Medicare Part B primary. Checks age, order, test history, assay and route. Computes allowed and gross Medicare amounts, zero beneficiary responsibility and 2% sequestration. Displays exact net cents when the result is a whole cent. See the accompanying note for the affirmative facts.",
+      "inputs": [
+        "age",
+        "order",
+        "prior",
+        "assay",
+        "route",
+        "charge"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "validation_sources": [
+        "crs-r48880-20260501"
+      ]
+    }
+  ]
+}

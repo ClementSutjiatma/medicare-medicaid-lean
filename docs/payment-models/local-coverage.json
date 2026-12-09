@@ -1,0 +1,156 @@
+{
+  "sources": [
+    {
+      "id": "palmetto-l39391-v6",
+      "edition": "Palmetto GBA LCD L39391, CMS MCD version 6",
+      "issuer": "Palmetto GBA, Medicare Administrative Contractor",
+      "role": "local_coverage_determination",
+      "pinpoint": "Contract 10112, Alabama Part B. Coverage indications, 25-hydroxy assay, documented risk of deficiency with CKD stage III or greater.",
+      "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=39391&ver=6",
+      "sha256": "6f54f4ed40519f63396830aa6465af103d5780b758b92179ccadd4dcc9aa7d58",
+      "effective_from": "2023-07-27",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2024-04-01",
+      "window_note": "MCD revision service window July 27, 2023 through December 31, 2025 inclusive.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved palmetto-l39391-v6.html from the official public URL and verified SHA-256 6f54f4ed40519f63396830aa6465af103d5780b758b92179ccadd4dcc9aa7d58. The observation establishes access by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved palmetto-l39391-v6.html from the official public URL and verified SHA-256 6f54f4ed40519f63396830aa6465af103d5780b758b92179ccadd4dcc9aa7d58. The observation establishes access by this date."
+      }
+    },
+    {
+      "id": "palmetto-a59170-v5",
+      "edition": "Palmetto GBA Article A59170, CMS MCD version 5",
+      "issuer": "Palmetto GBA, Medicare Administrative Contractor",
+      "role": "billing_coding_article",
+      "pinpoint": "Article Guidance (ordering provider, valid diagnosis, documentation) and Group 1 for 82306; N18.31. Contractor 10112.",
+      "url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=59170&ver=5",
+      "sha256": "427272d263e6c4a4a058d9961c20eba17eb73ea403e5126cea236417f2b2ddb0",
+      "effective_from": "2023-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2024-04-01",
+      "window_note": "MCD revision effective October 1, 2023; no revision end listed at inspection.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved palmetto-a59170-v5.html from the official public URL and verified SHA-256 427272d263e6c4a4a058d9961c20eba17eb73ea403e5126cea236417f2b2ddb0. The observation establishes access by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved palmetto-a59170-v5.html from the official public URL and verified SHA-256 427272d263e6c4a4a058d9961c20eba17eb73ea403e5126cea236417f2b2ddb0. The observation establishes access by this date."
+      }
+    },
+    {
+      "id": "clfs-2024-q1-82306",
+      "edition": "CMS 24CLABQ1, revised January 10, 2024",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "fee_schedule",
+      "pinpoint": "24CLABQ1.zip > CLFS 2024 Q1V1.csv; row for 82306, blank modifier, effective 20240101, rate 00029.60.",
+      "url": "https://www.cms.gov/files/zip/24CLABQ1.zip",
+      "sha256": "8ef3052312389309a26d24d78387fe6d5d81f3f50d0dd34fe72b07c5cb891c6f",
+      "effective_from": "2024-01-01",
+      "effective_until": "2024-04-01",
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2024-04-01",
+      "window_note": "CMS identifies this as the Q1 2024 release. Review covers the quarter preceding the April rate file.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved 24CLABQ1.zip from the official public URL and verified SHA-256 8ef3052312389309a26d24d78387fe6d5d81f3f50d0dd34fe72b07c5cb891c6f. The observation establishes access by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved 24CLABQ1.zip from the official public URL and verified SHA-256 8ef3052312389309a26d24d78387fe6d5d81f3f50d0dd34fe72b07c5cb891c6f. The observation establishes access by this date."
+      }
+    },
+    {
+      "id": "us-1395l-lab-2024",
+      "edition": "2024 United States Code, Title 42, §1395l",
+      "issuer": "United States Congress (Office of the Law Revision Counsel compilation)",
+      "role": "federal_statute",
+      "pinpoint": "42 U.S.C. §1395l(a)(1)(D)(i)(II), post-2017 assigned clinical laboratory test subject to §1395m-1.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395l.htm",
+      "sha256": "cd4925506ade41a5a16d6111eeb04efa1df8ae9a2a98fbb64a0bfb198e30f3fb",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2024-04-01",
+      "window_note": "Post-2017 assigned test provision examined for 2024 Q1.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved us-1395l-2024.htm from the official public URL and verified SHA-256 cd4925506ade41a5a16d6111eeb04efa1df8ae9a2a98fbb64a0bfb198e30f3fb. The observation establishes access by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved us-1395l-2024.htm from the official public URL and verified SHA-256 cd4925506ade41a5a16d6111eeb04efa1df8ae9a2a98fbb64a0bfb198e30f3fb. The observation establishes access by this date."
+      }
+    },
+    {
+      "id": "cfr-405-1060-national-coverage",
+      "edition": "42 CFR, Title 42 Volume 2, October 1, 2023 edition, §405.1060",
+      "issuer": "Centers for Medicare & Medicaid Services (GovInfo annual CFR)",
+      "role": "federal_regulation",
+      "pinpoint": "§405.1060(a)(1)–(4), binding national coverage determinations.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol2/pdf/CFR-2023-title42-vol2-sec405-1060.pdf",
+      "sha256": "0639e87b945dee2be34f6aba799863aff4fefe13d5326ce107694bfad78c7914",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2024-04-01",
+      "window_note": "Annual edition reviewed for 2024 Q1. The 2024 edition carries forward the same text and last amendment note (2017).",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved CFR-2023-405-1060.pdf from the official public URL and verified SHA-256 0639e87b945dee2be34f6aba799863aff4fefe13d5326ce107694bfad78c7914. The observation establishes access by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved CFR-2023-405-1060.pdf from the official public URL and verified SHA-256 0639e87b945dee2be34f6aba799863aff4fefe13d5326ce107694bfad78c7914. The observation establishes access by this date."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-palmetto-vitamin-d",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Alabama Part B clinical laboratory assay under Palmetto LCD L39391",
+      "lean": "Rules.LocalCoverage.alabamaInitialAssay",
+      "scope": "Palmetto Alabama Part B contract 10112, one assigned, separately payable initial 82306 test at a qualified independent laboratory. Caller establishes local discretion, a documented at-risk stage 3a CKD indication, matching diagnosis, valid order and remaining billing prerequisites. Amount is before sequestration and claim adjustments.",
+      "requirements": [
+        {
+          "source": "palmetto-l39391-v6",
+          "event": "service"
+        },
+        {
+          "source": "palmetto-a59170-v5",
+          "event": "service"
+        },
+        {
+          "source": "clfs-2024-q1-82306",
+          "event": "service"
+        },
+        {
+          "source": "us-1395l-lab-2024",
+          "event": "service"
+        },
+        {
+          "source": "cfr-405-1060-national-coverage",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "contract",
+        "national_route",
+        "indication",
+        "diagnosis",
+        "order_and_documentation",
+        "line_prerequisites",
+        "charge"
+      ]
+    }
+  ]
+}

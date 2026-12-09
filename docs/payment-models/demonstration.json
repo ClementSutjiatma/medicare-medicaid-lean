@@ -1,0 +1,212 @@
+{
+  "sources": [
+    {
+      "id": "usc-2024-1315-exp",
+      "edition": "42 U.S.C. § 1315, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "enabling statute",
+      "pinpoint": "§ 1315(a)(2)(A), costs of an approved demonstration regarded as expenditures under the state plan to the extent and for the period prescribed by the Secretary.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXI-partA-sec1315.pdf",
+      "sha256": "77eb4a79e9226fda22c82e51bf25d9486dc1a8075195ebad865925595811b67c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2024-10-16",
+      "window_note": "The provision supplies statutory authority. The 2024 compilation year is separate from enactment, and the extent and period of the California authority come from the award.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The specific official PDF was publicly accessible on the review date. No earlier public access date to this edition was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the identified provision or entry and computed the SHA-256 of the linked official PDF."
+      }
+    },
+    {
+      "id": "ca-calaim-2021-extension",
+      "edition": "California CalAIM section 1115 extension award, December 29, 2021",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "base demonstration award",
+      "pinpoint": "Project 11-W-00193/9, five-year extension of the former Medi-Cal 2020 demonstration, award letter and STCs.",
+      "url": "https://www.medicaid.gov/medicaid/section-1115-demonstrations/downloads/ca-calaim-ext-appvl-12292021.pdf",
+      "sha256": "d3f3802042feb0758f96147245894141373ba125ca9f2603cd070ccf7b7155f6",
+      "effective_from": "2022-01-01",
+      "effective_until": "2027-01-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2024-10-16",
+      "window_note": "The first demonstration year of the five-year renewal runs from January 1 to December 31, 2022. The approved term runs through December 31, 2026. The January 2023 amendment supplies pre-release expenditure authority.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The specific official PDF was publicly accessible on the review date. No earlier public access date to this edition was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the identified provision or entry and computed the SHA-256 of the linked official PDF."
+      },
+      "approved_on": "2021-12-29"
+    },
+    {
+      "id": "ca-calaim-reentry-20230126",
+      "edition": "CalAIM reentry amendment, January 26, 2023",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "approved expenditure authority and special terms and conditions",
+      "pinpoint": "Title XIX Expenditure Authority 13. STCs 9.2(a)–(c)(i)(g), 9.3(a)(i), 9.4–9.5 and 9.8–9.9. Attachment W defines pre-release services and qualifying conditions.",
+      "url": "https://www.medicaid.gov/medicaid/section-1115-demonstrations/downloads/ca-calaim-ca1.pdf",
+      "sha256": "1d6239d5070035d216c6f1cbe02fa8e8ba2a1acd93fdf9989c579107f105de04",
+      "effective_from": "2023-01-26",
+      "effective_until": "2027-01-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2024-10-16",
+      "window_note": "The award states the amendment is effective January 26, 2023 for the CalAIM term through December 31, 2026. FFP for service delivery also requires the approved implementation plan and activated facility. Review stops on October 16, 2024 before a subsequent amendment.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The specific official PDF was publicly accessible on the review date. No earlier public access date to this edition was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the identified provision or entry and computed the SHA-256 of the linked official PDF."
+      },
+      "approved_on": "2023-01-26"
+    },
+    {
+      "id": "ca-calaim-reentry-20240306",
+      "edition": "CMS approval of Attachment CC, March 6, 2024",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "approval of reentry implementation plan and consolidated terms",
+      "pinpoint": "March 6 decision, consolidated Title XIX Expenditure Authority 13, STCs 9.2–9.5 and Attachment CC.",
+      "url": "https://www.medicaid.gov/medicaid/section-1115-demonstrations/downloads/ca-calaim-reentry-plan-appvl-03062024.pdf",
+      "sha256": "0919a47ca842d0be66420b5f7ed72ae4e0ebd6a6ade84b2aa64bf3b148f13bc1",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2024-10-16",
+      "window_note": "This approval established the implementation plan. The October 2 approval updates Attachment CC effective October 1. The March approval remains evidence of the required original sign-off.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The specific official PDF was publicly accessible on the review date. No earlier public access date to this edition was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the identified provision or entry and computed the SHA-256 of the linked official PDF."
+      },
+      "approved_on": "2024-03-06"
+    },
+    {
+      "id": "ca-calaim-reentry-20241002",
+      "edition": "CMS approval of updates to Attachment CC, October 2, 2024",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "operative implementation plan",
+      "pinpoint": "Cover letter and Attachment CC introduction, Milestones 1 and 2, and Table B on readiness and go-live procedures.",
+      "url": "https://www.medicaid.gov/medicaid/section-1115-demonstrations/downloads/ca-calaim-reentry-intve-impltn-pln-aprvl-10022024.pdf",
+      "sha256": "f54b151f795125f3dd471ce4594eaa552fd1162d2abb521dddc5570b1025265e",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2024-10-16",
+      "window_note": "The October 2 approval letter encloses the implementation plan expressly effective October 1. This record covers the reviewed service dates preceding the October 16 amendment.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The specific official PDF was publicly accessible on the review date. No earlier public access date to this edition was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the identified provision or entry and computed the SHA-256 of the linked official PDF."
+      },
+      "approved_on": "2024-10-02"
+    },
+    {
+      "id": "ca-calaim-2024-inyo",
+      "edition": "California 2024 CalAIM Demonstration annual monitoring report, DY 20",
+      "issuer": "California Department of Health Care Services, filed with CMS",
+      "role": "state operational evidence of facility rollout",
+      "pinpoint": "PDF pp. 4 and 24, release services implemented in Inyo, Santa Clara and Yuba counties from October 1, 2024. The DHCS facility-status row for Inyo Adult Jail confirms site type.",
+      "url": "https://www.medicaid.gov/media/file/calaim-1115-dy-20-annual-report-03282025.pdf",
+      "sha256": "7616d0d7cbe9c7f54e3b1f927b3067fe5e42fa8d4fa550d3f91fddaccaa9fd99",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2024-10-16",
+      "window_note": "The October 1 date identifies the reported commencement of service delivery. This first-party annual report was prepared retrospectively. It confers no spending authority.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The specific official PDF was publicly accessible on the review date. No earlier public access date to this edition was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the identified provision or entry and computed the SHA-256 of the linked official PDF."
+      }
+    },
+    {
+      "id": "ca-calaim-accept-20230224",
+      "edition": "California acceptance letter for the reentry amendment, February 24, 2023",
+      "issuer": "California Department of Health Care Services",
+      "role": "state acceptance record",
+      "pinpoint": "State acceptance of the reentry amendment, associated STCs and expenditure authorities. The date printed on the letter is February 24.",
+      "url": "https://www.medicaid.gov/medicaid/section-1115-demonstrations/downloads/ca-calaim-accept-ltr-02232023.pdf",
+      "sha256": "e3363025757daa2d290ddcfe31c28b5231136d1ec070506062d7d94ae97db555",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2024-10-16",
+      "window_note": "The state accepted the January 26 award. Acceptance is recorded as a separate event and does not establish the first date on which services were furnished.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The specific official PDF was publicly accessible on the review date. No earlier public access date to this edition was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the identified provision or entry and computed the SHA-256 of the linked official PDF."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ca-calaim-prerelease-90d",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "California CalAIM Title XIX pre-release expenditure window in Inyo adult jail",
+      "lean": "Rules.Demonstration.preRelease",
+      "requirements": [
+        {
+          "source": "usc-2024-1315-exp",
+          "event": "service"
+        },
+        {
+          "source": "ca-calaim-2021-extension",
+          "event": "service"
+        },
+        {
+          "source": "ca-calaim-reentry-20230126",
+          "event": "service"
+        },
+        {
+          "source": "ca-calaim-reentry-20240306",
+          "event": "service"
+        },
+        {
+          "source": "ca-calaim-reentry-20241002",
+          "event": "service"
+        },
+        {
+          "source": "ca-calaim-2024-inyo",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "ca-calaim-accept-20230224"
+      ],
+      "scope": "October 1–15, 2024. Selected initial, stable forecast for an enrolled pregnant adult inmate receiving qualifying reentry case management in the participating Inyo adult jail. Tests the 90-day pre-release expenditure limit, site, population, service, and provider; returns a matchability-window decision. Separate review is required for actual match dollars, broader claiming controls, and beneficiary liability.",
+      "inputs": [
+        "facility",
+        "member",
+        "service_class",
+        "provider",
+        "expected_release"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    }
+  ]
+}

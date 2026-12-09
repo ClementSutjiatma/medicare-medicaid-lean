@@ -71,6 +71,9 @@
         "medicare",
         "coinsurance",
         "medicaid_fee"
+      ],
+      "lean_date_arguments": [
+        "service"
       ]
     }
   ]

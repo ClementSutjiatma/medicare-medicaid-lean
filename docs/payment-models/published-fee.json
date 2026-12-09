@@ -1,0 +1,19 @@
+{
+  "sources": [],
+  "methods": [
+    {
+      "id": "medicare-pfs-published-2025-jan",
+      "families": ["Medicare"],
+      "title": "Published participating physician price by carrier, locality, service and setting",
+      "lean": "Rules.PublishedFee.calculate",
+      "requirements": [
+        {"source": "mpfs-2025-jan-prices", "event": "service"},
+        {"source": "mpfs-2025-jan-rvu", "event": "service"},
+        {"source": "mpfs-basis-usc-2024", "event": "service"},
+        {"source": "mpfs-partb-410152-2024", "event": "service"}
+      ],
+      "scope": "One otherwise covered January 2025 Original Medicare professional line for an enrolled participating physician on assignment, deductible met, blank modifier, standard cost sharing and one unit, without further policy adjustments. For verified CMS prices, use scripts/published_fee.py with the PFREV25A and RVU25A caches and a matching setting indicator. Direct calculate/replay is conditional on a supplied fee and claim facts.",
+      "inputs": ["fee_cents", "charge_cents", "standard_line"]
+    }
+  ]
+}

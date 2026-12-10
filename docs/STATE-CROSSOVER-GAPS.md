@@ -6,6 +6,8 @@ For **December 9, 2026** as both service date and reviewer cutoff, 22 methods in
 
 ## Read the state results
 
+The `method_inventory` fingerprint identifies the exact checkout definitions, links and example files used for the calculation. It lets a reviewer distinguish a change in model coverage from a change in law. Historical knowledge cutoffs apply to the source records, while the method inventory describes the present checkout.
+
 Each entry in `jurisdiction_details` identifies the method, which supplied events it used, the remaining dates it needs, and whether the sources available to the selected audience cover the supplied date. A known service date outside a reviewed interval stays visible even when the processing date is missing. Historical incident methods with no service-date trigger are flagged. They can corroborate an earlier failure but cannot make a present-day service reviewable.
 
 ```sh

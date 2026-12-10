@@ -1,10 +1,20 @@
 """Check source coverage of the Medicare and Medicaid example events in the current registry."""
 import argparse
 from collections import Counter
+import hashlib
 import json
 
 from payment_review import ROOT, civil_day, parse_events, read_registry, select
 from policy_inventory import LINKS, catalog, jurisdiction_summary
+
+
+def checkout_provenance():
+    """Fingerprint today's method definitions and case dates even for an earlier source cutoff."""
+    from statutory_amendment_screen import project_digests
+    files = project_digests()
+    encoded = json.dumps(files, sort_keys=True, separators=(",", ":")).encode()
+    return {"basis": "present_checkout", "sha256": hashlib.sha256(encoded).hexdigest(),
+            "file_count": len(files), "files_sha256": files}
 
 
 def audit(sources, methods, cases, cutoff):
@@ -141,6 +151,9 @@ if __name__ == "__main__":
     sources, methods = read_registry()
     cases = json.loads((ROOT / "checks/payment-cases.json").read_text())
     result = audit(sources, methods, cases, args.as_of)
+    result["method_inventory"] = checkout_provenance()
+    if not args.details:
+        del result["method_inventory"]["files_sha256"]
     if args.crossover_service:
         result["qmb_crossover"] = crossover_reach(sources, methods, args.crossover_service, args.as_of,
                                                   args.crossover_processing, args.crossover_audience,

@@ -174,5 +174,16 @@
     "pdf_sha256": "61bf8ec8cabd716c5cf46b24b1b5c528b46823a74bd1ca8daed0cf03c8d76bce",
     "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2025/11/28/2025-21332.xml",
     "xml_sha256": "b4026237c82954c4af80db588b96dd97136918ff1db16fadf2b6d4fcd683386d"
+  },
+  {
+    "year": 2028,
+    "document": "2026-23741",
+    "citation": "91 FR 75517",
+    "first_page": 75517,
+    "last_page": 75520,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23741.pdf",
+    "pdf_sha256": "7fa924a0e1c7bfbeafce8eef17411a6539e5cdd6f9640996001236b231173ed4",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/11/23/2026-23741.xml",
+    "xml_sha256": "3ceaa2d555779864731cd59ce3b26fe11aa85acf60492819e23ae3eeeab74c9a"
   }
 ]

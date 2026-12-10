@@ -1538,6 +1538,18 @@
       {
         "method": "medicaid-published-annual-fmap",
         "scope": "Section 2105(b) enhanced rate and when printed the increased CHIP percentage; period and program exceptions remain external."
+      },
+      {
+        "method": "medicaid-fmap-utah-fy2018-original-filing",
+        "scope": "§2105(b), published FY2018 Utah enhanced FMAP in the original filing."
+      },
+      {
+        "method": "medicaid-fmap-utah-fy2018-correction-filing",
+        "scope": "§2105(b), published FY2018 Utah enhanced FMAP in the corrected filing."
+      },
+      {
+        "method": "medicaid-fmap-utah-fy2018-correction",
+        "scope": "§2105(b), published FY2018 Utah enhanced FMAP in the published correction."
       }
     ],
     "SSA § 1839": [
@@ -2489,6 +2501,8 @@
     "fmap-annual-fy2026-xml": "federal-rules",
     "fmap-annual-fy2027": "federal-rules",
     "fmap-annual-fy2027-xml": "federal-rules",
+    "fmap-annual-fy2028": "federal-rules",
+    "fmap-annual-fy2028-xml": "federal-rules",
     "fmap-disaster-la-2012": "federal-rules",
     "fmap-disaster-la-2012-xml": "federal-rules",
     "fmap-disaster-az-2024-25": "federal-rules",
@@ -2516,7 +2530,22 @@
     "premium-fr-2027-a": "federal-rules",
     "premium-fr-1994": "federal-rules",
     "premium-1839-2024": "statutes",
-    "fmap-history-reference-correction": "statutes"
+    "fmap-history-reference-correction": "statutes",
+    "fmap-history-hcfa1992-expenditures": "operational",
+    "fmap-history-hcfa-fy1989": "operational",
+    "fmap-history-hcfa-fy1989-upload": "operational",
+    "fmap-history-hcfa-fy1990": "operational",
+    "fmap-history-hcfa-fy1990-upload": "operational",
+    "fmap-history-hcfa-fy1991": "operational",
+    "fmap-history-hcfa-fy1991-upload": "operational",
+    "fmap-territories-cms-fy2011-financial-report": "operational",
+    "fmap-territories-macpac-march2012": "operational",
+    "premium-fr-1974-3933": "federal-rules",
+    "premium-trustees-1974": "operational",
+    "fmap-territories-macpac-2012-release": "operational",
+    "fmap-utah-fy2018-initial-inspection": "federal-rules",
+    "fmap-utah-fy2018-correction-inspection": "federal-rules",
+    "fmap-utah-fy2018-correction": "federal-rules"
   },
   "topics": {
     "qmb_crossover": [

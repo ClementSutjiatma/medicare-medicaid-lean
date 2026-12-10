@@ -17,6 +17,27 @@ def checkout_provenance():
             "file_count": len(files), "files_sha256": files}
 
 
+def source_coverage(details=False):
+    """Describe the checked-out source inventory independently of the case knowledge cutoff."""
+    rows = list(catalog())
+    counts = Counter((r["layer"], r["kind"], r["status"]) for r in rows)
+    fingerprint = hashlib.sha256()
+    for row in rows:
+        fingerprint.update(json.dumps(row, sort_keys=True, separators=(",", ":")).encode() + b"\n")
+    result = {
+        "basis": "present_checkout",
+        "catalog_sha256": fingerprint.hexdigest(),
+        "complete_coverage_established": False,
+        "counts": [{"layer": layer, "kind": kind, "status": status, "records": count}
+                   for (layer, kind, status), count in sorted(counts.items())],
+    }
+    if details:
+        result["federal_sections"] = [r for r in rows if r["kind"] == "indexed-section"]
+        result["jurisdictions"] = jurisdiction_summary(rows)
+        result["operational_manifest"] = [r for r in rows if r["kind"] == "legacy-file" and r["layer"] == "operational"]
+    return result
+
+
 def audit(sources, methods, cases, cutoff):
     civil_day(cutoff)
     rows = []
@@ -142,6 +163,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--as-of", required=True, help="ISO civil date for the retrospective comparison")
     parser.add_argument("--details", action="store_true", help="Show event dates and withheld source counts by method")
+    parser.add_argument("--source-coverage", action="store_true", help="Count the checked-out four-layer source inventory. Add --details for individual federal sections, jurisdiction summaries and operational files.")
     parser.add_argument("--crossover-service", help="Inspect the QMB registry for a specific ISO service date")
     parser.add_argument("--crossover-processing", help="Independent claim-processing date, when known")
     parser.add_argument("--crossover-event", action="append", default=[], metavar="NAME=DATE",
@@ -156,6 +178,8 @@ if __name__ == "__main__":
     result["method_inventory"] = checkout_provenance()
     if not args.details:
         del result["method_inventory"]["files_sha256"]
+    if args.source_coverage:
+        result["source_coverage"] = source_coverage(args.details)
     if args.crossover_service:
         result["qmb_crossover"] = crossover_reach(sources, methods, args.crossover_service, args.as_of,
                                                   args.crossover_processing, args.crossover_audience,

@@ -11,12 +11,30 @@ import unittest
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from extract_historical_fmap import TABLE_HASH, TARGET, audit, extract, render
-from payment_review import published_editions,read_registry,select
+from payment_review import corroboration,published_editions,read_registry,select
 
 HISTORY='medicaid-historical-fmap-aspe'
 MATCH='medicaid-fmap-fy1987-hold-harmless'
 
 class HistoricalFMAP(unittest.TestCase):
+    def test_reported_spending_and_estimates_keep_independent_access_dates(self):
+        sources, methods = read_registry()
+        def reports(day, audience):
+            packet = corroboration(methods[MATCH], sources, day, audience)
+            return {r['id']: r.get('reported_history') for r in packet['available_validation_sources']}
+        key = 'fmap-history-hcfa-fy1990'
+        self.assertNotIn(key, reports('2020-07-04', 'public'))
+        self.assertNotIn(key, reports('2026-12-08', 'reviewer'))
+        public = reports('2020-07-05', 'public')
+        self.assertEqual(public[key]['net_adjusted_federal_share_thousands_usd'], 684430)
+        self.assertEqual(public[key]['computed_total_thousands_usd'], 1211310)
+        self.assertIsNone(public[key]['ordinary_matching_percentage_applied'])
+        self.assertEqual(public['fmap-history-hcfa-fy1989']['basis'], 'budget estimate')
+        self.assertEqual(public['fmap-history-hcfa-fy1989']['net_adjusted_federal_share_thousands_usd'], 680864)
+        review = reports('2026-12-09', 'reviewer')
+        self.assertEqual(review['fmap-history-hcfa1992-expenditures']['amount_in_millions_of_dollars'], 1246)
+        self.assertIsNone(review['fmap-history-hcfa1992-expenditures']['actual_application_of_hold_harmless'])
+
     def test_pinned_series_and_original_tables(self):
         p=Path(os.getenv('PAYMENT_EVIDENCE_DIR',''))/TABLE_HASH
         if not p.is_file(): self.skipTest('requires the pinned HHS compilation')

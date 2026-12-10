@@ -1,3 +1,4 @@
+import Rules.FMAPUtahCLI
 import Rules.PartBPremiumsCLI
 import Rules.FMAPAnnualCLI
 import Rules.TexasCrossoverHistoryCLI
@@ -166,6 +167,8 @@ private def calculate (args : List String) : IO Unit := do
   | "medicaid-published-annual-fmap" :: _ | "medicaid-published-disaster-fmap" :: _ |
     "medicaid-fmap-territory-fy2012-comparison" :: _ | "medicaid-fmap-louisiana-fy2013-revision" :: _ => runFMAPAnnual args
   | "medicare-part-b-standard-monthly-premium" :: _ | "medicare-part-b-published-surcharge" :: _ | "medicare-part-b-premium-letter-comparison" :: _ | "medicare-part-b-immunosuppressive-only-base" :: _ => runPartBPremiums args
+  | "medicaid-fmap-utah-fy2018-original-filing" :: _ | "medicaid-fmap-utah-fy2018-correction-filing" :: _
+    | "medicaid-fmap-utah-fy2018-correction" :: _ => runFMAPUtah args
   | "wi-medicaid-2020-copay-refund" :: _ | "wi-medicaid-2020-copay-limit" :: _ | "wi-badgercare-2020-ed-copay" :: _ => WisconsinCostSharingCLI.run args
   | "medicaid-dsh-imd-published-limit" :: _ | "medicaid-dsh-imd-reported-spending" :: _ => runDSHIMD args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args

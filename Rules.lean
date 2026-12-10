@@ -94,3 +94,4 @@ import Rules.HistoricalFMAP
 import Rules.TexasCrossoverHistory
 import Rules.FMAPAnnual
 import Rules.PartBPremiums
+import Rules.FMAPUtah

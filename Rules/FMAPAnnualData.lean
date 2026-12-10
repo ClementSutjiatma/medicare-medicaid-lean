@@ -898,6 +898,62 @@ WA|5000|6500|-|-|54699|4
 WI|6123|7286|-|-|54699|4
 WV|7425|8198|-|-|54699|4
 WY|5000|6500|-|-|54699|4"
+  | 2028 => "AK|5123|6586|-|-|75519|3
+AL|7281|8097|-|-|75519|3
+AR|7088|7962|-|-|75519|3
+AS|8300|8500|-|*|75519|3
+AZ|6416|7491|-|-|75519|3
+CA|5000|6500|-|-|75519|3
+CO|5000|6500|-|-|75519|3
+CT|5000|6500|-|-|75519|3
+DC|7000|7900|-|***|75519|3
+DE|6393|7475|-|-|75519|3
+FL|5356|6749|-|-|75519|3
+GA|6745|7722|-|-|75519|3
+GU|8300|8500|-|*|75519|3
+HI|5691|6984|-|-|75519|3
+IA|6495|7547|-|-|75519|3
+ID|6877|7814|-|-|75519|3
+IL|5254|6678|-|-|75519|3
+IN|6628|7640|-|-|75519|3
+KS|6378|7465|-|-|75519|3
+KY|7184|8029|-|-|75519|3
+LA|6877|7814|-|-|75519|3
+MA|5000|6500|-|-|75519|3
+MD|5000|6500|-|-|75519|3
+ME|6105|7274|-|-|75519|3
+MI|6575|7603|-|-|75519|3
+MN|5296|6707|-|-|75519|3
+MO|6308|7416|-|-|75519|3
+MP|8300|8500|-|*|75519|3
+MS|7762|8433|-|-|75519|3
+MT|6077|7254|-|-|75519|3
+NC|6475|7533|-|-|75519|3
+ND|5427|6799|-|-|75519|3
+NE|5554|6888|-|-|75519|3
+NH|5000|6500|-|-|75519|3
+NJ|5000|6500|-|-|75519|3
+NM|7146|8002|-|-|75519|3
+NV|5878|7115|-|-|75519|3
+NY|5000|6500|-|-|75519|3
+OH|6536|7575|-|-|75519|3
+OK|6683|7678|-|-|75519|3
+OR|5915|7141|-|-|75519|3
+PA|5722|7005|-|-|75519|3
+PR|5500|6850|-|**|75519|3
+RI|5708|6996|-|-|75519|3
+SC|6945|7862|-|-|75519|3
+SD|5279|6695|-|-|75519|3
+TN|6367|7457|-|-|75519|3
+TX|5886|7120|-|-|75519|3
+UT|6250|7375|-|-|75519|3
+VA|5017|6512|-|-|75520|4
+VI|8300|8500|-|*|75519|3
+VT|5680|6976|-|-|75519|3
+WA|5000|6500|-|-|75520|4
+WI|6145|7302|-|-|75520|4
+WV|7467|8227|-|-|75520|4
+WY|5000|6500|-|-|75520|4"
   | _ => ""
 
 def notes : Nat → List String
@@ -917,6 +973,7 @@ def notes : Nat → List String
   | 2025 => ["* The Consolidated Appropriations Act, 2023 set the FMAP for American Samoa, Guam, Northern Marianas, and Virgin Islands permanently at 83 percent and set the FMAP for Puerto Rico at 76 percent through FY 2027. For purposes of section 1118 of the Social Security Act, the percentage used under titles I, X, XIV, and XVI will be 75 per centum.", "** The values for the District of Columbia in the table were set for the state plan under titles XIX and XXI and for capitation payments and disproportionate share hospital (DSH) allotments under those titles. For other purposes, the percentage for DC is 50.00, unless otherwise specified by law."]
   | 2026 => ["* The Consolidated Appropriations Act, 2023 set the FMAP for American Samoa, Guam, Northern Marianas, and Virgin Islands permanently at 83 percent and set the FMAP for Puerto Rico at 76 percent through Fiscal Year 2027. For purposes of section 1118 of the Act, the percentage used under titles I, X, XIV, and XVI will be 75 per centum for Puerto Rico, the Virgin Islands, and Guam.", "** The values for the District of Columbia (DC) in the table were set for the state plan under titles XIX and XXI and for capitation payments and disproportionate share hospital (DSH) allotments under those titles. For other purposes, the percentage for DC is 50.00, unless otherwise specified by law.", "*** Nebraska received the FMAP for a disaster-recovery FMAP adjustment State."]
   | 2027 => ["* The Consolidated Appropriations Act, 2023 set the FMAP for American Samoa, Guam, the Commonwealth of the Northern Mariana Islands, and Virgin Islands permanently at 83 percent and set the FMAP for Puerto Rico at 76 percent through Fiscal Year 2027. For purposes of section 1118 of the Act, the percentage used under titles I, X, XIV, and XVI will be 75 per centum for Puerto Rico, the Virgin Islands, and Guam.", "** The values for the District of Columbia (DC) in the table were set for the state plan under titles XIX and XXI and for capitation payments and disproportionate share hospital (DSH) allotments under those titles. For other purposes, the percentage for DC is 50.00, unless otherwise specified by law."]
+  | 2028 => ["* The Consolidated Appropriations Act, 2023 set the FMAP for American Samoa, Guam, the Commonwealth of the Northern Mariana Islands, and the Virgin Islands permanently at 83 percent. For purposes of section 1118 of the Act, the percentage used under titles I, X, XIV, and XVI will be 75 per centum for the Virgin Islands and Guam.", "** The Consolidated Appropriations Act, 2023 set the FMAP for Puerto Rico at 76 percent through September 30, 2027. Beginning October 1, 2027, the FMAP for Puerto Rico will be 55 percent under section 1905(b)(2) of the Act. For purposes of section 1118 of the Act, the percentage used under titles I, X, XIV, and XVI will be 75 per centum for Puerto Rico.", "*** The values for the District of Columbia (DC) in the table were set for the state plan under titles XIX and XXI and for capitation payments and disproportionate share hospital (DSH) allotments under those titles. For other purposes, the percentage for DC is 50.00, unless otherwise specified by law."]
   | _ => []
 
 def disasterCells : Nat → String → Bool → Option (Nat × Nat × String)

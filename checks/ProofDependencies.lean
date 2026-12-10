@@ -331,3 +331,6 @@ import Rules
 #print axioms Rules.PartBPremiums.july_1983_boundary
 #print axioms Rules.PartBPremiums.july_1973_letter
 #print axioms Rules.PartBPremiums.dime_benchmark
+#print axioms Rules.FMAPUtah.issued_and_corrected
+#print axioms Rules.FMAPUtah.correction_matches_base_formula
+#print axioms Rules.FMAPUtah.confined_to_utah_fy2018

@@ -119,6 +119,6 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     specs = json.loads((ROOT / "data/fmap/annual-editions.json").read_text())
-    if [s["year"] for s in specs] != list(range(2012, 2028)):
-        raise ValueError("Annual notice set must contain FY2012–2027 once each")
+    if [s["year"] for s in specs] != list(range(2012, 2029)):
+        raise ValueError("Annual notice set must contain FY2012–2028 once each")
     args.output.write_text(render(args.evidence_dir, specs, json.loads((ROOT / "data/fmap/disaster-editions.json").read_text())))

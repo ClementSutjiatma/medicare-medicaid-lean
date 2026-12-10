@@ -737,6 +737,54 @@
       }
     },
     {
+      "id": "fmap-annual-fy2028",
+      "edition": "HHS annual Medicaid FMAP and enhanced FMAP, FY2028",
+      "issuer": "HHS / Federal Register",
+      "role": "annual rate notice",
+      "pinpoint": "91 FR 75517–75520, Table 1 (printed pp.75519–75520). Includes all 56 jurisdictions, both columns and three territorial/DC notes. P.75520 records the earlier November 20 public-inspection filing at 8:45 a.m.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23741.pdf",
+      "sha256": "7fa924a0e1c7bfbeafce8eef17411a6539e5cdd6f9640996001236b231173ed4",
+      "issued_on": "2026-11-23",
+      "effective_from": "2027-10-01",
+      "effective_until": "2028-10-01",
+      "reviewed_from": "2027-10-01",
+      "reviewed_until": "2028-10-01",
+      "window_note": "The notice specifies its federal fiscal-year quarters. Rates are rendered as published, including any expressly labeled adjustments. Separate statutes and subsequent notices can change the applicable share.",
+      "public_by": {
+        "date": "2026-11-23",
+        "evidence": "Published Federal Register issue date for this PDF. The separately filed November 20 public-inspection document is a different rendition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified on December 9, 2026, America/New_York. Receipt preserves UTC acquisition and verification times."
+      },
+      "public_inspection_filed_on": "2026-11-20",
+      "public_inspection_url": "https://public-inspection.federalregister.gov/2026-23741.pdf?1795182310"
+    },
+    {
+      "id": "fmap-annual-fy2028-xml",
+      "edition": "Office of the Federal Register full-text XML, FY2028 FMAP document",
+      "issuer": "HHS / Federal Register",
+      "role": "structured rate-table rendition",
+      "pinpoint": "GPOTABLE with 56 jurisdiction rows, ENT, CHED, and TNOTE elements.",
+      "url": "https://www.federalregister.gov/documents/full_text/xml/2026/11/23/2026-23741.xml",
+      "sha256": "3ceaa2d555779864731cd59ce3b26fe11aa85acf60492819e23ae3eeeab74c9a",
+      "issued_on": "2026-11-23",
+      "effective_from": "2027-10-01",
+      "effective_until": "2028-10-01",
+      "reviewed_from": "2027-10-01",
+      "reviewed_until": "2028-10-01",
+      "window_note": "The XML rendition assists extraction; the PDF is authoritative and every row is corroborated against its printed line. Its current XML delivery date is independent of original issue date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Conservative bound for the exact OFR XML delivery, directly retrieved December 9, 2026, America/New_York."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified on December 9, 2026, America/New_York. Receipt preserves UTC acquisition and verification times."
+      }
+    },
+    {
       "id": "fmap-disaster-la-2012",
       "edition": "HHS supplemental disaster-recovery FMAP, 2010-32054",
       "issuer": "HHS / Federal Register",
@@ -1014,12 +1062,82 @@
         "date": "2026-12-09",
         "evidence": "The project retrieved and hash-verified the official source. The start of the federal fiscal year is independent."
       }
+    },
+    {
+      "id": "fmap-territories-cms-fy2011-financial-report",
+      "edition": "CMS Financial Report for Fiscal Year 2011, publication 954859",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "independent historical corroboration",
+      "url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/CFOReport/Downloads/CFO-Report-2011-.pdf",
+      "sha256": "ddc5773b21ff1f3ded2da51c34d1c34dbaf95ac0d95d3dd5347f6542db6e528c",
+      "issued_on": "2011-11-15",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2011-10-01",
+      "reviewed_until": "2012-10-01",
+      "pinpoint": "Printed p. 8, PDF p. 16, Management’s Discussion and Analysis. The FY2011 report expressly says territorial FMAP changed from 50% to 55% on July 1, 2011. It does not identify the error in the FY2012 Federal Register table.",
+      "window_note": "Optional retrospective corroboration for FY2012. This material does not establish a rule-effective date, the first reviewer’s discovery, or any federal draw.",
+      "public_by": {
+        "date": "2011-11-15",
+        "evidence": "The publication-information page gives November 15, 2011 as the original publication date and directs readers to the CMS annual financial reports."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hash-verified the official publisher PDF on December 9, 2026 America/New_York. The separate receipt uses UTC."
+      }
+    },
+    {
+      "id": "fmap-territories-macpac-march2012",
+      "edition": "March 2012 Report to the Congress on Medicaid and CHIP, MACStats Table 14",
+      "issuer": "Medicaid and CHIP Payment and Access Commission",
+      "role": "independent historical corroboration",
+      "url": "https://www.macpac.gov/wp-content/uploads/2012/03/March-2012-Report-to-Congress-on-Medicaid-and-CHIP.pdf",
+      "sha256": "e4da68f8dcf4b6c8ce9a19f099624e27dd20e6f11124c5dd8cab9597dfa0e221",
+      "issued_on": "2012-03-15",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2011-10-01",
+      "reviewed_until": "2012-10-01",
+      "pinpoint": "Printed pp. 122–123, PDF pp. 140–141, MACStats Table 14. FY2012 territory rows show 55.00% regular and 68.50% enhanced. Notes discuss the statute and cite HHS Federal Register notices generically. They do not expressly identify the discrepancy in 75 FR 69082.",
+      "window_note": "Optional retrospective corroboration for FY2012. This material does not establish a rule-effective date, the first reviewer’s discovery, or any federal draw.",
+      "public_by": {
+        "date": "2012-03-15",
+        "evidence": "MACPAC’s dated March 15, 2012 news release explicitly announces public release of the report that day. Archived release: https://www.macpac.gov/wp-content/uploads/2015/02/March-2012-press-release.pdf",
+        "supporting_evidence_sha256": "3126501294e342310be551a5d98e85e9123866aae468dacb04bbbb7f3f5b3f44"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hash-verified the official publisher PDF on December 9, 2026 America/New_York. The separate receipt uses UTC."
+      }
+    },
+    {
+      "id": "fmap-territories-macpac-2012-release",
+      "edition": "MACPAC release announcing its March 2012 Report to Congress",
+      "issuer": "Medicaid and CHIP Payment and Access Commission",
+      "role": "public_access_witness",
+      "url": "https://www.macpac.gov/wp-content/uploads/2015/02/March-2012-press-release.pdf",
+      "sha256": "3126501294e342310be551a5d98e85e9123866aae468dacb04bbbb7f3f5b3f44",
+      "pinpoint": "March 15 release, opening announcement of the Report to the Congress on Medicaid and CHIP.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2011-10-01",
+      "reviewed_until": "2012-10-01",
+      "issued_on": "2012-03-15",
+      "window_note": "This witness establishes public report availability during the FY2012 analysis. It supplies no new legal effective date.",
+      "public_by": {
+        "date": "2012-03-15",
+        "evidence": "Dated public announcement of release."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The public release PDF was acquired and verified on December 9 Eastern."
+      }
     }
   ],
   "methods": [
     {
       "id": "medicaid-published-annual-fmap",
-      "title": "HHS annual Medicaid and enhanced matching-rate tables, FY2012–FY2027",
+      "title": "HHS annual Medicaid and enhanced matching-rate tables, FY2012–FY2028",
       "lean": "Rules.FMAPAnnual.lookup",
       "families": [
         "Medicaid",
@@ -1053,7 +1171,8 @@
             "fmap-annual-fy2024",
             "fmap-annual-fy2025",
             "fmap-annual-fy2026",
-            "fmap-annual-fy2027"
+            "fmap-annual-fy2027",
+            "fmap-annual-fy2028"
           ]
         }
       ],
@@ -1073,7 +1192,8 @@
         "fmap-annual-fy2024-xml",
         "fmap-annual-fy2025-xml",
         "fmap-annual-fy2026-xml",
-        "fmap-annual-fy2027-xml"
+        "fmap-annual-fy2027-xml",
+        "fmap-annual-fy2028-xml"
       ]
     },
     {
@@ -1211,7 +1331,10 @@
       "validation_sources": [
         "fmap-territories-hhs-letter-2012",
         "fmap-aca-territories-access-metadata",
-        "fmap-aca-reconciliation-territories-access-metadata"
+        "fmap-aca-reconciliation-territories-access-metadata",
+        "fmap-territories-cms-fy2011-financial-report",
+        "fmap-territories-macpac-march2012",
+        "fmap-territories-macpac-2012-release"
       ]
     }
   ]

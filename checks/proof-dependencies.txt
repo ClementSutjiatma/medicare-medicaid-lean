@@ -330,3 +330,6 @@
 'Rules.PartBPremiums.july_1983_boundary' does not depend on any axioms
 'Rules.PartBPremiums.july_1973_letter' does not depend on any axioms
 'Rules.PartBPremiums.dime_benchmark' does not depend on any axioms
+'Rules.FMAPUtah.issued_and_corrected' does not depend on any axioms
+'Rules.FMAPUtah.correction_matches_base_formula' does not depend on any axioms
+'Rules.FMAPUtah.confined_to_utah_fy2018' does not depend on any axioms

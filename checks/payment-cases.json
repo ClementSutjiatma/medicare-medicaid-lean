@@ -10647,5 +10647,44 @@
     "examples": {
       "opening drug-only rate": {}
     }
+  },
+  "medicaid-fmap-utah-fy2018-original-filing": {
+    "events": {
+      "expenditure_date": "2017-10-01"
+    },
+    "examples": {
+      "Utah original filing": {
+        "jurisdiction": "UT"
+      },
+      "Colorado outside the Utah review": {
+        "jurisdiction": "CO"
+      }
+    }
+  },
+  "medicaid-fmap-utah-fy2018-correction-filing": {
+    "events": {
+      "expenditure_date": "2017-10-01"
+    },
+    "examples": {
+      "Utah corrected filing": {
+        "jurisdiction": "UT"
+      },
+      "Colorado outside the Utah review": {
+        "jurisdiction": "CO"
+      }
+    }
+  },
+  "medicaid-fmap-utah-fy2018-correction": {
+    "events": {
+      "expenditure_date": "2017-10-01"
+    },
+    "examples": {
+      "Utah published correction": {
+        "jurisdiction": "UT"
+      },
+      "Colorado outside the Utah review": {
+        "jurisdiction": "CO"
+      }
+    }
   }
 }

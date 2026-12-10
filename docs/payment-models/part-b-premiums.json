@@ -342,6 +342,71 @@
         "date": "2026-12-09",
         "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
       }
+    },
+    {
+      "id": "premium-fr-1974-3933",
+      "sha256": "c712ee41ce23df811b7c56dcc5e7ea25f6cc99979bb1e8ddd8c6878dd337003d",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1974-01-31/pdf/FR-1974-01-31.pdf",
+      "issuer": "Social Security Administration / U.S. Department of Health, Education, and Welfare",
+      "edition": "39 FR 3933, HEW Regulations No. 5, FR Doc. 74-2608",
+      "role": "federal_register",
+      "pinpoint": "Federal Register printed p.3933, PDF p.15, 20 CFR 405.902(a)(1). Table in text gives $5.30 from July 1970 through June 1971, $5.60 from July 1971 through June 1972 and $5.80 from July 1972 through June 1973. The preamble explicitly describes retrospective premium dates.",
+      "public_by": {
+        "date": "1974-01-31",
+        "evidence": "Published and effective on the date stated in this issue. The page separately records filing January 30."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded from the publisher, checked the original documents and verified SHA-256 on December 9, 2026, America/New_York. Exact UTC download and human-readable review evidence is retained."
+      },
+      "effective_from": "1974-01-31",
+      "effective_until": null,
+      "reviewed_from": "1974-01-31",
+      "reviewed_until": "1974-02-01",
+      "window_note": "One-day documentary validation window at publication. The final regulation became effective on January 31, 1974 while it expressly restated rates for earlier months. Those historical months are separately recorded. Use as validation only for the notice comparison.",
+      "signed_on": "1973-12-27",
+      "approved_on": "1974-01-25",
+      "published_on": "1974-01-31",
+      "filed_on": "1974-01-30",
+      "historical_period_described": {
+        "from": "1966-07-01",
+        "until": "1973-07-01"
+      }
+    },
+    {
+      "id": "premium-trustees-1974",
+      "sha256": "dd84df924d077155e17a1c780ebd2ab366417e77ff93c0cfdf5e5c12e78e3096",
+      "url": "https://www.cms.gov/research-statistics-data-and-systems/statistics-trends-and-reports/reportstrustfunds/downloads/tr1974smi.zip",
+      "issuer": "Board of Trustees, Federal Supplementary Medical Insurance Trust Fund / CMS archive",
+      "edition": "1974 Federal Supplementary Medical Insurance Trustees’ report, 93d Congress, H. Doc. 93-315",
+      "role": "congressional_report",
+      "pinpoint": "SMI1974_Scanned.pdf, printed p.3 / PDF p.10, table 1, fiscal-year rows and note 1. Shows $5.60 for FY1972 and, under Phase III stabilization, $5.80 in July 1973, $6.10 in August, $6.30 from September. Reconstructed companion PDF p.11. SSA split scan is paginated differently (PDF p.8).",
+      "public_by": {
+        "date": "1974-12-31",
+        "evidence": "GPO imprint 1974. Transmitted May 31 and ordered printed June 3. Year-end used conservatively for public availability of the print edition; digitization/upload dates are separately unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded from the publisher, checked the original documents and verified SHA-256 on December 9, 2026, America/New_York. Exact UTC download and human-readable review evidence is retained."
+      },
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1966-07-01",
+      "reviewed_until": "1974-07-01",
+      "window_note": "Retrospective observation of covered premium months through June 1974. Validation evidence, without a regulatory effective date of its own. The contemporary print report and later electronic packaging have different time histories.",
+      "transmitted_on": "1974-05-31",
+      "ordered_printed_on": "1974-06-03",
+      "archive_public_access_by": "2026-12-09",
+      "archive_members": [
+        {
+          "filename": "SMI1974_Scanned.pdf",
+          "sha256": "f55bb77da7fe0158c882a29a88b20a4b68a3aba64fe4fe9f44af90868e88aaf0"
+        },
+        {
+          "filename": "SMI1974_Reconstructed_Document.pdf",
+          "sha256": "fdeb036dfd4daef06cb6a206042d711aa59ddd987e93d41711365448c04a6008"
+        }
+      ]
     }
   ],
   "methods": [
@@ -439,7 +504,9 @@
       "source_series": [],
       "validation_sources": [
         "premium-ssa-pre89",
-        "premium-trustees-2000"
+        "premium-trustees-2000",
+        "premium-fr-1974-3933",
+        "premium-trustees-1974"
       ],
       "lean_date_arguments": [
         "coverage_date"

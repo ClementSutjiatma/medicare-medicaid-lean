@@ -1,6 +1,6 @@
 # Medicare and Medicaid payment source coverage
 
-The registry has **244 executable Medicare and Medicaid methods**. A separate inventory exposes the text and structure of complete GovInfo compilations of Titles XVIII and XIX (125 and 55 section nodes) and the 2025 annual edition of 42 CFR parts 400–456 (3,669 section nodes). The original index described below draws on different editions. Counts of indexed sections, directory listings, fee rows and runnable decisions describe different units. [Current workflows](MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal text and edition comparison](FEDERAL-CORPUS.md) [U.S. Code amendment history and original public laws](STATUTORY-HISTORY.md)
+The registry has **247 executable Medicare and Medicaid methods**. A separate inventory exposes the text and structure of complete GovInfo compilations of Titles XVIII and XIX (125 and 55 section nodes) and the 2025 annual edition of 42 CFR parts 400–456 (3,669 section nodes). The original index described below draws on different editions. Counts of indexed sections, directory listings, fee rows and runnable decisions describe different units. [Current workflows](MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal text and edition comparison](FEDERAL-CORPUS.md) [U.S. Code amendment history and original public laws](STATUTORY-HISTORY.md)
 
 | Source layer | Implemented scope | Remaining work |
 |---|---|---|
@@ -49,6 +49,10 @@ The manifest lists five annual 2025 Title 42 XML volumes and one Chapter IV eCFR
 |---|---|---|
 | CMS Internet-Only Manuals 100-02 and 100-04 | The manifest lists 34 files in `benefits/` (Medicare Benefit Policy Manual) and 70 in `claims/` (Medicare Claims Processing Manual). Both counts include the index and chapter-related material such as crosswalks. The separate `stateManual/` collection contains 13 Medicaid manual files. [Manifest](manifest.json) · [Publisher URLs](sources.json) | These files support source investigation. To determine a historical claim, trace the relevant chapter provision, revision or transmittal, applicable service/processing date and controlling authority. The baseline's calendar-year readmission witness compares a CMS data dictionary interpretation with two CFR sections. [Findings](FINDINGS.md) |
 | Medicare NCDs, LCDs and billing/coding articles | `context/MCD-downloads.html` is the CMS Medicare Coverage Database download page. The baseline manifest does not list an NCD/LCD decision dataset or the NCD Manual (100-03) as a separately captured series. [CMS MCD downloads](https://www.cms.gov/medicare-coverage-database/downloads/downloads.aspx) | The baseline has no general decision selector or coverage adjudicator for these materials. Record the covered item, decision ID and version, local contractor jurisdiction where applicable, linked articles, service date and historical access evidence. |
+
+## Downloadable gap audit
+
+Run `python3.11 scripts/payment_gap_audit.py --as-of 2026-12-09 --crossover-service 2026-12-09 --source-coverage --details` to include all 3,931 indexed federal section records with citations, headings, source hashes and any mapped payment methods. The output also lists amendment and waiver counts for each jurisdiction and the baseline operational files. A directory listing can point to an amendment whose one provision has been modeled. The coverage inventory describes this checkout. The dated source-selection results describe the evidence reviewers could use at their chosen cutoff.
 
 ## Reproducing the inventory
 

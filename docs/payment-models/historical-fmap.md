@@ -18,6 +18,16 @@ The difference is **$6,200 per $1 million**. Thirteen states had a lower recalcu
 
 ## Two apparent errors resolved by the original documents
 
+### Florida’s observed expenditure reports
+
+| Florida FY1987 medical assistance, thousands of dollars | Total computable | Federal share in the table |
+|---|---:|---:|
+| February 1988 staff table using Form HCFA-25 budget estimates submitted in November 1987 | 1,211,310 | 680,864 |
+| May 1989 staff table using net expenditure reports from Form HCFA-64 | 1,211,310 | 684,430 |
+| March 1990 staff table repeating the Form HCFA-64 series | 1,211,310 | 684,430 |
+
+The reported net federal amount exceeded the earlier estimate by $3.566 million. The net amount includes HCFA adjustments. The compendia identify themselves as internal staff working documents. Neither the arithmetic average of 56.50% nor the change from estimate to reported spending isolates the matching rate for a particular category or quarter. The 1992 Health Care Financing Review separately gives Florida’s FY1987 Medicaid payments as $1,246 million in a table of state totals. Its presentation supplies no split of Florida’s federal and state shares. Testing the no-loss provision still requires the ordinary eligible expenditure base and related quarterly adjustments. [FY1989 estimate, printed pp. 127–128](https://upload.wikimedia.org/wikipedia/commons/c/c8/HCFA_data_compendium_-_fiscal_year_..._%28IA_hcfadatacompendi1989unit%29.pdf#page=187) · [FY1990 Form-64 table, printed pp. 142–143](https://upload.wikimedia.org/wikipedia/commons/2/21/HCFA_data_compendium_-_fiscal_year_..._%28IA_hcfadatacompendi1990unit%29.pdf#page=209) · [FY1991 Form-64 table, printed pp. 138–139](https://upload.wikimedia.org/wikipedia/commons/0/00/HCFA_data_compendium_-_fiscal_year_..._%28IA_hcfadatacompendi1991unit%29.pdf#page=200) · [1992 Supplement, table 13.6, printed p. 277](https://www.cms.gov/Research-Statistics-Data-and-Systems/Research/HealthCareFinancingReview/Downloads/CMS1191228dl.pdf#page=7)
+
 The November 1984 Michigan cell reads 56.76%. A December 12, 1984 notice corrected it to 56.79%, which agrees with the later HHS historical series. The November 1986 rate of 56.88% exceeds both. The edition lookup returns 56.76% to a public reader before the correction and 56.79% afterwards. The 1986 notice also provides an OCR check. Its printed page names **49 FR 46957** as the prior source. The searchable transcription misreads the printed locator as 46757. The physical 1984 leaf is numbered 46957. [Michigan correction](https://archives.federalregister.gov/issue_slice/1984/12/12/48386-48388.pdf) · [1986 printed locator](https://www.govinfo.gov/content/pkg/FR-1986-11-03/pdf/FR-1986-11-03.pdf#page=75)
 
 ```sh
@@ -25,5 +35,7 @@ python3 scripts/payment_review.py replay medicaid-fmap-fy1987-hold-harmless --as
 python3 scripts/payment_review.py editions medicaid-fmap-fy1987-hold-harmless --event expenditure=1986-10-01 --audience public --as-of 1984-12-11
 python3 scripts/extract_historical_fmap.py "$PAYMENT_EVIDENCE_DIR/d4069c4e03b425c28f6b2dc7fcb65ec5c605900cde2efd87eb9ff6ab092f721d"
 ```
+
+[Searches for prior identification and quarterly evidence](../payment-history/prior-report-search/florida-fy1987.json) record the government reports and court decisions examined.
 
 The historical table was acquired on December 9, 2026 Eastern. The model keeps the fiscal period, the date of a legal or editorial change, the publication evidence for each source, and the date when this project obtained it as distinct facts. No claim or settlement is inferred from a table discrepancy.

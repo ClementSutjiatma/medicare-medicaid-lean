@@ -3,7 +3,7 @@ import argparse
 from collections import Counter
 import json
 
-from payment_review import ROOT, civil_day, read_registry, select
+from payment_review import ROOT, civil_day, parse_events, read_registry, select
 from policy_inventory import LINKS, catalog, jurisdiction_summary
 
 
@@ -44,7 +44,32 @@ TERRITORIES = {"American Samoa", "Guam", "Northern Mariana Islands", "Puerto Ric
 MSP_SOURCE = "territorial-dsnp-cy27-fr"
 
 
-def crossover_reach(sources, methods, service, cutoff, processing=None, audience="reviewer"):
+def crossover_method_status(method, sources, supplied, cutoff, audience):
+    """Evaluate the dates actually supplied. Missing events never receive a proxy date."""
+    requirements = method["requirements"]
+    series = method.get("source_series", [])
+    triggers = {r["event"] for r in [*requirements, *series]}
+    present = {k: v for k, v in supplied.items() if k in triggers}
+    pending = sorted(triggers - present.keys())
+    # select() verifies active release and audience evidence together on each event.
+    partial = method | {"requirements": [r for r in requirements if r["event"] in present],
+                        "source_series": [r for r in series if r["event"] in present]}
+    packet = select(partial, sources, present, cutoff, audience)
+    if packet["status"] != "sources_selected":
+        status = "supplied_events_unresolved"
+    elif pending:
+        status = "additional_events_required"
+    else:
+        status = "sources_selected"
+    return {"method": method["id"], "status": status, "uses_service_date": "service" in triggers,
+            "events_checked": present, "events_needed": pending,
+            "unavailable_requirements": packet["required_sources_without_access_evidence_at_cutoff"],
+            "outside_reviewed_interval": packet["sources_without_a_reviewed_interval_for_event"],
+            "unresolved_release_series": packet["unresolved_release_series"]}
+
+
+def crossover_reach(sources, methods, service, cutoff, processing=None, audience="reviewer",
+                    additional_events=None, details=False):
     civil_day(service)
     civil_day(cutoff)
     supplied = {"service": service}
@@ -54,16 +79,24 @@ def crossover_reach(sources, methods, service, cutoff, processing=None, audience
         supplied["processing"] = processing
     links = json.loads(LINKS.read_text())
     keys = links["topics"]["qmb_crossover"]
+    extra = additional_events or {}
+    triggers = {r["event"] for key in keys for r in
+                [*methods[key]["requirements"], *methods[key].get("source_series", [])]}
+    if extra.keys() - triggers or extra.keys() & {"service","processing"}:
+        raise ValueError("Use the service and processing options for those dates. Other events must be registered crossover triggers.")
+    for value in extra.values():
+        civil_day(value)
+    supplied.update(extra)
     places = {links["jurisdictions"][key] for key in keys}
     jurisdictions = {r["jurisdiction"] for r in jurisdiction_summary(catalog())}
     ready, missing = [], {}
+    assessments = {j: [] for j in sorted(jurisdictions)}
     for key in keys:
-        method = methods[key]
-        events = {r["event"] for r in [*method["requirements"], *method.get("source_series", [])]}
-        if needed := events - supplied.keys():
-            missing[key] = sorted(needed)
-            continue
-        if select(method, sources, {k: supplied[k] for k in events}, cutoff, audience)["status"] == "sources_selected":
+        item = crossover_method_status(methods[key], sources, supplied, cutoff, audience)
+        assessments[links["jurisdictions"][key]].append(item)
+        if item["events_needed"]:
+            missing[key] = item["events_needed"]
+        if item["status"] == "sources_selected":
             ready.append(key)
     # Preamble observations concern the date of the report. They cannot establish
     # what a territory had adopted on a different service or processing date.
@@ -84,7 +117,13 @@ def crossover_reach(sources, methods, service, cutoff, processing=None, audience
             "historical_methods": len(keys), "jurisdictions_with_historical_methods": sorted(places),
             "jurisdictions_without_a_registered_method": sorted(jurisdictions - places),
             "methods_selecting_sources_for_service": ready, "methods_requiring_additional_event_dates": missing,
-            "msp_scope": scope}
+            "msp_scope": scope,
+            **({"supplied_events":supplied, "jurisdiction_details":assessments,
+                "jurisdictions_with_service_sources_selected":sorted(
+                    j for j, rows in assessments.items() if any(
+                        r["uses_service_date"] and r["status"] == "sources_selected" for r in rows)),
+                "method_status_counts":dict(Counter(r["status"] for rows in assessments.values() for r in rows))}
+               if details or extra else {})}
 
 
 if __name__ == "__main__":
@@ -93,16 +132,19 @@ if __name__ == "__main__":
     parser.add_argument("--details", action="store_true", help="Show event dates and withheld source counts by method")
     parser.add_argument("--crossover-service", help="Inspect the QMB registry for a specific ISO service date")
     parser.add_argument("--crossover-processing", help="Independent claim-processing date, when known")
+    parser.add_argument("--crossover-event", action="append", default=[], metavar="NAME=DATE",
+                        help="Additional documented event such as payment or state_receipt (repeatable)")
     parser.add_argument("--crossover-audience", choices=("reviewer", "public"), default="reviewer")
     args = parser.parse_args()
-    if args.crossover_processing and not args.crossover_service:
-        parser.error("--crossover-processing requires --crossover-service")
+    if (args.crossover_processing or args.crossover_event) and not args.crossover_service:
+        parser.error("Additional crossover event dates require --crossover-service")
     sources, methods = read_registry()
     cases = json.loads((ROOT / "checks/payment-cases.json").read_text())
     result = audit(sources, methods, cases, args.as_of)
     if args.crossover_service:
         result["qmb_crossover"] = crossover_reach(sources, methods, args.crossover_service, args.as_of,
-                                                  args.crossover_processing, args.crossover_audience)
+                                                  args.crossover_processing, args.crossover_audience,
+                                                  parse_events(args.crossover_event), args.details)
     if not args.details:
         del result["method_details"]
     print(json.dumps(result, indent=2))

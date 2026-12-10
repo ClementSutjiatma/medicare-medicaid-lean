@@ -299,3 +299,11 @@ import Rules
 #print axioms Rules.DSHExpenditure.signed_rows_reduce_reported_total
 #print axioms Rules.DSHExpenditure.equal_printed_amounts_do_not_trigger_screen
 #print axioms Rules.DSHExpenditure.missing_federal_detail_stays_unknown
+#print axioms Rules.MinnesotaDSH.february_last_service
+#print axioms Rules.MinnesotaDSH.strict_percent_floor
+#print axioms Rules.MinnesotaDSH.weight_specific_to_contracted_pool
+#print axioms Rules.MinnesotaDSH.may_extends_services_and_increases_state_funding
+#print axioms Rules.ExpeditedDrugNotice.favorableConfirmationChanged
+#print axioms Rules.ExpeditedDrugNotice.thirdDayIncludesItsLastMinute
+#print axioms Rules.ExpeditedDrugNotice.earlyOralHasMoreThanSeventyTwoHours
+#print axioms Rules.ExpeditedDrugNotice.favorableContentChanges

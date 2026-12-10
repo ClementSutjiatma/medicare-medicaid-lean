@@ -298,3 +298,11 @@
 'Rules.DSHExpenditure.signed_rows_reduce_reported_total' does not depend on any axioms
 'Rules.DSHExpenditure.equal_printed_amounts_do_not_trigger_screen' depends on axioms: [propext]
 'Rules.DSHExpenditure.missing_federal_detail_stays_unknown' does not depend on any axioms
+'Rules.MinnesotaDSH.february_last_service' does not depend on any axioms
+'Rules.MinnesotaDSH.strict_percent_floor' does not depend on any axioms
+'Rules.MinnesotaDSH.weight_specific_to_contracted_pool' depends on axioms: [propext]
+'Rules.MinnesotaDSH.may_extends_services_and_increases_state_funding' does not depend on any axioms
+'Rules.ExpeditedDrugNotice.favorableConfirmationChanged' does not depend on any axioms
+'Rules.ExpeditedDrugNotice.thirdDayIncludesItsLastMinute' does not depend on any axioms
+'Rules.ExpeditedDrugNotice.earlyOralHasMoreThanSeventyTwoHours' does not depend on any axioms
+'Rules.ExpeditedDrugNotice.favorableContentChanges' does not depend on any axioms

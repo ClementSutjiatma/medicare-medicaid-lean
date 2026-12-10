@@ -1414,6 +1414,22 @@
       {
         "method": "medicaid-dsh-allotment-report-screen",
         "scope": "Actual reported state Medicaid DSH expenditures and financial reconciliation for source-identified years."
+      },
+      {
+        "method": "mn-dsh-minnesotacare-priority",
+        "scope": "Historical Minnesota additional disproportionate population adjustment and statewide pool limitations."
+      },
+      {
+        "method": "mn-dsh-coordinated-care-pool",
+        "scope": "Historical Minnesota additional disproportionate population adjustment and statewide pool limitations."
+      },
+      {
+        "method": "mn-dsh-temporary-uncompensated-settlement",
+        "scope": "Historical Minnesota additional disproportionate population adjustment and statewide pool limitations."
+      },
+      {
+        "method": "mn-dsh-temporary-enacted-calendar",
+        "scope": "Historical Minnesota additional disproportionate population adjustment and statewide pool limitations."
       }
     ],
     "42 CFR 423.572": [
@@ -1424,6 +1440,14 @@
       {
         "method": "medicare-partd-expedited-determination-2026",
         "scope": "§423.572(a),(d), request, notice and separate IRE forwarding clocks."
+      },
+      {
+        "method": "medicare-partd-expedited-notice-2009",
+        "scope": "Expedited initial Part D coverage decision, distinct enrollee first notice, required mailing and favorable or adverse notice contents under §423.572(a)–(c)."
+      },
+      {
+        "method": "medicare-partd-expedited-notice-2026",
+        "scope": "Expedited initial Part D coverage decision, distinct enrollee first notice, required mailing and favorable or adverse notice contents under §423.572(a)–(c)."
       }
     ]
   },
@@ -1522,7 +1546,11 @@
     "nm-qmb-office-hospital": "New Mexico",
     "nd-qmb-professional-filing": "North Dakota",
     "wv-qmb-third-party-payment": "West Virginia",
-    "me-crossover-failed-remittances-2001-2003": "Maine"
+    "me-crossover-failed-remittances-2001-2003": "Maine",
+    "mn-dsh-minnesotacare-priority": "Minnesota",
+    "mn-dsh-coordinated-care-pool": "Minnesota",
+    "mn-dsh-temporary-uncompensated-settlement": "Minnesota",
+    "mn-dsh-temporary-enacted-calendar": "Minnesota"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -2251,7 +2279,19 @@
     "medicaid-dsh-fmr-2014": "operational",
     "medicaid-dsh-fmr-2012-2013": "operational",
     "medicaid-dsh-fmr-2002-2011": "operational",
-    "medicaid-dsh-fmr-1997-2001": "operational"
+    "medicaid-dsh-fmr-1997-2001": "operational",
+    "mn-dsh-1011-plan": "state-materials",
+    "mn-dsh-1023-plan": "state-materials",
+    "mn-dsh-1011-form": "state-materials",
+    "mn-dsh-1122-close": "state-materials",
+    "mn-dsh-gamc-statute": "statutes",
+    "mn-dsh-march-2010-act": "statutes",
+    "mn-dsh-may-2010-act": "statutes",
+    "mn-dsh-june-2010-state-register": "state-materials",
+    "mn-dsh-2011-session-act": "statutes",
+    "mn-dsh-2011-256b199": "statutes",
+    "mn-dsh-1122-care-plan": "state-materials",
+    "mn-dsh-1318-care-plan": "state-materials"
   },
   "topics": {
     "qmb_crossover": [

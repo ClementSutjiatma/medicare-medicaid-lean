@@ -1,8 +1,9 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **215** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **221** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
 
-- Reconstruct Medicare Part D expedited initial determinations and independent-review forwarding in two editions. A late fully favorable decision receives separate regulatory and operational outputs. [Notice and forwarding clocks](payment-models/part-d-expedited.md)
+- Reconstruct Minnesota’s historical hospital pool, appropriations, quarterly allocation and MinnesotaCare dollar ordering. The March and May 2010 laws use different service windows. [Minnesota plan, enactments, and state notice](payment-models/minnesota-dsh-history.md)
+- Reconstruct Medicare Part D expedited initial determinations and independent-review forwarding in two editions. A late fully favorable decision receives separate regulatory and operational outputs. [Notice and forwarding clocks](payment-models/part-d-expedited.md) · [Written confirmation and required content](payment-models/part-d-expedited-notice.md)
 - Review Georgia, Maine, New Mexico, North Dakota and West Virginia crossover rules, including the court-documented Maine remittance failure. [State authorities and observed history](payment-models/crossover-ledgers.md)
 - Reconcile reported federal and state DSH spending and previous-period adjustments across 29 reporting years. [Original financial reports and the Minnesota discrepancy](payment-models/medicaid-dsh-fmr.md)
 - Compare Kansas, Mississippi, New Hampshire and South Carolina crossover payment instructions by service, form and processing date. [Approved state plans and billing instructions](payment-models/crossover-comparisons.md)
@@ -108,3 +109,5 @@ python3 scripts/policy_inventory.py jurisdictions --jurisdiction Iowa
 The original section index contains 3,931 federal records for this scope. A separate edition-specific inventory covers the two complete GovInfo statutory compilations and the 3,669 section nodes of the 2025 annual CFR in scope. [Complete federal text inventory and edition differences](FEDERAL-CORPUS.md)
 
 The inventory marks a section partially modeled when it has an identified provision-level implementation. It also contains 16,808 SPA and 711 waiver directory records, some with no attached text. A fee-table row can supply a price once coverage and billing conditions are known. A state directory record can identify a document for acquisition. Neither establishes that an entire policy has been formalized. The four-layer audit gives the remaining work by authority. [Source coverage](PAYMENT-SOURCE-COVERAGE.md) · [Machine-readable links](policy-links.json)
+
+The hospital-report census covers every state and D.C. in the 15 published FY2005–19 state-plan-rate-year ZIPs. Each entry identifies actual file presence, revision labels and how to replay the source at a historical cutoff. [Hospital report coverage by state and year](DSH-HOSPITAL-REPORTS.md)

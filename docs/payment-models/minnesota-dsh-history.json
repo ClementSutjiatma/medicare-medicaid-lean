@@ -1,0 +1,476 @@
+{
+  "sources": [
+    {
+      "id": "mn-dsh-1011-plan",
+      "issuer": "Minnesota Department of Human Services / CMS",
+      "edition": "MN-10-011, approved Attachment 4.19-A and GAMC supplement",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MN/MN-10-011-Att.pdf",
+      "sha256": "46c35f16ac8b0e9e9477b133b7b1edaf6f7aada2d2d285b3c23bf4d5357630d2",
+      "role": "approved_state_plan",
+      "pinpoint": "Attachment 4.19-A, §§13.01, 13.07, 13.08. Establishes June 2010 statewide weighted quarterly GAMC and separate temporary uninsured-claim pool, $30m limit and two-interim reconciliation.",
+      "effective_from": "2010-04-01",
+      "effective_until": null,
+      "reviewed_from": "2010-06-01",
+      "reviewed_until": "2010-07-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      },
+      "approved_on": "2010-12-17"
+    },
+    {
+      "id": "mn-dsh-1023-plan",
+      "issuer": "Minnesota Department of Human Services / CMS",
+      "edition": "MN-10-23, CMS approval, form and Attachment 4.19-A",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MN/MN-10-23.pdf",
+      "sha256": "7ec2d7e4bdd3547797f96ff207b1bc04d0044ffb9b18f9673bc46fd6be3637f6",
+      "role": "approved_state_plan",
+      "pinpoint": "Effective July 1, 2010. §§13.01, 13.07 and 13.08 preserve eligibility, pool bases and constraints during the traced period.",
+      "effective_from": "2010-07-01",
+      "effective_until": null,
+      "reviewed_from": "2010-07-01",
+      "reviewed_until": "2011-03-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      },
+      "approved_on": "2011-05-04"
+    },
+    {
+      "id": "mn-dsh-1011-form",
+      "issuer": "Minnesota Department of Human Services / CMS",
+      "edition": "MN-10-011 signed Form HCFA-179",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MN/MN-10-011-179.pdf",
+      "sha256": "798823700fafdbed0521e4c5ddb108fa4b97fce4251e2b6af01c78cb3151c320",
+      "role": "approved_state_plan",
+      "pinpoint": "Items 7–12, 15, 18–20. Submitted June 30, 2010; approved December 17, 2010, effective April 1, 2010. Two new pool methodologies start June 1.",
+      "effective_from": "2010-04-01",
+      "effective_until": null,
+      "reviewed_from": "2010-06-01",
+      "reviewed_until": "2011-03-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      },
+      "submitted_on": "2010-06-30",
+      "approved_on": "2010-12-17"
+    },
+    {
+      "id": "mn-dsh-1122-close",
+      "issuer": "Minnesota Department of Human Services / CMS",
+      "edition": "MN-11-22 retrospective statement of GAMC service end",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MN/MN-11-22.pdf",
+      "sha256": "c5536e581dba53224264b57bbc753d7df08ab3e74f10f8f75cac2649e63f5179",
+      "role": "approved_state_plan",
+      "pinpoint": "Attachment pp. 37–39. The later approval explicitly places the coordinated and uncompensated pools in the June 1, 2010–February 28, 2011 service window. The contemporaneous original 13.07 did not supply a closing date.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2010-06-01",
+      "reviewed_until": "2011-03-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      },
+      "approved_on": "2012-05-25"
+    },
+    {
+      "id": "mn-dsh-gamc-statute",
+      "issuer": "Minnesota Legislature / Office of the Revisor of Statutes",
+      "edition": "Minn. Stat. §256D.031, 2010 edition",
+      "url": "https://www.revisor.mn.gov/statutes/2010/cite/256D.031",
+      "sha256": "a3798e5dc97ef2d5ad590751319cb98fcbe9dba7b5dba677ba3b674877f3ae8b",
+      "role": "state_statute",
+      "pinpoint": "Subds. 6–8. Contracted GAMC services and the state temporary uncompensated care pool, invoices priced but not paid, medication exclusion, and distinction between the state payment program and the federal matching methodology.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2010-06-01",
+      "reviewed_until": "2011-03-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      }
+    },
+    {
+      "id": "mn-dsh-march-2010-act",
+      "issuer": "Minnesota Legislature / Office of the Revisor of Statutes",
+      "edition": "2010 Minnesota Session Laws, chapter 200",
+      "url": "https://www.revisor.mn.gov/laws/2010/0/200/laws.1.12.0",
+      "sha256": "887ba321f10cb28fff067603bbf2add80593769582c3efa057e6b98b95ed6866",
+      "role": "state_statute",
+      "pinpoint": "Article 1 §12 subd. 8(b), (d): June 1–November 30, six-month pool allocation. Article 2 §2 subd. 4: $1,538,000 in SFY2010 + $18,462,000 in SFY2011, with first-year carryforward. Legislative snapshot as signed March 26; the service program begins June 1.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2010-03-26",
+      "reviewed_until": "2010-05-21",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      },
+      "enacted_on": "2010-03-26"
+    },
+    {
+      "id": "mn-dsh-may-2010-act",
+      "issuer": "Minnesota Legislature / Office of the Revisor of Statutes",
+      "edition": "2010 Minnesota First Special Session Laws, chapter 1",
+      "url": "https://www.revisor.mn.gov/laws/2010/1/1/",
+      "sha256": "762049b13cc706489c5e535eefa6ee2e5251215f2f2cbc28351c5db1399f4496",
+      "role": "state_statute",
+      "pinpoint": "Article 16 §42 changes November 30 to February 28 in subd. 8(b), preserves the six-month wording in (d); the appropriation amendment to chapter 200 article 2 §2 subd. 4 raises SFY2011 to $28,462,000. Service, appropriation and legislative snapshot are distinct.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2010-05-21",
+      "reviewed_until": "2011-07-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      },
+      "enacted_on": "2010-05-21"
+    },
+    {
+      "id": "mn-dsh-june-2010-state-register",
+      "issuer": "Minnesota Department of Human Services / State Register",
+      "edition": "June 28, 2010 Minnesota State Register 34(52), payment method notice",
+      "url": "https://www.revisor.mn.gov/state_register/34/52/",
+      "sha256": "3e25e146436e9a63b559c06b54d3e92e32313df523f2d4c4568fd5fce08206c1",
+      "role": "state_public_notice",
+      "pinpoint": "The dated notice expressly describes $30m for June 1 through February 28 and claim-price-share distribution. It corroborates agency interpretation of the appropriation despite retained six-month wording.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2010-06-01",
+      "reviewed_until": "2011-03-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2010-06-28",
+        "evidence": "The dated Minnesota State Register issue publishes this payment notice."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      },
+      "published_on": "2010-06-28"
+    },
+    {
+      "id": "mn-dsh-2011-session-act",
+      "issuer": "Minnesota Legislature / Office of the Revisor of Statutes",
+      "edition": "2011 First Special Session, chapter 9, article 6, §60",
+      "url": "https://www.revisor.mn.gov/laws/2011/1/9/laws.6.60.0",
+      "sha256": "282dec0a71b6b61fdafa1c76fdca24e45ee55ea47737ffe74414e8f55c9920da",
+      "role": "state_statute",
+      "pinpoint": "Amends §256B.199 by adding the September 1 application for MinnesotaCare DSH matching and potential hospital annual election.",
+      "effective_from": "2011-09-01",
+      "effective_until": null,
+      "reviewed_from": "2011-09-01",
+      "reviewed_until": "2013-08-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      }
+    },
+    {
+      "id": "mn-dsh-2011-256b199",
+      "issuer": "Minnesota Legislature / Office of the Revisor of Statutes",
+      "edition": "Minn. Stat. §256B.199(e), 2011 edition",
+      "url": "https://www.revisor.mn.gov/statutes/2011/cite/256B.199",
+      "sha256": "bcb906a7dfeb94567726f9892a38e078753c98ccaf1a89398bfc0ef9b4f52590",
+      "role": "state_statute",
+      "pinpoint": "Matching request for payments under MinnesotaCare to qualifying hospitals for persons not eligible for Medicaid and annual hospital election for those outside specified ordinary DSH payments.",
+      "effective_from": "2011-09-01",
+      "effective_until": null,
+      "reviewed_from": "2011-09-01",
+      "reviewed_until": "2013-08-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      }
+    },
+    {
+      "id": "mn-dsh-1122-care-plan",
+      "issuer": "Minnesota Department of Human Services / CMS",
+      "edition": "MN-11-22, CMS approval and Attachment 4.19-A §13.06",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MN/MN-11-22.pdf",
+      "sha256": "c5536e581dba53224264b57bbc753d7df08ab3e74f10f8f75cac2649e63f5179",
+      "role": "approved_state_plan",
+      "pinpoint": "Effective September 1, 2011; signed May 25, 2012. Attachment pp. 34–37. Minimum eligibility, original fiscal year funding after ordinary payments, hospital limit, annual election, FFS inpatient before FFS outpatient and admission pricing with §§15.08–09 excluded. September 2011 source window.",
+      "effective_from": "2011-09-01",
+      "effective_until": null,
+      "reviewed_from": "2011-09-01",
+      "reviewed_until": "2011-10-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      },
+      "approved_on": "2012-05-25"
+    },
+    {
+      "id": "mn-dsh-1318-care-plan",
+      "issuer": "Minnesota Department of Human Services / CMS",
+      "edition": "MN-13-18 approved Attachment 4.19-A §13.06",
+      "url": "https://mn.gov/dhs/assets/13-18-spa_tcm1053-270690.pdf",
+      "sha256": "a827bed2a53aa569e483a2c1d2c1d2bf38cd3461d30493c1ad847d8f53bcd82c",
+      "role": "approved_state_plan",
+      "pinpoint": "Independent July 2013 service-date slice under an edition with the same priority and caps. Written approval September 16, 2014.",
+      "effective_from": "2013-07-01",
+      "effective_until": null,
+      "reviewed_from": "2013-07-01",
+      "reviewed_until": "2013-08-01",
+      "window_note": "The applicable service/admission date and evidence cutoff use independent clocks. Edition review windows are bounded slices. Retroactive approval, payment assessment and public/project observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil day. Verified that this exact archived edition was publicly accessible by this local date. Approval or passage does not establish when these bytes first became public."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Calendar day in America/New_York. The project retrieved and SHA-256 checked the exact bytes on December 9 EST. Archive receipts preserve full UTC verification timestamps, including December 10 UTC where applicable."
+      },
+      "approved_on": "2014-09-16"
+    }
+  ],
+  "methods": [
+    {
+      "id": "mn-dsh-minnesotacare-priority",
+      "title": "MinnesotaCare historical FFS DSH recognition in statutory order",
+      "lean": "Rules.MinnesotaDSH.minnesotaCare",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "event": "service_or_admission",
+          "source": "mn-dsh-2011-session-act"
+        }
+      ],
+      "source_series": [
+        {
+          "event": "service_or_admission",
+          "editions": [
+            "mn-dsh-1122-care-plan",
+            "mn-dsh-1318-care-plan"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "mn-dsh-2011-256b199"
+      ],
+      "lean_date_arguments": [
+        "service_or_admission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "qualifying_obstetricians",
+        "december_1987_exception",
+        "predominately_under_18",
+        "medicaid_inpatient_days",
+        "all_inpatient_days",
+        "satisfies_additional_ordinary_utilization",
+        "local_nonstate_nonihs",
+        "verified_program_and_ledger",
+        "evidence_record",
+        "qualifies_for_ordinary_dpa",
+        "annual_opt_out",
+        "other_statewide_obligations",
+        "minnesotacare_paid_basis",
+        "inpatient_paid_cents",
+        "outpatient_paid_cents",
+        "residual_hospital_limit_total_cents",
+        "residual_state_allotment_federal_cents",
+        "fmap_basis_points"
+      ],
+      "scope": "Verified Minnesota/local trade area nonstate, non-IHS hospital. Admission and paid eligible non-Medicaid MinnesotaCare FFS costs priced at the MA rate with §§15.08–09 excluded; verify outpatient basis. Confirm all other hospitals’ preceding or competing obligations and all ordinary state DPA charges are already reserved. Computes only the target’s remaining whole-cent, single-FY matched amounts. Approval chronology, no actual public payment implied."
+    },
+    {
+      "id": "mn-dsh-coordinated-care-pool",
+      "title": "Historical contracted GAMC quarterly DSH distribution",
+      "lean": "Rules.MinnesotaDSH.pool",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "event": "service_or_admission",
+          "source": "mn-dsh-1011-form"
+        },
+        {
+          "event": "service_or_admission",
+          "source": "mn-dsh-gamc-statute"
+        }
+      ],
+      "source_series": [
+        {
+          "event": "service_or_admission",
+          "editions": [
+            "mn-dsh-1011-plan",
+            "mn-dsh-1023-plan"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "mn-dsh-1122-close"
+      ],
+      "lean_date_arguments": [
+        "service_or_admission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "qualifying_obstetricians",
+        "december_1987_exception",
+        "predominately_under_18",
+        "medicaid_inpatient_days",
+        "all_inpatient_days",
+        "satisfies_additional_ordinary_utilization",
+        "local_nonstate_nonihs",
+        "verified_program_and_ledger",
+        "evidence_record",
+        "target_hospital",
+        "computation_type",
+        "funding_basis",
+        "complete_qualifying_roster",
+        "statewide_hospital_bases",
+        "available_pool_cents",
+        "target_hospital_limit_room_cents",
+        "total_room_supported_by_original_federal_allotments_cents",
+        "first_interim_cents",
+        "second_interim_cents",
+        "assessment_date"
+      ],
+      "scope": "Verified target and statewide roster meet §13.01 and hold contracts to operate coordinated care for the relevant quarter. Full CY2008 statewide qualifying FFS GAMC inpatient and outpatient amounts and actual available quarter funding. Use statutory special hospital identifiers. Federal room input must be in total-payment cents matched after all other charges in each attributable original federal FY. Return exact proportions and request reallocation/settlement evidence if a limit binds. Excludes separate state grant calculations."
+    },
+    {
+      "id": "mn-dsh-temporary-uncompensated-settlement",
+      "title": "Temporary uninsured-care DSH pool share and two-interim settlement",
+      "lean": "Rules.MinnesotaDSH.pool",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "event": "service_or_admission",
+          "source": "mn-dsh-1011-form"
+        },
+        {
+          "event": "service_or_admission",
+          "source": "mn-dsh-gamc-statute"
+        }
+      ],
+      "source_series": [
+        {
+          "event": "service_or_admission",
+          "editions": [
+            "mn-dsh-1011-plan",
+            "mn-dsh-1023-plan"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "mn-dsh-1122-close"
+      ],
+      "lean_date_arguments": [
+        "service_or_admission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "qualifying_obstetricians",
+        "december_1987_exception",
+        "predominately_under_18",
+        "medicaid_inpatient_days",
+        "all_inpatient_days",
+        "satisfies_additional_ordinary_utilization",
+        "local_nonstate_nonihs",
+        "verified_program_and_ledger",
+        "evidence_record",
+        "target_hospital",
+        "computation_type",
+        "funding_basis",
+        "complete_qualifying_roster",
+        "statewide_hospital_bases",
+        "available_pool_cents",
+        "target_hospital_limit_room_cents",
+        "total_room_supported_by_original_federal_allotments_cents",
+        "first_interim_cents",
+        "second_interim_cents",
+        "assessment_date"
+      ],
+      "scope": "Verified noncontracted hospitals, eligible uninsured people outside a coordinated system, submitted qualifying inpatient/outpatient claims priced with Supplement 1 excluding §15.23, and entire state roster in the applicable pool. No 110% adjustment on this pool. Two quarterly interims are reconciled to one final annual amount due June 30, 2011. Returns signed rational settlement before any state rounding. The $30m cap is for the entire pool across the service window; supply actual available funds, hospital-specific room and verifiable matched total headroom after ordinary DPA in the correct original FY(s)."
+    },
+    {
+      "id": "mn-dsh-temporary-enacted-calendar",
+      "title": "Minnesota temporary pool appropriations and service-month amendment as enacted",
+      "lean": "Rules.MinnesotaDSH.enactedTemporary",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [],
+      "source_series": [
+        {
+          "event": "statutory_snapshot",
+          "editions": [
+            "mn-dsh-march-2010-act",
+            "mn-dsh-may-2010-act"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "mn-dsh-june-2010-state-register",
+        "mn-dsh-1011-plan",
+        "mn-dsh-gamc-statute"
+      ],
+      "lean_date_arguments": [
+        "statutory_snapshot"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "target_service_date"
+      ],
+      "scope": "Compare the March and May enacted bills: six vs nine months of qualifying services, retained six-month denominator-period text, first and second state FY appropriations, and first-year carryforward. Total nominal funding from the two acts is distinct from funds remaining or disbursed."
+    }
+  ]
+}

@@ -106,7 +106,7 @@ def crossover_reach(sources, methods, service, cutoff, processing=None, audience
         assessments[links["jurisdictions"][key]].append(item)
         if item["events_needed"]:
             missing[key] = item["events_needed"]
-        if item["status"] == "sources_selected":
+        if item["status"] == "sources_selected" and item["uses_service_date"]:
             ready.append(key)
     # Preamble observations concern the date of the report. They cannot establish
     # what a territory had adopted on a different service or processing date.
@@ -129,6 +129,8 @@ def crossover_reach(sources, methods, service, cutoff, processing=None, audience
             "methods_selecting_sources_for_service": ready, "methods_requiring_additional_event_dates": missing,
             "msp_scope": scope,
             **({"supplied_events":supplied, "jurisdiction_details":assessments,
+                "methods_selecting_sources_for_supplied_events":sorted(
+                    r["method"] for rows in assessments.values() for r in rows if r["status"] == "sources_selected"),
                 "jurisdictions_with_service_sources_selected":sorted(
                     j for j, rows in assessments.items() if any(
                         r["uses_service_date"] and r["status"] == "sources_selected" for r in rows)),

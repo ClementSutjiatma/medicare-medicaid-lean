@@ -9386,5 +9386,393 @@
         "reporting_unit": "AL"
       }
     }
+  },
+  "mn-dsh-minnesotacare-priority": {
+    "events": {
+      "service_or_admission": "2011-09-15"
+    },
+    "examples": {
+      "both tiers with federal headroom constraint": {
+        "qualifying_obstetricians": "2",
+        "december_1987_exception": "no",
+        "predominately_under_18": "no",
+        "medicaid_inpatient_days": "2",
+        "all_inpatient_days": "100",
+        "satisfies_additional_ordinary_utilization": "yes",
+        "local_nonstate_nonihs": "yes",
+        "verified_program_and_ledger": "verified",
+        "evidence_record": "2026-12-09/synthetic-reviewed-state-ledger",
+        "qualifies_for_ordinary_dpa": "yes",
+        "annual_opt_out": "no",
+        "other_statewide_obligations": "all-other-obligations-reserved",
+        "minnesotacare_paid_basis": "verified-qualified-minnesotacare-ffs",
+        "inpatient_paid_cents": "90000",
+        "outpatient_paid_cents": "80000",
+        "residual_hospital_limit_total_cents": "150000",
+        "residual_state_allotment_federal_cents": "60000",
+        "fmap_basis_points": "5000"
+      },
+      "eligible annual opt-out": {
+        "qualifying_obstetricians": "2",
+        "december_1987_exception": "no",
+        "predominately_under_18": "no",
+        "medicaid_inpatient_days": "2",
+        "all_inpatient_days": "100",
+        "satisfies_additional_ordinary_utilization": "no",
+        "local_nonstate_nonihs": "yes",
+        "verified_program_and_ledger": "verified",
+        "evidence_record": "2026-12-09/synthetic-reviewed-state-ledger",
+        "qualifies_for_ordinary_dpa": "no",
+        "annual_opt_out": "yes",
+        "other_statewide_obligations": "all-other-obligations-reserved",
+        "minnesotacare_paid_basis": "verified-qualified-minnesotacare-ffs",
+        "inpatient_paid_cents": "90000",
+        "outpatient_paid_cents": "80000",
+        "residual_hospital_limit_total_cents": "150000",
+        "residual_state_allotment_federal_cents": "60000",
+        "fmap_basis_points": "5000"
+      }
+    }
+  },
+  "mn-dsh-coordinated-care-pool": {
+    "events": {
+      "service_or_admission": "2010-08-20"
+    },
+    "examples": {
+      "one of four named hospitals weighted 110 percent": {
+        "qualifying_obstetricians": "2",
+        "december_1987_exception": "no",
+        "predominately_under_18": "no",
+        "medicaid_inpatient_days": "2",
+        "all_inpatient_days": "100",
+        "satisfies_additional_ordinary_utilization": "yes",
+        "local_nonstate_nonihs": "yes",
+        "verified_program_and_ledger": "verified",
+        "evidence_record": "2026-12-09/synthetic-reviewed-state-ledger",
+        "target_hospital": "regions-hospital",
+        "computation_type": "quarterly",
+        "funding_basis": "contracted-cy2008-gamc-ffs",
+        "complete_qualifying_roster": "verified-complete",
+        "statewide_hospital_bases": "regions-hospital@10000,other-sample@10000",
+        "available_pool_cents": "210000",
+        "target_hospital_limit_room_cents": "600000",
+        "total_room_supported_by_original_federal_allotments_cents": "600000",
+        "first_interim_cents": "0",
+        "second_interim_cents": "0",
+        "assessment_date": "2010-09-30"
+      },
+      "target hospital cap limits allocation": {
+        "qualifying_obstetricians": "2",
+        "december_1987_exception": "no",
+        "predominately_under_18": "no",
+        "medicaid_inpatient_days": "2",
+        "all_inpatient_days": "100",
+        "satisfies_additional_ordinary_utilization": "yes",
+        "local_nonstate_nonihs": "yes",
+        "verified_program_and_ledger": "verified",
+        "evidence_record": "2026-12-09/synthetic-reviewed-state-ledger",
+        "target_hospital": "regions-hospital",
+        "computation_type": "quarterly",
+        "funding_basis": "contracted-cy2008-gamc-ffs",
+        "complete_qualifying_roster": "verified-complete",
+        "statewide_hospital_bases": "regions-hospital@10000,other-sample@10000",
+        "available_pool_cents": "210000",
+        "target_hospital_limit_room_cents": "50000",
+        "total_room_supported_by_original_federal_allotments_cents": "600000",
+        "first_interim_cents": "0",
+        "second_interim_cents": "0",
+        "assessment_date": "2010-09-30"
+      }
+    }
+  },
+  "mn-dsh-temporary-uncompensated-settlement": {
+    "events": {
+      "service_or_admission": "2011-02-28"
+    },
+    "examples": {
+      "negative final settlement": {
+        "qualifying_obstetricians": "2",
+        "december_1987_exception": "no",
+        "predominately_under_18": "no",
+        "medicaid_inpatient_days": "2",
+        "all_inpatient_days": "100",
+        "satisfies_additional_ordinary_utilization": "yes",
+        "local_nonstate_nonihs": "yes",
+        "verified_program_and_ledger": "verified",
+        "evidence_record": "2026-12-09/synthetic-reviewed-state-ledger",
+        "target_hospital": "other-sample",
+        "computation_type": "final",
+        "funding_basis": "noncontracted-priced-qualified-uninsured",
+        "complete_qualifying_roster": "verified-complete",
+        "statewide_hospital_bases": "regions-hospital@10000,other-sample@10000",
+        "available_pool_cents": "120000",
+        "target_hospital_limit_room_cents": "600000",
+        "total_room_supported_by_original_federal_allotments_cents": "600000",
+        "first_interim_cents": "50000",
+        "second_interim_cents": "20000",
+        "assessment_date": "2011-06-30"
+      },
+      "positive additional amount": {
+        "qualifying_obstetricians": "2",
+        "december_1987_exception": "no",
+        "predominately_under_18": "no",
+        "medicaid_inpatient_days": "2",
+        "all_inpatient_days": "100",
+        "satisfies_additional_ordinary_utilization": "yes",
+        "local_nonstate_nonihs": "yes",
+        "verified_program_and_ledger": "verified",
+        "evidence_record": "2026-12-09/synthetic-reviewed-state-ledger",
+        "target_hospital": "other-sample",
+        "computation_type": "final",
+        "funding_basis": "noncontracted-priced-qualified-uninsured",
+        "complete_qualifying_roster": "verified-complete",
+        "statewide_hospital_bases": "regions-hospital@10000,other-sample@10000",
+        "available_pool_cents": "120000",
+        "target_hospital_limit_room_cents": "600000",
+        "total_room_supported_by_original_federal_allotments_cents": "600000",
+        "first_interim_cents": "10000",
+        "second_interim_cents": "20000",
+        "assessment_date": "2011-06-30"
+      },
+      "quarterly interim": {
+        "qualifying_obstetricians": "2",
+        "december_1987_exception": "no",
+        "predominately_under_18": "no",
+        "medicaid_inpatient_days": "2",
+        "all_inpatient_days": "100",
+        "satisfies_additional_ordinary_utilization": "yes",
+        "local_nonstate_nonihs": "yes",
+        "verified_program_and_ledger": "verified",
+        "evidence_record": "2026-12-09/synthetic-reviewed-state-ledger",
+        "target_hospital": "other-sample",
+        "computation_type": "interim",
+        "funding_basis": "noncontracted-priced-qualified-uninsured",
+        "complete_qualifying_roster": "verified-complete",
+        "statewide_hospital_bases": "regions-hospital@10000,other-sample@10000",
+        "available_pool_cents": "120000",
+        "target_hospital_limit_room_cents": "600000",
+        "total_room_supported_by_original_federal_allotments_cents": "600000",
+        "first_interim_cents": "0",
+        "second_interim_cents": "0",
+        "assessment_date": "2011-02-28"
+      }
+    }
+  },
+  "mn-dsh-temporary-enacted-calendar": {
+    "events": {
+      "statutory_snapshot": "2010-05-21"
+    },
+    "examples": {
+      "January service under amended law": {
+        "target_service_date": "2011-01-15"
+      },
+      "March service outside temporary pool": {
+        "target_service_date": "2011-03-01"
+      }
+    }
+  },
+  "medicare-partd-expedited-notice-2009": {
+    "events": {
+      "request": "2009-10-02"
+    },
+    "examples": {
+      "third-calendar-day written confirmation after Friday oral denial": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "partially-adverse",
+        "first_enrollee_channel": "oral",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "5759",
+        "initial_content": "{\"specific-reasons\":\"present\",\"understandable\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\",\"other-cms-requirements\":\"present\"}",
+        "confirmation_content": "{\"specific-reasons\":\"present\",\"understandable\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\",\"other-cms-requirements\":\"present\"}"
+      },
+      "timely initial decision with Tuesday mailing": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "partially-adverse",
+        "first_enrollee_channel": "oral",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "5760",
+        "initial_content": "{\"specific-reasons\":\"present\",\"understandable\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\",\"other-cms-requirements\":\"present\"}",
+        "confirmation_content": "{\"specific-reasons\":\"present\",\"understandable\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\",\"other-cms-requirements\":\"present\"}"
+      },
+      "fully favorable oral notice without a documented mailing": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "fully-favorable",
+        "first_enrollee_channel": "oral",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "none-through-review",
+        "initial_content": "{\"specific-reasons\":\"present\",\"understandable\":\"present\"}",
+        "confirmation_content": "unknown"
+      },
+      "missing rights and unreadable record": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "partially-adverse",
+        "first_enrollee_channel": "oral",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "5759",
+        "initial_content": "{\"redetermination-right\":\"absent\",\"understandable\":\"unknown\"}",
+        "confirmation_content": "{\"specific-reasons\":\"present\",\"understandable\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\",\"other-cms-requirements\":\"present\"}"
+      },
+      "first notice in writing": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "partially-adverse",
+        "first_enrollee_channel": "written",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "none-through-review",
+        "initial_content": "{\"specific-reasons\":\"present\",\"understandable\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\",\"other-cms-requirements\":\"present\"}",
+        "confirmation_content": "unknown"
+      }
+    }
+  },
+  "medicare-partd-expedited-notice-2026": {
+    "events": {
+      "request": "2026-07-10"
+    },
+    "examples": {
+      "third-calendar-day written confirmation after Friday oral denial": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "partially-adverse",
+        "first_enrollee_channel": "oral",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "5759",
+        "initial_content": "{\"approved-language\":\"present\",\"readable\":\"present\",\"understandable\":\"present\",\"specific-denial-reasons\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\"}",
+        "confirmation_content": "{\"approved-language\":\"present\",\"readable\":\"present\",\"understandable\":\"present\",\"specific-denial-reasons\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\"}"
+      },
+      "timely initial decision with Tuesday mailing": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "partially-adverse",
+        "first_enrollee_channel": "oral",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "5760",
+        "initial_content": "{\"approved-language\":\"present\",\"readable\":\"present\",\"understandable\":\"present\",\"specific-denial-reasons\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\"}",
+        "confirmation_content": "{\"approved-language\":\"present\",\"readable\":\"present\",\"understandable\":\"present\",\"specific-denial-reasons\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\"}"
+      },
+      "fully favorable oral notice without a documented mailing": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "fully-favorable",
+        "first_enrollee_channel": "oral",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "none-through-review",
+        "initial_content": "{\"approval-conditions\":\"present\",\"readable\":\"present\",\"understandable\":\"present\"}",
+        "confirmation_content": "unknown"
+      },
+      "missing rights and unreadable record": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "partially-adverse",
+        "first_enrollee_channel": "oral",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "5759",
+        "initial_content": "{\"redetermination-right\":\"absent\",\"understandable\":\"unknown\"}",
+        "confirmation_content": "{\"approved-language\":\"present\",\"readable\":\"present\",\"understandable\":\"present\",\"specific-denial-reasons\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\"}"
+      },
+      "first notice in writing": {
+        "evidence_mode": "illustrative-stipulation",
+        "record": "2026-12-09/illustrative-case-record",
+        "scope": "approved-initial-expedited-benefit-direct-enrollee",
+        "clock": "fixed-local-offset",
+        "receipt_minute": "0",
+        "reviewed_through_minute": "6000",
+        "kind": "ordinary",
+        "statement_minute": "not-applicable",
+        "medical_deadline_minute": "unknown",
+        "decision_minute": "10",
+        "all_recipient_notice_minute": "20",
+        "outcome": "partially-adverse",
+        "first_enrollee_channel": "written",
+        "first_enrollee_minute": "20",
+        "enrollee_confirmation_mailed_minute": "none-through-review",
+        "initial_content": "{\"approved-language\":\"present\",\"readable\":\"present\",\"understandable\":\"present\",\"specific-denial-reasons\":\"present\",\"redetermination-right\":\"present\",\"standard-process\":\"present\",\"expedited-process\":\"present\",\"expedited-request-right\":\"present\",\"expedited-conditions\":\"present\",\"remaining-appeal-process\":\"present\"}",
+        "confirmation_content": "unknown"
+      }
+    }
   }
 }

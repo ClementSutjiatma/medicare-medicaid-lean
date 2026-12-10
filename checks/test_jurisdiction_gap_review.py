@@ -34,6 +34,8 @@ class JurisdictionGaps(unittest.TestCase):
         row = next(r for r in maine["jurisdiction_details"]["Maine"] if "failed-remittances" in r["method"])
         self.assertEqual(row["status"],"sources_selected")
         self.assertFalse(row["uses_service_date"])
+        self.assertIn(row["method"],maine["methods_selecting_sources_for_supplied_events"])
+        self.assertNotIn(row["method"],maine["methods_selecting_sources_for_service"])
         self.assertNotIn("Maine",maine["jurisdictions_with_service_sources_selected"])
         self.assertNotIn("service",row["events_checked"])
 

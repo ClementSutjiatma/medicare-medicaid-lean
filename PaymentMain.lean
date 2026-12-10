@@ -1,3 +1,5 @@
+import Rules.ExpeditedDrugNoticeCLI
+import Rules.MinnesotaDSHCLI
 import Rules.DSHExpenditureCLI
 import Rules.ExpeditedDrugCLI
 import Rules.CrossoverLedgersCLI
@@ -146,6 +148,8 @@ private def calculate (args : List String) : IO Unit := do
   | "ga-qmb-facility-ledger" :: _ | "me-qmb-listed-providers" :: _ | "nm-qmb-office-hospital" :: _ | "nd-qmb-professional-filing" :: _ | "wv-qmb-third-party-payment" :: _ | "me-crossover-failed-remittances-2001-2003" :: _ => runCrossoverLedgers args
   | "medicare-partd-expedited-determination-2009" :: _ | "medicare-partd-expedited-determination-2026" :: _ => runExpeditedDrug args
   | "medicaid-dsh-reported-net-expenditure" :: _ | "medicaid-dsh-allotment-report-screen" :: _ => runDSHExpenditure args
+  | "mn-dsh-minnesotacare-priority" :: _ | "mn-dsh-coordinated-care-pool" :: _ | "mn-dsh-temporary-uncompensated-settlement" :: _ | "mn-dsh-temporary-enacted-calendar" :: _ => runMinnesotaDSH args
+  | "medicare-partd-expedited-notice-2009" :: _ | "medicare-partd-expedited-notice-2026" :: _ => runExpeditedDrugNotice args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
   | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args

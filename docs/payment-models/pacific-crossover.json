@@ -1,0 +1,356 @@
+{
+  "sources": [
+    {
+      "id": "pacific-ca-1396an-2024",
+      "edition": "2024 U.S. Code, Title 42, section 1396a",
+      "issuer": "United States Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "42 U.S.C. §1396a(n)(1)–(3), state limits and qualified Medicare beneficiary payment-in-full protection.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396a.htm",
+      "sha256": "f4c255820fa765cd0d0f0b1f7aeb8466ae379e62ce1a0ea8135caa6e2d3b6126",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-02-01",
+      "reviewed_until": "2025-03-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    },
+    {
+      "id": "pacific-ca-spa24-0011",
+      "edition": "Approved SPA 24-0011, December 10, 2024",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "approved_state_plan",
+      "pinpoint": "Section 3.2(b)(1), printed p. 29c. QMB and QMB-plus Part A/B cost sharing subject to Supplement 1 to Attachment 4.19-B. Part A buy-in has its own commencement provision.",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/CA-24-0011.pdf",
+      "sha256": "394cbcad01f23f29ff20b75b0a921af10c35badd95c23b6d974385d3b828ae47",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2025-02-01",
+      "reviewed_until": "2025-03-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    },
+    {
+      "id": "pacific-ca-crossover-overview",
+      "edition": "Medi-Cal provider manual Part 1, medicare, pp. 1–2 and 12",
+      "issuer": "California Department of Health Care Services",
+      "role": "state_billing_manual",
+      "pinpoint": "Legal Constraints and QMB. Maximum for like services under W&I Code §14109.5. Pp. 1–2 restrict the historical full-payment exceptions to before August 1, 1999. Page 12 prohibits collecting Medicare sharing from a QMB.",
+      "url": "https://mcweb.apps.prd.cammis.medi-cal.ca.gov/file/manual?fn=medicare.pdf",
+      "sha256": "bbddfa5089fa47f75ce216f3d420bfa2e067b615d72435accca414da8c497a7c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-02-01",
+      "reviewed_until": "2025-03-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    },
+    {
+      "id": "pacific-ca-cms1500",
+      "edition": "Medi-Cal provider manual Part 2, medi cr cms, pp. 8–10",
+      "issuer": "California Department of Health Care Services",
+      "role": "state_billing_manual",
+      "pinpoint": "CMS-1500 assignment, Medicare remittance, matched pricing. The Charpentier supplement specifically excludes physician and laboratory services. December 2021 material plus subsequent revisions; reviewed route is ordinary physician billing.",
+      "url": "https://mcweb.apps.prd.cammis.medi-cal.ca.gov/file/manual?fn=medicrcms.pdf",
+      "sha256": "110be6ffc1a2ca55fb804eeed803eca951bd91b295f657d915412bf4bdd81da0",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-02-01",
+      "reviewed_until": "2025-03-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    },
+    {
+      "id": "pacific-ca-ltc-partb",
+      "edition": "Medi-Cal long term care UB-04 crossover examples, January/June 2024 pages",
+      "issuer": "California Department of Health Care Services",
+      "role": "state_billing_manual",
+      "pinpoint": "Part 2, medi cr ltc ex, pp. 7–11, figure 2a without share of cost and contrasting figure 2b with share of cost. Primary cash, contract adjustment, and full Part B deductible plus coinsurance.",
+      "url": "https://mcweb.apps.prd.cammis.medi-cal.ca.gov/file/manual?fn=medicrltcex.pdf",
+      "sha256": "e4dd1a002354ca9981c083cab410de0f3a3acfb43e70a1d7d968a1394435d807",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-02-01",
+      "reviewed_until": "2025-03-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    },
+    {
+      "id": "pacific-ca-audit-p566",
+      "edition": "Report P-566, December 1986",
+      "issuer": "Office of the Auditor General of California",
+      "role": "independent_state_audit",
+      "pinpoint": "Printed pp. 38, 40–41 (PDF pp. 46, 48–49). Auditor General finding and express agency disagreement over the effect of uncorrelated service codes and recoverability.",
+      "url": "https://information.auditor.ca.gov/pdfs/oag/p-566.pdf",
+      "sha256": "65edf0da5e96750e3019cd89247b81ea39a2ed60d9119831bb27012f8a2d1f58",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-02-01",
+      "reviewed_until": "2025-03-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      },
+      "reported_history": {
+        "jurisdiction": "California",
+        "report_date": "1986-12-01",
+        "department_response_date": "1986-11-19",
+        "controller_followup_month": "1986-09",
+        "first_affected_service": null,
+        "issue": "The auditor attributed $10 million of inappropriate payments to unmatched Medicare and Medi-Cal procedure codes. The Department disputed the overpayment characterization and recoverability.",
+        "individual_claim_identified_in_project": false,
+        "relationship": "Historical dispute about identifying comparable rates. The report does not verify a February 2025 claim, a recovery, or a financial discrepancy in the published nursing facility example."
+      }
+    },
+    {
+      "id": "pacific-wa-1902n",
+      "edition": "Social Security Act title XIX, GovInfo COMPS-8765, processed November 13, 2026",
+      "issuer": "United States Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "Section 1902(n)(1)–(3), USLM identifier /us/sComp/74/271/tXIX/s1902/n; comparison rule and QMB payment-in-full protection. The compilation processing stamp is distinct from enactment.",
+      "url": "https://www.govinfo.gov/bulkdata/COMPS/COMPS-8765.xml",
+      "sha256": "b378c42b9e79255a14f862fefd000ab845c96c21decc3aa4929bc1bb1eb70dde",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-11-01",
+      "reviewed_until": "2026-12-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    },
+    {
+      "id": "pacific-wa-spa03-019",
+      "edition": "Washington State Plan Attachment 4, TN 03-019 approved November 3, 2004",
+      "issuer": "Washington State Health Care Authority / Centers for Medicare & Medicaid Services",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 to Attachment 4.19-B, printed pp. 1–3. QMB/QMB-plus Part B special method, covered service, difference below the Medicare allowance.",
+      "url": "https://www.hca.wa.gov/assets/program/SP_Att_4_Payment_for_Services.pdf",
+      "sha256": "622a39c4f000a11d907d25846e2ac2def509c8c8394f60854d488a81d3f0c045",
+      "effective_from": "2003-08-11",
+      "effective_until": null,
+      "reviewed_from": "2026-11-01",
+      "reviewed_until": "2026-12-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    },
+    {
+      "id": "pacific-wa-182-502-0110",
+      "edition": "WAC 182-502-0110, WSR 22-17-167, filed August 24, 2022",
+      "issuer": "Washington State Legislature / Washington State Health Care Authority",
+      "role": "state_regulation",
+      "pinpoint": "Subsections (1), (2), (5), (6), (8) and (9). QMB, assignment, lesser allowed amount for jointly covered ordinary claims, separately treated long-term civil commitments, timely billing.",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=182-502-0110",
+      "sha256": "5120692cf98aae38464e50abf9bc5ed7d3b25f4c8683a2dc1443d7413ede965e",
+      "effective_from": "2022-09-24",
+      "effective_until": null,
+      "reviewed_from": "2026-11-01",
+      "reviewed_until": "2026-12-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    },
+    {
+      "id": "pacific-wa-resource-guide-202611",
+      "edition": "ProviderOne Billing and Resource Guide, November 2026",
+      "issuer": "Washington State Health Care Authority",
+      "role": "state_billing_manual",
+      "pinpoint": "Appendix J, pp. 125–126. Professional comparison, capped sharing, QMB zero-paid treatment, FQHC service under TOB 77x and billing taxonomy 261QF0400X.",
+      "url": "https://www.hca.wa.gov/assets/billers-and-providers/providerone-billing-and-resource-guide.pdf",
+      "sha256": "9cd35e5f669e2e9873197a18df921af17483368c508814ed143bab6762162cb6",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-11-01",
+      "reviewed_until": "2026-12-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    },
+    {
+      "id": "pacific-wa-appendix-j",
+      "edition": "Separately published ProviderOne Billing and Resource Guide Appendix J, pp. 125–126",
+      "issuer": "Washington State Health Care Authority",
+      "role": "state_billing_manual",
+      "pinpoint": "Standalone release of the professional and institutional crossover instructions. Corroborates the dated full guide including the FQHC claim classification.",
+      "url": "https://www.hca.wa.gov/assets/billers-and-providers/appendix-j.pdf",
+      "sha256": "002b93c3e7cb9855f1cd2593eeb3f9eab1885ba768760444c6f550c49a353e5e",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-11-01",
+      "reviewed_until": "2026-12-01",
+      "window_note": "The finite service-month review applies to the identified subsection or instructions. An exclusive review endpoint does not establish legal repeal. Approvals, certifications, manual revisions and review dates have distinct meanings.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The named official source supplied this exact edition for this review. Its issue or approval date, by itself, does not date online access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project inspected the specified text and verified the SHA-256 on the review date."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ca-qmb-part-b-crossover",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "title": "California Medi-Cal Part B QMB crossover for physician and nursing-facility services",
+      "lean": "Rules.PacificCrossover.settle",
+      "requirements": [
+        {
+          "source": "pacific-ca-1396an-2024",
+          "event": "service"
+        },
+        {
+          "source": "pacific-ca-spa24-0011",
+          "event": "service"
+        },
+        {
+          "source": "pacific-ca-crossover-overview",
+          "event": "service"
+        },
+        {
+          "source": "pacific-ca-cms1500",
+          "event": "service"
+        },
+        {
+          "source": "pacific-ca-ltc-partb",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "pacific-ca-audit-p566"
+      ],
+      "scope": "February 2025 FFS, QMB, no state share of cost, nominal copayment, or third payer. Ordinary assigned physician claim with established matched Medi-Cal rate or institutional Part B nursing-facility crossover to a Part A contractor. No psychiatric, supplemental, bundled, consolidated or mixed professional services. Full amount received depends on the actual primary cash remittance.",
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "medicaid_allowed"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    },
+    {
+      "id": "wa-qmb-part-b-crossover",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "title": "Washington Apple Health Part B physician and institutional FQHC QMB crossover",
+      "lean": "Rules.PacificCrossover.settle",
+      "requirements": [
+        {
+          "source": "pacific-wa-1902n",
+          "event": "service"
+        },
+        {
+          "source": "pacific-wa-spa03-019",
+          "event": "service"
+        },
+        {
+          "source": "pacific-wa-182-502-0110",
+          "event": "service"
+        },
+        {
+          "source": "pacific-wa-resource-guide-202611",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "pacific-wa-appendix-j"
+      ],
+      "scope": "November 2026 FFS, Medicaid-covered service and code, Original Medicare and QMB. Ordinary assigned physician claim or qualifying FQHC institutional encounter billed under 77x with 261QF0400X taxonomy and zero deductible. No state copay, additional insurance, PPS settlement, RHC or civil commitment.",
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "medicaid_allowed"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    }
+  ]
+}

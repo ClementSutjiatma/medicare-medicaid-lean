@@ -1,0 +1,12 @@
+# Medicaid access review for a proposed fee-for-service rate change
+
+For a proposed state plan amendment that may reduce access through a payment reduction or restructuring, 42 CFR 447.203(c) distinguishes the initial analysis and assurances from additional analysis. The method checks all affected benefit categories supplied by the reviewer. It requires comparable aggregate Medicaid base and supplemental payments and a comparable Medicare rate, the cumulative expenditure change for the state fiscal year, and evidence about concerns raised through the public process. The submission date selects the review window. [2025 regulation](https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec447-203.pdf) · [Public input and state response](https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec447-204.pdf)
+
+In the example, Medicaid base and supplemental payments total $80 against a comparable Medicare $100. Projected expenditure falls from $100 to $96, exactly 4%. With complete categories and public concerns addressed, the result is initial analysis and assurances. Change projected expenditure to $95.99 and the method identifies the affected category for additional analysis. A missing comparable rate, incomplete categories or insufficient public-process evidence can leave the determination unresolved. The output classifies the documentation path. CMS approval, actual access to care and the ultimate §1902(a)(30)(A) determination require a separate record. [Lean definition and witnesses](../../Rules/AccessReview.lean)
+
+```sh
+python3 scripts/payment_review.py replay medicaid-spa-access-review --as-of 2026-12-09
+python3 scripts/payment_review.py corroboration medicaid-spa-access-review --as-of 2026-12-09
+```
+
+CMS's May 7, 2024 teaching slide used a strict inequality for the expenditure comparison. The published final regulation includes equality. The corroboration query returns the slide only when its edition was accessible to the selected audience by the cutoff. This packet covers Q4 2025 submissions and records the final rule’s May 10 publication, July 9, 2024 legal effect and December 9, 2026 reviewer observation separately. [Slide 70](https://www.medicaid.gov/resources-for-states/downloads/covid19allstatecall05072024.pdf#page=70) · [Final rule](https://www.govinfo.gov/content/pkg/FR-2024-05-10/pdf/2024-08363.pdf) · [Source and review windows](access-review.json)

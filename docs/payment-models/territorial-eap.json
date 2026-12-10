@@ -1,0 +1,2628 @@
+{
+  "sources": [
+    {
+      "id": "eap-pl108-173-mma",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ173/pdf/PLAW-108publ173.pdf",
+      "sha256": "8ea47428f7ccb03adb3abd1c01eaab5334626beec07dd675fd84502161dafc6c",
+      "edition": "Medicare Prescription Drug, Improvement, and Modernization Act of 2003",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "§103(a), 117 Stat. 2157–2158, enacts SSA §1935(e). Establishes the national amount, annual indexing, A-or-B residence ratio, plan assurances, 10% administrative ceiling and relationship to §1108. The federal fiscal-year 2006 available period begins January 1, 2006.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2006-01-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "enacted_on": "2003-12-08"
+    },
+    {
+      "id": "eap-2005-final-rule",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-28/pdf/05-1321.pdf",
+      "sha256": "a9ae9542b92f47f16fd6b2133a8269996aeb61c744b5513e44c950f7dd3cfeb8",
+      "edition": "Medicare Prescription Drug Benefit final rule, 70 FR 4194",
+      "issuer": "CMS / Federal Register",
+      "role": "federal_regulation",
+      "pinpoint": "The promulgated §423.907(a)–(d) gives territorial plan requirements, Secretary-approved plans, resident denominator and three-quarter statutory base. Section 423.104(d)(5)(iv) defines the annual Part D measure.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2006-01-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "issued_on": "2005-01-28"
+    },
+    {
+      "id": "eap-2025-423-907",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec423-907.pdf",
+      "sha256": "b905368fa7db6b35a6ba09089484e6057aaa13cd42f93e3731a5fa3d5b49ac64",
+      "edition": "42 CFR §423.907, October 1, 2025 edition",
+      "issuer": "Office of the Federal Register / CMS",
+      "role": "federal_regulation",
+      "pinpoint": "Section 423.907(a)–(d), including the administrative assurance and allocation among territories with approved plans. The separate FY2020 and FY2021 statutory exception controls those years.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      }
+    },
+    {
+      "id": "eap-pl116-94-fy2020-2021",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ94/pdf/PLAW-116publ94.pdf",
+      "sha256": "d724cc183016bdd5408a523a4fbed5326399decae4e50a4315cead2475c47aa8",
+      "edition": "Further Consolidated Appropriations Act, 2020",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "Division N, title I, §202(b), amends §1935(e)(1)(B) and adds §1935(e)(4) governing FY2020 and FY2021. The amount is accounted for in applying §1108(g)(2) for these years. The restructuring of these years does not erase the annual national growth factors.",
+      "effective_from": "2019-10-01",
+      "effective_until": null,
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "enacted_on": "2019-12-20",
+      "special_fiscal_years": [
+        2020,
+        2021
+      ]
+    },
+    {
+      "id": "eap-usc-2024-1396u-5",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396u-5.htm",
+      "sha256": "dcd6a09338cb19b9ba21080cc6b1ef2683a86829bd8b3a87827e6625aa559e84",
+      "edition": "2024 U.S. Code, 42 USC §1396u-5",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "Subsection (e)(1)–(4), including the two fiscal years where the amount is included in the base funding limit. The denominator comprises territories that submit a qualifying plan. The regulation specifies approved plans. Pending determinations return unresolved.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      }
+    },
+    {
+      "id": "eap-usc-1396b-2024-html",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396b.htm",
+      "sha256": "895791c5c79565df5513b62660a4fa6ba3c13c2ba6b7e7bd1f218dc2072ac2ef",
+      "edition": "2024 U.S. Code, 42 USC §1396b, HTML",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "Section 1903(a)(1) sets regular medical assistance match. Section 1903(a)(7) authorizes 50% for otherwise unenumerated sums necessary for efficient administration. Special match categories are outside this method.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      }
+    },
+    {
+      "id": "eap-fmap-fy2026",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-29/pdf/2024-27910.pdf",
+      "sha256": "ae71463d60cf22b4095f145b6de10f698a36c61ce90c011a7a6e349b0db37a83",
+      "edition": "FY2026 Federal Medical Assistance Percentages, 2024-27910",
+      "issuer": "U.S. Department of Health and Human Services / Federal Register",
+      "role": "federal_payment_notice",
+      "pinpoint": "Table 1 and territorial footnote. Regular medical-assistance FMAP is 76% for Puerto Rico and 83% for American Samoa, Guam, the Northern Mariana Islands and the Virgin Islands. The CHIP and other columns apply to different spending categories.",
+      "effective_from": "2025-10-01",
+      "effective_until": "2026-10-01",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      }
+    },
+    {
+      "id": "eap-fmap-fy2027",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-28/pdf/2025-21332.pdf",
+      "sha256": "61bf8ec8cabd716c5cf46b24b1b5c528b46823a74bd1ca8daed0cf03c8d76bce",
+      "edition": "FY2027 Federal Medical Assistance Percentages, 2025-21332",
+      "issuer": "U.S. Department of Health and Human Services / Federal Register",
+      "role": "federal_payment_notice",
+      "pinpoint": "Table 1 and territorial footnote. Regular medical-assistance FMAP is 76% for Puerto Rico and 83% for American Samoa, Guam, the Northern Mariana Islands and the Virgin Islands. The CHIP and other columns apply to different spending categories.",
+      "effective_from": "2026-10-01",
+      "effective_until": "2027-10-01",
+      "reviewed_from": "2026-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      }
+    },
+    {
+      "id": "eap-part-d-api-2008",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/partdannouncement2008.pdf",
+      "sha256": "db900510a1446d27116c69ce55977c05c929c4e7fd57ce6a334c7c69af21ecaf",
+      "edition": "CY 2008 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 3. Final Part D per-capita annual change applied to the general parameters for 2008 is 4.64%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2007-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2007-04-02",
+      "api_parameter_year": 2008,
+      "percentage_change_basis_points": 464
+    },
+    {
+      "id": "eap-part-d-api-2009",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2009.pdf",
+      "sha256": "083e19fde80661d60544fab802373cf7faafc7ccca38869b4bf8eb688327a16c",
+      "edition": "CY 2009 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 33. Final Part D per-capita annual change applied to the general parameters for 2009 is 7.54%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2008-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2008-04-07",
+      "api_parameter_year": 2009,
+      "percentage_change_basis_points": 754
+    },
+    {
+      "id": "eap-part-d-api-2010",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2010.pdf",
+      "sha256": "6e160c5380f2d8f718aa441814245fa622b96879f10c2461335f368fb4f8bb90",
+      "edition": "CY 2010 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 39. Final Part D per-capita annual change applied to the general parameters for 2010 is 4.66%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2009-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2009-04-06",
+      "api_parameter_year": 2010,
+      "percentage_change_basis_points": 466
+    },
+    {
+      "id": "eap-part-d-api-2011",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2011.pdf",
+      "sha256": "e95342dac478be51b392c024843690e99331793d8881d2ab086ccc92778dc845",
+      "edition": "CY 2011 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 34. Final Part D per-capita annual change applied to the general parameters for 2011 is 0.31%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2010-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2010-04-05",
+      "api_parameter_year": 2011,
+      "percentage_change_basis_points": 31
+    },
+    {
+      "id": "eap-part-d-api-2012",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2012.pdf",
+      "sha256": "e586d77c84e6696c93e04f88f91130117a4200b4956d8f8ff6a5ce7dadd1b7ef",
+      "edition": "CY 2012 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 53. Final Part D per-capita annual change applied to the general parameters for 2012 is 3.34%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2011-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2011-04-04",
+      "api_parameter_year": 2012,
+      "percentage_change_basis_points": 334
+    },
+    {
+      "id": "eap-part-d-api-2013",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2013.pdf",
+      "sha256": "73b7e8c3a9c6cff8183fd761129eff3ca9fff6fde50b676a4d9d89174df73aa5",
+      "edition": "CY 2013 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 43. Final Part D per-capita annual change applied to the general parameters for 2013 is 1.40%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2012-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2012-04-02",
+      "api_parameter_year": 2013,
+      "percentage_change_basis_points": 140
+    },
+    {
+      "id": "eap-part-d-api-2014",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2014.pdf",
+      "sha256": "2efa59ccdeda46de86df09fa4a68e0225b78985586aa50bfdec5f81a00cec8c5",
+      "edition": "CY 2014 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 62. Final Part D per-capita annual change applied to the general parameters for 2014 is -4.03%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2013-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2013-04-01",
+      "api_parameter_year": 2014,
+      "percentage_change_basis_points": -403
+    },
+    {
+      "id": "eap-part-d-api-2015",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2015.pdf",
+      "sha256": "9f1958d0e2cd925d986435a8c56ca9c73a1b39d2cc9c3035b31f49bdeaaa4af6",
+      "edition": "CY 2015 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 41. Final Part D per-capita annual change applied to the general parameters for 2015 is 4.02%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2014-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2014-04-07",
+      "api_parameter_year": 2015,
+      "percentage_change_basis_points": 402
+    },
+    {
+      "id": "eap-part-d-api-2016",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2016.pdf",
+      "sha256": "bae1c509e7c1499b2e8b4a7124defccfe0125aea926716e97a7960ef6cc09ba4",
+      "edition": "CY 2016 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 45. Final Part D per-capita annual change applied to the general parameters for 2016 is 11.76%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2015-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2015-04-06",
+      "api_parameter_year": 2016,
+      "percentage_change_basis_points": 1176
+    },
+    {
+      "id": "eap-part-d-api-2017",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2017.pdf",
+      "sha256": "622728ef504b180ca995d8aa8ff1f5091be7b56686e053f6d234b54b35df97b2",
+      "edition": "CY 2017 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 72. Final Part D per-capita annual change applied to the general parameters for 2017 is 11.75%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2016-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2016-04-04",
+      "api_parameter_year": 2017,
+      "percentage_change_basis_points": 1175
+    },
+    {
+      "id": "eap-part-d-api-2018",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2018.pdf",
+      "sha256": "a271ca7712fd7b8efc33bf2632dd05c8f5c061e7cf7eb3c823ee352915f434cc",
+      "edition": "CY 2018 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 52. Final Part D per-capita annual change applied to the general parameters for 2018 is 1.22%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2017-04-03",
+      "api_parameter_year": 2018,
+      "percentage_change_basis_points": 122
+    },
+    {
+      "id": "eap-part-d-api-2019",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2019.pdf",
+      "sha256": "6b6b372323ca2c6216345d2d75643c894ad7fc624e1a109d4a762e14a6469518",
+      "edition": "CY 2019 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 71. Final Part D per-capita annual change applied to the general parameters for 2019 is 1.94%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2018-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2018-04-02",
+      "api_parameter_year": 2019,
+      "percentage_change_basis_points": 194
+    },
+    {
+      "id": "eap-part-d-api-2020",
+      "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2020.pdf",
+      "sha256": "f472e87c2e76125c4f855017f4b10d8b4b795a84ea8bc986f77580f9a6528986",
+      "edition": "CY 2020 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 68. Final Part D per-capita annual change applied to the general parameters for 2020 is 5.21%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2019-04-01",
+      "api_parameter_year": 2020,
+      "percentage_change_basis_points": 521
+    },
+    {
+      "id": "eap-part-d-api-2021",
+      "url": "https://www.cms.gov/files/document/2021-announcement.pdf",
+      "sha256": "3223313c3824a1d64a345e41e76d41ddf52295c32185d3a5bed7339d581d1916",
+      "edition": "CY 2021 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 75. Final Part D per-capita annual change applied to the general parameters for 2021 is 2.85%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2020-04-06",
+      "api_parameter_year": 2021,
+      "percentage_change_basis_points": 285
+    },
+    {
+      "id": "eap-part-d-api-2022",
+      "url": "https://www.cms.gov/files/document/2022-announcement.pdf",
+      "sha256": "c85b6426f5275fa694bf96c647ae685599c3acfafd303a9cd8d2fa8d17248909",
+      "edition": "CY 2022 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 78. Final Part D per-capita annual change applied to the general parameters for 2022 is 7.31%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2021-01-15",
+      "api_parameter_year": 2022,
+      "percentage_change_basis_points": 731
+    },
+    {
+      "id": "eap-part-d-api-2023",
+      "url": "https://www.cms.gov/files/document/2023-announcement.pdf",
+      "sha256": "51dbc3b2747e7860e4dab91a44ef03784f439e6df5ed78e00211af8acb9d4cfc",
+      "edition": "CY 2023 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 72. Final Part D per-capita annual change applied to the general parameters for 2023 is 5.08%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2022-04-04",
+      "api_parameter_year": 2023,
+      "percentage_change_basis_points": 508
+    },
+    {
+      "id": "eap-part-d-api-2024",
+      "url": "https://www.cms.gov/files/document/2024-announcement-pdf.pdf",
+      "sha256": "be13ad87298108d7aeb761a695ddc72044882eaf78d58bcc30bb5bff7ea588a5",
+      "edition": "CY 2024 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 138. Final Part D per-capita annual change applied to the general parameters for 2024 is 8.01%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2023-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2023-03-31",
+      "api_parameter_year": 2024,
+      "percentage_change_basis_points": 801
+    },
+    {
+      "id": "eap-part-d-api-2025",
+      "url": "https://www.cms.gov/files/document/2025-announcement.pdf",
+      "sha256": "b01d8d6c1a60210fd7576069506276b96b7c3714ff1a86b394ee6b4789a5bad6",
+      "edition": "CY 2025 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 124. Final Part D per-capita annual change applied to the general parameters for 2025 is 8.58%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2024-04-01",
+      "api_parameter_year": 2025,
+      "percentage_change_basis_points": 858
+    },
+    {
+      "id": "eap-part-d-api-2026",
+      "url": "https://www.cms.gov/files/document/2026-announcement.pdf",
+      "sha256": "0c2baac47b08be34887cf952f3603306e005aac81beb4de3625dc8b6f9647a8c",
+      "edition": "CY 2026 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 93. Final Part D per-capita annual change applied to the general parameters for 2026 is 4.27%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2025-04-07",
+      "api_parameter_year": 2026,
+      "percentage_change_basis_points": 427
+    },
+    {
+      "id": "eap-part-d-api-2027",
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "sha256": "8bb37a0969062c57600f5cea9a0f2f281ee1377d91444afc36554f58ad0d8504",
+      "edition": "CY 2027 final Part D rate announcement",
+      "issuer": "CMS, Office of the Actuary",
+      "role": "federal_payment_release",
+      "pinpoint": "PDF p. 98. Final Part D per-capita annual change applied to the general parameters for 2027 is 13.65%. Use the general Part D published increase including revisions, separate from the CPI column and the gross trend. The original API changes continue to contribute to later cumulative national reference amounts.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "release_on": "2026-04-06",
+      "api_parameter_year": 2027,
+      "percentage_change_basis_points": 1365
+    },
+    {
+      "id": "eap-puerto-rico-fy2022-award-report",
+      "url": "https://www.medicaid.pr.gov/pdf/Congress/Puerto%20Rico%20Congressional%20Annual%20Report%20FINAL.pdf",
+      "sha256": "ee8a1a61069018dd3605dbd5d2bb3012a0bf4527221624d59743e751d32be5ec",
+      "edition": "Puerto Rico October 2021 Annual Report to Congress",
+      "issuer": "Government of Puerto Rico, Department of Health",
+      "role": "territorial_funding_report",
+      "pinpoint": "Program Expenditures, and Requirement 4. Puerto Rico describes an October 1, 2021 grant award notice of about $65 million and an allocation from the national $69.3 million available for FFY2022. These amounts are printed at different precision. It also records separate EAP funds paused in FY2020 and FY2021.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "reported_history": {
+        "notice_received": "2021-10-01",
+        "period": [
+          "2021-10-01",
+          "2022-09-30"
+        ],
+        "reported_national_dollars_millions": "69.3",
+        "reported_pr_award_dollars_millions": "65",
+        "exact_pr_award_cents": null,
+        "separate_funding_paused_fys": [
+          2020,
+          2021
+        ]
+      }
+    },
+    {
+      "id": "eap-guam-federal-program-inventory-2027",
+      "url": "https://bbmr.guam.gov/wp-bbmr-content/uploads/2026/02/FY2027-EBR-MASTER-FILE-E-VIEW.pdf",
+      "sha256": "d19a5c8ae60982c5ae45a87ffe9f6fa8c5efbe7d199d14bd6cfcae2f08f8e7c5",
+      "edition": "FY2027 executive budget request, federal programs inventory",
+      "issuer": "Guam Bureau of Budget and Management Research",
+      "role": "territorial_budget_record",
+      "pinpoint": "PDF p. 184, item 46, Title XI EAP Payment. Reports $2,054,066 in the FY2025 and FY2026 columns and estimates $2,075,000 federal and $425,000 local for FY2027. These figures are budget information, not evidence of an executed FY2027 federal grant notice.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "reported_history": {
+        "fy2025_federal_dollars": 2054066,
+        "fy2026_federal_dollars": 2054066,
+        "fy2027_estimated_federal_dollars": 2075000,
+        "fy2027_estimated_local_dollars": 425000,
+        "actual_fy2027_award_verified": false
+      }
+    },
+    {
+      "id": "eap-puerto-rico-fy2024-expenditures-report",
+      "url": "https://docs.pr.gov/files/ASES/Sobre%20ASES/Informes%20al%20Congreso/2024/Puerto%20Rico%202024%20Annual%20Report%20to%20Congress%20.pdf",
+      "sha256": "4061bf6af5e87e40ffa6064c29f612b4972ad5ccac5e48ac5cd4d39b961f042a",
+      "edition": "Puerto Rico 2024 Annual Report to Congress",
+      "issuer": "Government of Puerto Rico, Department of Health",
+      "role": "territorial_expenditure_report",
+      "pinpoint": "Table 2, Medicaid Program Expenditures. FY2022 and FY2023 total EAP expenditure amounts, and FY2024 projected spending of $323,947,523. Expenditures and projections belong to different ledger fields than the federal allotment.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "reported_history": {
+        "fy2022_expenditure_dollars": 102500037,
+        "fy2023_expenditure_dollars": 83503967,
+        "projected_fy2024_expenditure_dollars": 323947523
+      }
+    },
+    {
+      "id": "eap-puerto-rico-fy2025-expenditures-report",
+      "url": "https://docs.pr.gov/files/ASES/Sobre%20ASES/Informes%20al%20Congreso/2025/Annual%20Report%20to%20Congress%20Puerto%20Rico%202025.pdf",
+      "sha256": "3babe4079f5523f19a734ad2b5dcb63e774cad0ad3ccc8b014c0bd3a942404b3",
+      "edition": "Puerto Rico 2025 Annual Report to Congress",
+      "issuer": "Government of Puerto Rico, Department of Health",
+      "role": "territorial_expenditure_report",
+      "pinpoint": "PDF p. 18, Table 1. The FFY2024 EAP expenditure row is $96,613,069, after $323,947,523 was projected in the preceding report. FFY2025 is marked projected at $105,729,430. Neither table item establishes the federal FY2027 award.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "reported_history": {
+        "fy2024_expenditure_dollars": 96613069,
+        "fy2025_projected_expenditure_dollars": 105729430
+      }
+    },
+    {
+      "id": "eap-2026-pdsc-api-crosscheck",
+      "url": "https://www.cms.gov/files/document/clawback-rates-memo-cy2026-q1-q3.pdf",
+      "sha256": "e2ceaa1aaec20c9c214d1ca7c0150bb6e9f28bee45e055e0a07ed34197a27530",
+      "edition": "2026 Q1–Q3 Phased-Down State Contribution memorandum",
+      "issuer": "CMS Center for Medicaid and CHIP Services",
+      "role": "federal_policy_corroboration",
+      "pinpoint": "Attachment 2, p. 4, documents the shared Part D API of 4.27%. Its final paragraph calls the PDSC net increase 4.90%, while the adjacent summary table lists 4.27% with zero additional adjustment. This is a separate program document and a textual discrepancy only. Use the final Rate Announcement for the EAP input.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2027-10-01",
+      "window_note": "Funding-event review window. A prior annual change remains an input to the cumulative aggregate. A review boundary does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition verified at the public publisher endpoint by this date. Earlier availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and checked these bytes on this date."
+      },
+      "reported_history": {
+        "api_basis_points": 427,
+        "pdsc_narrative_increase_basis_points": 490,
+        "pdsc_table_increase_basis_points": 427,
+        "individual_payment_report": false
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "territorial-eap-allocation-fy2006",
+      "title": "FY2006 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2006, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2007",
+      "title": "FY2007 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2007, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2008",
+      "title": "FY2008 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2008, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2009",
+      "title": "FY2009 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2009, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2010",
+      "title": "FY2010 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2010, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2011",
+      "title": "FY2011 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2011, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2012",
+      "title": "FY2012 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2012, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2013",
+      "title": "FY2013 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2013, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2014",
+      "title": "FY2014 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2014, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2015",
+      "title": "FY2015 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2015, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2016",
+      "title": "FY2016 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2016, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2017",
+      "title": "FY2017 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2017, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2018",
+      "title": "FY2018 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2018, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2019",
+      "title": "FY2019 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2019",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2019, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2020",
+      "title": "FY2020 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-pl116-94-fy2020-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2019",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2020",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2020, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "eap-puerto-rico-fy2022-award-report"
+      ]
+    },
+    {
+      "id": "territorial-eap-allocation-fy2021",
+      "title": "FY2021 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-pl116-94-fy2020-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2019",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2020",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2021",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2021, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "eap-puerto-rico-fy2022-award-report"
+      ]
+    },
+    {
+      "id": "territorial-eap-allocation-fy2022",
+      "title": "FY2022 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-pl116-94-fy2020-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2019",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2020",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2022",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2022, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "eap-puerto-rico-fy2022-award-report"
+      ]
+    },
+    {
+      "id": "territorial-eap-allocation-fy2023",
+      "title": "FY2023 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-pl116-94-fy2020-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2019",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2020",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2022",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2023",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2023, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true
+    },
+    {
+      "id": "territorial-eap-allocation-fy2024",
+      "title": "FY2024 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-pl116-94-fy2020-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2019",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2020",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2022",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2023",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2024",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2024, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "eap-puerto-rico-fy2024-expenditures-report",
+        "eap-puerto-rico-fy2025-expenditures-report"
+      ]
+    },
+    {
+      "id": "territorial-eap-allocation-fy2025",
+      "title": "FY2025 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2005-final-rule",
+          "event": "funding"
+        },
+        {
+          "source": "eap-pl116-94-fy2020-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-usc-2024-1396u-5",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2019",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2020",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2022",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2023",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2024",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2025",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2025, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "eap-puerto-rico-fy2024-expenditures-report",
+        "eap-puerto-rico-fy2025-expenditures-report",
+        "eap-guam-federal-program-inventory-2027"
+      ]
+    },
+    {
+      "id": "territorial-eap-allocation-fy2026",
+      "title": "FY2026 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2025-423-907",
+          "event": "funding"
+        },
+        {
+          "source": "eap-pl116-94-fy2020-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-usc-2024-1396u-5",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2019",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2020",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2022",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2023",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2024",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2025",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2026",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2026, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "eap-2026-pdsc-api-crosscheck",
+        "eap-guam-federal-program-inventory-2027"
+      ]
+    },
+    {
+      "id": "territorial-eap-allocation-fy2027",
+      "title": "FY2027 territorial Part D enhanced allotment allocation",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.allocate",
+      "requirements": [
+        {
+          "source": "eap-pl108-173-mma",
+          "event": "funding"
+        },
+        {
+          "source": "eap-2025-423-907",
+          "event": "funding"
+        },
+        {
+          "source": "eap-pl116-94-fy2020-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-usc-2024-1396u-5",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2008",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2009",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2010",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2011",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2012",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2013",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2014",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2015",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2016",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2017",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2018",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2019",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2020",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2021",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2022",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2023",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2024",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2025",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2026",
+          "event": "funding"
+        },
+        {
+          "source": "eap-part-d-api-2027",
+          "event": "funding"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "population_as_of",
+        "facts_record",
+        "roster_and_counts_verified",
+        "aggregate_cents_or_reference",
+        "american_samoa",
+        "guam",
+        "northern_marianas",
+        "puerto_rico",
+        "virgin_islands"
+      ],
+      "scope": "Federal fiscal year 2027, limited to January through September for FY2006. The reviewed financial method allocates the statutory aggregate among the five territories with qualifying approved plans in the year. Enter the Secretary’s most recent available pre-year unduplicated resident counts, plan status and dated record; missing status withholds the result. The published-growth option gives an exact rational reconstruction at the precision of CMS published percentage changes. An actual national issuance amount can instead be supplied with verified evidence. The expenditure grant ledger and individual eligibility are separate.",
+      "lean_date_arguments": [
+        "funding"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "eap-guam-federal-program-inventory-2027"
+      ]
+    },
+    {
+      "id": "territorial-eap-ffp-fy2026",
+      "title": "FY2026 territorial enhanced allotment eligible federal draw",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.draw",
+      "requirements": [
+        {
+          "source": "eap-usc-2024-1396u-5",
+          "event": "paid"
+        },
+        {
+          "source": "eap-2025-423-907",
+          "event": "paid"
+        },
+        {
+          "source": "eap-usc-1396b-2024-html",
+          "event": "paid"
+        },
+        {
+          "source": "eap-fmap-fy2026",
+          "event": "paid"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "expenditure_class",
+        "facts_record",
+        "award_plan_and_ledger_verified",
+        "award_cents",
+        "federal_used_cents",
+        "admin_federal_used_cents",
+        "allowable_net_paid_cents"
+      ],
+      "scope": "Approved territorial EAP, verified exact award, reconciled prior federal and administrative draws, allowable paid expenditure and applicable match category. Regular approved drug assistance or otherwise unenumerated 50% administration only. Apply remaining federal grant room and allowable administration share. The resulting amount is conditionally claimable federal funding. Eligibility for clinical drug coverage and the actual cash draw require their own records.",
+      "lean_date_arguments": [
+        "paid"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "eap-guam-federal-program-inventory-2027",
+        "eap-puerto-rico-fy2025-expenditures-report"
+      ]
+    },
+    {
+      "id": "territorial-eap-ffp-fy2027",
+      "title": "FY2027 territorial enhanced allotment eligible federal draw",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritoryAllotment.draw",
+      "requirements": [
+        {
+          "source": "eap-usc-2024-1396u-5",
+          "event": "paid"
+        },
+        {
+          "source": "eap-2025-423-907",
+          "event": "paid"
+        },
+        {
+          "source": "eap-usc-1396b-2024-html",
+          "event": "paid"
+        },
+        {
+          "source": "eap-fmap-fy2027",
+          "event": "paid"
+        }
+      ],
+      "inputs": [
+        "territory",
+        "expenditure_class",
+        "facts_record",
+        "award_plan_and_ledger_verified",
+        "award_cents",
+        "federal_used_cents",
+        "admin_federal_used_cents",
+        "allowable_net_paid_cents"
+      ],
+      "scope": "Approved territorial EAP, verified exact award, reconciled prior federal and administrative draws, allowable paid expenditure and applicable match category. Regular approved drug assistance or otherwise unenumerated 50% administration only. Apply remaining federal grant room and allowable administration share. The resulting amount is conditionally claimable federal funding. Eligibility for clinical drug coverage and the actual cash draw require their own records.",
+      "lean_date_arguments": [
+        "paid"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "eap-guam-federal-program-inventory-2027",
+        "eap-puerto-rico-fy2025-expenditures-report"
+      ]
+    }
+  ]
+}

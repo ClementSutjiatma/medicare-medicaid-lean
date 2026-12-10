@@ -1,0 +1,494 @@
+{
+  "sources": [
+    {
+      "id": "ltch-1886m",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395ww.pdf",
+      "edition": "42 USC 1395ww(m), 2024 US Code",
+      "issuer": "Congress / GPO",
+      "role": "statute",
+      "pinpoint": "§1886(m)(5)–(6), LTCH quality reporting, qualifying care and hospital discharge-percentage provisions.",
+      "sha256": "96b9336c48cfe5ca32a66455de49aee3ccd4dd5ab56d1b66f5a659546c8ce3b7",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-412o",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-part412-subpartO.pdf",
+      "edition": "42 CFR part 412 subpart O, Oct 1 2024 edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "§§412.507–.517, .522–.525 and .529. Conditions, classification, minimum of cost and per diem, DPP and outliers.",
+      "sha256": "a5a6af1f31b435fe330cbbeb06fc24e7254b014208418fb1c95d5b8b9d4e747c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-final-fy25",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-28/pdf/2024-17021.pdf",
+      "edition": "CMS-1808-F, 89 FR 68986",
+      "issuer": "CMS / GPO",
+      "role": "final rule",
+      "pinpoint": "FY2025 Part V, Addendum V. LTCH standard rates, patient/facility factors, 1.368 CCR ceiling, $77,048 fixed loss, and site-neutral reductions.",
+      "sha256": "aac45bd9f1fa2b8361acda033d71629683fc64253ec1a02da1f4486d874711b0",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2024-08-28",
+        "evidence": "Federal Register publication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-cn-fy25",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-02/pdf/2024-22501.pdf",
+      "edition": "CMS-1808-CN2, 89 FR 80098",
+      "issuer": "CMS / GPO",
+      "role": "correction",
+      "pinpoint": "Oct 2 correction of excluded CCN, v42 assignments, Table 5, rural Missouri Table 12B, and IPPS-comparable wage data. Effective as included in original rule.",
+      "sha256": "851bd13719a07216a8c132c55e5aa92475137bf01d361839be9e1faa9b0d5e67",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2024-10-02",
+        "evidence": "Federal Register publication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-cn-inspection",
+      "url": "https://public-inspection.federalregister.gov/2024-22501.pdf",
+      "edition": "FR Doc 2024-22501, public inspection copy",
+      "issuer": "CMS / GPO",
+      "role": "public inspection",
+      "pinpoint": "Filing stamp Sept 27, 2024 at 4:15 pm; distinct from journal publication and legal applicability.",
+      "sha256": "2be3a53923812faa00257f882efb7eb71d422113a161e79290b99d573dda2b03",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2024-09-27",
+        "evidence": "Public inspection filing stamp."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-ifc-fy25",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-03/pdf/2024-22765.pdf",
+      "edition": "CMS-1808-IFC, 89 FR 80405",
+      "issuer": "CMS / GPO",
+      "role": "interim final rule",
+      "pinpoint": "Wage index, operating and capital bases following removal of low-wage index adjustment and statutory transition. Effective Sept 30, 2024.",
+      "sha256": "33404d1f002ff09a5c48ed815036a2fdfab7774b005844ec835c4a10f2463de8",
+      "effective_from": "2024-09-30",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2024-10-03",
+        "evidence": "Federal Register publication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-cr13734",
+      "url": "https://www.cms.gov/files/document/r12869cp.pdf",
+      "edition": "Pub 100-04 Rev 12869, CR 13734",
+      "issuer": "CMS",
+      "role": "operational instruction",
+      "pinpoint": "Replaces Rev 12843; discharge window, MAC updates, facility quality, CCR and capped wages.",
+      "sha256": "6d396205a44e236884e6e97476952d053d817f38be0ab80da616e8cbaf89b914",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      },
+      "issued_on": "2024-10-08",
+      "implementation_on": "2024-10-07"
+    },
+    {
+      "id": "ltch-cr9015",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/Downloads/R1544OTN.pdf",
+      "edition": "Pub 100-20 Rev 1544, CR 9015",
+      "issuer": "CMS",
+      "role": "operational instruction",
+      "pinpoint": "BR 9015.13–.20. Same/next-day claim linkage, distinct direct IPPS claim, 020x/021x and prior-claim corrections.",
+      "sha256": "7eca850509ae7983b3d3bcda3e67bf78b4b1965137213bc48a3c5d98f430efbb",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      },
+      "issued_on": "2015-09-22"
+    },
+    {
+      "id": "ltch-clinical-manual",
+      "url": "https://www.cms.gov/files/document/r4529cp.pdf",
+      "edition": "Pub 100-04 Rev 4529, CR 11616",
+      "issuer": "CMS",
+      "role": "operational instruction",
+      "pinpoint": "Ch 3 §§150.5, 150.9, 150.10.2 and 150.13. Clinical exceptions, DPP and SSO per diem blend.",
+      "sha256": "33cc16a0f8382a99d4924a7c11e6bd16c46859b67a914f98a6eab15f37b0dd73",
+      "effective_from": "2019-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      },
+      "issued_on": "2020-02-14",
+      "implementation_on": "2020-07-06"
+    },
+    {
+      "id": "ltch-grouper-editions",
+      "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/ms-drg-classifications-and-software",
+      "edition": "CMS MS-DRG classifications and software",
+      "issuer": "CMS",
+      "role": "grouper schedule",
+      "pinpoint": "Discharge editions 42.0 and 42.1. April 1, 2025 spring update.",
+      "sha256": "1e60e3bc26f218915934a1b9d943628cb4836caaa3c320255d30756031a87355",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-table11-fy25",
+      "url": "https://www.cms.gov/files/zip/fy-2025-ms-ltc-drg-file-table-11.zip",
+      "edition": "CMS-1808-F, Table 11",
+      "issuer": "CMS",
+      "role": "rate table",
+      "pinpoint": "MS-LTC-DRG group, relative weight, geometric mean LOS and threshold. FY2025.",
+      "sha256": "a24ca4534a156f02a2b92351c95db2dedeb56230a3f782adcc847c641fd3a427",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-table5-fy25",
+      "url": "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-5.zip",
+      "edition": "CMS-1808-F and correction, Table 5",
+      "issuer": "CMS",
+      "role": "rate table",
+      "pinpoint": "IPPS comparator. Corrected weight after cap and geometric mean LOS, with superseded rows retained for comparison.",
+      "sha256": "d5e0a0bd231412e1828ee3d1629cc1da2c0731b93fad1585a1aaa3ade9f798ed",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-capped-index-fy25",
+      "url": "https://www.cms.gov/files/zip/fy-2025-final-rule-and-correction-notice-capped-wage-indexes-ltch.zip",
+      "edition": "FY2025 LTCH and corrected IPPS-comparable capped wages by CCN",
+      "issuer": "CMS",
+      "role": "rate table",
+      "pinpoint": "Final Rule LTCH PPS, Corrected IPPS Comparable; prior-year index, uncapped/capped and indicator, distinct wage roles.",
+      "sha256": "b99cd237a94731a87761ce7c56216a6686f85a813bf66831fd5f5417a2f8624f",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-table8c-fy25",
+      "url": "https://www.cms.gov/files/zip/fy-2025-ltch-pps-statewide-average-cost-charge-ratios-table-8c.zip",
+      "edition": "CMS-1808-F, Table 8C",
+      "issuer": "CMS",
+      "role": "rate table",
+      "pinpoint": "Statewide urban and rural CCRs for documented fallback conditions.",
+      "sha256": "851db0db27d908f624c0ac82c950f191e6f54e4a14b0b0e56747f89c6002cd22",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-psf-20251001",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/prospmedicarefeesvcpmtgen/downloads/ltc-psf.zip",
+      "edition": "CMS historical LTCH IPSF, Oct 1 2025 export",
+      "issuer": "CMS",
+      "role": "provider table",
+      "pinpoint": "IPSF_LTCH_2025-10-01.csv, provider row effective on discharge. Includes quality, DPP, CCR and ratios.",
+      "sha256": "96aed47ac41c5f125c09a6ff7557134aed61e02dfbfd1a89eca0f21fbf7a56ea",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-pricer-source-fy25",
+      "url": "https://www.cms.gov/files/zip/ltch-pricer-2027-0-v2-8-0-java-source-code.zip",
+      "edition": "CMS LTCH Pricer source 2027.0 v2.8.0",
+      "issuer": "CMS",
+      "role": "implementation",
+      "pinpoint": "Fiscal 2025.1 context and rules; IPPS comparator, SSO, HCO, DPP and rounding.",
+      "sha256": "d10d53c3566a6c905fd099d55e8c865667f53e62b5558071f44a2c690a42ae53",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    },
+    {
+      "id": "ltch-pricer-binary-fy25",
+      "url": "https://www.cms.gov/files/zip/ltch-pricer-2027-0-v2-8-0-executable-jar.zip",
+      "edition": "CMS LTCH Pricer executable 2027.0 v2.8.0",
+      "issuer": "CMS",
+      "role": "validation",
+      "pinpoint": "Independent /v2/price-claim results from FY2025.1 Java handler.",
+      "sha256": "e06a34c06a0c043fb97ea77df5e1b7733ea0dd592cc89ca2cff25e71b6f834aa",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Fiscal 2025 discharges. Provider records use row-effective dates. Subsequent archive exports and software editions are retrospective.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These bytes were publicly retrieved and hashed on December 9, 2026. Earlier availability of this edition has not been verified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Repository review captured this exact edition December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-ltch-pps-fy2025",
+      "title": "FY 2025 long-term care hospital discharge payment",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.LongTermHospital.price",
+      "lean_date_arguments": [
+        "discharge"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "admission",
+        "prior_discharge",
+        "direct",
+        "icu_days",
+        "vent",
+        "drg",
+        "grouper",
+        "days",
+        "quality",
+        "lt_weight_10000",
+        "lt_los_10",
+        "ip_weight_10000",
+        "ip_los_10",
+        "wage_10000",
+        "ip_wage_10000",
+        "cola_1000",
+        "geo_10000",
+        "op_teaching_billion",
+        "cap_teaching_billion",
+        "cap_dsh_10000",
+        "dsh_10000",
+        "beds",
+        "rural",
+        "ccr_1000",
+        "charges_cents",
+        "dpp",
+        "facts_record",
+        "ordinary_facts"
+      ],
+      "requirements": [
+        {
+          "source": "ltch-1886m",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-412o",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-final-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-cn-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-ifc-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-cr13734",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-cr9015",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-clinical-manual",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-grouper-editions",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-table11-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-table5-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-capped-index-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-table8c-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-psf-20251001",
+          "event": "discharge"
+        },
+        {
+          "source": "ltch-pricer-source-fy25",
+          "event": "discharge"
+        }
+      ],
+      "validation_sources": [
+        "ltch-pricer-binary-fy25",
+        "ltch-cn-inspection"
+      ],
+      "scope": "Ordinary covered final Original Medicare discharge from one type-02 LTCH under the dual rate PPS, with established discharge DRG and no interruption, exhausted benefits, LTR, special exception, or waiver. Includes patient-level routing, covered-days SSO blend, IPPS operating/capital comparator, high-cost outliers and an established DPP indicator. Facility tables require an applicable CCN in both published wage files. Excludes grouping from raw diagnoses, DPP settlement/reinstatement determinations, MAC overrides and final remittance."
+    }
+  ]
+}

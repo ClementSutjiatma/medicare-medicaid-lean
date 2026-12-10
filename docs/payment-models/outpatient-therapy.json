@@ -1,0 +1,513 @@
+{
+  "sources": [
+    {
+      "id": "therapy-ssa1833",
+      "edition": "2024 USC §1395l(a) and (g)",
+      "issuer": "Congress / GovInfo",
+      "role": "statutory",
+      "pinpoint": "SSA §1833(g)(7)–(8) annual group expense thresholds, KX attestation, targeted medical review and liability.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395l.pdf",
+      "sha256": "544c020cd855eb7067f8656d8f94ccc0e63125ef961d037e11f000ab3c5c11d9",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    },
+    {
+      "id": "therapy-bba2018",
+      "edition": "Bipartisan Budget Act of 2018, Public Law 115-123 §50202",
+      "issuer": "Congress / GovInfo",
+      "role": "enacted federal statute",
+      "pinpoint": "§50202 repeals the former application of a payment cap effective January 1, 2018, retains dollar levels as KX documentation thresholds and sets distinct medical review limits.",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ123/pdf/PLAW-115publ123.pdf",
+      "sha256": "dfc475d0acb2e6d0a19740a1a0b0f5530c8b34f30909024a2185fda0b11a76f1",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2018-01-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2018-02-09",
+        "evidence": "The official publication identifies the dated edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      },
+      "issued_on": "2018-02-09"
+    },
+    {
+      "id": "therapy-cr10341",
+      "edition": "CMS R3918CP, CR 10341",
+      "issuer": "CMS",
+      "role": "historical payment instruction",
+      "pinpoint": "CY2018 $2,010 cap amounts, original exceptions through December 31, 2017. This November reissuance corrected the calendar year and lifted the previous sensitive status.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/transmittals/2017downloads/r3918cp.pdf",
+      "sha256": "624acb635c49d99d0da51118f0c241f5318c4550469804eeb12641d7376519df",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2019-01-01",
+      "effective_from": "2018-01-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2017-11-09",
+        "evidence": "The official publication identifies the dated edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      },
+      "issued_on": "2017-11-09"
+    },
+    {
+      "id": "therapy-cr10531",
+      "edition": "CMS R2047OTN, CR 10531",
+      "issuer": "CMS",
+      "role": "historical processing correction",
+      "pinpoint": "BR 10531.1–.1.2 and background. Rolling holds following January 25 instruction, invalid SPITAB indicator date in February 12 attachment. A/B MAC A and B for .1, Part B MAC for .1.1. Reprocessing begins April 2, 2018.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/2018downloads/R2047OTN.pdf",
+      "sha256": "c858aaff530869acde15951be68ca55a32c6979f1d35039564a8f53f4431258c",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2019-01-01",
+      "effective_from": "2018-01-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2018-03-20",
+        "evidence": "The official publication identifies the dated edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      },
+      "issued_on": "2018-03-20",
+      "implementation_date": "2018-04-02",
+      "reported_history": {
+        "artifact_date": "2018-03-20",
+        "artifact": "CMS CR 10531 historical reprocessing instruction",
+        "issue": "CMS documented an invalid date in a February 12, 2018 SPITAB attachment. The Part B MAC was to automatically reprocess affected 2018 KX therapy denials.",
+        "formation_date": "2018-02-12",
+        "operational_error_established": true,
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "therapy-bba2018-announcement",
+      "edition": "Medicare expired legislative provisions extended, February 2018",
+      "issuer": "CMS",
+      "role": "historical public implementation notice",
+      "pinpoint": "CMS instruction indicated implementation by February 26 and later details for reprocessing or releasing affected held claims.",
+      "url": "https://www.cms.gov/Center/Provider-Type/All-Fee-For-Service-Providers/Downloads/Medicare-Expired-Legislative-Provisions-Extended.pdf",
+      "sha256": "52dd2b9339551f325e46b2374e2b4a97ade0ef6f6c000cb48399f50604ead917",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2019-01-01",
+      "effective_from": "2018-01-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    },
+    {
+      "id": "therapy-2025-cr13826",
+      "edition": "CMS R12895CP, CR 13826",
+      "issuer": "CMS",
+      "role": "annual payment instruction",
+      "pinpoint": "Original date October 16, 2024. Cover explicitly directs public re-communication November 12. CY2025 combined PT/SLP $2,410; separate OT $2,410; targeted review threshold $3,000 for each. Implemented January 6.",
+      "url": "https://www.cms.gov/files/document/r12895cp.pdf",
+      "sha256": "0824353cf65e862cc53a6637dc5cab2c93ef1a6a8bee6ee5f00881b23a7331e3",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2024-11-12",
+        "evidence": "CMS explicitly authorized internet posting on the November 12, 2024 re-communication. The October 16 issuance was sensitive."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      },
+      "issued_on": "2024-10-16",
+      "implementation_date": "2025-01-06"
+    },
+    {
+      "id": "therapy-iom104ch5",
+      "edition": "Medicare Claims Processing Manual, chapter 5",
+      "issuer": "CMS",
+      "role": "operational manual",
+      "pinpoint": "§§10, 10.3.3, 10.4 and 10.7. Primary and MSPPAY accumulators, professional versus institutional KX, MPPR highest PE then full-fee tie-break, 50% PE reduction, annual expense and beneficiary share. §20.1 CQ/CO reduces Medicare payment after MPPR.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c05.pdf",
+      "sha256": "1b7066a91f120dd3ca6f56f11566598d5dddfb0dbb14618c8aa91a961be17676",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    },
+    {
+      "id": "therapy-iom102ch15",
+      "edition": "Medicare Benefit Policy Manual, chapter 15",
+      "issuer": "CMS",
+      "role": "benefit and medical necessity guidance",
+      "pinpoint": "§§220–230. Therapy plans, coverage, certification, therapist skill, and supporting documentation.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/bp102c15.pdf",
+      "sha256": "b34540f5453915a2a97d058f16266ce769b73c0a16f888ca3431ec14b7a80a49",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    },
+    {
+      "id": "therapy-abn-aug2018",
+      "edition": "CMS outpatient therapy and ABN FAQ, August 2018",
+      "issuer": "CMS",
+      "role": "beneficiary liability guidance",
+      "pinpoint": "Q1–Q6: reaching KX or medical review thresholds does not transfer liability. Valid prior ABN for expected medical necessity denial, GA/KX incompatible and elective noncovered services.",
+      "url": "https://www.cms.gov/Medicare/Billing/TherapyServices/Downloads/2018-08-ABN-FAQ.pdf",
+      "sha256": "83d13e03271ad186cfa8c84d0db1b707f73bb55c5b64fb1aafd9691522ed9b25",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    },
+    {
+      "id": "therapy-ncd270-6",
+      "edition": "NCD 270.6, CMS R62NCD",
+      "issuer": "CMS",
+      "role": "national coverage determination",
+      "pinpoint": "National noncoverage of infrared therapy for peripheral sensory neuropathy of diabetic or nondiabetic origin, skin and subcutaneous wounds/ulcers, including their symptoms. Implemented January 16, 2007.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/Downloads/R62NCD.pdf",
+      "sha256": "cbd6ff0dd06af3e240ea2b4f71a982beb43c4a7efd06c117dcfbf1b4e0c20109",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2006-10-24",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2006-12-15",
+        "evidence": "The official publication identifies the dated edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      },
+      "issued_on": "2006-12-15",
+      "implementation_date": "2007-01-16"
+    },
+    {
+      "id": "therapy-qmb-cr10433",
+      "edition": "CMS R3993CP, Qualified Medicare Beneficiary liability",
+      "issuer": "CMS",
+      "role": "beneficiary protection",
+      "pinpoint": "Chapter 1 §200. Federal prohibition on billing QMB for covered Medicare deductibles, copays and coinsurance regardless of state payment.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/2018Downloads/R3993CP.pdf",
+      "sha256": "9d30f352d219eb4d308f35c3ab2832aa769ee179da52366fdc0e54b7d64f5908",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2018-07-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2018-03-06",
+        "evidence": "The official publication identifies the dated edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      },
+      "issued_on": "2018-03-06"
+    },
+    {
+      "id": "therapy-mppr-2025",
+      "edition": "CMS national MPPR rate file, CY2025 member",
+      "issuer": "CMS",
+      "role": "national locality payment file",
+      "pinpoint": "508_Version_CY_2025.csv. HCPCS, carrier, locality, full fee, reduced fee and PE RVUs. The downloaded multi-year archive includes 2026, so its exact public bytes are not backdated to the 2025 rate year.",
+      "url": "https://www.cms.gov/medicare/billing/therapyservices/downloads/mppr-rate-file.zip",
+      "sha256": "46fdc8909f7511fa066eeba9dcb28e0fda5323b922e9f08c0cbac4ebccbf6441",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    },
+    {
+      "id": "therapy-always-2025",
+      "edition": "2025 therapy code list and dispositions",
+      "issuer": "CMS",
+      "role": "coverage and code classifications",
+      "pinpoint": "508 Version Therapy Update Code List.csv plus disposition definitions. Dated active disposition 5 and membership in the annual MPPR file are both required.",
+      "url": "https://www.cms.gov/files/zip/2025-therapy-code-list-and-dispositions.zip",
+      "sha256": "131432497da83042804fd4b2eda2fcc72e5b7a6a247ddda559e9ce255db3a7d2",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    },
+    {
+      "id": "therapy-pfs-b-2025",
+      "edition": "CY2025 national PFS April revision",
+      "issuer": "CMS",
+      "role": "quarterly independent pricing update",
+      "pinpoint": "PFREV2.txt, 327 payment records. CMS identifies the package as updated June 30. No active therapy MPPR code in this increment.",
+      "url": "https://www.cms.gov/files/zip/pfrev25b-updated-06/30/2025.zip",
+      "sha256": "3cedde58635cc87be178ac3ef8cae407dc892d5d9ef32f0e029e5865858661bb",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-04-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    },
+    {
+      "id": "therapy-pfs-c-2025",
+      "edition": "CY2025 national PFS July revision",
+      "issuer": "CMS",
+      "role": "quarterly independent pricing update",
+      "pinpoint": "PFREV25C.txt, 109 payment records. No active therapy MPPR code in this increment.",
+      "url": "https://www.cms.gov/files/zip/pfrev25c.zip",
+      "sha256": "df98f8730caef50696686a6394402c5ff7f0c1d22e8c11ed047d458188f88a00",
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-07-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    },
+    {
+      "id": "therapy-pfs-d-2025",
+      "edition": "CY2025 national PFS October revision",
+      "issuer": "CMS",
+      "role": "quarterly independent pricing update",
+      "pinpoint": "PFREV4.txt, 1,526 payment records. No active therapy MPPR code in this increment.",
+      "url": "https://www.cms.gov/files/zip/pfrev25d.zip",
+      "sha256": "65129cf3c7fc1c1403509479d8d7955588b6c3b6c809850b373818ff4d470a19",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-10-01",
+      "effective_until": null,
+      "window_note": "The historical 2018 service event and the 2025 service-year rate are independent of contractor implementation, claim processing and as-of reviewer access.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer publicly retrieved and verified these exact source bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained the official publication and verified the SHA-256."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-outpatient-therapy-2025",
+      "title": "CY2025 outpatient therapy per-beneficiary thresholds and national MPPR claim pricing",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.OutpatientTherapy.calculate",
+      "requirements": [
+        {
+          "source": "therapy-ssa1833",
+          "event": "service"
+        },
+        {
+          "source": "therapy-bba2018",
+          "event": "service"
+        },
+        {
+          "source": "therapy-2025-cr13826",
+          "event": "service"
+        },
+        {
+          "source": "therapy-iom104ch5",
+          "event": "service"
+        },
+        {
+          "source": "therapy-iom102ch15",
+          "event": "service"
+        },
+        {
+          "source": "therapy-abn-aug2018",
+          "event": "service"
+        },
+        {
+          "source": "therapy-qmb-cr10433",
+          "event": "service"
+        },
+        {
+          "source": "therapy-ncd270-6",
+          "event": "service"
+        },
+        {
+          "source": "therapy-mppr-2025",
+          "event": "service"
+        },
+        {
+          "source": "therapy-always-2025",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "mpfs-2025-jan-prices",
+        "therapy-pfs-b-2025",
+        "therapy-pfs-c-2025",
+        "therapy-pfs-d-2025",
+        "therapy-cr10531"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "processing",
+        "setting",
+        "payer",
+        "beneficiary",
+        "claim_record",
+        "history_record",
+        "evidence",
+        "paid_PT_SLP_cents",
+        "paid_OT_cents",
+        "remaining_deductible_cents",
+        "full_rate_line",
+        "lines"
+      ],
+      "scope": "Review assigned Original Medicare primary outpatient PT, OT and SLP lines under the standard nonfacility MPFS for one complete same-patient/provider day and single claim. The national fee file contains 51 selected always-therapy codes across 109 localities. Fifty unrestricted codes are priced. Restricted 97026 may route to NCD 270.6 noncoverage with a documented indication. Rank PE RVUs across disciplines, apply reduced fees to subsequent units, maintain separate annual groups and targeted-review threshold, preserve benefit/ABN gates, calculate exact standard cost sharing and CQ/CO primary share before sequestration."
+    },
+    {
+      "id": "medicare-therapy-reprocessing-2018",
+      "title": "2018 retrospective therapy payment cap repeal and KX denial reprocessing",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.OutpatientTherapy.recovery",
+      "requirements": [
+        {
+          "source": "therapy-bba2018",
+          "event": "service"
+        },
+        {
+          "source": "therapy-cr10531",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "therapy-cr10341",
+        "therapy-bba2018-announcement"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "denial_date",
+        "processing",
+        "denial_record",
+        "reason",
+        "modifier",
+        "claim_type",
+        "automation",
+        "referral"
+      ],
+      "edition_history": [
+        {
+          "name": "2018_outpatient_therapy_limit",
+          "event": "service",
+          "entries": [
+            {
+              "source": "therapy-cr10341",
+              "applicable_from": "2018-01-01",
+              "applicable_until": "2019-01-01",
+              "publication_status": "initial",
+              "value": "2010",
+              "unit": "USD per expense group, then-published cap with exceptions expired"
+            },
+            {
+              "source": "therapy-bba2018",
+              "applicable_from": "2018-01-01",
+              "applicable_until": "2019-01-01",
+              "publication_status": "retroactive-legislation",
+              "value": "2010",
+              "unit": "USD per expense group, KX documentation threshold after repeal",
+              "supersedes": "therapy-cr10341"
+            }
+          ]
+        }
+      ],
+      "scope": "Retrospectively distinguish then-published $2,010 caps from the February 9 law retroactive to January 1. Reconstruct CMS-directed reprocessing for matched KX denial reasons and contractor types after April 2. An adjudicated payment change requires the individual claim/remittance."
+    }
+  ]
+}

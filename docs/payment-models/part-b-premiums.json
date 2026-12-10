@@ -1,0 +1,549 @@
+{
+  "sources": [
+    {
+      "id": "premium-ssa-pre89",
+      "sha256": "9880a595a959bf1fe3d345dd7409102d47053d60aa14527f2813b9895d472b84",
+      "url": "https://secure.ssa.gov/poms.nsf/lnx/0601001012",
+      "issuer": "Social Security Administration",
+      "edition": "SSA POMS HI 01001.012 B.1–7. The 160% cell starts July 1983 and the starred 1984–88 cells start in July. edition 2007-03-20",
+      "role": "agency_manual",
+      "reviewed_from": "1966-07-01",
+      "reviewed_until": "1989-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "HI 01001.012 B.1–7. The 160% cell starts July 1983 and the starred 1984–88 cells start in July.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Conservative upper bound from direct public retrieval. An edition date alone does not establish the first public appearance of these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "edition_effective_on": "2007-03-20"
+    },
+    {
+      "id": "premium-ssa-1989",
+      "sha256": "bb5bfba61bcbbb132421acbb3ac718f1340116a325a066c7c04e84a6c275c3df",
+      "url": "https://secure.ssa.gov/poms.nsf/lnx/0601001013",
+      "issuer": "Social Security Administration",
+      "edition": "SSA POMS HI 01001.013 A.2–3 and B. Four premium and surcharge columns. Catastrophic supplement and repeal. edition 1999-03-15",
+      "role": "agency_manual",
+      "reviewed_from": "1989-01-01",
+      "reviewed_until": "1990-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "HI 01001.013 A.2–3 and B. Four premium and surcharge columns. Catastrophic supplement and repeal.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Conservative upper bound from direct public retrieval. An edition date alone does not establish the first public appearance of these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "edition_effective_on": "1999-03-15"
+    },
+    {
+      "id": "premium-ssa-post89",
+      "sha256": "b1ab64d4bd019e903941ab513372d838fd1bfab36d1e35e8a54c060fc2be4364",
+      "url": "https://secure.ssa.gov/poms.nsf/lnx/0601001014",
+      "issuer": "Social Security Administration",
+      "edition": "SSA POMS HI 01001.014 exhibits A–G. 1998/2000 starred cells have one-year applicability. 2027–28 columns blank. edition 2026-01-06",
+      "role": "agency_manual",
+      "reviewed_from": "1990-01-01",
+      "reviewed_until": "2027-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "HI 01001.014 exhibits A–G. 1998/2000 starred cells have one-year applicability. 2027–28 columns blank.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Conservative upper bound from direct public retrieval. An edition date alone does not establish the first public appearance of these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "edition_effective_on": "2026-01-06"
+    },
+    {
+      "id": "premium-ssa-letter",
+      "sha256": "53aeee2297fb8c61ec001bc936f15c0b077af5155098ab0ca38bb90dc08829b0",
+      "url": "https://secure.ssa.gov/poms.nsf/lnx/0900711200",
+      "issuer": "Social Security Administration",
+      "edition": "SSA POMS NL 00711.200 edition 2017-11-22",
+      "role": "agency_manual",
+      "reviewed_from": "1966-07-01",
+      "reviewed_until": "1977-07-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "NL 00711.200, paragraph 10138, seven published historic premium ranges. Basic (11-81) is a section-level label.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Conservative upper bound from direct public retrieval. An edition date alone does not establish the first public appearance of these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "edition_effective_on": "2017-11-22"
+    },
+    {
+      "id": "premium-cms-2023",
+      "sha256": "2c656755c8bab21d5cfdbe4554c7c9737c35d6b79e28a8f91ffac5fdbf38ab8e",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Final 2023 Parts A and B rates announced by CMS",
+      "role": "final_agency_release",
+      "reviewed_from": "2023-01-01",
+      "reviewed_until": "2024-01-01",
+      "effective_from": "2023-01-01",
+      "effective_until": null,
+      "pinpoint": "Final Part B standard and Part B immunosuppressive-drug-only premium, annual deductible, Part A charge tiers.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2022-09-27",
+        "evidence": "CMS identifies the release day for these amounts."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "published_on": "2022-09-27"
+    },
+    {
+      "id": "premium-cms-2024",
+      "sha256": "3733c149b751c6b4d4519e81cae4d6125040fe1667e09c1497a80ade82092936",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Final 2024 Parts A and B rates announced by CMS",
+      "role": "final_agency_release",
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "effective_from": "2024-01-01",
+      "effective_until": null,
+      "pinpoint": "Final Part B standard and Part B immunosuppressive-drug-only premium, annual deductible, Part A charge tiers.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2023-10-12",
+        "evidence": "CMS identifies the release day for these amounts."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "published_on": "2023-10-12"
+    },
+    {
+      "id": "premium-cms-2025",
+      "sha256": "56dd5f0aba2c08797f24c140a509af4701b7dbb30c8198f2fdc5560d99b5424f",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Final 2025 Parts A and B rates announced by CMS",
+      "role": "final_agency_release",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "pinpoint": "Final Part B standard and Part B immunosuppressive-drug-only premium, annual deductible, Part A charge tiers.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2024-11-08",
+        "evidence": "CMS identifies the release day for these amounts."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "published_on": "2024-11-08"
+    },
+    {
+      "id": "premium-cms-2027",
+      "sha256": "ece4538fb5d995d57e52b9431cccbb30c504003ad729697f4dfb1b998bbc2b45",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Final 2027 Parts A and B rates announced by CMS",
+      "role": "final_agency_release",
+      "reviewed_from": "2027-01-01",
+      "reviewed_until": "2028-01-01",
+      "effective_from": "2027-01-01",
+      "effective_until": null,
+      "pinpoint": "Final Part B standard and Part B immunosuppressive-drug-only premium, annual deductible, Part A charge tiers.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2026-11-17",
+        "evidence": "CMS identifies the release day for these amounts."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "published_on": "2026-11-17"
+    },
+    {
+      "id": "premium-trustees-1989",
+      "sha256": "3084d84a69c080fa6445286ed5afb282f0883679a0eb9563b0bd6ec509e1968b",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-13937_00_00-008-0057-0000/pdf/SERIALSET-13937_00_00-008-0057-0000.pdf",
+      "issuer": "Federal SMI Trustees / Government Printing Office",
+      "edition": "1989 SMI annual report, House Document 101-57",
+      "role": "congressional_report",
+      "reviewed_from": "1966-07-01",
+      "reviewed_until": "1990-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "Table 1, printed p.15, July 1966–1989 and footnotes. July and August 1973 exceptions. Common basic and catastrophic premium components.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "1989-12-31",
+        "evidence": "The Congressional document was transmitted April 24 and ordered printed April 26, 1989. Its GPO imprint reads 1989. Year-end is a conservative public bound for the print edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "transmitted_on": "1989-04-24",
+      "ordered_printed_on": "1989-04-26"
+    },
+    {
+      "id": "premium-trustees-2000",
+      "sha256": "5aeb04214fff83174843dd71c0a51f9e695fa616fb1e3fdb820a5e9fdda83762",
+      "url": "https://www.cms.gov/research-statistics-data-and-systems/statistics-trends-and-reports/reportstrustfunds/downloads/tr2000smi.pdf",
+      "issuer": "Federal SMI Trustees",
+      "edition": "2000 SMI annual report",
+      "role": "congressional_report",
+      "reviewed_from": "1990-01-01",
+      "reviewed_until": "2001-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "Table II.B1, pp.21–22. Includes monthly periods from July 1966 through 2000 and notes to 1973 and 1989.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2000-12-31",
+        "evidence": "The public report is the 2000 annual edition. The year-end bound is conservative."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      }
+    },
+    {
+      "id": "premium-oact-2001-2022",
+      "sha256": "67675b3375a4db8f678d67ef078dca15cfe43831600fd499e1bec2651f2ed15b",
+      "url": "https://www.cms.gov/files/zip/2026-expanded-supplementary-tables-figures.zip",
+      "issuer": "CMS Office of the Actuary",
+      "edition": "2026 SMI supplementary table, post-2000 actual premium segment",
+      "role": "actuarial_supplement",
+      "reviewed_from": "2001-01-01",
+      "reviewed_until": "2023-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "SMI Cost-sharing and Premium Amounts.csv and its note file. Only the historical actuals used for this segment. 2027 projection separately compared to the final notice.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Conservative upper bound from direct public retrieval. An edition date alone does not establish the first public appearance of these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      }
+    },
+    {
+      "id": "premium-fr-2027-b",
+      "sha256": "971498333af7316d7c36a346d989d9491e423cc6ba79356e93be5979b5c47fde",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23601.pdf",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Federal Register, November 19, 2026, document 2026-23601",
+      "role": "federal_register",
+      "reviewed_from": "2027-01-01",
+      "reviewed_until": "2028-01-01",
+      "effective_from": "2027-01-01",
+      "effective_until": null,
+      "pinpoint": "Section III, Part B final $209.40, annual deductible $292 and drug-only $125.70.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2026-11-19",
+        "evidence": "Date of the printed Federal Register edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "published_on": "2026-11-19"
+    },
+    {
+      "id": "premium-fr-2027-a",
+      "sha256": "f58e47a05bd9240ed72c9c193c705e59f8dcf0072b79aeb3e7cc3605a881652e",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23603.pdf",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Federal Register, November 19, 2026, document 2026-23603",
+      "role": "federal_register",
+      "reviewed_from": "2027-01-01",
+      "reviewed_until": "2028-01-01",
+      "effective_from": "2027-01-01",
+      "effective_until": null,
+      "pinpoint": "Final Part A inpatient hospital deductible, 61–90 daily amount, reserve day and SNF coinsurance.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2026-11-19",
+        "evidence": "Date of the printed Federal Register edition."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "published_on": "2026-11-19"
+    },
+    {
+      "id": "premium-fr-1994",
+      "sha256": "d81b19e949af62ef60a87f02bb56ddb5e9b56e63112df35b66e78ccaa7f34578",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1994-05-25/html/94-12461.htm",
+      "issuer": "Health Care Financing Administration",
+      "edition": "Federal Register document 94-12461, May 25, 1994",
+      "role": "federal_register",
+      "reviewed_from": "1991-01-01",
+      "reviewed_until": "1996-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "42 CFR 408.20(b)(3) and publication explanation. Revises CFR to record the fixed 1991–1995 premiums.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "1994-05-25",
+        "evidence": "Printed Federal Register issue date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      },
+      "published_on": "1994-05-25"
+    },
+    {
+      "id": "premium-1839-2024",
+      "sha256": "0c9180fbc0914ceb0a93327cc5805467042d33c998bec4ead6c066b6eadd534e",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395r.htm",
+      "issuer": "U.S. House Office of the Law Revision Counsel / GovInfo",
+      "edition": "42 USC 1395r, 2024 US Code",
+      "role": "federal_statute",
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "Subsections (b), (c), (f), (i) and related provisions. Late enrollment, dime rounding, hold harmless and IRMAA. This historical edition is a validation source.",
+      "window_note": "The interval describes the premium or service months reconstructed from this edition. Its document, publication and access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Conservative upper bound from direct public retrieval. An edition date alone does not establish the first public appearance of these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Actual possession verified on December 9, 2026, America/New_York civil time. The acquisition receipt retains the UTC timestamp."
+      }
+    },
+    {
+      "id": "premium-fr-1974-3933",
+      "sha256": "c712ee41ce23df811b7c56dcc5e7ea25f6cc99979bb1e8ddd8c6878dd337003d",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1974-01-31/pdf/FR-1974-01-31.pdf",
+      "issuer": "Social Security Administration / U.S. Department of Health, Education, and Welfare",
+      "edition": "39 FR 3933, HEW Regulations No. 5, FR Doc. 74-2608",
+      "role": "federal_register",
+      "pinpoint": "Federal Register printed p.3933, PDF p.15, 20 CFR 405.902(a)(1). Table in text gives $5.30 from July 1970 through June 1971, $5.60 from July 1971 through June 1972 and $5.80 from July 1972 through June 1973. The preamble explicitly describes retrospective premium dates.",
+      "public_by": {
+        "date": "1974-01-31",
+        "evidence": "Published and effective on the date stated in this issue. The page separately records filing January 30."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded from the publisher, checked the original documents and verified SHA-256 on December 9, 2026, America/New_York. Exact UTC download and human-readable review evidence is retained."
+      },
+      "effective_from": "1974-01-31",
+      "effective_until": null,
+      "reviewed_from": "1974-01-31",
+      "reviewed_until": "1974-02-01",
+      "window_note": "One-day documentary validation window at publication. The final regulation became effective on January 31, 1974 while it expressly restated rates for earlier months. Those historical months are separately recorded. Use as validation only for the notice comparison.",
+      "signed_on": "1973-12-27",
+      "approved_on": "1974-01-25",
+      "published_on": "1974-01-31",
+      "filed_on": "1974-01-30",
+      "historical_period_described": {
+        "from": "1966-07-01",
+        "until": "1973-07-01"
+      }
+    },
+    {
+      "id": "premium-trustees-1974",
+      "sha256": "dd84df924d077155e17a1c780ebd2ab366417e77ff93c0cfdf5e5c12e78e3096",
+      "url": "https://www.cms.gov/research-statistics-data-and-systems/statistics-trends-and-reports/reportstrustfunds/downloads/tr1974smi.zip",
+      "issuer": "Board of Trustees, Federal Supplementary Medical Insurance Trust Fund / CMS archive",
+      "edition": "1974 Federal Supplementary Medical Insurance Trustees’ report, 93d Congress, H. Doc. 93-315",
+      "role": "congressional_report",
+      "pinpoint": "SMI1974_Scanned.pdf, printed p.3 / PDF p.10, table 1, fiscal-year rows and note 1. Shows $5.60 for FY1972 and, under Phase III stabilization, $5.80 in July 1973, $6.10 in August, $6.30 from September. Reconstructed companion PDF p.11. SSA split scan is paginated differently (PDF p.8).",
+      "public_by": {
+        "date": "1974-12-31",
+        "evidence": "GPO imprint 1974. Transmitted May 31 and ordered printed June 3. Year-end used conservatively for public availability of the print edition; digitization/upload dates are separately unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded from the publisher, checked the original documents and verified SHA-256 on December 9, 2026, America/New_York. Exact UTC download and human-readable review evidence is retained."
+      },
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1966-07-01",
+      "reviewed_until": "1974-07-01",
+      "window_note": "Retrospective observation of covered premium months through June 1974. Validation evidence, without a regulatory effective date of its own. The contemporary print report and later electronic packaging have different time histories.",
+      "transmitted_on": "1974-05-31",
+      "ordered_printed_on": "1974-06-03",
+      "archive_public_access_by": "2026-12-09",
+      "archive_members": [
+        {
+          "filename": "SMI1974_Scanned.pdf",
+          "sha256": "f55bb77da7fe0158c882a29a88b20a4b68a3aba64fe4fe9f44af90868e88aaf0"
+        },
+        {
+          "filename": "SMI1974_Reconstructed_Document.pdf",
+          "sha256": "fdeb036dfd4daef06cb6a206042d711aa59ddd987e93d41711365448c04a6008"
+        }
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-part-b-standard-monthly-premium",
+      "title": "Medicare Part B standard monthly premium, July 1966–December 2027",
+      "lean": "Rules.PartBPremiums.standard",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [],
+      "requirements": [],
+      "source_series": [
+        {
+          "name": "applicable_edition",
+          "event": "coverage_date",
+          "editions": [
+            "premium-trustees-1989",
+            "premium-trustees-2000",
+            "premium-oact-2001-2022",
+            "premium-cms-2023",
+            "premium-cms-2024",
+            "premium-cms-2025",
+            "cost-cms26-final",
+            "premium-cms-2027"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "premium-ssa-pre89",
+        "premium-ssa-1989",
+        "premium-ssa-post89",
+        "premium-fr-2027-b",
+        "premium-fr-1994"
+      ],
+      "lean_date_arguments": [
+        "coverage_date"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "738 civil months from July 1966 through December 2027. Ordinary published monthly premium. Separates the basic and catastrophic components in 1989. Individual IRMAA, hold-harmless, enrollment, buy-in and actual withholding require additional evidence."
+    },
+    {
+      "id": "medicare-part-b-published-surcharge",
+      "title": "SSA Part B monthly surcharge tables by percentage and premium category",
+      "lean": "Rules.PartBPremiums.cell",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "category",
+        "surcharge_percent"
+      ],
+      "requirements": [],
+      "source_series": [
+        {
+          "name": "applicable_edition",
+          "event": "coverage_date",
+          "editions": [
+            "premium-ssa-pre89",
+            "premium-ssa-1989",
+            "premium-ssa-post89"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "premium-1839-2024",
+        "premium-fr-1994",
+        "cost-mcca1988",
+        "cost-repeal1989"
+      ],
+      "lean_date_arguments": [
+        "coverage_date"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Printed numeric cells through 2026, with six delayed July starts and two single-year-only cells. Standard and three special 1989 categories. The percentage is supplied as a table index. Blank or unavailable cells remain unresolved. Individual penalty assessment, collection and adjustments are outside this lookup."
+    },
+    {
+      "id": "medicare-part-b-premium-letter-comparison",
+      "title": "Compare an SSA notice paragraph with the historical Part B premium",
+      "lean": "Rules.PartBPremiums.templateAmount",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [],
+      "requirements": [
+        {
+          "event": "coverage_date",
+          "source": "premium-trustees-1989"
+        },
+        {
+          "event": "coverage_date",
+          "source": "premium-ssa-letter"
+        }
+      ],
+      "source_series": [],
+      "validation_sources": [
+        "premium-ssa-pre89",
+        "premium-trustees-2000",
+        "premium-fr-1974-3933",
+        "premium-trustees-1974"
+      ],
+      "lean_date_arguments": [
+        "coverage_date"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "132 calendar months covered by the fixed text of SSA NL 00711.200 paragraph 10138, checked against the SMI Trustees. An issued notice, receipt and payment impact require separate evidence."
+    },
+    {
+      "id": "medicare-part-b-immunosuppressive-only-base",
+      "title": "Medicare Part B immunosuppressive-drug-only basic premium",
+      "lean": "Rules.PartBPremiumData.drugOnly",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [],
+      "requirements": [],
+      "source_series": [
+        {
+          "name": "applicable_edition",
+          "event": "coverage_date",
+          "editions": [
+            "premium-cms-2023",
+            "premium-cms-2024",
+            "premium-cms-2025",
+            "cost-cms26-final",
+            "premium-cms-2027"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "premium-fr-2027-b"
+      ],
+      "lean_date_arguments": [
+        "coverage_date"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Calendar years 2023–27. Published standard monthly premium for an enrollee in Part B-ID, before any applicable individual adjustment. Enrollment, other insurance, dispensing and actual withholding remain unresolved."
+    }
+  ]
+}

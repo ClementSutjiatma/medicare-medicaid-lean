@@ -1,0 +1,136 @@
+{
+  "sources": [
+    {
+      "id": "opps-25q1-add-a",
+      "edition": "January 2025 OPPS Addendum A, corrected January 2 posting",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "federal_apc_schedule",
+      "url": "https://www.cms.gov/files/zip/january-2025-opps-addendum.zip",
+      "sha256": "225906513b54d0303928809c78f27b59aef2b708851ec0f2ec025cec83de6c5c",
+      "pinpoint": "Section 508 version of January 2025 Web Addendum A.12.31.24.csv, APC, relative weight and national payment rate.",
+      "effective_from": "2025-01-01",
+      "effective_until": "2025-04-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "The service window covers Q1 2025. The January addenda reflect the quarter-beginning assignments; the January CMS update took effect January 1. Subsequent quarterly edits require their own version.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were publicly retrievable during the project review; a posting or update label alone does not date access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The review retrieved the official edition, verified its digest and inspected the cited provisions or selected data fields."
+      }
+    },
+    {
+      "id": "opps-25q1-add-b",
+      "edition": "January 2025 OPPS Addendum B",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "federal_hcpcs_schedule",
+      "url": "https://www.cms.gov/files/zip/january-2025-opps-addendum-b.zip",
+      "sha256": "3aafe9ca13e816744c233e4cbc9053d8dd6953f52896ec0f2ddfd930dfa782fb",
+      "pinpoint": "508 Version of January 2025 Web Addendum B.12.31.24.csv, HCPCS, SI, APC, payment, minimum copayment and exception columns.",
+      "effective_from": "2025-01-01",
+      "effective_until": "2025-04-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "The service window covers Q1 2025. The January addenda reflect the quarter-beginning assignments; the January CMS update took effect January 1. Subsequent quarterly edits require their own version.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were publicly retrievable during the project review; a posting or update label alone does not date access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The review retrieved the official edition, verified its digest and inspected the cited provisions or selected data fields."
+      }
+    },
+    {
+      "id": "opps-fr-2025",
+      "edition": "CMS-1809-FC, CY 2025 OPPS final rule, 89 FR 93912",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "federal_final_rule",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-27/html/2024-25521.htm",
+      "sha256": "0d46c9506305d4960411b4b51554603dfd81b463db61982eea3e618a2a527e2b",
+      "pinpoint": "Sections II.C, II.H and II.I, especially 89 FR 93982\u201393986, 60/40 geographic payment, copayment and statutory cap.",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "The service window covers Q1 2025. The January addenda reflect the quarter-beginning assignments; the January CMS update took effect January 1. Subsequent quarterly edits require their own version.",
+      "public_by": {
+        "date": "2024-11-27",
+        "evidence": "The November 27 Federal Register issue published this final rule."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The review retrieved the official edition, verified its digest and inspected the cited provisions or selected data fields."
+      }
+    },
+    {
+      "id": "opps-cr13933",
+      "edition": "CMS Pub 100-04 transmittal 13032, CR 13933, January 3, 2025",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "implementation_instruction",
+      "url": "https://www.cms.gov/files/document/r13032cp.pdf",
+      "sha256": "405ebad64ddab75c4cb2abb88e82db502da7dbe427909808be6b1e6dcdb7ef98",
+      "pinpoint": "January 2025 update, Attachment, wage instructions preceding section 20 and section 20(a), (f), (g). OPPS uses the corrected low-wage-policy table and applicable CY-specific OPSF adjustments.",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "The service window covers Q1 2025. The January addenda reflect the quarter-beginning assignments; the January CMS update took effect January 1. Subsequent quarterly edits require their own version.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact official bytes were publicly retrievable during the project review; a posting or update label alone does not date access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The review retrieved the official edition, verified its digest and inspected the cited provisions or selected data fields."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-opps-apc-q1-2025",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Quarterly OPPS clinical APC facility rate and minimum statutory shares",
+      "lean": "Rules.OutpatientAPC.calculate",
+      "requirements": [
+        {
+          "source": "opps-25q1-add-a",
+          "event": "service"
+        },
+        {
+          "source": "opps-25q1-add-b",
+          "event": "service"
+        },
+        {
+          "source": "opps-fr-2025",
+          "event": "service"
+        },
+        {
+          "source": "opps-cr13933",
+          "event": "service"
+        },
+        {
+          "source": "cms-ipps-fy25-ifc-wages",
+          "event": "service"
+        },
+        {
+          "source": "part-a-cost-notice-2025",
+          "event": "service"
+        }
+      ],
+      "scope": "One otherwise covered and separately payable Q1 2025 primary, one-unit S, T or V clinical APC line at an on-campus IPPS hospital paid under OPPS. Verified CMS Addenda A and B, corrected pre-IFC wage Table 2, no distinct OPSF override, full OQR update, ordinary minimum copayment, Part B deductible met, no hospital election or further adjustment. Does not assign coverage, re-run I/OCE, price entire encounters or determine post-coordination liability. Use scripts/outpatient_apc.py; direct arithmetic is conditional on supplied values.",
+      "inputs": [
+        "status",
+        "national_cents",
+        "wage_10000",
+        "copay_basis",
+        "standard_line"
+      ]
+    }
+  ]
+}

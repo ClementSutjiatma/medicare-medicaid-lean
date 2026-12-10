@@ -1,0 +1,505 @@
+{
+  "sources": [
+    {
+      "id": "tx-cross-plan-201201",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-11-45.pdf",
+      "sha256": "f6eb21f6288aa979cd19bf410534d0b416c2d52b9fc9551239eb4dcdd102df5b",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "Texas State Plan TX 11-45",
+      "role": "approved_state_plan",
+      "reviewed_from": "2012-01-01",
+      "reviewed_until": "2012-05-01",
+      "effective_from": "2012-01-01",
+      "effective_until": null,
+      "pinpoint": "PDF p. 8, approved supp. 1 to 4.19-B p. 3. Ordinary lower-of cap for professional/ambulance lines. Renal dialysis 5% reduction on combined sharing.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2012-03-19"
+    },
+    {
+      "id": "tx-cross-plan-201205",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-12-22-Att.pdf",
+      "sha256": "fd4b1ed784acbdb920ef4ea52e2c1363c1b3e8845d448fd86168ec699be5c62c",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "Texas State Plan TX 12-22-Att",
+      "role": "approved_state_plan",
+      "reviewed_from": "2012-05-01",
+      "reviewed_until": "2012-09-01",
+      "effective_from": "2012-05-01",
+      "effective_until": null,
+      "pinpoint": "PDF p. 4, approved supp. p. 3. New full-sharing exceptions for three mental health providers and two portable x-ray transportation codes. Combined renal reduction maintained.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2012-08-20"
+    },
+    {
+      "id": "tx-cross-plan-201209",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-12-035.pdf",
+      "sha256": "6c3a240e74c9ee3081edeeb3d3eba47ed8ffda2a537c912d36738c9abfd3ba69",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "Texas State Plan TX 12-035",
+      "role": "approved_state_plan",
+      "reviewed_from": "2012-09-01",
+      "reviewed_until": "2013-01-01",
+      "effective_from": "2012-09-01",
+      "effective_until": null,
+      "pinpoint": "PDF pp. 2, 5. Medicare-rate payment added for emergency ambulance and hospital-to-hospital transport. Ordinary nonemergency trips outside this class remain capped.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2012-12-12"
+    },
+    {
+      "id": "tx-cross-plan-201301",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-13-01.pdf",
+      "sha256": "3f234c0d26173834211264d5ffcc22e6e2a5e959941611f9081308d178bf298c",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "Texas State Plan TX 13-01",
+      "role": "approved_state_plan",
+      "reviewed_from": "2013-01-01",
+      "reviewed_until": "2013-09-01",
+      "effective_from": "2013-01-01",
+      "effective_until": null,
+      "pinpoint": "PDF pp. 2, 7–8. Full Part B deductible even when ordinary comparison is lower. Renal facility deductibles are full and reduction applies only to coinsurance.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2013-06-12"
+    },
+    {
+      "id": "tx-cross-plan-201309",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-13-25-MSPA.pdf",
+      "sha256": "0f158637992b8c83251a09ed37bef93a4077c15f080f6a0251cbad46b3995435",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "Texas State Plan TX 13-25-MSPA",
+      "role": "approved_state_plan",
+      "reviewed_from": "2013-09-01",
+      "reviewed_until": "2014-01-01",
+      "effective_from": "2013-09-01",
+      "effective_until": null,
+      "pinpoint": "PDF pp. 2, 4. All ambulance services including ground and air. Full-sharing provision describes R0070/R0075 by transported-equipment code.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2013-11-19"
+    },
+    {
+      "id": "tx-cross-portable-code-plan",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-13-25-MSPA.pdf",
+      "sha256": "0f158637992b8c83251a09ed37bef93a4077c15f080f6a0251cbad46b3995435",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "TX 13-25, equipment transportation code clause",
+      "role": "approved_state_plan",
+      "reviewed_from": "2025-06-01",
+      "reviewed_until": "2025-07-01",
+      "effective_from": "2013-09-01",
+      "effective_until": null,
+      "pinpoint": "Supplement 1 to Attachment 4.19-B p. 4 ¶6. The portable-equipment code clause contains no explicit physician qualifier.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2013-11-19"
+    },
+    {
+      "id": "tx-cross-june25-transport-manual",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/pdf-chapters/2025/2025-06-june/1_02_texas_medicaid_reimbursement.pdf",
+      "sha256": "85f23e4fdb607859f0a0a4a71056f2eeb5ee2e5d0c9911cf13b14579cfcedcae",
+      "issuer": "Texas Medicaid & Healthcare Partnership",
+      "edition": "June 2025 TMPPM reimbursement chapter",
+      "role": "state_provider_manual",
+      "reviewed_from": "2025-06-01",
+      "reviewed_until": "2025-07-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "§§2.7.3, 2.7.5.1–2. The portable x-ray transport line specifies a physician renderer, independent of the billed code. Part B ordinary deductible floor and state fee comparison.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      }
+    },
+    {
+      "id": "medicare-xray-cp13-r13150",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c13.pdf",
+      "sha256": "708f24fcbc2c1bb40ab8ff03aacd6dbd83159e7dea855d5a4b21b533ca8f1dd6",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Medicare Claims Processing Manual, Ch. 13 Rev. 13150",
+      "role": "federal_operational_guidance",
+      "reviewed_from": "2025-06-01",
+      "reviewed_until": "2025-07-01",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "pinpoint": "§90.3.4. Published April 11, effective January 1, implementation May 12, 2025. One transported-equipment trip, count all patients, route other payers separately, cap US divisor at six.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2025-04-11",
+        "evidence": "Stated release date of this CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "published_on": "2025-04-11",
+      "implementation_on": "2025-05-12"
+    },
+    {
+      "id": "medicare-xray-novitas-jh-2024-27",
+      "url": "https://www.novitas-solutions.com/webcenter/portal/MedicareJH/pagebyid?contentId=00024989",
+      "sha256": "b7a188e381972ddf3e69726f5d92699e1c55291f51411505fb1f6beadddb6f47",
+      "issuer": "Novitas Solutions, CMS Medicare Administrative Contractor",
+      "edition": "Jurisdiction H final R0070/R0075 schedules, 2024–27",
+      "role": "medicare_contractor_fee_schedule",
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2028-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "Seven jurisdiction H states and four explicit calendar-year final rates. Page last-modified December 1, 2026. The reviewed four annual dollar amounts are exact cents.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "edition_note": "The four rates apply to service dates in their labeled calendar year. The Dec 2026 version contains an announced future 2027 rate."
+    },
+    {
+      "id": "medicare-xray-oig-2011",
+      "url": "https://oig.hhs.gov/oei/reports/oei-12-10-00190.pdf",
+      "sha256": "bc19a7f6ad9d92c2ac72b35f89755a6ad7ecd8a355a51cf48cbf5cd82a85130c",
+      "issuer": "HHS Office of Inspector General",
+      "edition": "OEI-12-10-00190, December 2011",
+      "role": "federal_audit_report",
+      "reviewed_from": "2025-06-01",
+      "reviewed_until": "2025-07-01",
+      "effective_from": null,
+      "effective_until": null,
+      "pinpoint": "Executive summary and p. 5 footnote 12: separately identifies same-facility same-day full-rate billings, cautions actual trips are unknown, and documents US reporting for over six patients.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      }
+    },
+    {
+      "id": "tx-cross-plan-201201-ordinary",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-11-45.pdf",
+      "sha256": "f6eb21f6288aa979cd19bf410534d0b416c2d52b9fc9551239eb4dcdd102df5b",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "Texas State Plan TX 11-45 ordinary comparison page",
+      "role": "approved_state_plan",
+      "reviewed_from": "2012-01-01",
+      "reviewed_until": "2012-05-01",
+      "effective_from": "2012-01-01",
+      "effective_until": null,
+      "pinpoint": "Supplement 1, approved ordinary Part B comparable-state-rate calculation earlier in the same page.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2012-03-19"
+    },
+    {
+      "id": "tx-cross-plan-201205-ordinary",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-12-22-Att.pdf",
+      "sha256": "fd4b1ed784acbdb920ef4ea52e2c1363c1b3e8845d448fd86168ec699be5c62c",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "Texas State Plan TX 12-22-Att ordinary comparison page",
+      "role": "approved_state_plan",
+      "reviewed_from": "2012-05-01",
+      "reviewed_until": "2012-09-01",
+      "effective_from": "2012-05-01",
+      "effective_until": null,
+      "pinpoint": "Supplement 1, approved ordinary Part B comparable-state-rate calculation earlier in the same page.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2012-08-20"
+    },
+    {
+      "id": "tx-cross-plan-201209-ordinary",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-12-035.pdf",
+      "sha256": "6c3a240e74c9ee3081edeeb3d3eba47ed8ffda2a537c912d36738c9abfd3ba69",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "Texas State Plan TX 12-035 ordinary comparison page",
+      "role": "approved_state_plan",
+      "reviewed_from": "2012-09-01",
+      "reviewed_until": "2013-01-01",
+      "effective_from": "2012-09-01",
+      "effective_until": null,
+      "pinpoint": "Supplement 1, approved ordinary Part B comparable-state-rate calculation earlier in the same page.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2012-12-12"
+    },
+    {
+      "id": "tx-cross-plan-201301-ordinary",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-13-01.pdf",
+      "sha256": "3f234c0d26173834211264d5ffcc22e6e2a5e959941611f9081308d178bf298c",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "Texas State Plan TX 13-01 ordinary comparison page",
+      "role": "approved_state_plan",
+      "reviewed_from": "2013-01-01",
+      "reviewed_until": "2014-01-01",
+      "effective_from": "2013-01-01",
+      "effective_until": null,
+      "pinpoint": "Supplement 1 to Attachment 4.19-B, p. 3. Ordinary full deductible floor and coinsurance comparison survive the September 2013 replacement of page 4.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2013-06-12"
+    },
+    {
+      "id": "tx-cross-june25-ordinary",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/TX/TX-13-01.pdf",
+      "sha256": "3f234c0d26173834211264d5ffcc22e6e2a5e959941611f9081308d178bf298c",
+      "issuer": "Texas HHSC / CMS",
+      "edition": "TX 13-001 ordinary payment methodology for June 2025 screen",
+      "role": "approved_state_plan",
+      "reviewed_from": "2025-06-01",
+      "reviewed_until": "2025-07-01",
+      "effective_from": "2013-01-01",
+      "effective_until": null,
+      "pinpoint": "Supplement 1 p. 3, matched Medicaid fee, full Part B deductible floor and limited coinsurance for the ordinary-reading alternative.",
+      "window_note": "Source-specific service window. The later CMS approval, provider publication, claims implementation, fiscal reporting, and reviewer observation dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified public access by December 9, 2026 local time. An effective date, PDF modification or approval alone is insufficient to identify public access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project possession and SHA-256 verification on the America/New_York civil day. Exact UTC observations are separately recorded."
+      },
+      "approved_on": "2013-06-12"
+    }
+  ],
+  "methods": [
+    {
+      "id": "tx-historical-part-b-crossover",
+      "title": "Texas Part B historical state plan classes",
+      "lean": "Rules.TexasCrossoverHistory.basis",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "verification",
+        "evidence_record",
+        "service_class",
+        "state_fee_cents",
+        "medicare_allowed_cents",
+        "deductible_cents",
+        "coinsurance_cents",
+        "recognized_medicare_cents",
+        "medicare_cash_cents"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "service_date"
+      ],
+      "scope": "Texas full-benefit QMB, assigned Original Medicare Part B, Medicaid FFS and verified matched service classification and no third payer. January 2012–December 2013. Excludes standalone consultant nephrology, other mental-health credentials, managed care and incident-to billing. Exact renal fractional cents require separate adjudication evidence.",
+      "requirements": [],
+      "source_series": [
+        {
+          "event": "service_date",
+          "editions": [
+            "tx-cross-plan-201201",
+            "tx-cross-plan-201205",
+            "tx-cross-plan-201209",
+            "tx-cross-plan-201301",
+            "tx-cross-plan-201309"
+          ]
+        },
+        {
+          "event": "service_date",
+          "editions": [
+            "tx-cross-plan-201201-ordinary",
+            "tx-cross-plan-201205-ordinary",
+            "tx-cross-plan-201209-ordinary",
+            "tx-cross-plan-201301-ordinary"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "tx-tac-3541143-adoption",
+        "qmb-south-1396an"
+      ]
+    },
+    {
+      "id": "tx-portable-xray-crossover",
+      "title": "Texas portable equipment transportation crossover",
+      "lean": "Rules.TexasCrossoverHistory.stateAmount",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "verification",
+        "evidence_record",
+        "service_class",
+        "state_fee_cents",
+        "medicare_allowed_cents",
+        "deductible_cents",
+        "coinsurance_cents",
+        "recognized_medicare_cents",
+        "medicare_cash_cents"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "service_date"
+      ],
+      "scope": "June 2025. Two exact equipment transport codes for a verified Texas full-benefit QMB and a covered, assigned, separately adjudicated Original Medicare Part B line. A physician renderer satisfies the manual and plan descriptions. For an independent supplier compare code-only and physician-only readings. No final state amount is assigned in that case.",
+      "requirements": [
+        {
+          "source": "tx-cross-portable-code-plan",
+          "event": "service_date"
+        },
+        {
+          "source": "tx-cross-june25-transport-manual",
+          "event": "service_date"
+        },
+        {
+          "event": "service_date",
+          "source": "tx-cross-june25-ordinary"
+        }
+      ],
+      "source_series": [],
+      "validation_sources": [
+        "tx-spa-13-001-crossover",
+        "qmb-south-1396an"
+      ]
+    },
+    {
+      "id": "medicare-portable-xray-transport-allocation",
+      "title": "Allocate portable x-ray transportation for all patients on a trip",
+      "lean": "Rules.TexasCrossoverHistory.trip",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "verification",
+        "evidence_record",
+        "all_patients_on_trip",
+        "separately_billable_part_b_patients",
+        "state",
+        "hcpcs",
+        "modifier",
+        "actual_trip_and_radiology",
+        "units"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "service_date"
+      ],
+      "scope": "June 2025 post-implementation. Ordinary single-unit, one-trip transport allocation using an actual reported complete all-payer patient census and Novitas JH’s state fee. The line-sum comparison uses exact rational cents. Other coverage, actual paid remittances and adjustments require separate review.",
+      "requirements": [
+        {
+          "source": "medicare-xray-cp13-r13150",
+          "event": "service_date"
+        },
+        {
+          "source": "medicare-xray-novitas-jh-2024-27",
+          "event": "service_date"
+        }
+      ],
+      "source_series": [],
+      "validation_sources": [
+        "medicare-xray-oig-2011"
+      ]
+    },
+    {
+      "id": "medicare-jh-portable-xray-annual-rate",
+      "title": "Published Jurisdiction H portable x-ray transport fee",
+      "lean": "Rules.TexasCrossoverHistory.localRate",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "state"
+      ],
+      "lean_access_cutoff_argument": true,
+      "lean_date_arguments": [
+        "service_date"
+      ],
+      "scope": "Published annual Novitas JH per-trip transport schedule for AR, CO, LA, MS, NM, OK and TX, 2024–27. A reviewed future-year rate is available only to a reviewer with access to this edition. A schedule value is prior to patient-specific allocation, deductible, coinsurance and sequestration.",
+      "requirements": [
+        {
+          "source": "medicare-xray-novitas-jh-2024-27",
+          "event": "service_date"
+        }
+      ],
+      "source_series": [],
+      "validation_sources": []
+    }
+  ]
+}

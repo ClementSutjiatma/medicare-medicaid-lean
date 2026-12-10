@@ -1,0 +1,353 @@
+{
+  "sources": [
+    {
+      "id": "hospice-1814i-2024",
+      "edition": "42 USC 1395f(i), United States Code, 2024 edition",
+      "issuer": "United States Congress / GovInfo",
+      "role": "federal statute",
+      "pinpoint": "SSA \u00a71814(i)(1), (2), (5), hospice rates, annual updates, aggregate cap and quality reporting.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395f.pdf",
+      "sha256": "7080b9088c5b02d2a416179827a0a552de1a47f5860e52cccc81b543161adf4f",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review confirmed public retrieval of this exact edition on the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-418302-2024",
+      "edition": "42 CFR 418.302, October 1, 2024 annual edition",
+      "issuer": "CMS / GovInfo",
+      "role": "federal regulation",
+      "pinpoint": "\u00a7418.302(b), (d), (e), (f). Four care levels, one level per day, eight hours of CHC, last-seven-day direct-care SIA, respite and inpatient rules.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol3/pdf/CFR-2024-title42-vol3-sec418-302.pdf",
+      "sha256": "b8c38a9d18b2ef4bf34f35d582724596a6f1e5206bb9507d9cf4a66ce71855ab",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review confirmed public retrieval of this exact edition on the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-fy25-final",
+      "edition": "CMS-1810-F, 89 FR 64202",
+      "issuer": "CMS",
+      "role": "annual final rule",
+      "pinpoint": "\u00a7III.A, tables 9\u201312, FY 2025 quality-reporting tiers and rate updates, county mapping and wage transition.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-06/pdf/2024-16910.pdf",
+      "sha256": "6e1d6f977047c6072deff3de86e2b8832f2e30885d627c54467bf584a8ebddb2",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2024-08-06",
+        "evidence": "Publication in the Federal Register, volume 89, on August 6, 2024."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-fy25-correction",
+      "edition": "CMS-1810-CN, 89 FR 79764",
+      "issuer": "CMS",
+      "role": "final rule correction",
+      "pinpoint": "89 FR 79764\u201366 corrects Northeastern Connecticut 50030 and Hinesville 0.8886.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-01/pdf/2024-22495.pdf",
+      "sha256": "7de5d7cfb5f1a74981b6e1b9c207f53a180de390ee0b5197c1098783c4d0332e",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2024-10-01",
+        "evidence": "Federal Register publication on October 1, 2024."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-fy25-rate-tables",
+      "edition": "Pub 100-04 CR 13707, transmittal 12831",
+      "issuer": "CMS",
+      "role": "annual payment and implementation instructions",
+      "pinpoint": "Attachment tables 1 and 2 contain full and reduced rounded labor and nonlabor amounts. Table 3 includes corrected county transition 50030. Service-effective October 1, 2024, implemented October 7.",
+      "url": "https://www.cms.gov/files/document/r12831cp.pdf",
+      "sha256": "5dd3ff12853724c2c2bcf168560f9964c312535cfc9364b00cf3c895e9379c96",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2024-09-11",
+        "evidence": "CMS transmittals catalog lists CR 13707 as issued on September 11, 2024."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-fy25-county-wages",
+      "edition": "FY 2025 Final Hospice Wage Index, corrected September 13, 2024",
+      "issuer": "CMS",
+      "role": "final county wage index",
+      "pinpoint": "508-Version-FY-2025-Hospice-Wage-Index.csv and 508-Version-CT-Counties.csv. Final FY 2025 area or transition code and wage index with 5% cap, indexed by current county or planning-region FIPS.",
+      "url": "https://www.cms.gov/files/zip/fy-2025-final-hospice-wage-index-posted-09/13/2024.zip",
+      "sha256": "875e18c66fe1832609455f1ebf7a0cd39acc75704212ffb362dd3ed77f6fea3d",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2024-09-13",
+        "evidence": "CMS-1810-F identifies this corrected wage file as posted 09/13/2024."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-cp-3326",
+      "edition": "Pub 100-04, transmittal 3326, CR 9201",
+      "issuer": "CMS",
+      "role": "claims processing instruction",
+      "pinpoint": "Pages 3\u20134 and chapter 11 \u00a7\u00a730.2.1\u201330.2.2. Count hospice days across elections separated by at most 60 days. RN/social worker direct visit units in final seven days and telephone exclusion.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/Downloads/R3326CP.pdf",
+      "sha256": "b930a1c348a68b22fa4717f07b67fd834652d9d0880d37448b9139eaed6ccf61",
+      "effective_from": "2016-01-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2015-08-19",
+        "evidence": "CMS notes the transmittal could be posted publicly when re-communicated on August 19, 2015."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-bp-188",
+      "edition": "Pub 100-02, transmittal 188, CR 8727",
+      "issuer": "CMS",
+      "role": "benefit policy instruction",
+      "pinpoint": "Chapter 9 \u00a740.2.1, more than half nursing for continuous care. Equality referred for review because claims instruction 3326 uses at least half.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/transmittals/downloads/r188bp.pdf",
+      "sha256": "1fad03f4d305c85eae87d2209944ff63e6ac9763f3df84dc1949859f28d2e71f",
+      "effective_from": "2014-08-04",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review confirmed public retrieval of this exact edition on the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-cp-4393-pricer",
+      "edition": "Pub 100-04, transmittal 4393, CR 11442",
+      "issuer": "CMS",
+      "role": "claims processing manual edition",
+      "pinpoint": "Chapter 11 \u00a7\u00a730.3 and 130.2, beneficiary or facility wage area, RHC, CHC, IRC, GIP and SIA. \u00a7130.2 superseded May 22, 2025.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/2019downloads/R4393cp.pdf",
+      "sha256": "b399bbe8a6db6dd70b7d2c33c556c1b86aa695507f41e17c63966f1577648f30",
+      "effective_from": "2019-11-25",
+      "effective_until": "2025-05-22",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-05-22",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review confirmed public retrieval of this exact edition on the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-cp-13089-pricer",
+      "edition": "Pub 100-04, transmittal 13089, CR 13955",
+      "issuer": "CMS",
+      "role": "claims processing manual edition",
+      "pinpoint": "Chapter 11 \u00a7130 replaces the COBOL detail in \u00a7\u00a7130.1\u2013.2 and points readers to Java source, wage and payment components.",
+      "url": "https://www.cms.gov/files/document/r13089cp.pdf",
+      "sha256": "5409d7933a5606089470f3c021327e8279668fc4028774b5a46d8b4bbe3b931e",
+      "effective_from": "2025-05-22",
+      "effective_until": null,
+      "reviewed_from": "2025-05-22",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review confirmed public retrieval of this exact edition on the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-java-fy25-v271",
+      "edition": "Hospice Pricer source v2.7.1, historical FY 2025.0 implementation",
+      "issuer": "CMS",
+      "role": "retrospective official pricer implementation",
+      "pinpoint": "Inner application sources, Hospice2025PricerContext/RulePricer, CalculateEndOfLifeServiceIntensityAddOn, ApplyContinuousHomeCareRateWith/WithoutQualityReduction, EvaluateRoutineHomeCareDays and CalculateFinalPayments. FY 2025 class uses the FY 2025 labor/nonlabor inputs.",
+      "url": "https://www.cms.gov/files/zip/hospice-pricer-2027-0-v2-7-1-java-source-code.zip",
+      "sha256": "bc1bbbf513de9721fcbe4fd1e4bbebca12b6fd458f86349b2f0ec721b9c1053d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review covers the cited provisions for FY 2025 service dates only. The exclusive review end bounds this model. This later source distribution includes a distinct FY 2025 rule and constants. It was inspected retrospectively and does not establish access during FY 2025.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review confirmed public retrieval of this exact edition on the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved the identified edition from the linked endpoint, inspected its cited provisions or data, and verified these bytes."
+      }
+    },
+    {
+      "id": "hospice-oig-gip-2012",
+      "edition": "HHS OIG OEI-02-10-00491, March 2016",
+      "issuer": "HHS Office of Inspector General",
+      "role": "retrospective audit evidence",
+      "pinpoint": "Printed pp. 8\u201310, inappropriate general inpatient stays in 2012, usually warranting routine home care instead.",
+      "url": "https://oig.hhs.gov/documents/evaluation/2640/OEI-02-10-00491-Complete%20Report.pdf",
+      "sha256": "d7da4137cdd86f56ca6c4edf639b363ccf7b9b0661f7f332c29266cc3b1c13bd",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2012-01-01",
+      "reviewed_until": "2013-01-01",
+      "window_note": "The bounded window describes the audited service cohort. This observational study supplies no payment-effective date.",
+      "public_by": {
+        "date": "2016-03-30",
+        "evidence": "HHS OIG report catalog lists the report publication date as March 30, 2016."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified the official report and read its description of the 2012 GIP sample."
+      },
+      "reported_history": {
+        "period": "2012",
+        "finding": "HHS OIG estimated $268.1 million of inappropriate GIP payments in 2012. Most incorrectly billed stays called for routine home care.",
+        "relation": "Corroborates the importance of independently establishing level of care. Attribution of a particular FY 2025 claim error or a change in its incidence requires additional evidence."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-hospice-day-fy2025",
+      "title": "Original Medicare FY 2025 hospice payment for one day",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.Hospice.calculate",
+      "scope": "Gross single-day hospice provider amount before caps, sequestration, beneficiary collections and other adjustments. Separately documented ordinary covered level, claim geography, payer and hospice episode history required. Direct calculation accepts a supplied local index. hospice_county.py identifies its corrected CMS county row.",
+      "inputs": [
+        "level",
+        "quality",
+        "stay_day",
+        "quarter_units",
+        "nursing_units",
+        "respite_day",
+        "days_to_death",
+        "rn_units",
+        "social_worker_units",
+        "wage_10000",
+        "facts_record",
+        "ordinary_facts"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "requirements": [
+        {
+          "source": "hospice-1814i-2024",
+          "event": "service"
+        },
+        {
+          "source": "hospice-418302-2024",
+          "event": "service"
+        },
+        {
+          "source": "hospice-fy25-final",
+          "event": "service"
+        },
+        {
+          "source": "hospice-fy25-correction",
+          "event": "service"
+        },
+        {
+          "source": "hospice-fy25-rate-tables",
+          "event": "service"
+        },
+        {
+          "source": "hospice-fy25-county-wages",
+          "event": "service"
+        },
+        {
+          "source": "hospice-cp-3326",
+          "event": "service"
+        },
+        {
+          "source": "hospice-bp-188",
+          "event": "service"
+        },
+        {
+          "source": "hospice-java-fy25-v271",
+          "event": "service"
+        }
+      ],
+      "source_series": [
+        {
+          "name": "claims_pricer_instructions",
+          "event": "service",
+          "editions": [
+            "hospice-cp-4393-pricer",
+            "hospice-cp-13089-pricer"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "hospice-oig-gip-2012"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "sources": [
+    {
+      "id": "hcaps-cfr2024",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol3/pdf/CFR-2024-title42-vol3-part418-subpartG.pdf",
+      "edition": "42 CFR part 418 subpart G, 2024 annual edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "§§418.302(f), 418.308(c), 418.309(b)–(d), annual inpatient reimbursement, aggregate cap, beneficiary apportionment, five-month filing.",
+      "sha256": "0156009b9018c7ab08f3a8c2ca026806fc4f90fa6e3eccbecdb9b877687ef7c1",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hashed this exact source on December 9, 2026. Earlier public access to the same bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "hcaps-rev246",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/2018Downloads/R246BP.pdf",
+      "edition": "Medicare Benefit Policy Manual, Pub. 100-02, Rev. 246, CR 10517",
+      "issuer": "CMS",
+      "role": "manual",
+      "pinpoint": "Ch. 9 §§90–90.2.3. FY alignment, inpatient cap example for Redding, owner of location, beneficiary counts and recalculation using later evidence.",
+      "sha256": "78f9a3376aa822af7739f485de39143fbdf785743c7dacd4cc1eb3258244a80d",
+      "effective_from": "2018-12-17",
+      "effective_until": null,
+      "reviewed_from": "2018-12-17",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hashed this exact source on December 9, 2026. Earlier public access to the same bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      },
+      "issued_on": "2018-09-14",
+      "implementation_on": "2018-12-17"
+    },
+    {
+      "id": "hcaps-cgs-filing",
+      "url": "https://www.cgsmedicare.com/hhh/financial/instructions.html",
+      "edition": "CGS instructions for FY 2025 hospice self-determined aggregate cap, updated February 4, 2026",
+      "issuer": "CGS Administrators",
+      "role": "MAC instructions",
+      "pinpoint": "Lines 1–5: paid-through date, PS&R report types, counting method, $34,465.34, post-sequestration demo add-back; CGS makes sequestration adjustment at final determination.",
+      "sha256": "c3273aec94b405bf41eb6797c6650a76124fcceabfb7e1a2f958d90f46fe36c1",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2026-02-04",
+        "evidence": "CGS labels the page updated February 4, 2026 and provides matching HTML update metadata."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      },
+      "issued_on": "2026-02-04"
+    },
+    {
+      "id": "hcaps-cgs-workbook",
+      "url": "https://www.cgsmedicare.com/hhh/financial/provider_self-determined_aggregate_cap_limitation.xlsx",
+      "edition": "CGS Provider Self-Determined Aggregate Cap Limitation workbook",
+      "issuer": "CGS Administrators",
+      "role": "MAC worksheet",
+      "pinpoint": "Sheet 1 cells K15, K20, K22, K24, K26. Unrounded calculation, displayed 4-place count, whole-dollar negative K26, final contractor sequestration adjustment.",
+      "sha256": "7349b35735e56aef668f2c96e2ee2b797b0fef6df7fae1e1c3a45577d6a0d7a2",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hashed this exact source on December 9, 2026. Earlier public access to the same bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "hcaps-fy18-final",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2017-08-04/pdf/2017-16294.pdf",
+      "edition": "FY 2018 hospice final rule, 82 FR 36638 (Aug. 4, 2017)",
+      "issuer": "CMS / GPO",
+      "role": "final rule",
+      "pinpoint": "82 FR 36646–36649, FY2018 wage adjustment to labor portion of ordinary rates, QRP tiers and two RHC rates.",
+      "sha256": "93a75f3f6acaac9d4f382a45d231d04b8b72a18eea9b838c029bb1b983ac8e10",
+      "effective_from": "2017-10-01",
+      "effective_until": "2018-10-01",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2018-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2017-08-04",
+        "evidence": "Publication date of the official Federal Register issue."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      },
+      "issued_on": "2017-08-04"
+    },
+    {
+      "id": "hcaps-fy18-cfr",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2017-title42-vol3/pdf/CFR-2017-title42-vol3-part418-subpartG.pdf",
+      "edition": "42 CFR part 418 subpart G, 2017 annual edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "§418.302(f)(5), multiply excess days by RHC rate; no numerical wage formula in the inpatient-cap subsection.",
+      "sha256": "cd819f87fcfad396a3d0762315a5f12e9c75339ed017d56b9a68c114d78429e7",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2018-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hashed this exact source on December 9, 2026. Earlier public access to the same bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "hcaps-fy18-rates",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/2017Downloads/R3828CP.pdf",
+      "edition": "CMS CR 10131 Rev. 3828, FY 2018 hospice rates",
+      "issuer": "CMS",
+      "role": "payment table",
+      "pinpoint": "Table 1, full-quality routine home care days 1–60: $192.78, labor $132.46, nonlabor $60.32.",
+      "sha256": "4b4690493d97b5dc76bc92e71a905ea79f1a58aaa287e86822218c428faf8f2d",
+      "effective_from": "2017-10-01",
+      "effective_until": "2018-10-01",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2018-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hashed this exact source on December 9, 2026. Earlier public access to the same bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      },
+      "issued_on": "2017-08-04",
+      "public_posting_authorized_on": "2017-08-11"
+    },
+    {
+      "id": "hcaps-fy18-wages",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/hospice/downloads/fy2018-final-hospice-wage-index.zip",
+      "edition": "FY 2018 Final Hospice Wage Index",
+      "issuer": "CMS",
+      "role": "rate table",
+      "pinpoint": "FY 2018 Hospice wage index urban areas.csv, record 1198, CBSA 39820 Redding, Shasta County, wage index 1.4968.",
+      "sha256": "a2fa7327cefae67db57d04930cb0f26c02056d4fe2e643f91955fa0fb931667a",
+      "effective_from": "2017-10-01",
+      "effective_until": "2018-10-01",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2018-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hashed this exact source on December 9, 2026. Earlier public access to the same bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      }
+    },
+    {
+      "id": "hcaps-rev156",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/Downloads/R156BP.pdf",
+      "edition": "CMS Benefit Policy Manual, Pub. 100-02 Rev. 156",
+      "issuer": "CMS",
+      "role": "manual",
+      "pinpoint": "Ch. 9 §90.1. 2012 Redding inpatient cap example: 1.4631, $199.09 replacement rate and $401,820 refund.",
+      "sha256": "f2f2d44bae2d5386b6ed4bf015ec0cbc75d64b9d81e7d06330a792be1e847215",
+      "effective_from": "2011-10-01",
+      "effective_until": null,
+      "reviewed_from": "2011-10-01",
+      "reviewed_until": "2012-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hashed this exact source on December 9, 2026. Earlier public access to the same bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      },
+      "issued_on": "2012-06-01",
+      "implementation_on": "2012-07-02"
+    },
+    {
+      "id": "hcaps-fy12-rates",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/transmittals/downloads/r2260cp.pdf",
+      "edition": "CMS Claims Processing Manual CR 7518, Rev. 2260",
+      "issuer": "CMS",
+      "role": "payment table",
+      "pinpoint": "FY 2012 revenue 651 rate of $151.03, including wage component $103.77 and non-weighted portion $47.26.",
+      "sha256": "31a4141b7f9682e1c9e0d710bb13785a265bc9081e6965d4325ff2b6ae73c272",
+      "effective_from": "2011-10-01",
+      "effective_until": "2012-10-01",
+      "reviewed_from": "2011-10-01",
+      "reviewed_until": "2012-10-01",
+      "window_note": "Reviewed applicable fiscal-year period or the effective example revision. Post-period issuance, access and the PS&R paid-through date are separate characteristics.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and hashed this exact source on December 9, 2026. Earlier public access to the same bytes is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved, inspected and hashed the precise source on December 9, 2026."
+      },
+      "issued_on": "2011-07-29"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-hospice-inpatient-cap-fy2025",
+      "title": "FY 2025 hospice annual inpatient cap",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HospiceCaps.inpatient",
+      "lean_date_arguments": [
+        "cap_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "period_start",
+        "provider_ccn",
+        "ordinary_facts",
+        "paid_through",
+        "psr_record",
+        "total_days",
+        "gip_days",
+        "respite_days",
+        "inpatient_paid_cents",
+        "approved_rhc_cents"
+      ],
+      "requirements": [
+        {
+          "source": "hospice-1814i-2024",
+          "event": "cap_end"
+        },
+        {
+          "source": "hospice-fy25-rate-tables",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-cfr2024",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-rev246",
+          "event": "cap_end"
+        }
+      ],
+      "scope": "Ordinary full provider fiscal year, verified Medicare PS&R GIP and respite payments, all covered days, a separately supported MAC settlement rate for the hospice location when inpatient days exceed 20%. Exact fractional days and cents; reviewer must verify any intermediary rounding, exemptions, final adjustments and notice."
+    },
+    {
+      "id": "medicare-hospice-cgs-self-cap-fy2025",
+      "title": "CGS FY 2025 hospice self-determined aggregate cap",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HospiceCaps.aggregate",
+      "lean_date_arguments": [
+        "cap_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "period_start",
+        "provider_ccn",
+        "ordinary_facts",
+        "paid_through",
+        "psr_record",
+        "mac",
+        "count_method",
+        "count_10000",
+        "net_reimbursement_cents",
+        "post_sequester_demo_cents"
+      ],
+      "requirements": [
+        {
+          "source": "hospice-1814i-2024",
+          "event": "cap_end"
+        },
+        {
+          "source": "hospice-fy25-rate-tables",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-cfr2024",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-rev246",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-cgs-filing",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-cgs-workbook",
+          "event": "cap_end"
+        }
+      ],
+      "scope": "CGS ordinary full FY2025 self-determination using actual PS&R count, entitlement-method qualification and net payment plus reported post-sequestration demonstration reduction. Report through Dec 31, 2025 or later. Excludes initial/terminating special periods, final MAC sequestration, earlier amounts recovered and collection."
+    },
+    {
+      "id": "medicare-hospice-beneficiary-share-fy2025",
+      "title": "FY 2025 hospice beneficiary fraction for aggregate cap",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HospiceCaps.patientShare",
+      "lean_date_arguments": [
+        "cap_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "period_start",
+        "provider_ccn",
+        "ordinary_facts",
+        "paid_through",
+        "psr_record",
+        "count_method",
+        "hospices",
+        "elected_in_period",
+        "counted_before",
+        "provider_year_days",
+        "all_hospice_days"
+      ],
+      "requirements": [
+        {
+          "source": "hospice-1814i-2024",
+          "event": "cap_end"
+        },
+        {
+          "source": "hospice-fy25-rate-tables",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-cfr2024",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-rev246",
+          "event": "cap_end"
+        }
+      ],
+      "scope": "One verified beneficiary history for a single full cap year. Supports proportional, previously elected/eligible legacy streamlined single hospice and multi-hospice fractions. As-of snapshots preserve later claims in the denominator on recalculation. No automatic reopening or claim matching."
+    },
+    {
+      "id": "medicare-hospice-cap-example-2018",
+      "title": "FY 2018 hospice cap worked-example comparison",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HospiceCaps.reddingRefund",
+      "lean_date_arguments": [
+        "cap_end",
+        "example_effective"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "comparison"
+      ],
+      "requirements": [
+        {
+          "source": "hcaps-fy18-cfr",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-fy18-final",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-fy18-rates",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-fy18-wages",
+          "event": "cap_end"
+        },
+        {
+          "source": "hcaps-rev246",
+          "event": "example_effective"
+        }
+      ],
+      "scope": "Specific published Redding illustration using FY2018 components and the manual revision effective Dec 17, 2018. The applicable cap regulation supplies the RHC replacement-rate rule. Compare the published example with a sensitivity using the FY2018 ordinary RHC labor-only wage method. No provider repayment, novelty, or change in settlement policy is asserted.",
+      "validation_sources": [
+        "hcaps-rev156",
+        "hcaps-fy12-rates"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "id": "snf-bp-10002-ch8",
+      "issuer": "CMS",
+      "edition": "Medicare Benefit Policy Manual ch. 8, compilation Rev. 12283",
+      "role": "operational manual",
+      "pinpoint": "§20.1 (Rev. 10880) and §20.2.1 (Rev. 161), qualifying inpatient days and the 30-day transfer window.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/bp102c08pdf.pdf",
+      "sha256": "9e6bd59dfad61dcce32921c6fb5f1981840f1eaa8a7ebe5c2b533e97c9e0974f",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "Selected ordinary timing provisions reviewed for Q4 2024. The compilation date is not the effective date of all provisions.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official endpoint served the exact bytes on the project observation date. Earlier release dates do not establish earlier access to this particular file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the linked file, hashed its bytes and inspected the cited provisions."
+      }
+    },
+    {
+      "id": "snf-40930-2024",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "edition": "42 CFR 409.30, October 1, 2024 edition",
+      "role": "federal regulation",
+      "pinpoint": "§409.30(a)–(b), prior hospitalization and transfer, including exceptions.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-sec409-30.pdf",
+      "sha256": "699dcc6d2656581d7ebdbf59c92f5f1d9206946ee5396580735556f4193af475",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "Selected ordinary timing provisions reviewed for Q4 2024. The compilation date is not the effective date of all provisions.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official endpoint served the exact bytes on the project observation date. Earlier release dates do not establish earlier access to this particular file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the linked file, hashed its bytes and inspected the cited provisions."
+      }
+    },
+    {
+      "id": "snf-1395x-2024",
+      "issuer": "US Congress / GovInfo",
+      "edition": "42 USC 1395x, 2024 US Code edition",
+      "role": "federal statute",
+      "pinpoint": "SSA §1861(i), post-hospital extended care services.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395x.pdf",
+      "sha256": "2446684b31d6222f4941244144768e99161fed99191aabbd61f26fe6d26528f4",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "Selected ordinary timing provisions reviewed for Q4 2024. The compilation date is not the effective date of all provisions.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official endpoint served the exact bytes on the project observation date. Earlier release dates do not establish earlier access to this particular file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the linked file, hashed its bytes and inspected the cited provisions."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-snf-ordinary-transfer",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Post-hospital skilled nursing ordinary three-day stay and 30-day transfer requirements",
+      "lean": "Rules.SkilledNursing.transfer",
+      "requirements": [
+        {
+          "source": "snf-bp-10002-ch8",
+          "event": "inpatient_admission"
+        },
+        {
+          "source": "snf-40930-2024",
+          "event": "hospital_discharge"
+        },
+        {
+          "source": "snf-1395x-2024",
+          "event": "snf_admission"
+        }
+      ],
+      "scope": "Original Medicare Part A, domestic single continuous hospital inpatient stay followed by initial participating SNF admission and start of medically necessary skilled care that day. Confirm entitlement at discharge, inpatient status and necessity for counted days, related condition, and absence of waiver, interrupted stay, deferred-care or other exception. Use formal inpatient admission, excluding prior observation/ER. Only the ordinary timing requirements are evaluated.",
+      "inputs": [
+        "ordinary_facts"
+      ],
+      "lean_date_arguments": [
+        "inpatient_admission",
+        "hospital_discharge",
+        "snf_admission"
+      ]
+    }
+  ]
+}

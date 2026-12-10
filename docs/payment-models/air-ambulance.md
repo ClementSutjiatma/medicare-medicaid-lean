@@ -1,0 +1,42 @@
+# Medicare air ambulance, 2025
+
+The method `medicare-air-ambulance-2025` reviews assigned Original Medicare Part B air transport. It pairs fixed-wing base A0430 with mileage A0435, and rotary-wing base A0431 with mileage A0436. The four codes span 436 rows in 109 carrier/locality combinations. The pickup location determines the base-rate geography. For a rural leg, including lowest-quartile rural pickups, the published rural base and **all** eligible loaded statute miles receive the air rural adjustment. Ground mileage brackets and temporary ground bonuses do not apply. [CMS annual rate file](https://www.cms.gov/files/zip/cy-2025-file.zip) · [42 CFR §414.610](https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec414-610.pdf)
+
+## Price a flight
+
+```sh
+python3.11 scripts/payment_evidence.py "$PAYMENT_EVIDENCE_DIR" --method medicare-air-ambulance-2025
+python3.11 scripts/air_ambulance.py --cache "$PAYMENT_EVIDENCE_DIR" \
+  --as-of 2026-12-09 --record checks/air-ambulance-example.json
+python3.11 scripts/air_ambulance.py --cache "$PAYMENT_EVIDENCE_DIR" \
+  --as-of 2026-12-09 --audit
+```
+
+The example uses an October Texas pickup in ZIP 79830. The flight log documents 120 loaded statute miles. The nearest appropriate hospital limits covered mileage to 90.010, which reports as 90.1 miles. The fixed-wing base is $5,522.68 and mileage is $16.13 per reported mile, giving **$6,975.993** before remittance rounding, cost sharing and sequestration. The model takes the lesser of the base charge and base fee, and separately of the mileage charge and mileage fee. It reports exact fractions of a cent. Medicare’s standard share is 80% after the deductible. QMB beneficiaries owe zero for covered Medicare cost sharing. State crossover payment requires the remittance, state eligibility and the relevant state rule. [CMS fee schedule](https://www.cms.gov/medicare/payment/fee-schedules/ambulance/ambulance-fee-schedule-public-use-files) · [Claims Processing Manual, chapter 15](https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c15.pdf) · [QMB billing instructions](https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/2018Downloads/R3993CP.pdf)
+
+The dated record must establish the aircraft and crew qualification, medical need for immediate air transport, and ground inaccessibility or a danger from delay or ground transport. For hospital transfers it must establish that the sending hospital could not provide the needed care. Actual loaded **statute** miles and the allowable nearer-hospital or contractor-approved route limit are separate inputs. Conditions beyond the pilot’s control may justify additional distance after review. The ground travel time benchmark in the manual is advisory. A documented finding that ground transport would suffice sends **both** the base and mileage for ground-equivalent repricing. Their dollar amounts remain open until the applicable ground service and route are established. [Benefit Policy Manual, chapter 10 §§10.4–10.4.9](https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/bp102c10.pdf)
+
+The classifier uses the offset-bearing dispatch, actual takeoff, loading, loaded departure, arrival, cancellation and authorized pronouncement times. A completed leg uses the loaded departure day even if dispatch or arrival occurred on a different day. The qualifying no-load death exception uses the takeoff day. Before applying the no-load base, the packet also needs evidence for the applicable MAC pricing locality.
+
+| Documented event | Air payment route |
+| --- | --- |
+| Weather or another uncontrollable event aborts the flight before loading | Zero covered allowance |
+| Such an event aborts the flight after the loaded transport starts | Applicable air base, eligible loaded mileage and rural adjustment |
+| Authorized pronouncement before takeoff, with timely dispatcher notice and time to abort | Zero covered allowance |
+| Pronouncement after actual takeoff to the pickup and before loading, without opportunity to abort | Base with QL, zero mileage, no rural increase |
+| Pronouncement after pickup and before or at arrival | Ordinary eligible air base, mileage and applicable rural adjustment |
+| Suitable ground transport established, flight necessity unknown, clinically suitable nearer hospital, or competing payer | Ground-equivalent review, unresolved necessity, a route-specific distance cap, or a separate payer review, respectively |
+
+The route and clinical determination require a patient-specific record. Charges below the multiple-passenger allocation, ambiguous event ordering, an unqualified destination, non-primary payment and final remittance rounding have specific limits in the executable method. [CMS special payment instruction AB-02-031](https://www.cms.gov/regulations-and-guidance/guidance/transmittals/downloads/ab02031.pdf) · [Benefit Policy Manual](https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/bp102c10.pdf)
+
+## Two additional published fee discrepancies
+
+The First Coast table supplies 40 independently comparable urban and rural air-rate cells. Thirty-eight agree. The Puerto Rico locality 20 urban fixed-wing base is **$3,799.15** in CMS’s national file and **$3,799.14** in the MAC’s table. The US Virgin Islands locality 50 urban rotary-wing base is **$4,417.09** in CMS’s file and **$4,477.09** at First Coast. The model withholds when the implicated rate is needed. In the 2025 Q4 ZIP5 file all 16 USVI pickup ZIPs are rural. An ordinary loaded USVI trip therefore does not use that urban figure; a separately documented base-only circumstance can require the unadjusted rate. Neither publication identifies an incorrectly paid individual claim. [First Coast fee schedule](https://medicare.fcso.com/fee-schedules/2025-ambulance-fee-schedule) · [CMS national PUF](https://www.cms.gov/files/zip/cy-2025-file.zip) · [CMS Q4 year-end ZIPs](https://www.cms.gov/files/zip/2025-end-year-zip-code-file.zip)
+
+## Historical corroboration
+
+A 2005 HHS OIG audit identified a specific flight where the MAC had already changed the base to its ground equivalent but still paid 128 miles at the air mileage rate. OIG identified a **$2,845 overpayment**. That finding supports withholding both air components when ground transport would suffice. A separate 2007 OIG audit of 100 Covenant claims paid in 2002 identified a fixed-wing flight billed as rotary, as well as inaccurate mileage and longer-than-necessary destinations. Covenant disputed the findings concerning medical necessity and nearer hospitals. These reports support the checks; neither establishes the result of a 2025 claim or the cause of the First Coast discrepancies. [Native Air OIG report](https://oig.hhs.gov/documents/audit/5485/A-09-04-00029-Complete%20Report.pdf) · [Covenant OIG report and provider response](https://oig.hhs.gov/documents/audit/4891/A-06-06-00046-Complete%20Report.pdf)
+
+## July correction and remaining evidence
+
+CMS’s July quarterly instruction identifies ZIP5 edition V20253, applicable July 1 and implemented July 7. CMS announced on August 7 that it issued revised ambulance ZIP files July 29 and directed automatic reprocessing. An August 7 archived CMS download page points to a ZIP labelled revised August 4. The captured page establishes the advertised link. Its target now redirects to a later ZIP (the internal record version retrieved on December 9, 2026 was 20271). The exact-address Internet Archive index and Arquivo.pt returned no archived binary for that August 4 target. The June 25 archive carries an explicitly June 25 filename and predates the announced correction. The October/December files carry edition 20254. The advertised ZIP+4 companion is a different lookup; the ambulance instruction requires ZIP5. The search did not establish the corrected July file’s digest, full row set, MAC installation date, the linkage of particular claims to the correction, or a MAC adjustment notice resolving the published rate differences. A July calculation still requires a dated MAC-confirmed pickup row from the corrected quarter. [CMS July release instruction](https://www.cms.gov/files/document/r13194cp.pdf) · [Archived August 7 CMS download page](https://web.archive.org/web/20250807095148id_/https://www.cms.gov/medicare/payment/fee-schedules/ambulance) · [CMS correction notice](https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-august-7-2025)

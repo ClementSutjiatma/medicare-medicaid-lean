@@ -1,0 +1,189 @@
+[
+  {
+    "year": 2012,
+    "document": "2010-28319",
+    "citation": "75 FR 69082",
+    "first_page": 69082,
+    "last_page": 69084,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2010-11-10/pdf/2010-28319.pdf",
+    "pdf_sha256": "100502537077d8158776ab6f47915b7a456c4d6b840d77eb152c04ad4a675b65",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2010/11/10/2010-28319.xml",
+    "xml_sha256": "195093db726ceff03831ae3363c775b7e5f2eaf143cfdf8873b3e91f18606b2c"
+  },
+  {
+    "year": 2013,
+    "document": "2011-30860",
+    "citation": "76 FR 74061",
+    "first_page": 74061,
+    "last_page": 74063,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2011-11-30/pdf/2011-30860.pdf",
+    "pdf_sha256": "ebce4d41d64c81788e4a7064212cc82177d82b5662cbe37bfa57444eb33feb24",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2011/11/30/2011-30860.xml",
+    "xml_sha256": "bc8c4a8e526928499ccf4ed90d9078363db78cfd74f5d57f14682129ff7f42fa"
+  },
+  {
+    "year": 2014,
+    "document": "2012-29035",
+    "citation": "77 FR 71420",
+    "first_page": 71420,
+    "last_page": 71423,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2012-11-30/pdf/2012-29035.pdf",
+    "pdf_sha256": "e8f289fd97d2d4a39599cbcc9273bf291a0736f275c3a9933db81a1109abb0b9",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2012/11/30/2012-29035.xml",
+    "xml_sha256": "5190d8862cd3de57afe0d1cc903be8aff06834c61aaee19e345e808adc1afff3"
+  },
+  {
+    "year": 2015,
+    "document": "2014-00931",
+    "citation": "79 FR 3385",
+    "first_page": 3385,
+    "last_page": 3388,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2014-01-21/pdf/2014-00931.pdf",
+    "pdf_sha256": "a01bcd1550737826104882fb4e51d9165ea70c61d1251b855dc5d5885b8d1e56",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2014/01/21/2014-00931.xml",
+    "xml_sha256": "36640ce5bf2359f09d182e94a890b09cc32d82deecab8eaad639e05192864f4c"
+  },
+  {
+    "year": 2016,
+    "document": "2014-28398",
+    "citation": "79 FR 71426",
+    "first_page": 71426,
+    "last_page": 71428,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2014-12-02/pdf/2014-28398.pdf",
+    "pdf_sha256": "43efcb2810bbe8fdc320adafb3ee1bdd3adb575309bfcf7f43eb43b5b792cc3c",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2014/12/02/2014-28398.xml",
+    "xml_sha256": "b90ac96300754d0b68c423fc0f07b503eea402728acca29ed605fd5446cc6ce7"
+  },
+  {
+    "year": 2017,
+    "document": "2015-30050",
+    "citation": "80 FR 73779",
+    "first_page": 73779,
+    "last_page": 73782,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2015-11-25/pdf/2015-30050.pdf",
+    "pdf_sha256": "a29ba67a4741b45222175bbcfa89e60616802881949abde2b328956e6351094d",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2015/11/25/2015-30050.xml",
+    "xml_sha256": "085131723deba099d4eac0cdee5150631013d0b2b9a249e93bb394df0ae3329f"
+  },
+  {
+    "year": 2018,
+    "document": "2016-27424",
+    "citation": "81 FR 80078",
+    "first_page": 80078,
+    "last_page": 80080,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2016-11-15/pdf/2016-27424.pdf",
+    "pdf_sha256": "db2f78f2992184012a3c07bdb7cfc0d9346af15705b350bd498da74d336d6b91",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2016/11/15/2016-27424.xml",
+    "xml_sha256": "b02cb2580b8ca6b41ea911c82ca3eabea880af837563d0a84de2fc3a0c48d723"
+  },
+  {
+    "year": 2019,
+    "document": "2017-24953",
+    "citation": "82 FR 55383",
+    "first_page": 55383,
+    "last_page": 55386,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2017-11-21/pdf/2017-24953.pdf",
+    "pdf_sha256": "909d7460babd8d5d0e485a38d80ccd16d3666f15a0ec83660a02a381cbb72bfa",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2017/11/21/2017-24953.xml",
+    "xml_sha256": "1afe4f60f602998734546c673db46ec57ecacf4f3e57286de1c6c9a254b3ffa5"
+  },
+  {
+    "year": 2020,
+    "document": "2018-25944",
+    "citation": "83 FR 61157",
+    "first_page": 61157,
+    "last_page": 61160,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2018-11-28/pdf/2018-25944.pdf",
+    "pdf_sha256": "dc12e8fd39fa3c05c47e216d7226da1649b11d27b28420c11bb458d4ad18f5e7",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2018/11/28/2018-25944.xml",
+    "xml_sha256": "80d032c65127229dc5aed78fe0d9b3af65b9d521c07b2055ed485f49a45819ce"
+  },
+  {
+    "year": 2021,
+    "document": "2019-26207",
+    "citation": "84 FR 66204",
+    "first_page": 66204,
+    "last_page": 66206,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2019-12-03/pdf/2019-26207.pdf",
+    "pdf_sha256": "6d04a5c85a6cd9dad1ced0bbf4a81e0d30d427ffff92020c54df0b36eb05f079",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2019/12/03/2019-26207.xml",
+    "xml_sha256": "352a765d273fb2b74047593eb6a5353ed76fe14261f09b14246851fe6a7f7dea"
+  },
+  {
+    "year": 2022,
+    "document": "2020-26387",
+    "citation": "85 FR 76586",
+    "first_page": 76586,
+    "last_page": 76589,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2020-11-30/pdf/2020-26387.pdf",
+    "pdf_sha256": "581f3a5c2cb8c70554da5edcaf91475878a4496e6a8f0723423aca64b7a8e7a6",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2020/11/30/2020-26387.xml",
+    "xml_sha256": "98991e7057aebf50bcdf1b14bbe79ba67c8f1932b76b7548ea54f4fc46dc9219"
+  },
+  {
+    "year": 2023,
+    "document": "2021-25798",
+    "citation": "86 FR 67479",
+    "first_page": 67479,
+    "last_page": 67482,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2021-11-26/pdf/2021-25798.pdf",
+    "pdf_sha256": "dd7b972a899ccce70ea981bda6d77505534f5a80600e778b77801ce72dbf0035",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2021/11/26/2021-25798.xml",
+    "xml_sha256": "0f2be18b906a1a3c1ea6c62f3aeb281d23dada5624396697fa432f8a65bd0161"
+  },
+  {
+    "year": 2024,
+    "document": "2022-26390",
+    "citation": "87 FR 74429",
+    "first_page": 74429,
+    "last_page": 74432,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2022-12-05/pdf/2022-26390.pdf",
+    "pdf_sha256": "48d9d56c5419c92563d2b5adfe8f43e3fc1827c07c67950c7a33313f7626f4d8",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2022/12/05/2022-26390.xml",
+    "xml_sha256": "724b03c02385e0a975ba6cf9fae5d2fecb66b6a0ad611af4e192867e4e406b07"
+  },
+  {
+    "year": 2025,
+    "document": "2023-25636",
+    "citation": "88 FR 81090",
+    "first_page": 81090,
+    "last_page": 81093,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2023-11-21/pdf/2023-25636.pdf",
+    "pdf_sha256": "c674f8bdefd4adae9aae5665f0218b1e4b2be4eaae2fdd1d0b20f60c9c66e815",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2023/11/21/2023-25636.xml",
+    "xml_sha256": "6cae6dc8c6ab0b311336113fa32e894c5934600b93460b02211e699ca8cd04c1"
+  },
+  {
+    "year": 2026,
+    "document": "2024-27910",
+    "citation": "89 FR 94742",
+    "first_page": 94742,
+    "last_page": 94746,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2024-11-29/pdf/2024-27910.pdf",
+    "pdf_sha256": "ae71463d60cf22b4095f145b6de10f698a36c61ce90c011a7a6e349b0db37a83",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2024/11/29/2024-27910.xml",
+    "xml_sha256": "1b49e691bf7089f3d0d5d1a4d13c429f0f55d0258634e1c26f1f5872c3efdb60"
+  },
+  {
+    "year": 2027,
+    "document": "2025-21332",
+    "citation": "90 FR 54696",
+    "first_page": 54696,
+    "last_page": 54699,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-11-28/pdf/2025-21332.pdf",
+    "pdf_sha256": "61bf8ec8cabd716c5cf46b24b1b5c528b46823a74bd1ca8daed0cf03c8d76bce",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2025/11/28/2025-21332.xml",
+    "xml_sha256": "b4026237c82954c4af80db588b96dd97136918ff1db16fadf2b6d4fcd683386d"
+  },
+  {
+    "year": 2028,
+    "document": "2026-23741",
+    "citation": "91 FR 75517",
+    "first_page": 75517,
+    "last_page": 75520,
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23741.pdf",
+    "pdf_sha256": "7fa924a0e1c7bfbeafce8eef17411a6539e5cdd6f9640996001236b231173ed4",
+    "xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/11/23/2026-23741.xml",
+    "xml_sha256": "3ceaa2d555779864731cd59ce3b26fe11aa85acf60492819e23ae3eeeab74c9a"
+  }
+]

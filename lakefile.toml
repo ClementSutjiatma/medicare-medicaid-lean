@@ -1,6 +1,6 @@
 name = "medicare_medicaid_rules"
 version = "0.1.0"
-defaultTargets = ["Rules", "examples"]
+defaultTargets = ["Rules", "examples", "payments"]
 
 [[lean_lib]]
 name = "Rules"
@@ -8,3 +8,7 @@ name = "Rules"
 [[lean_exe]]
 name = "examples"
 root = "Main"
+
+[[lean_exe]]
+name = "payments"
+root = "PaymentMain"

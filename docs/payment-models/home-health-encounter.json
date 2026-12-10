@@ -1,0 +1,203 @@
+{
+  "sources": [
+    {
+      "id": "hh-face-ifc-2020",
+      "edition": "85 FR 27550, CMS-5531-IFC, May 8, 2020",
+      "issuer": "CMS / Federal Register",
+      "role": "federal interim final rule",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-08/pdf/2020-09608.pdf",
+      "issued_on": "2020-05-08",
+      "effective_from": "2020-03-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2027-01-01",
+      "pinpoint": "85 FR 27571–73 and amendatory instructions to §424.22(a)(1)(iii)–(v), (a)(2).",
+      "window_note": "March 1, 2020 is the expressly retroactive Medicare service applicability date. The regulation was effective and published May 8. The pre-2026 performer text is used only for 2025. The unchanged timing and date-documentation provisions also support 2026.",
+      "public_by": {
+        "date": "2020-05-08",
+        "evidence": "Publisher’s original issue date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the official edition, inspected the cited provisions and verified the SHA-256."
+      },
+      "sha256": "b0bd5f893e6454813e8c2c95aef3ebfbd35fb17fa5f6919b7c390c3bbc799642"
+    },
+    {
+      "id": "hh-face-final-2026",
+      "edition": "90 FR 55342, CMS-1828-F, December 2, 2025",
+      "issuer": "CMS / Federal Register",
+      "role": "federal final rule",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-02/pdf/2025-21767.pdf",
+      "issued_on": "2025-12-02",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "reviewed_from": "2026-01-01",
+      "reviewed_until": "2027-01-01",
+      "pinpoint": "90 FR 55411–13 and part 424 amendatory instruction 12, replacing §424.22(a)(1)(v)(A) and removing (C).",
+      "window_note": "January 1, 2026 effective date. Public access by the issue date precedes legal effect.",
+      "public_by": {
+        "date": "2025-12-02",
+        "evidence": "Publisher’s original issue date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the official edition, inspected the cited provisions and verified the SHA-256."
+      },
+      "sha256": "5559def20dd3dd791125dd7e1262b7cf7fc32e247c8e5a7c767b9357b6f0bce4"
+    },
+    {
+      "id": "hh-face-pps-2021",
+      "edition": "85 FR 70298, final CY 2021 Medicare home health rule",
+      "issuer": "CMS / Federal Register",
+      "role": "federal final rule",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2020-11-04/pdf/2020-24146.pdf",
+      "issued_on": "2020-11-04",
+      "effective_from": "2021-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "pinpoint": "85 FR 70325–26, discussion of §424.22 and practitioner certification following the March 2020 CARES Act changes.",
+      "window_note": "The CY2021 final rule confirms the pre-2026 practitioner interpretation. The earlier interim rule established the applicability date for services. The superseding 2026 amendment bounds the represented edition.",
+      "public_by": {
+        "date": "2020-11-04",
+        "evidence": "Publisher’s original issue date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the official edition, inspected the cited provisions and verified the SHA-256."
+      },
+      "sha256": "40e6d720bfbba83051de7bd6fbaa486c8ca96a996f19161791bd7801913f2313"
+    },
+    {
+      "id": "hh-face-cfr-2025",
+      "edition": "42 CFR 424.22, October 1, 2025 annual edition",
+      "issuer": "GovInfo",
+      "role": "codified regulation",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/xml/CFR-2025-title42-vol3-sec424-22.xml",
+      "issued_on": "2025-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "pinpoint": "Paragraphs (a)(1)(v)(A)–(C), (a)(2), and (b)–(d).",
+      "window_note": "Annual edition cross-check of the text used with the earlier published rule. October 1 is the revision date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Conservative availability bound for this exact XML rendition from direct public retrieval."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the official edition, inspected the cited provisions and verified the SHA-256."
+      },
+      "sha256": "a666127cc80ae996e7594e57ca5d624c422faa59fe221705d586d5cbcd8a0a2c"
+    },
+    {
+      "id": "hh-face-oig-2014",
+      "edition": "OEI-01-12-00390, April 2014",
+      "issuer": "HHS Office of Inspector General",
+      "role": "retrospective oversight report",
+      "url": "https://oig.hhs.gov/documents/evaluation/2583/OEI-01-12-00390-Complete%20Report.pdf",
+      "issued_on": "2014-04-09",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2011-04-01",
+      "reviewed_until": "2013-01-01",
+      "pinpoint": "Methodology, findings and Appendix A, Table A-1, including absent encounter dates.",
+      "window_note": "OIG historical claim-review evidence only. Its sample and superseded documentation rules do not measure 2025 or 2026 compliance.",
+      "public_by": {
+        "date": "2014-04-09",
+        "evidence": "OIG lists April 9, 2014 as both issuance and posting of OEI-01-12-00390."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved the official edition, inspected the cited provisions and verified the SHA-256."
+      },
+      "sha256": "d16e8b8ab62741357846a3c65af13a4b58a6ebbd12924c9315ef4679067824d6"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-home-health-initial-encounter-2025",
+      "title": "Initial Original Medicare home health face-to-face encounter and certification record, CY 2025",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HomeHealthEncounter.evaluate",
+      "requirements": [
+        {
+          "source": "hh-face-ifc-2020",
+          "event": "start_of_care"
+        },
+        {
+          "source": "hh-face-pps-2021",
+          "event": "start_of_care"
+        }
+      ],
+      "validation_sources": [
+        "hh-face-cfr-2025",
+        "hh-face-final-2026",
+        "hh-face-oig-2014"
+      ],
+      "lean_date_arguments": [
+        "start_of_care"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "scope",
+        "record",
+        "encounter",
+        "certification_signed",
+        "documented_encounter",
+        "performer",
+        "relationship",
+        "state_authority",
+        "practice_support",
+        "primary_reason",
+        "signed_by_plan_author",
+        "prompt_certification"
+      ],
+      "scope": "Review one documented initial, living-patient, in-person encounter against the start-of-care window, eligible performer and packet contents. Preserve unknown findings, cross-transition professional links, and missing or late record access. A result concerns this encounter and certification packet. Clinical eligibility, alternate encounters and final payment require separate evidence."
+    },
+    {
+      "id": "medicare-home-health-initial-encounter-2026",
+      "title": "Initial Original Medicare home health face-to-face encounter and certification record, CY 2026",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HomeHealthEncounter.evaluate",
+      "requirements": [
+        {
+          "source": "hh-face-ifc-2020",
+          "event": "start_of_care"
+        },
+        {
+          "source": "hh-face-final-2026",
+          "event": "start_of_care"
+        }
+      ],
+      "validation_sources": [
+        "hh-face-oig-2014"
+      ],
+      "lean_date_arguments": [
+        "start_of_care"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "scope",
+        "record",
+        "encounter",
+        "certification_signed",
+        "documented_encounter",
+        "performer",
+        "relationship",
+        "state_authority",
+        "practice_support",
+        "primary_reason",
+        "signed_by_plan_author",
+        "prompt_certification"
+      ],
+      "scope": "Review one documented initial, living-patient, in-person encounter against the start-of-care window, eligible performer and packet contents. Preserve unknown findings, cross-transition professional links, and missing or late record access. A result concerns this encounter and certification packet. Clinical eligibility, alternate encounters and final payment require separate evidence."
+    }
+  ]
+}

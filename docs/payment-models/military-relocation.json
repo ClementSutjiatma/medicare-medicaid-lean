@@ -1,0 +1,115 @@
+{
+  "sources": [
+    {
+      "id": "military-pl11975-sec6103",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf",
+      "sha256": "9b88b6b6c18916adb4efea89642e96d00a0071109b47c2213d9154f87873267d",
+      "issuer": "Congress",
+      "edition": "Public Law 119-75",
+      "role": "statute",
+      "pinpoint": "Division J §6103, 140 Stat. 639–640, new SSA §1902(a)(90) and (yy).",
+      "enacted_on": "2026-02-03",
+      "effective_from": "2030-01-01",
+      "effective_until": null,
+      "reviewed_from": "2030-01-01",
+      "reviewed_until": "2031-01-01",
+      "window_note": "CY2030 decision for a supported interstate relocation. The affected state plan requirement begins January 1, 2030. The referenced 2021 definition retains its own enactment history.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+      }
+    },
+    {
+      "id": "military-arpa9817-hcbs",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ2/pdf/PLAW-117publ2.pdf",
+      "sha256": "d86676ff491d31691b4d18e428e59632586704fd35c6d7752ba1019351e3671b",
+      "issuer": "Congress",
+      "edition": "Public Law 117-2",
+      "role": "statute",
+      "pinpoint": "American Rescue Plan Act of 2021 §9817(a)(2)(B), categories of home and community-based services.",
+      "enacted_on": "2021-03-11",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2030-01-01",
+      "reviewed_until": "2031-01-01",
+      "window_note": "CY2030 decision for a supported interstate relocation. The affected state plan requirement begins January 1, 2030. The referenced 2021 definition retains its own enactment history.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+      }
+    },
+    {
+      "id": "military-cms-call-20260224",
+      "url": "https://www.medicaid.gov/resources-for-states/downloads/covid19allstatecall02242026.pdf",
+      "sha256": "5cbb213ffb7b055cd39c6c3f4a6c201d59e2cef6bdc0f2b98b9ede90e448bfd2",
+      "issuer": "CMS",
+      "edition": "February 24, 2026 CMS All State Call",
+      "role": "agency implementation summary",
+      "pinpoint": "Slide 14, military families, future residency, wait-list and payment requirements.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2030-01-01",
+      "reviewed_until": "2031-01-01",
+      "window_note": "Corroboration of the enactment only.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+      },
+      "issued_on": "2026-02-24"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-military-hcbs-relocation-2030",
+      "title": "CY2030 Medicaid residency, HCBS waiting list and out-of-state payment conditions for military families",
+      "lean": "Rules.MilitaryRelocation.enrollmentAndCare",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "evidence_mode",
+        "record",
+        "origin",
+        "destination",
+        "relocated_on",
+        "member",
+        "last_active_on",
+        "enrollment",
+        "at_relocation",
+        "residency_election",
+        "list_action",
+        "assistance"
+      ],
+      "requirements": [
+        {
+          "source": "military-pl11975-sec6103",
+          "event": "decision"
+        },
+        {
+          "source": "military-arpa9817-hcbs",
+          "event": "decision"
+        }
+      ],
+      "validation_sources": [
+        "military-cms-call-20260224"
+      ],
+      "lean_date_arguments": [
+        "decision"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Beginning Jan 1 2030, independently assess the three origin-state duties under §1902(a)(90)(A)–(C). Requires distinct states or DC, verified active-duty-related interstate move and dependent status if applicable. A listed waiver applicant must meet the special conditional group. The formal list must meet §1902(yy)(2); denial requires exhaustion of the hearing opportunity before the federal list duty ends. Payment conditions require otherwise covered furnished assistance and documented availability under applicable guidance. Known future scenarios may be explicitly stipulated. Rates, actual funds, ordinary residency after opt-out and underlying medical-necessity decisions remain unassessed."
+    }
+  ]
+}

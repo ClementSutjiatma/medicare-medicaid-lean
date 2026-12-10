@@ -1,0 +1,260 @@
+{
+  "sources": [
+    {
+      "id": "irf-pai-cfr2016",
+      "edition": "2016 annual 42 CFR §412.614",
+      "issuer": "CMS / Office of the Federal Register and GPO",
+      "role": "regulation",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2016-title42-vol2/pdf/CFR-2016-title42-vol2-sec412-614.pdf",
+      "sha256": "2b629bc14681c17defef828ff9f80208e43b95dc6b5f0c2ba3a680786ef12c53",
+      "pinpoint": "Paragraphs (c), (d)(1) and (e). Before the FY 2018 change, missing complete FFS assessment data withheld payment; late transmission triggered a 25% penalty and extraordinary situations could qualify for a waiver.",
+      "reviewed_from": "2016-10-01",
+      "reviewed_until": "2017-10-01",
+      "effective_from": null,
+      "effective_until": "2017-10-01",
+      "window_note": "Reviewed discharges, end exclusive. Historical payment rates and other provisions in this source may have different applicability. The edit is applied at the independently dated processing observation.",
+      "issued_on": null,
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Bounded by direct public retrieval. Internal edition or issuance dates are recorded separately and are not evidence of a particular earlier public download."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained and hashed the original PDF. The acquisition receipt records the instant in UTC; the project date uses New York time."
+      }
+    },
+    {
+      "id": "irf-pai-r619",
+      "edition": "CMS Pub. 100-04 transmittal 619, CR 3885",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "claims manual",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/Downloads/R619CP.pdf",
+      "sha256": "6726f6d38f7a45178dcd8ef409a8e980e3cf467678142996c27f5dfc50a2c599",
+      "pinpoint": "Chapter 3 §140.3.4. Medicare primary FFS discharge-day count, 28-or-more-day boundary, historical payment indicators 0–3 and documented extraordinary-circumstances waiver. The subchapter was deleted by CR 10125.",
+      "reviewed_from": "2016-10-01",
+      "reviewed_until": "2017-10-01",
+      "effective_from": "2006-01-01",
+      "effective_until": "2017-10-01",
+      "window_note": "Reviewed discharges, end exclusive. Historical payment rates and other provisions in this source may have different applicability. The edit is applied at the independently dated processing observation.",
+      "issued_on": "2005-07-29",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Bounded by direct public retrieval. Internal edition or issuance dates are recorded separately and are not evidence of a particular earlier public download."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained and hashed the original PDF. The acquisition receipt records the instant in UTC; the project date uses New York time."
+      }
+    },
+    {
+      "id": "irf-pai-cr7760",
+      "edition": "CMS Pub. 100-04 transmittal 2495, CR 7760 replacing 2458",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "claims processing instruction",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/Downloads/R2495CP.pdf",
+      "sha256": "e75100d8375e328913452a4aa43bf3db4efd42940bd797edba620f2b589e055d",
+      "pinpoint": "Requirements 7760.1.1, 7760.7–.8.4. Applicable final 111/117 IRF bills and matching assessment edit, return for no assessment, contractor override excluded. A5001 exception, repository sentinel ZZZZZ and use of the response HIPPS for other differences. Requirement 7760.9.4 had a separate January 1, 2013 implementation.",
+      "reviewed_from": "2016-10-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": "2012-10-01",
+      "effective_until": null,
+      "window_note": "Reviewed discharges, end exclusive. Historical payment rates and other provisions in this source may have different applicability. The edit is applied at the independently dated processing observation.",
+      "issued_on": "2012-07-18",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Bounded by direct public retrieval. Internal edition or issuance dates are recorded separately and are not evidence of a particular earlier public download."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained and hashed the original PDF. The acquisition receipt records the instant in UTC; the project date uses New York time."
+      }
+    },
+    {
+      "id": "irf-pai-fr2017",
+      "edition": "FY 2018 IRF PPS final rule CMS-1671-F, 82 FR 36238",
+      "issuer": "CMS / Office of the Federal Register and GPO",
+      "role": "final rule",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2017-08-03/pdf/2017-16291.pdf",
+      "sha256": "68e0eaabdb3b9623ffb99912676a8904e3b05d5bcfbb34d7903af83c8a092e9d",
+      "pinpoint": "82 FR 36238, 36256–57, 36304, change to 42 CFR 412.614(d)–(e). Final decision removes the 25% late transmission penalty for discharges on or after 2017-10-01. The corresponding IRF-PAI still must be received and accepted.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": "2017-10-01",
+      "effective_until": null,
+      "window_note": "Reviewed discharges, end exclusive. Historical payment rates and other provisions in this source may have different applicability. The edit is applied at the independently dated processing observation.",
+      "issued_on": "2017-08-03",
+      "public_by": {
+        "date": "2017-08-03",
+        "evidence": "The official Federal Register issue records publication August 3, 2017."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained and hashed the original PDF. The acquisition receipt records the instant in UTC; the project date uses New York time."
+      }
+    },
+    {
+      "id": "irf-pai-cr10125",
+      "edition": "CMS Pub. 100-04 transmittal 3849, CR 10125",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "claims processing instruction",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/2017Downloads/R3849CP.pdf",
+      "sha256": "e9d7a461dc8be4788c6bd46bfc7752aa5a2d96a13aea32ba084c47d87f2b968e",
+      "pinpoint": "Manual change table deletes Chapter 3 §140.3.4. October 1, 2017 discharge applicability and October 2 implementation. Only deletion of the penalty instruction is used after FY 2018.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": "2017-10-01",
+      "effective_until": null,
+      "window_note": "Reviewed discharges, end exclusive. Historical payment rates and other provisions in this source may have different applicability. The edit is applied at the independently dated processing observation.",
+      "issued_on": "2017-08-25",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Bounded by direct public retrieval. Internal edition or issuance dates are recorded separately and are not evidence of a particular earlier public download."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer obtained and hashed the original PDF. The acquisition receipt records the instant in UTC; the project date uses New York time."
+      },
+      "implementation_on": "2017-10-02"
+    },
+    {
+      "id": "irf-pai-java-historical",
+      "edition": "CMS IRF Pricer Java distribution, versions 2017.0, 2018.0 and 2025.0",
+      "issuer": "CMS",
+      "role": "implementation source",
+      "pinpoint": "Irf2017RulePricer, Irf2018RulePricer, Irf2025RulePricer, CalculatePenaltyAmounts, IrfPricerContext and UpdatePenaltyResultCode. Four separately rounded components before repeal; the legacy result code survives after monetary reduction was removed.",
+      "url": "https://www.cms.gov/files/zip/irf-pricer-2027-0-v2-10-1-java-source-code.zip",
+      "sha256": "8e60687be0749404ce6524201d05532c045939d6e496c4f76068d39a6575c04c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2016-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Historical implementation evidence from a later Java distribution. It neither creates the legal policy nor dates its original publication.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-pai-hipps-positions",
+      "edition": "CMS Definition and Uses of HIPPS Codes, IRF section",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "cms_coding_guidance",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/prospmedicarefeesvcpmtgen/downloads/hippsuses.pdf",
+      "sha256": "d199e2f4fee1c97176b637f5cf9ce6254cbaa7761970af60fd6bd26586b8ad0a",
+      "pinpoint": "Page 12. IRF HIPPS position 1 identifies the comorbidity tier (A none; B, C, D for tiers 1, 2, 3). The remaining four positions identify the CMG.",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Used only for selecting the FY2025 pricing row after a verified assessment response.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher provided this exact edition by the observation date. Earlier exact-file availability unestablished."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher PDF retrieved and hashed December 9, 2026 America/New_York."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-irf-pai-before-repeal",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Original Medicare IRF assessment validation and historical 25% late transmission reduction",
+      "lean": "Rules.IrfAssessment.decide",
+      "lean_date_arguments": [
+        "discharge"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "processing",
+        "scope",
+        "response",
+        "submitted_hipps",
+        "repository_hipps",
+        "priced_hipps",
+        "transmission",
+        "waiver",
+        "components_cents",
+        "facts_record"
+      ],
+      "requirements": [
+        {
+          "source": "irf-pai-cfr2016",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pai-r619",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pai-cr7760",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pai-java-historical",
+          "event": "discharge"
+        }
+      ],
+      "validation_sources": [
+        "irf-pricer-binary-fy25"
+      ],
+      "scope": "FY 2017 discharges; 28 or more calendar days after discharge triggers the historical separately rounded reduction unless waived. Documented Part A Medicare-primary final 111/117 IRF PPS claim and corresponding CMS assessment response. Scope excludes contractor overrides, a pending response, disputed transmission date, nonfinal/interim claims, admission coverage, other payers, filing deadlines, other pricing components and remittance. Requires previously verified federal, LIP, teaching and outlier cents computed for the selected HIPPS and correct facility/period."
+    },
+    {
+      "id": "medicare-irf-pai-after-repeal",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Original Medicare IRF assessment validation and payment after repeal of the late transmission reduction",
+      "lean": "Rules.IrfAssessment.decide",
+      "lean_date_arguments": [
+        "discharge"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "processing",
+        "scope",
+        "response",
+        "submitted_hipps",
+        "repository_hipps",
+        "priced_hipps",
+        "transmission",
+        "waiver",
+        "components_cents",
+        "facts_record"
+      ],
+      "requirements": [
+        {
+          "source": "irf-pai-fr2017",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pai-cr10125",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pai-cr7760",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pai-java-historical",
+          "event": "discharge"
+        }
+      ],
+      "validation_sources": [
+        "irf-pricer-binary-fy25",
+        "irf-412p-2024",
+        "irf-pai-hipps-positions"
+      ],
+      "scope": "FY 2018–25 discharges; a matching accepted assessment clears the assessment prerequisite and late transmission alone imposes zero payment reduction. Documented Part A Medicare-primary final 111/117 IRF PPS claim and corresponding CMS assessment response. Scope excludes contractor overrides, a pending response, disputed transmission date, nonfinal/interim claims, admission coverage, other payers, filing deadlines, other pricing components and remittance. Requires previously verified federal, LIP, teaching and outlier cents computed for the selected HIPPS and correct facility/period."
+    }
+  ]
+}

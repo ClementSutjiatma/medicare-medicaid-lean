@@ -1,0 +1,491 @@
+{
+  "sources": [
+    {
+      "id": "qmb-3-state-1902n-202612",
+      "url": "https://www.govinfo.gov/bulkdata/COMPS/COMPS-8765.xml",
+      "edition": "GovInfo Social Security Act Title XIX, COMPS-8765",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "Section 1902(n)(1)–(3), qualified Medicare beneficiaries, state rate limits and acceptance of payment in full.",
+      "sha256": "b378c42b9e79255a14f862fefd000ab845c96c21decc3aa4929bc1bb1eb70dde",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      }
+    },
+    {
+      "id": "al-spa-10-002-crossover",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/AL/AL-10-002-Att.pdf",
+      "edition": "Alabama SPA 10-002, Attachment 4.19-B p. 10a",
+      "issuer": "Alabama Medicaid Agency / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Original signed/stamped page, PDF p. 1. For Part B outpatient use the outpatient percentage times Medicare allowed, less Medicare paid. For medical/nursing crossover compare the Medicaid payable amount with Medicare. Supersedes AL-03-04.",
+      "sha256": "8a73d498cdc6b8b912925236199b3d3c2bd1b5ff5099a62499cc67948fc05287",
+      "effective_from": "2010-05-14",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      },
+      "approved_on": "2010-04-22"
+    },
+    {
+      "id": "al-rule-560-x-1-14",
+      "url": "https://admincode.legislature.state.al.us/api/rule/560-X-1-.14",
+      "edition": "Ala. Admin. Code 560-X-1-.14",
+      "issuer": "Alabama Medicaid Agency / Alabama Legislature",
+      "role": "state_regulation",
+      "pinpoint": "Printed p. 2, (3)(a)–(c) and (4). Part B state ceiling, Medicare coverage for QMB and Medicare-first claims. P. 3 gives rule-change history. July 16, 2015 is the latest amendment in this edition. The May 2010 service change is separately sourced.",
+      "sha256": "c5af1374f063070044a2ecb6039a3c6d2c95b1b1a86d79052aed3d700d6ab66d",
+      "effective_from": "2015-07-16",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      }
+    },
+    {
+      "id": "al-rule-560-x-7-26",
+      "url": "https://admincode.legislature.state.al.us/api/rule/560-X-7-.26",
+      "edition": "Ala. Admin. Code 560-X-7-.26",
+      "issuer": "Alabama Medicaid Agency / Alabama Legislature",
+      "role": "state_regulation",
+      "pinpoint": "Subsection (2), PDF p. 1. Institutional Part B outpatient hospital cost sharing uses a percentage of Medicare allowed, less Medicare paid, capped at deductible and coinsurance. Percentage is a claim-specific verified input.",
+      "sha256": "5cf67f673d4e76b40e63db1d00080b130534260306c4681e1ca1dc64c53fd185",
+      "effective_from": "1996-01-11",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      }
+    },
+    {
+      "id": "al-spa-10-002-letter",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/AL/AL-10-002-Ltr.pdf",
+      "edition": "CMS approval letter for Alabama SPA 10-002, April 23, 2010",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "approved_state_plan",
+      "pinpoint": "First page identifies the QMB ambulance change. Letter dated April 23 expressly says approved April 22 and effective May 14.",
+      "sha256": "fc91affd34238e3f78ab95e650c2c345fa5d22dc41203060e03ba6edd79c4aed",
+      "effective_from": "2010-05-14",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      },
+      "approved_on": "2010-04-22",
+      "issued_on": "2010-04-23"
+    },
+    {
+      "id": "al-spa-10-002-179",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/AL/AL-10-002-179.pdf",
+      "edition": "Alabama SPA 10-002, signed Form HCFA-179",
+      "issuer": "Alabama Medicaid Agency / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Boxes 4, 10, 18 and 19. Ambulance QMB reimbursement. Signed approval April 22 and effective service date May 14.",
+      "sha256": "89759b04376e3c3b81b34205e8afddfb15d5a3902597658b898645159a076ed3",
+      "effective_from": "2010-05-14",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      },
+      "approved_on": "2010-04-22"
+    },
+    {
+      "id": "al-spa-10-002-directory",
+      "url": "https://www.medicaid.gov/medicaid-spa/2019-12-09/45021",
+      "edition": "CMS SPA directory entry for AL-10-002",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "state_plan_directory",
+      "pinpoint": "The directory lists April 23, 2010 as approval. Both the form and approved page give April 22, and the April 23 letter expressly states April 22. All give May 14 as effective.",
+      "sha256": "3357c870f52c1a0fc95cf7f3fce38b02e0763e355f8387384e7c209b234126c6",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      },
+      "reported_history": {
+        "directory_approval": "2010-04-23",
+        "signed_approval": "2010-04-22",
+        "letter_date": "2010-04-23",
+        "service_effective": "2010-05-14",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "mn-spa-supp1-419b-2026",
+      "url": "https://mn.gov/dhs/assets/mn-medicaid-state-plan_tcm1053-727987.pdf",
+      "edition": "Minnesota consolidated Medicaid state plan, Supplement 1 to Attachment 4.19-B",
+      "issuer": "Minnesota DHS / Centers for Medicare & Medicaid Services",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 1669–1671 (printed pp. 1–3). MN 13-24 sets the QMB-plus SP ordinary treatment. MN 20-0016 p. 3 item B sets exceptions, including non-psychiatrist/non-APN mental health and ESRD dialysis. The dates on this record are for the item B page.",
+      "sha256": "2fb75fdd1d32d9c533cbd4847217b50ba8de6073851a4eca27c67b43af3f8c44",
+      "effective_from": "2020-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      },
+      "approved_on": "2021-06-24"
+    },
+    {
+      "id": "mn-statute-256b0625-2026",
+      "url": "https://www.revisor.mn.gov/statutes/2026/cite/256B.0625",
+      "edition": "Minnesota Statutes 2026, §256B.0625 subd. 57",
+      "issuer": "Minnesota Legislature / Revisor of Statutes",
+      "role": "state_statute",
+      "pinpoint": "Paragraphs (a)–(c). State ceiling, mental-health exception with exclusions for psychiatrist and mental-health APRN physician services, ESRD dialysis, and identified institutional exemptions. January 1, 2012 is the express service date of (a) and does not date every later exception.",
+      "sha256": "c404b00f227288f742b2e5f99fc4561f16590a302a5d218e93f944ce834f684c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      }
+    },
+    {
+      "id": "mn-mhcp-medicare-crossover",
+      "url": "https://www.dhs.state.mn.us/main/idcplg?IdcService=GET_DYNAMIC_CONVERSION&RevisionSelectionMethod=LatestReleased&dDocName=dhs16_146872",
+      "edition": "MHCP Provider Manual, Medicare and Other Insurance, revised April 9, 2024",
+      "issuer": "Minnesota Department of Human Services",
+      "role": "state_provider_instruction",
+      "pinpoint": "Medicare B Crossover Claim Payment. The agency compares its calculated allowance with Medicare payment and shows a worked professional line with $21.77 payable less $15.30 paid, yielding $6.47. Other-payer coordination is addressed in the preceding section.",
+      "sha256": "ffb9184caff7ee815007d60aeb51d0fab25c666063d526441c015e8213f51f25",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      },
+      "issued_on": "2024-04-09"
+    },
+    {
+      "id": "mn-spa-20-0016-cms-directory",
+      "url": "https://www.medicaid.gov/medicaid-spa/2021-07-22/110161",
+      "edition": "CMS SPA directory entry for MN-20-0016",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "state_plan_directory",
+      "pinpoint": "Approval date June 24, 2021. Under File 1, Approval Document Media, links an aggregate 1915(c) amendment JSON file. The Minnesota compilation provides the stamped plan page.",
+      "sha256": "25f3ed88a94050a8f26c7db19e12639dbed941b8e2bbd7cdde05baf5aed60f78",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      },
+      "reported_history": {
+        "listing_identifier": "MN-20-0016",
+        "link_label": "File 1 - Approval Document Media",
+        "linked_source": "mn-spa-20-0016-cms-linked-file",
+        "verified_page_source": "mn-spa-supp1-419b-2026",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "mn-spa-20-0016-cms-linked-file",
+      "url": "https://www.medicaid.gov/media/file/1915camendpercapprove2021-07-02.json-2",
+      "edition": "Published target of the MN-20-0016 approval-document link",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "state_plan_directory",
+      "pinpoint": "187 bytes; five JSON objects with year, Perc and Appr fields covering 2016–2020*. Payload inspected on the review day. It supplies no approved text, approval date or legal effect for the SPA.",
+      "sha256": "9f9bfbb7d5ebde5c2a77426ec0144d4ad5c4bca83f9c4695dbcdf0577174b750",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      }
+    },
+    {
+      "id": "oh-spa-22-0020-part-b",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/OH-22-0020.pdf",
+      "edition": "Ohio SPA 22-0020, approved September 1, 2022",
+      "issuer": "Ohio Department of Medicaid / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Approval letter PDF p. 2 and Supplement 1 to Attachment 4.19-B printed p. 3a, PDF p. 5, item 3. Whole hospital claim Medicaid-only EAPG or non-EAPG amount less total prior payments, capped at Part B cost sharing.",
+      "sha256": "44785aeb1fb20c1690d2dd78f7960f2f6b218ff79b9f58d10fc63958e519d27e",
+      "effective_from": "2022-06-02",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      },
+      "approved_on": "2022-09-01",
+      "issued_on": "2022-09-02"
+    },
+    {
+      "id": "oh-oac-5160-2-25-202307",
+      "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/5160/0/2/5160-2-25_20230709.pdf",
+      "edition": "Authenticated Ohio Admin. Code 5160-2-25, effective July 9, 2023",
+      "issuer": "Ohio Department of Medicaid / Ohio Laws",
+      "role": "state_regulation",
+      "pinpoint": "(B)(2)(a)–(c), PDF pp. 2–3. Whole-claim state maximum, Medicare paid or payable plus other insurance, zero floor and a discretionary full-sharing payment if the department cannot calculate a maximum and has cost-sharing liability.",
+      "sha256": "7f7ecdfc1bc6560062f6619b389ff1c336881c504638d5716b92edb4062d4ae5",
+      "effective_from": "2023-07-09",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "December 1 through the December 9 evidence snapshot, inclusive. The review endpoint does not establish expiry. Date fields identify the cited enactment or plan page only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Official publisher edition observed by this date. Approval, filing and edition dates alone do not date public access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project inspected and hash-verified this official source on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "al-qmb-part-b-crossover",
+      "title": "Alabama Part B QMB medical, ambulance and outpatient hospital claims",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.AdditionalCrossover.decide",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "al-spa-10-002-crossover",
+          "event": "service"
+        },
+        {
+          "source": "al-rule-560-x-1-14",
+          "event": "service"
+        },
+        {
+          "source": "al-rule-560-x-7-26",
+          "event": "service"
+        },
+        {
+          "source": "al-spa-10-002-letter",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_copayment",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee",
+        "outpatient_percentage_bps"
+      ],
+      "scope": "December 1–9, 2026, inclusive. Established full-benefit QMB, Original Medicare Part B assignment, state Medicaid FFS, timely state-enrolled provider and covered claim. All inputs and applicable service classifications and limits are supported by the dated claim record. No nominal Medicaid copay, spenddown, other state adjustment, separate supplemental/wrap settlement or balance billing. Medicare paid/payable credited here plus original sharing must equal the approved amount. Cash records any reduction separately. Ordinary covered professional or medically necessary covered ground ambulance at the documented Medicaid allowance, or an institutional hospital outpatient claim using the separately established applicable percentage in basis points. No separate copayment or other insurer.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "al-spa-10-002-179",
+        "al-spa-10-002-directory"
+      ]
+    },
+    {
+      "id": "mn-qmb-part-b-crossover",
+      "title": "Minnesota Part B QMB ordinary claims, mental health and ESRD exceptions",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.AdditionalCrossover.decide",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "mn-spa-supp1-419b-2026",
+          "event": "service"
+        },
+        {
+          "source": "mn-statute-256b0625-2026",
+          "event": "service"
+        },
+        {
+          "source": "mn-mhcp-medicare-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_copayment",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee",
+        "outpatient_percentage_bps"
+      ],
+      "scope": "December 1–9, 2026, inclusive. Established full-benefit QMB, Original Medicare Part B assignment, state Medicaid FFS, timely state-enrolled provider and covered claim. All inputs and applicable service classifications and limits are supported by the dated claim record. No nominal Medicaid copay, spenddown, other state adjustment, separate supplemental/wrap settlement or balance billing. Medicare paid/payable credited here plus original sharing must equal the approved amount. Cash records any reduction separately. Directly billed ordinary covered professional, psychiatrist or mental-health APRN physician service, non-institutional psychologist mental-health service, or established ESRD dialysis cost sharing. No separate copayment or other insurer. Institutional wraps, other licenses and bidding-program DME need separate assessment.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "mn-spa-20-0016-cms-directory",
+        "mn-spa-20-0016-cms-linked-file"
+      ]
+    },
+    {
+      "id": "oh-qmb-part-b-hospital-crossover",
+      "title": "Ohio hospital outpatient Part B QMB whole-claim cost sharing",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.AdditionalCrossover.decide",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "oh-spa-22-0020-part-b",
+          "event": "service"
+        },
+        {
+          "source": "oh-oac-5160-2-25-202307",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_copayment",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee",
+        "outpatient_percentage_bps"
+      ],
+      "scope": "December 1–9, 2026, inclusive. Established full-benefit QMB, Original Medicare Part B assignment, state Medicaid FFS, timely state-enrolled provider and covered claim. All inputs and applicable service classifications and limits are supported by the dated claim record. No nominal Medicaid copay, spenddown, other state adjustment, separate supplemental/wrap settlement or balance billing. Medicare paid/payable credited here plus original sharing must equal the approved amount. Cash records any reduction separately. One assigned hospital outpatient claim, with a whole-claim Medicaid maximum established under the applicable hospital payment system, or documented agency cost-sharing liability and inability to calculate that maximum. The latter is discretionary. The primary amount is the state-credited Medicare paid or payable. State disbursement, third-party payment and the remaining cost sharing must reconcile; complex or excess-payment cases require review.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    }
+  ]
+}

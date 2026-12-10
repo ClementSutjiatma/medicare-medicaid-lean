@@ -1,0 +1,632 @@
+{
+  "sources": [
+    {
+      "id": "medicaid-dsh-fmr-index",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/state-budget-expenditure-reporting-for-medicaid-and-chip/expenditure-reports-mbes/cbes",
+      "sha256": "e84894dbb816bd5bcef27fb2ac1b1e5ab6ae8485bebed670eb0358284466c6fb",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Expenditure Reports From MBES/CBES, captured December 9, 2026",
+      "role": "federal_operational_report",
+      "pinpoint": "CMS index. Financial Management Report fiscal years 1997–2025, regular Title XIX medical assistance vs administration and CHIP, and explanations of prior-period adjustments.",
+      "reviewed_from": "1996-10-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      }
+    },
+    {
+      "id": "medicaid-dsh-fmr-spry2011-archive",
+      "url": "https://www.medicaid.gov/medicaid/downloads/spry-2011.zip",
+      "sha256": "9cbf4fd509b5746f888d17f462a35b0ddb3cf33073fe47ea373017060d32fbee",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS posted State Plan Rate Year 2011 DSH hospital reports",
+      "role": "federal_operational_report",
+      "pinpoint": "The archive can be inspected for state-identified member names. No MN-labeled report appears. Absence from this posted ZIP does not establish that a state did not submit a report.",
+      "reviewed_from": "2010-10-01",
+      "reviewed_until": "2011-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      }
+    },
+    {
+      "id": "medicaid-dsh-fmr-mn-oig-2015",
+      "url": "https://oig.hhs.gov/documents/audit/7653/A-05-14-00018-Complete%20Report.pdf",
+      "sha256": "1b4f0e29154b5873b4ddc7563a624c76ffe01080dc12085944efa609182d491d",
+      "issuer": "HHS Office of Inspector General",
+      "edition": "HHS Office of Inspector General, A-05-14-00018 (2015)",
+      "role": "federal_audit_report",
+      "pinpoint": "The report examines line 9 collections in FY2009–13. Its $2,805,097 and $304,806 findings are distinct from the Minnesota inpatient DSH federal-component discrepancy. The report disclaims issuing reconciliation findings for FY2009–11 due to retention.",
+      "reviewed_from": "2008-10-01",
+      "reviewed_until": "2013-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      }
+    },
+    {
+      "id": "medicaid-dsh-fmr-2025",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2025.zip",
+      "sha256": "bd4abc80bc0f6cad38b5a281641d52044b71ee9dacd9acc75d77faab29480f4e",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2025, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2025,
+        2025
+      ],
+      "workbook_members": [
+        "FY 2025 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2024",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2024.zip",
+      "sha256": "def068767bb0137aa7f14e4c17935cd0e71b3bcac2650ad18765f739d1acfd66",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2024, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2023-10-01",
+      "reviewed_until": "2024-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2024,
+        2024
+      ],
+      "workbook_members": [
+        "FY 2024 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2023",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2023.zip",
+      "sha256": "23242828ff7193bcda7e20a4d12ed077ca9ac8f8669c3d4d4b08cd55340fe903",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2023, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2023-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2023,
+        2023
+      ],
+      "workbook_members": [
+        "FY 2023 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2022",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2022.zip",
+      "sha256": "70a5e877efe68e40117543d6544b9835309b107c7d1231029df446f3cf081d5b",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2022, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2022-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2022,
+        2022
+      ],
+      "workbook_members": [
+        "FY 2022 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2021",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2021.zip",
+      "sha256": "4b27932ccf90f20cfed9e72b8641a01b51f60fdbbcbf92268041b1b82b7bb358",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2021, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2020-10-01",
+      "reviewed_until": "2021-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2021,
+        2021
+      ],
+      "workbook_members": [
+        "FY 2021 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2020",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2020.zip",
+      "sha256": "b9d4e802b573f301b50668801bbd8cff571de8087b9710ff15914f9f7be32a9f",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2020, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2020-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2020,
+        2020
+      ],
+      "workbook_members": [
+        "FY 2020 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2019",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2019.zip",
+      "sha256": "49b220fccd2d42edc4cf54db0a6b3686dd5753ea894d3240bd616915b187dc8f",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2019, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2018-10-01",
+      "reviewed_until": "2019-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2019,
+        2019
+      ],
+      "workbook_members": [
+        "FY 2019 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2018",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2018.zip",
+      "sha256": "d0a23812c85f63bcaa171636a9fc775330a1edcc2825a722871f33faa7f42d43",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2018, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2018-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2018,
+        2018
+      ],
+      "workbook_members": [
+        "FY 2018 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2017",
+      "url": "https://www.medicaid.gov/medicaid/downloads/financial-management-report-fy2017.zip",
+      "sha256": "79b1015c7aff36e6af3e9892e597c7f5916a90694d008bfa85414d9cee15e8d9",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2017, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2016-10-01",
+      "reviewed_until": "2017-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2017,
+        2017
+      ],
+      "workbook_members": [
+        "FY 2017 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2016",
+      "url": "https://www.medicaid.gov/medicaid/downloads/financial-management-report-fy2016.zip",
+      "sha256": "3b577282f5d496616c3839412f6ead4d187fa93957a7e1dc832deeb12f4e3521",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2016, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2015-10-01",
+      "reviewed_until": "2016-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2016,
+        2016
+      ],
+      "workbook_members": [
+        "FY 2016 FMR NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2015",
+      "url": "https://www.medicaid.gov/medicaid/downloads/financial-management-report-fy2015.zip",
+      "sha256": "8136da01557c18b28a62d3a99b8d7120282d40c520bfeeadc1edf9733dae22ee",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2015, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2014-10-01",
+      "reviewed_until": "2015-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2015,
+        2015
+      ],
+      "workbook_members": [
+        "FY 2015 NET EXPENDITURES.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2014",
+      "url": "https://www.medicaid.gov/medicaid/downloads/financial-management-report-fy2014.zip",
+      "sha256": "c0686714f5f88414b6d5e9ad308e42a11e37977cd7f63ee42b10ce0d1173b658",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2014, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2013-10-01",
+      "reviewed_until": "2014-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2014,
+        2014
+      ],
+      "workbook_members": [
+        "FMR Net Expenditures FY14.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2012-2013",
+      "url": "https://www.medicaid.gov/medicaid/downloads/financial-management-report-fy2012-13.zip",
+      "sha256": "a28c05e5940a5cae85ddc7ab8ecb6aa1f2033cc7c4fb2fb2eb655781f903bcaa",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2012–2013, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2011-10-01",
+      "reviewed_until": "2013-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2012,
+        2013
+      ],
+      "workbook_members": [
+        "FMR Net Expenditures FY12.xlsx",
+        "FMR Net Expenditures FY13.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-2002-2011",
+      "url": "https://www.medicaid.gov/medicaid/downloads/fy02throughfy11netexpenditure.zip",
+      "sha256": "1857c1277c74b913266a02fc89a6487810b65e57b0fe35ed3753287ed3f8d979",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY2002–2011, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "2001-10-01",
+      "reviewed_until": "2011-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        2002,
+        2011
+      ],
+      "workbook_members": [
+        "NetExpenditure02through11.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    },
+    {
+      "id": "medicaid-dsh-fmr-1997-2001",
+      "url": "https://www.medicaid.gov/medicaid/downloads/financial-management-report-fy1997-2001.zip",
+      "sha256": "1f3f7a41fdd327d4c8e0d9febfd038a16a0c312a73ba13cf8e57664878fba67b",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "CMS Medicaid Financial Management Report, FY1997–2001, net expenditures",
+      "role": "federal_operational_report",
+      "pinpoint": "Regular Title XIX MAP. Exact service labels Inpatient Hospital - DSH and Mental Health Facility - DSH. Preserve both lines, signed amounts, source sheet and row, and the contemporary federal-component headings.",
+      "reviewed_from": "1996-10-01",
+      "reviewed_until": "2001-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The reporting interval concerns when expenditures or adjustments were reported. It does not identify the original allotment, hospital cost or rule-effective date. The source access bounds were observed separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CMS edition was recoverable by this observation date. The funding period and internal archive timestamps do not establish earlier public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and SHA-256 verified the original archive or index."
+      },
+      "fmr_archive": true,
+      "federal_fiscal_years": [
+        1997,
+        2001
+      ],
+      "workbook_members": [
+        "FMR1997through2001.xlsx"
+      ],
+      "reporting_units": "all published entries including US aggregate and separately listed special program unit"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-dsh-reported-net-expenditure",
+      "title": "CMS reported regular Medicaid inpatient and mental health DSH expenditures, FY1997–2025",
+      "lean": "Rules.DSHExpenditure.reported",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [],
+      "source_series": [
+        {
+          "event": "reporting_period",
+          "editions": [
+            "medicaid-dsh-fmr-1997-2001",
+            "medicaid-dsh-fmr-2002-2011",
+            "medicaid-dsh-fmr-2012-2013",
+            "medicaid-dsh-fmr-2014",
+            "medicaid-dsh-fmr-2015",
+            "medicaid-dsh-fmr-2016",
+            "medicaid-dsh-fmr-2017",
+            "medicaid-dsh-fmr-2018",
+            "medicaid-dsh-fmr-2019",
+            "medicaid-dsh-fmr-2020",
+            "medicaid-dsh-fmr-2021",
+            "medicaid-dsh-fmr-2022",
+            "medicaid-dsh-fmr-2023",
+            "medicaid-dsh-fmr-2024",
+            "medicaid-dsh-fmr-2025"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-fmr-index",
+        "medicaid-dsh-fmr-spry2011-archive",
+        "medicaid-dsh-fmr-mn-oig-2015"
+      ],
+      "lean_date_arguments": [
+        "reporting_period"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "reporting_unit",
+        "category"
+      ],
+      "scope": "Return one exact signed report line in cents, with printed jurisdictional/program tab and row. Inpatient or mental, regular Title XIX only. Federal / state components and federal ARRA, BIPP and COVID detail are reported as available. Other CHIP-financed DSH lines, hospital-specific attribution and disallowed amounts are unassessed. Historical figures can incorporate prior-period adjustments."
+    },
+    {
+      "id": "medicaid-dsh-allotment-report-screen",
+      "title": "Annual state DSH net expenditures alongside the same-year printed allotment",
+      "lean": "Rules.DSHExpenditure.screen",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "event": "reporting_period",
+          "source": "medicaid-dsh-allot-notice23"
+        }
+      ],
+      "source_series": [
+        {
+          "event": "reporting_period",
+          "editions": [
+            "medicaid-dsh-fmr-1997-2001",
+            "medicaid-dsh-fmr-2002-2011",
+            "medicaid-dsh-fmr-2012-2013",
+            "medicaid-dsh-fmr-2014",
+            "medicaid-dsh-fmr-2015",
+            "medicaid-dsh-fmr-2016",
+            "medicaid-dsh-fmr-2017",
+            "medicaid-dsh-fmr-2018",
+            "medicaid-dsh-fmr-2019",
+            "medicaid-dsh-fmr-2020",
+            "medicaid-dsh-fmr-2021",
+            "medicaid-dsh-fmr-2022",
+            "medicaid-dsh-fmr-2023",
+            "medicaid-dsh-fmr-2024",
+            "medicaid-dsh-fmr-2025"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-fmr-index",
+        "medicaid-dsh-fmr-spry2011-archive",
+        "medicaid-dsh-fmr-mn-oig-2015"
+      ],
+      "lean_date_arguments": [
+        "reporting_period"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "reporting_unit"
+      ],
+      "scope": "Bring both regular Title XIX service lines together for 50 states and DC, FY2020–23, and compare the reported federal sum with the same-year April 2023 CMS allotment. Different original allotments may be charged for activity reported in a single year. A positive comparison is a lead for the state ledger and CMS-64 prior-period detail. No disallowance, overpayment, individual hospital action or error attribution is inferred."
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "sources": [
+    {
+      "id": "tpl-usc16",
+      "edition": "2016 U.S. Code 42 USC 1396a",
+      "issuer": "Office of the Law Revision Counsel / GPO",
+      "role": "federal statute",
+      "pinpoint": "§1396a(a)(25)(A), (B), (E), baseline before the 2018 amendment. Read with dated amendments.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2016-title42/pdf/USCODE-2016-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "683d74e12476009eba8ebfe9d9e1dffc0d23af72111fdaf9d8fcf7901113100b",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2018-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      }
+    },
+    {
+      "id": "tpl-cfr17",
+      "edition": "2017 annual 42 CFR 433.139",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "federal regulation",
+      "pinpoint": "(b)(1), (b)(3)(i), (c), prenatal special procedure in preceding regulatory edition.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2017-title42-vol4/pdf/CFR-2017-title42-vol4-sec433-139.pdf",
+      "sha256": "864fd7e5a2884b3664f61900d2908eaa964a2c6d4adbc5cdf5357c62423bfb89",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2018-02-09",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      }
+    },
+    {
+      "id": "tpl-law18",
+      "edition": "Bipartisan Budget Act of 2018, Public Law 115-123",
+      "issuer": "Congress",
+      "role": "federal statute",
+      "pinpoint": "Section 53102(a)(1)–(2) deletes the prenatal category on enactment. Subsection (b) concerns different amendments.",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ123/pdf/PLAW-115publ123.pdf",
+      "sha256": "dfc475d0acb2e6d0a19740a1a0b0f5530c8b34f30909024a2185fda0b11a76f1",
+      "reviewed_from": "2018-02-09",
+      "reviewed_until": "2018-04-01",
+      "effective_from": "2018-02-09",
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      }
+    },
+    {
+      "id": "tpl-law13",
+      "edition": "Bipartisan Budget Act of 2013, Public Law 113-67",
+      "issuer": "Congress",
+      "role": "federal statute",
+      "pinpoint": "Section 202(a)(1) and (c), optional waiting provision and original transition; read with the 2018 changes.",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ67/pdf/PLAW-113publ67.pdf",
+      "sha256": "b237f0d10f8a40ee0a00539bd1b126b06070ebd7bc13c1f89272608f8ca1e61c",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2018-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      }
+    },
+    {
+      "id": "tpl-usc24",
+      "edition": "2024 U.S. Code 42 USC 1396a",
+      "issuer": "Office of the Law Revision Counsel / GPO",
+      "role": "federal statute",
+      "pinpoint": "§1396a(a)(25)(A)–(F), payer sequence, provider collection and special claims.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "cffdff2f51631553f379c4cc539eda3eeddf3d4c5f51b3911d38f491a028ea5e",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      }
+    },
+    {
+      "id": "tpl-cfr25",
+      "edition": "2025 annual 42 CFR 433.139",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "federal regulation",
+      "pinpoint": "(b)(1), (b)(3)(i), (c), ordinary and preventive pediatric Medicaid payment.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec433-139.pdf",
+      "sha256": "8e3c74ad3d7cd9162fe0c23b0079ffe3c3391f0a25a3bc84f40dd1d606f57cd6",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      }
+    },
+    {
+      "id": "tpl-ms20",
+      "edition": "Mississippi Medicaid SPA 20-0009, approved packet",
+      "issuer": "Mississippi Division of Medicaid / CMS",
+      "role": "approved state plan",
+      "pinpoint": "Attachments 4.22-A and 4.22-B pp. 1–1A; filing, inquiry, override, recovery, patient collection. Signed letter, stamped pages and CMS-179.",
+      "url": "https://www.medicaid.gov/Medicaid/spa/downloads/MS-20-0009.pdf",
+      "sha256": "954f566cff3a9047af225deeb7ee4b317bf227b6acb0d3a6fbf1e7aa33b40b06",
+      "reviewed_from": "2020-12-01",
+      "reviewed_until": "2021-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The CMS-179 and stamped plan pages show October 1, 2020 effective and November 20 approval, but the cover letter also calls November 20 effective. This review starts after both. The ambiguous interval is outside the reviewed window.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      },
+      "approved_on": "2020-11-20"
+    },
+    {
+      "id": "tpl-june18",
+      "edition": "CMS June 1, 2018 third-party liability bulletin",
+      "issuer": "CMS",
+      "role": "agency guidance",
+      "pinpoint": "Page 2, labor/delivery and postpartum treatment, and characterization of 90 days. Later corrected; comparison only.",
+      "url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib060118.pdf",
+      "sha256": "d2a1e9737d47b0d83754262c97fb7f57f107f3f9bd6053e6ac546a80f984cbc8",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2018-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      },
+      "reported_history": {
+        "document_date": "2018-06-01",
+        "issue": "Guidance permitted continued pay-and-chase for some labor/delivery and postpartum claims and described a general 90-day timing rule. GAO and revised CMS guidance identify discrepancies.",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "tpl-nov19",
+      "edition": "CMS November 14, 2019 corrected third-party liability bulletin",
+      "issuer": "CMS",
+      "role": "agency guidance",
+      "pinpoint": "Pages 2–3, correction to 2018 instructions and state pediatric option.",
+      "url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib111419.pdf",
+      "sha256": "bd6c5f1b5aa0dda951cfe548a14b407337d426f042a9d3f9b9188b511db70fae",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2018-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      },
+      "reported_history": {
+        "document_date": "2019-11-14",
+        "issue": "CMS corrected the June 2018 guidance. The pediatric waiting period depends on a state cost-effectiveness and access determination.",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "tpl-aug21",
+      "edition": "CMS August 27, 2021 third-party liability compliance bulletin",
+      "issuer": "CMS",
+      "role": "agency guidance",
+      "pinpoint": "Pages 1–2; prenatal transition, coordination and preventive pediatric option.",
+      "url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib082721.pdf",
+      "sha256": "faee401da87cb776dafb926b80f30e78da0397ef8c03712f81c0ab67f9840a6f",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The identified official source and exact edition were verified publicly accessible on this review date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      }
+    },
+    {
+      "id": "tpl-gao19",
+      "edition": "Medicaid Payment: CMS Has Not Overseen States’ Implementation of Changes to Third-Party Liability, GAO-19-601",
+      "issuer": "U.S. Government Accountability Office",
+      "role": "independent federal audit",
+      "pinpoint": "Highlights and pp. 13–16, 19–23. Nine selected states, implementation interviews, guidance analysis and limits.",
+      "url": "https://files.gao.gov/assets/gao-19-601.pdf",
+      "sha256": "f0ef2309407aa0ec97ee9e8312621ea96ea98b7788eb41d1e013f2a2da16285f",
+      "reviewed_from": "2018-01-01",
+      "reviewed_until": "2018-04-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Finite review scope. A compilation or later report is distinguished from the original legal change.",
+      "public_by": {
+        "date": "2019-08-09",
+        "evidence": "GAO labels the verified report GAO-19-601 published and publicly released August 9, 2019 at https://www.gao.gov/products/gao-19-601 ."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved, hash-verified and examined this exact source on December 9, 2026."
+      },
+      "reported_history": {
+        "public_report_date": "2019-08-09",
+        "affected_service_class": "prenatal care",
+        "mandated_change": "2018-02-09",
+        "states_interviewed": 9,
+        "states_reporting_full_implementation": 4,
+        "states_in_other_stages": 5,
+        "operational_error_established_at_individual_claim_level": false,
+        "individual_claim_identified": false,
+        "first_configuration_change_date": null
+      }
+    },
+    {
+      "id": "tpl-cfr20-secondary",
+      "edition": "42 CFR 433.139, October 1, 2020 annual edition",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 433.139(b)(1), extent of Medicaid schedule payment after the third-party amount is determined.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2020-title42-vol4/pdf/CFR-2020-title42-vol4-sec433-139.pdf",
+      "sha256": "a47f4d8012bab3584f3237308b14a8fe3eedd187a337c251c134b3d3ad8b7860",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-12-01",
+      "reviewed_until": "2021-04-01",
+      "window_note": "Used with MS 20-0009 for the reviewed zero-cost-sharing secondary payment comparison. The tested interval is a project limit.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Checked the exact PDF at its public GovInfo address during the project review."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved, fingerprinted and inspected paragraph (b)(1) during this review."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-prenatal-tpl-transition",
+      "title": "Prenatal Medicaid claim routing at the February 2018 law change",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.ThirdParty.prenatalTransition",
+      "scope": "Adult, covered prenatal FFS service provided, filed and processed on the same day, no special waiver, pediatric/IV-D exception, competing payer or optional waiting election. The historic comparison concerns an established probable payer with unpaid, unresolved liability. Fee in cents is a verified net Medicaid payment on an otherwise payable, cost-sharing-free line. Control the payer state independently from missing reviewer evidence.",
+      "inputs": [
+        "fee_cents",
+        "primary",
+        "standard_facts"
+      ],
+      "requirements": [
+        {
+          "event": "same_day",
+          "source": "tpl-usc16"
+        },
+        {
+          "event": "same_day",
+          "source": "tpl-law13"
+        }
+      ],
+      "lean_date_arguments": [
+        "same_day"
+      ],
+      "source_series": [
+        {
+          "name": "prenatal_rule",
+          "event": "same_day",
+          "editions": [
+            "tpl-cfr17",
+            "tpl-law18"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "tpl-june18",
+        "tpl-gao19",
+        "tpl-nov19"
+      ]
+    },
+    {
+      "id": "medicaid-ffs-third-party",
+      "title": "Ordinary and preventive pediatric Medicaid third-party claims",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.ThirdParty.currentClaim",
+      "scope": "Covered Q4 2025 state-administered FFS claim, established net Medicaid fee, no beneficiary cost sharing, no cost-avoidance waiver, MCO, Medicare crossover, IV-D or other special route. Optional wait needs affirmative state findings of cost-effectiveness and no adverse effect on access. For an unresolved primary, filing date means initial bill to the insurer. Processing at start of day. Numeric primary amount requires a final substantive adjudication; zero differs from no response. A prospective pediatric pay-and-recover determination needs an independent finding of continued nonpayment through the processing day. Previously paid positive pediatric claims need individual reconciliation.",
+      "inputs": [
+        "service_class",
+        "fee_cents",
+        "primary",
+        "pediatric_policy",
+        "billed_first",
+        "unpaid_through_processing",
+        "standard_facts"
+      ],
+      "requirements": [
+        {
+          "event": "processing",
+          "source": "tpl-usc24"
+        },
+        {
+          "event": "processing",
+          "source": "tpl-cfr25"
+        }
+      ],
+      "lean_date_arguments": [
+        "processing"
+      ],
+      "validation_sources": [
+        "tpl-aug21",
+        "tpl-nov19",
+        "tpl-gao19"
+      ]
+    },
+    {
+      "id": "ms-medicaid-tpl-override",
+      "title": "Mississippi third-party no-response override",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.ThirdParty.msOverride",
+      "scope": "Covered ordinary or prenatal state FFS claim with confirmed primary filing after both possible SPA dates, no other exceptions, no primary payment or reply through processing, applicable net state price established and no patient cost sharing. Verify a dated written inquiry, a complete properly submitted override form, and other service requirements. Unknown evidence is separate from documented absence. Supply the actual civil date of the properly filed no-response form after 60 days and on or after the written inquiry. A bare yes confirms no date.",
+      "inputs": [
+        "first_primary_bill",
+        "written_inquiry",
+        "fee_cents",
+        "no_response",
+        "form_filed",
+        "standard_facts"
+      ],
+      "requirements": [
+        {
+          "event": "processing",
+          "source": "tpl-ms20"
+        }
+      ],
+      "lean_date_arguments": [
+        "processing"
+      ]
+    },
+    {
+      "id": "ms-medicaid-tpl-recovery",
+      "title": "Mississippi monthly third-party invoicing and trauma recovery thresholds",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.ThirdParty.msRecovery",
+      "scope": "Completed monthly classification for one beneficiary; sum actual Medicaid paid amounts in cents. For preventive pediatric or IV-D invoicing, the included lines have a third-party indicator and no third-party amount listed. Results trigger recovery work rather than establish money actually recovered.",
+      "inputs": [
+        "group",
+        "paid_cents",
+        "complete_month",
+        "flags_and_no_amount"
+      ],
+      "requirements": [
+        {
+          "event": "month_close",
+          "source": "tpl-ms20"
+        }
+      ],
+      "lean_date_arguments": [
+        "month_close"
+      ]
+    },
+    {
+      "id": "ms-medicaid-tpl-patient-limit",
+      "title": "Mississippi patient collection ceiling after primary payment",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.ThirdParty.msPatientLimit",
+      "scope": "Resolved, comparable payment for the same covered service. Supply the total amount payable under the plan including applicable approved cost sharing, the established primary payment, and the actual approved beneficiary cost sharing. Calculates the permitted collection ceiling and a state balance on zero-cost-sharing lines. No collectible amount may be inferred from an insurer charge or unapproved cost sharing. Document total primary legal liability independently of actual primary cash. A liability meeting the plan amount bars patient collection even if cash is still outstanding. An unresolved primary obligation does not establish a positive state cash amount.",
+      "inputs": [
+        "schedule_cents",
+        "primary_cents",
+        "primary_liability_cents",
+        "approved_sharing_cents",
+        "standard_facts"
+      ],
+      "requirements": [
+        {
+          "event": "processing",
+          "source": "tpl-ms20"
+        },
+        {
+          "source": "tpl-cfr20-secondary",
+          "event": "processing"
+        }
+      ],
+      "lean_date_arguments": [
+        "processing"
+      ]
+    }
+  ]
+}

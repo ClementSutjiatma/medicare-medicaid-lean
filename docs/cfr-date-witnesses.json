@@ -1,0 +1,3682 @@
+{
+  "edition_source": "cfr42-archive-2025",
+  "edition_sha256": "8a3269dfc7b7c757a7b094e241da14631b7452b5f71a53b58afe564a296d8b8e",
+  "archive_years": [
+    1996,
+    2025
+  ],
+  "records": [
+    {
+      "cfr_note": {
+        "volume": 69,
+        "page": 69624,
+        "printed_date": "2004-11-26",
+        "sections": [
+          "405.1204",
+          "405.1208"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2004-11-30",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2004-11-30/pdf/04-26355.pdf#page=5"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The November 26 rule starts Subpart J at 69264. The sections themselves appear on 69266 and 69268. The cited print coordinate resolves to a November 30 Notices leaf.",
+      "witnesses": [
+        {
+          "role": "subpart_start",
+          "document": "04-26133",
+          "pdf_page": 13,
+          "printed_page": 69264,
+          "markers": [
+            "Subpart J—Expedited Determinations"
+          ]
+        },
+        {
+          "role": "section_text",
+          "document": "04-26133",
+          "pdf_page": 15,
+          "printed_page": 69266,
+          "markers": [
+            "§ 405.1204"
+          ]
+        },
+        {
+          "role": "section_text",
+          "document": "04-26133",
+          "pdf_page": 17,
+          "printed_page": 69268,
+          "markers": [
+            "§ 405.1208"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "04-26355",
+          "pdf_page": 5,
+          "printed_page": 69624,
+          "markers": [
+            "Notices"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "405.1204": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "405.1208": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "405.1204": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "405.1208": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 49,
+        "page": 322,
+        "printed_date": "1984-01-01",
+        "sections": [
+          "405.1804"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1984-01-03",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1984-01-03/pdf/FR-1984-01-03.pdf#page=330"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The January 3 issue prints the section heading and rule text on leaf 330.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1984-01-03",
+          "pdf_page": 330,
+          "printed_page": 322,
+          "markers": [
+            "§ 405.1804 Matters not subject to"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "405.1804": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "405.1804": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 49,
+        "page": 323,
+        "printed_date": "1984-01-01",
+        "sections": [
+          "405.1809"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1984-01-03",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1984-01-03/pdf/FR-1984-01-03.pdf#page=331"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The January 3 issue prints the amendatory instruction for §405.1809.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1984-01-03",
+          "pdf_page": 331,
+          "printed_page": 323,
+          "markers": [
+            "Section 405.1809 is amended"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "405.1809": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "405.1809": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 69,
+        "page": 74815,
+        "printed_date": "2003-12-24",
+        "sections": [
+          "405.2401"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2004-12-14",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2004-12-14/pdf/04-26682.pdf#page=244"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The December 24 issue amends §405.2401(b) at volume 68. The volume 69 coordinate resolves to proposed rules a year later.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "03-31572",
+          "pdf_page": 24,
+          "printed_page": 74815,
+          "markers": [
+            "In § 405.2401(b), revise"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "04-26682",
+          "pdf_page": 244,
+          "printed_page": 74815,
+          "markers": [
+            "Proposed Rules"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "405.2401": [
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "405.2401": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 68,
+        "page": 50584,
+        "printed_date": "2003-08-22",
+        "sections": [
+          "409.30"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2003-08-21",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2003-08-21/pdf/03-21456.pdf#page=1"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The August 22 amendatory instruction is at 50854. The citation leads to a notice on 50584.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "03-20995",
+          "pdf_page": 15,
+          "printed_page": 50854,
+          "markers": [
+            "In § 409.30, paragraph (b)(2)"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "03-21456",
+          "pdf_page": 1,
+          "printed_page": 50584,
+          "markers": [
+            "Notices"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "409.30": [
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "409.30": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 55,
+        "page": 39775,
+        "printed_date": "1990-09-02",
+        "sections": [
+          "412.75"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1990-09-28",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1990-09-28/pdf/FR-1990-09-28.pdf#page=197"
+      },
+      "assessment": "conflicting_original_leaf_and_bound_issue_dates",
+      "review": "The correction to §412.75 appears on 39775. The September 28 bound issue cover and the September 24 date on the printed corrections leaf disagree with each other and the September 2 source note. Preserve all three.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1990-09-28",
+          "pdf_page": 197,
+          "printed_page": 39775,
+          "markers": [
+            "§ 412.75",
+            "Sep tem b er 24, 1990"
+          ]
+        },
+        {
+          "role": "issue_cover",
+          "document": "FR-1990-09-28",
+          "pdf_page": 1,
+          "printed_page": null,
+          "markers": [
+            "September 28, 1990"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "412.75": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "412.75": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 49,
+        "page": 15030,
+        "printed_date": "2014-03-18",
+        "sections": [
+          "412.101"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1984-04-16",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1984-04-16/pdf/FR-1984-04-16.pdf#page=118"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The dated March 18, 2014 rule prints the §412.101 amendment at 79 FR 15030. This coordinate was independently examined in the earlier citation audit.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2014-05837",
+          "pdf_page": 1,
+          "printed_page": 15030,
+          "markers": [
+            "§ 412.101"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "FR-1984-04-16",
+          "pdf_page": 118,
+          "printed_page": 15030,
+          "markers": [
+            "N otices"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": true,
+      "observed_annual_editions": {
+        "412.101": [
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "412.101": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 70,
+        "page": 66977,
+        "printed_date": "2005-11-15",
+        "sections": [
+          "412.130"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2005-11-03",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2005-11-03/pdf/05-21594.pdf#page=72"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The paragraph (a)(1) and (2) amendment is in the November 15, 2004 rule at 69 FR 66977. Volume 70 lands in a November 3, 2005 proposed rule.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "04-24787",
+          "pdf_page": 56,
+          "printed_page": 66977,
+          "markers": [
+            "In § 412.130, paragraphs (a)(1)"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "05-21594",
+          "pdf_page": 72,
+          "printed_page": 66977,
+          "markers": [
+            "Proposed Rules"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "412.130": [
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "412.130": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 70,
+        "page": 19728,
+        "printed_date": "2005-04-01",
+        "sections": [
+          "412.402",
+          "412.422"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2005-04-14",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2005-04-14/pdf/05-7488.pdf#page=2"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The April 1 correction prints §412.402 at 16728 and §412.422 at 16729. The common 19728 coordinate resolves to Notices.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "05-6379",
+          "pdf_page": 5,
+          "printed_page": 16728,
+          "markers": [
+            "§ 412.402",
+            "[Corrected]"
+          ]
+        },
+        {
+          "role": "section_text",
+          "document": "05-6379",
+          "pdf_page": 6,
+          "printed_page": 16729,
+          "markers": [
+            "§ 412.422",
+            "[Corrected]"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "05-7488",
+          "pdf_page": 2,
+          "printed_page": 19728,
+          "markers": [
+            "Notices"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "412.402": [
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "412.422": [
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "412.402": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "412.422": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 71,
+        "page": 48140,
+        "printed_date": "2006-08-19",
+        "sections": [
+          "412.505",
+          "412.508"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2006-08-18",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2006-08-18/pdf/06-6692.pdf#page=271"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The August 18 rule amends both named sections on the cited page.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "06-6692",
+          "pdf_page": 271,
+          "printed_page": 48140,
+          "markers": [
+            "Section 412.505 is amended",
+            "§ 412.508"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "412.505": [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "412.508": [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "412.505": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "412.508": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 80,
+        "page": 49768,
+        "printed_date": "2015-09-01",
+        "sections": [
+          "412.522"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2015-08-17",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2015-08-17/pdf/2015-19049.pdf#page=443"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The August 17 issue adds the LTCH site-neutral section at 49768.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2015-19049",
+          "pdf_page": 443,
+          "printed_page": 49768,
+          "markers": [
+            "Section 412.522 is added"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "412.522": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "412.522": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 53,
+        "page": 6648,
+        "printed_date": "1988-03-20",
+        "sections": [
+          "413.35"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1988-03-02",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1988-03-02/pdf/FR-1988-03-02.pdf#page=104"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The March 2 issue marks §413.35 amended on the cited leaf.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1988-03-02",
+          "pdf_page": 104,
+          "printed_page": 6648,
+          "markers": [
+            "§413.35",
+            "[Amended]"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "413.35": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "413.35": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 83,
+        "page": 57069,
+        "printed_date": "2018-11-23",
+        "sections": [
+          "413.232"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2018-11-14",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2018-11-14/pdf/2018-24238.pdf#page=148"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The November 14 ESRD rule amends the low-volume adjustment provision on this page.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2018-24238",
+          "pdf_page": 148,
+          "printed_page": 57069,
+          "markers": [
+            "Section 413.232 is amended"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "413.232": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "413.232": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 67,
+        "page": 80041,
+        "printed_date": "2003-12-31",
+        "sections": [
+          "414.65"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2002-12-31",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2002-12-31/pdf/02-32503.pdf#page=76"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The December 31, 2002 issue prints the telehealth payment section at 80041.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "02-32503",
+          "pdf_page": 76,
+          "printed_page": 80041,
+          "markers": [
+            "§ 414.65",
+            "Payment for telehealth services."
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "414.65": [
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "414.65": {
+          "section_text_only": [],
+          "bracketed_source_text": [
+            2007
+          ]
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 79,
+        "page": 66262,
+        "printed_date": "2013-11-06",
+        "sections": [
+          "414.210"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2014-11-06",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2014-11-06/pdf/2014-26182.pdf#page=143"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The November 6, 2014 issue prints the amendment at 66262.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2014-26182",
+          "pdf_page": 143,
+          "printed_page": 66262,
+          "markers": [
+            "§ 414.210",
+            "(h) to read as follows:"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "414.210": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "414.210": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 68,
+        "page": 67693,
+        "printed_date": "2003-12-05",
+        "sections": [
+          "414.605",
+          "414.610"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2003-12-03",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2003-12-03/pdf/03-30122.pdf#page=2"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The December 5 ambulance amendment is at 67963. The cited 67693 is a Notices page. Also examined in the earlier citation audit.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "03-30152",
+          "pdf_page": 4,
+          "printed_page": 67963,
+          "markers": [
+            "414.605",
+            "414.610"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "03-30122",
+          "pdf_page": 2,
+          "printed_page": 67693,
+          "markers": [
+            "NTP"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": true,
+      "observed_annual_editions": {
+        "414.605": [
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "414.610": [
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "414.605": {
+          "section_text_only": [],
+          "bracketed_source_text": [
+            2007
+          ]
+        },
+        "414.610": {
+          "section_text_only": [],
+          "bracketed_source_text": [
+            2007
+          ]
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 79,
+        "page": 68006,
+        "printed_date": "2014-12-13",
+        "sections": [
+          "414.1225"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2014-11-13",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2014-11-13/pdf/2014-26183.pdf#page=459"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The November 13 issue revises §414.1225 on the cited page.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2014-26183",
+          "pdf_page": 459,
+          "printed_page": 68006,
+          "markers": [
+            "Section 414.1225 is revised"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "414.1225": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "414.1225": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 80,
+        "page": 80556,
+        "printed_date": "2016-11-15",
+        "sections": [
+          "417.478"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2015-12-24",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2015-12-24/pdf/2015-31883.pdf#page=91"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The November 15, 2016 amendment is at volume 81. Volume 80 resolves to a proposed rule in 2015.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2016-26668",
+          "pdf_page": 387,
+          "printed_page": 80556,
+          "markers": [
+            "Section 417.478 is amended"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "2015-31883",
+          "pdf_page": 91,
+          "printed_page": 80556,
+          "markers": [
+            "Proposed Rules"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "417.478": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "417.478": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 81,
+        "page": 61562,
+        "printed_date": "2016-09-08",
+        "sections": [
+          "422.760"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2016-09-06",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2016-09-06/pdf/2016-18680.pdf#page=25"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The September 6 issue includes the amendatory table and §422.760 label on page 61562.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2016-18680",
+          "pdf_page": 25,
+          "printed_page": 61562,
+          "markers": [
+            "§ 422.760",
+            "In the table below"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "422.760": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "422.760": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 80,
+        "page": 29963,
+        "printed_date": "2015-11-06",
+        "sections": [
+          "423.501"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2015-05-26",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2015-05-26/pdf/2015-12351.pdf#page=5"
+      },
+      "assessment": "different_volume_and_date_with_annual_transition_verified",
+      "review": "The May 23, 2014 rule added the pricing-standard definition effective January 1, 2016. Both the 2014 and 2015 annual editions explicitly attribute this future definition to 79 FR 29963. The 2016 edition prints the definition and replaces that reference with 80 FR 29963, November 6, 2015. The original page and this edition transition corroborate the predecessor amendment; the exact editorial change date remains open.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2014-11734",
+          "pdf_page": 120,
+          "printed_page": 29963,
+          "markers": [
+            "423.501",
+            "January 1, 2016",
+            "prescription drug pricing standard"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "2015-12351",
+          "pdf_page": 5,
+          "printed_page": 29963,
+          "markers": [
+            "May 26, 2015"
+          ]
+        }
+      ],
+      "rule_timing": {
+        "date": "2016-01-01",
+        "basis": "section_specific_instruction",
+        "witness": 0
+      },
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "423.501": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "423.501": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      },
+      "historical_context": [
+        {
+          "section": "423.501",
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2014/title-42/CFR-2014-title-42.zip",
+          "member": "CFR-2014-title42-vol3.xml",
+          "locator": "SECTION[788]",
+          "source_id": "cfr42-archive-2014",
+          "source_sha256": "c784a93c217ff62aa7cf72114fb0110ca3520bec23eab0d22b59877cfb60903a",
+          "text_sha256": "161cc827859a6c1e4e716a3a9e7eff224e2ee631fb61c8fcf233c493450a461e",
+          "year": 2014,
+          "markers": [
+            "79 FR 29963, May 23, 2014",
+            "prescription drug pricing standard",
+            "effective Jan. 1, 2016"
+          ]
+        },
+        {
+          "section": "423.501",
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2015/title-42/CFR-2015-title-42.zip",
+          "member": "CFR-2015-title42-vol3.xml",
+          "locator": "SECTION[792]",
+          "source_id": "cfr42-archive-2015",
+          "source_sha256": "cf35d49683eb64907f9f9ba7e8ad9211c04e649746c4f1005ad3825dbebfb312",
+          "text_sha256": "bb8878817df443920669991e9a0dccd7f1b214a71c590fe367c8969b144ac949",
+          "year": 2015,
+          "markers": [
+            "79 FR 29963, May 23, 2014",
+            "prescription drug pricing standard",
+            "effective Jan. 1, 2016"
+          ]
+        },
+        {
+          "section": "423.501",
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2016/title-42/CFR-2016-title-42.zip",
+          "member": "CFR-2016-title42-vol3.xml",
+          "locator": "SECTION[802]",
+          "source_id": "cfr42-archive-2016",
+          "source_sha256": "3fe00e74e1e699e0992384207a1c05ff4d4cd86ad0a4c440677a10fcddf132e7",
+          "text_sha256": "76e29a22955a893191615384588b667741aa389adbac9e5812c3a54451e6cccb",
+          "year": 2016,
+          "markers": [
+            "80 FR 29963, Nov. 6, 2015",
+            "Prescription drug pricing standard means"
+          ]
+        }
+      ]
+    },
+    {
+      "cfr_note": {
+        "volume": 83,
+        "page": 16753,
+        "printed_date": "2013-04-16",
+        "sections": [
+          "423.638"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2018-04-16",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2018-04-16/pdf/2018-07179.pdf#page=314"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The April 16, 2018 rule revises §423.638 at 16753.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2018-07179",
+          "pdf_page": 314,
+          "printed_page": 16753,
+          "markers": [
+            "Section 423.638 is revised"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "423.638": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "423.638": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 73,
+        "page": 66938,
+        "printed_date": "2008-11-19",
+        "sections": [
+          "424.36"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2008-11-12",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2008-11-12/pdf/E8-26563.pdf#page=1"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The November 19 rule amends §424.36 at 69938. The cited 66938 belongs to Notices.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "E8-26213",
+          "pdf_page": 213,
+          "printed_page": 69938,
+          "markers": [
+            "Section 424.36 is amended"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "E8-26563",
+          "pdf_page": 1,
+          "printed_page": 66938,
+          "markers": [
+            "Notices"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "424.36": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "424.36": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 77,
+        "page": 29030,
+        "printed_date": "2012-07-16",
+        "sections": [
+          "424.510"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2012-05-16",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2012-05-16/pdf/2012-11543.pdf#page=29"
+      },
+      "assessment": "source_note_date_matches_rule_effective_date",
+      "review": "The rule was issued May 16, 2012. Its separate DATES field names July 16, matching the date printed in the CFR source note.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2012-11543",
+          "pdf_page": 29,
+          "printed_page": 29030,
+          "markers": [
+            "Section 424.510 is amended"
+          ]
+        },
+        {
+          "role": "rule_dates",
+          "document": "2012-11543",
+          "pdf_page": 1,
+          "printed_page": 29002,
+          "markers": [
+            "These regulations are effective",
+            "on July 16, 2012."
+          ]
+        }
+      ],
+      "rule_timing": {
+        "date": "2012-07-16",
+        "basis": "rule_dates_field",
+        "witness": 1
+      },
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "424.510": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "424.510": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 73,
+        "page": 66940,
+        "printed_date": "2008-11-19",
+        "sections": [
+          "424.517"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2008-11-12",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2008-11-12/pdf/E8-26798.pdf#page=2"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The November 19 rule adds §424.517 at 69940. The cited 66940 belongs to Notices.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "E8-26213",
+          "pdf_page": 215,
+          "printed_page": 69940,
+          "markers": [
+            "Section 424.517 is added"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "E8-26798",
+          "pdf_page": 2,
+          "printed_page": 66940,
+          "markers": [
+            "Notices"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "424.517": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "424.517": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 44,
+        "page": 17932,
+        "printed_date": "1979-03-29",
+        "sections": [
+          "431.201",
+          "431.205",
+          "431.206",
+          "431.210",
+          "431.213",
+          "431.220",
+          "431.221",
+          "431.223",
+          "431.230",
+          "431.231",
+          "431.232",
+          "431.240",
+          "431.242",
+          "431.244",
+          "431.250"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1979-03-23",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1979-03-23/pdf/FR-1979-03-23.pdf#page=298"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The March 23 issue starts the fair-hearing subpart on 17932. The fifteen cited sections are distributed across printed pages 17932–17934. The resolver fragment opens six PDF leaves late.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1979-03-23",
+          "pdf_page": 292,
+          "printed_page": 17932,
+          "markers": [
+            "§ 431.201",
+            "§ 431.205",
+            "§ 431.206",
+            "§ 431.210",
+            "§ 431.213",
+            "§ 431.220",
+            "§ 431.221",
+            "MARCH 23, 1979"
+          ]
+        },
+        {
+          "role": "section_text",
+          "document": "FR-1979-03-23",
+          "pdf_page": 293,
+          "printed_page": 17933,
+          "markers": [
+            "§ 431.223",
+            "§ 431.230",
+            "§ 431.231",
+            "§ 431.232",
+            "§ 431.240",
+            "§ 431.242",
+            "§ 431.244"
+          ]
+        },
+        {
+          "role": "section_text",
+          "document": "FR-1979-03-23",
+          "pdf_page": 294,
+          "printed_page": 17934,
+          "markers": [
+            "§ 431.250",
+            "MARCH 23, 1979"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "431.201": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.205": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.206": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.210": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.213": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.220": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.221": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.223": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.230": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.231": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.232": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.240": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.242": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.244": [
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.250": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "431.201": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.205": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.206": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.210": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.213": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.220": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.221": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.223": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.230": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.231": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.232": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.240": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.242": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.244": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.250": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 89,
+        "page": 8980,
+        "printed_date": "2024-04-08",
+        "sections": [
+          "431.220"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2024-02-08",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2024-02-08/pdf/2024-00895.pdf#page=223"
+      },
+      "assessment": "source_note_date_matches_rule_effective_date",
+      "review": "The February 8, 2024 rule amends §431.220. The April 8 date in the source note exactly matches the rule’s DATES field. Provision-specific compliance deadlines remain separate.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2024-00895",
+          "pdf_page": 223,
+          "printed_page": 8980,
+          "markers": [
+            "Section 431.220 is amended"
+          ]
+        },
+        {
+          "role": "rule_dates",
+          "document": "2024-00895",
+          "pdf_page": 1,
+          "printed_page": 8758,
+          "markers": [
+            "These regulations are effective",
+            "on April 8, 2024."
+          ]
+        }
+      ],
+      "rule_timing": {
+        "date": "2024-04-08",
+        "basis": "rule_dates_field",
+        "witness": 1
+      },
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "431.220": [
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "431.220": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 44,
+        "page": 17934,
+        "printed_date": "1979-03-29",
+        "sections": [
+          "431.305",
+          "431.306",
+          "431.307"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1979-03-23",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1979-03-23/pdf/FR-1979-03-23.pdf#page=300"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The March 23 issue prints all three confidentiality provisions on 17934. The resolver fragment opens six PDF leaves late.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1979-03-23",
+          "pdf_page": 294,
+          "printed_page": 17934,
+          "markers": [
+            "§ 431.305",
+            "§ 431.306",
+            "§ 431.307",
+            "MARCH 23, 1979"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "431.305": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.306": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "431.307": [
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "431.305": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.306": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        },
+        "431.307": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 49,
+        "page": 8984,
+        "printed_date": "1980-02-11",
+        "sections": [
+          "433.136"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1984-03-09",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1984-03-09/pdf/FR-1984-03-09.pdf#page=106"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The February 11, 1980 rule prints the Medicaid third-party liability definition at volume 45, page 8984. Volume 49 lands in Notices.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1980-02-11",
+          "pdf_page": 62,
+          "printed_page": 8984,
+          "markers": [
+            "§ 433.136"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "FR-1984-03-09",
+          "pdf_page": 106,
+          "printed_page": 8984,
+          "markers": [
+            "N otices"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "433.136": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "433.136": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 46,
+        "page": 54743,
+        "printed_date": "1981-11-11",
+        "sections": [
+          "435.324"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1981-11-04",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1981-11-04/pdf/FR-1981-11-04.pdf#page=1"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The November 4, 1981 issue corrects the original §435.324 text on 54743. The complete issue PDF leaf is 29.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1981-11-04",
+          "pdf_page": 29,
+          "printed_page": 54743,
+          "markers": [
+            "On page 47986, column 3, § 435.324"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "435.324": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "435.324": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 89,
+        "page": 22871,
+        "printed_date": "2024-04-01",
+        "sections": [
+          "435.952"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2024-04-02",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2024-04-02/pdf/2024-06566.pdf#page=92"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The April 2, 2024 rule amends §435.952 on the cited page.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2024-06566",
+          "pdf_page": 92,
+          "printed_page": 22871,
+          "markers": [
+            "Section 435.952 is amended"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "435.952": [
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "435.952": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 42,
+        "page": 47902,
+        "printed_date": "1997-09-11",
+        "sections": [
+          "440.167"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1977-09-22",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1977-09-22/pdf/FR-1977-09-22.pdf#page=1"
+      },
+      "assessment": "different_printed_coordinate_verified",
+      "review": "The September 11, 1997 personal-care rule added §440.167 at volume 62, page 47902. The separate September 23 correction changes the published effective year from 1977 to 1997.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "97-24266",
+          "pdf_page": 7,
+          "printed_page": 47902,
+          "markers": [
+            "A new § 440.167 is added"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "FR-1977-09-22",
+          "pdf_page": 98,
+          "printed_page": 47902,
+          "markers": [
+            "NOTICES"
+          ]
+        },
+        {
+          "role": "original_rule_dates",
+          "document": "97-24266",
+          "pdf_page": 1,
+          "printed_page": 47896,
+          "markers": [
+            "EFFECTIVE DATE: November 10, 1977."
+          ]
+        },
+        {
+          "role": "published_correction",
+          "document": "X97-30923",
+          "pdf_page": 1,
+          "printed_page": 49726,
+          "markers": [
+            "November 10, 1977",
+            "November 10, 1997"
+          ]
+        }
+      ],
+      "rule_timing": {
+        "date": "1997-11-10",
+        "basis": "printed_rule_date_as_corrected",
+        "originally_printed": "1977-11-10",
+        "witness": 3
+      },
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "440.167": [
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "440.167": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 48,
+        "page": 5735,
+        "printed_date": "1983-01-08",
+        "sections": [
+          "440.250"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1983-02-08",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1983-02-08/pdf/FR-1983-02-08.pdf#page=1"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The February 8, 1983 issue amends §440.250 on printed 5735. The complete issue PDF leaf is 33.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1983-02-08",
+          "pdf_page": 33,
+          "printed_page": 5735,
+          "markers": [
+            "42 CFR 440.250 is amended"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "440.250": [
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "440.250": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 54,
+        "page": 48647,
+        "printed_date": "1988-12-02",
+        "sections": [
+          "441.17"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "1989-11-24",
+        "target": "https://www.govinfo.gov/content/pkg/FR-1989-11-24/pdf/FR-1989-11-24.pdf#page=93"
+      },
+      "assessment": "different_volume_and_historical_redesignation_verified",
+      "review": "The original laboratory rule added §441.16 at 53 FR 48647 on December 2, 1988. The January 5, 1998 rule redesignated it as §441.17. Volume 54 points to an unrelated proposed rule.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "FR-1988-12-02",
+          "pdf_page": 29,
+          "printed_page": 48647,
+          "markers": [
+            "§441.16 Laboratory services."
+          ]
+        },
+        {
+          "role": "redesignation",
+          "document": "97-34220",
+          "pdf_page": 19,
+          "printed_page": 310,
+          "markers": [
+            "[Redesignated as § 441.17]"
+          ]
+        },
+        {
+          "role": "literal_coordinate",
+          "document": "FR-1989-11-24",
+          "pdf_page": 93,
+          "printed_page": 48647,
+          "markers": [
+            "Proposed Rules"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "441.17": [
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "441.17": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 89,
+        "page": 40995,
+        "printed_date": "2024-05-09",
+        "sections": [
+          "442.43"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2024-05-10",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2024-05-10/pdf/2024-08273.pdf#page=120"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The May 10, 2024 rule adds §442.43 on page 40995.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2024-08273",
+          "pdf_page": 120,
+          "printed_page": 40995,
+          "markers": [
+            "Section 442.43 is added"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "442.43": [
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "442.43": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    },
+    {
+      "cfr_note": {
+        "volume": 81,
+        "page": 5347,
+        "printed_date": "2016-02-16",
+        "sections": [
+          "447.518"
+        ],
+        "element": "CITA"
+      },
+      "coordinate_resolver": {
+        "issue": "2016-02-01",
+        "target": "https://www.govinfo.gov/content/pkg/FR-2016-02-01/pdf/2016-01274.pdf#page=178"
+      },
+      "assessment": "coordinate_supports_section_different_issue_date",
+      "review": "The February 1 rule lists §447.518 in the subpart on 5347. Its operative text is on printed 5356. The February 16 source-note date differs from the original issue.",
+      "witnesses": [
+        {
+          "role": "section_text",
+          "document": "2016-01274",
+          "pdf_page": 178,
+          "printed_page": 5347,
+          "markers": [
+            "447.518 State plan requirements"
+          ]
+        },
+        {
+          "role": "section_text",
+          "document": "2016-01274",
+          "pdf_page": 187,
+          "printed_page": 5356,
+          "markers": [
+            "§ 447.518 State plan requirements"
+          ]
+        }
+      ],
+      "rule_timing": null,
+      "also_in_coordinate_audit": false,
+      "observed_annual_editions": {
+        "447.518": [
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "annual_matches_outside_parsed_notes": {
+        "447.518": {
+          "section_text_only": [],
+          "bracketed_source_text": []
+        }
+      }
+    }
+  ],
+  "originals": {
+    "04-26133": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2004-11-26/pdf/04-26133.pdf",
+      "sha256": "73dfda8b8775338fe835e6d7a7e674887efe92e7dd6a306523deb9cd49b5fa4a",
+      "bytes": 178816,
+      "issue_package_date": "2004-11-26",
+      "observed_utc": "2026-12-09T23:48:09.968721+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "04-26355": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2004-11-30/pdf/04-26355.pdf",
+      "sha256": "677ba5fc79ec3b41908405ac8f30cd57dc9f127e012445b39fe3761662adbf74",
+      "bytes": 145386,
+      "issue_package_date": "2004-11-30",
+      "observed_utc": "2026-12-09T23:45:32.435380+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1984-01-03": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1984-01-03/pdf/FR-1984-01-03.pdf",
+      "sha256": "5d035a77b5a7517e330a8d434e33241b53369dcba962338a5ad887cdac130d23",
+      "bytes": 100604749,
+      "issue_package_date": "1984-01-03",
+      "observed_utc": "2026-12-09T23:45:31.854803+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "03-31572": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2003-12-24/pdf/03-31572.pdf",
+      "sha256": "06fb2af9b503342aaf5f4c66a21e88fa72eaf48ff00969b1819d60e2905de281",
+      "bytes": 239160,
+      "issue_package_date": "2003-12-24",
+      "observed_utc": "2026-12-09T23:45:48.691868+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "04-26682": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2004-12-14/pdf/04-26682.pdf",
+      "sha256": "5853efccdc2b3c02ba5ac23e60d60de85320ab13a9c415881a0ce76197cc2825",
+      "bytes": 10025577,
+      "issue_package_date": "2004-12-14",
+      "observed_utc": "2026-12-09T23:45:33.556131+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "03-20995": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2003-08-22/pdf/03-20995.pdf",
+      "sha256": "ea68cd1a6bbb7adfa37d0236a3c1b7ba9b499685cbdfb85a8dd1f1a200ab3673",
+      "bytes": 213766,
+      "issue_package_date": "2003-08-22",
+      "observed_utc": "2026-12-09T23:48:10.012424+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "03-21456": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2003-08-21/pdf/03-21456.pdf",
+      "sha256": "7af5ef12639d1635e4e506016a31617abc7ae736c042501c02fd15871dabbb06",
+      "bytes": 146144,
+      "issue_package_date": "2003-08-21",
+      "observed_utc": "2026-12-09T23:45:32.324525+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1990-09-28": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1990-09-28/pdf/FR-1990-09-28.pdf",
+      "sha256": "b3ea7a625e2694c6d46f5f290769630ff517eff861a1055738edc2705250fd54",
+      "bytes": 366701448,
+      "issue_package_date": "1990-09-28",
+      "observed_utc": "2026-12-09T23:46:11.886069+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2014-05837": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2014-03-18/pdf/2014-05837.pdf",
+      "sha256": "b7088319c76f315c9d70c9aa76e20e97fe25487b5f62bbe2094b43e725a668f8",
+      "bytes": 202230,
+      "issue_package_date": "2014-03-18",
+      "observed_utc": "2026-12-09T23:45:48.803964+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1984-04-16": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1984-04-16/pdf/FR-1984-04-16.pdf",
+      "sha256": "272c87e98060ddfce9c6400cac71007c07cadc6a37672a5f2591485c38fb62ef",
+      "bytes": 38188573,
+      "issue_package_date": "1984-04-16",
+      "observed_utc": "2026-12-09T23:45:28.858818+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "04-24787": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2004-11-15/pdf/04-24787.pdf",
+      "sha256": "1f4679a53dc987231e7487e46e696ce79d2499ae8c870a9532545ec7cf1457d2",
+      "bytes": 1484906,
+      "issue_package_date": "2004-11-15",
+      "observed_utc": "2026-12-09T23:48:10.120980+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "05-21594": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2005-11-03/pdf/05-21594.pdf",
+      "sha256": "f2037db55f581704fdec3f66407a602350fb5ff844d0e9d2375f3b7c2b316c83",
+      "bytes": 2731547,
+      "issue_package_date": "2005-11-03",
+      "observed_utc": "2026-12-09T23:45:33.027036+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "05-6379": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-01/pdf/05-6379.pdf",
+      "sha256": "10d01f042705a2d7634d8631be3308a6ad01e071ff7cc1429ffd3d7349b33472",
+      "bytes": 216180,
+      "issue_package_date": "2005-04-01",
+      "observed_utc": "2026-12-09T23:48:09.982168+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "05-7488": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-14/pdf/05-7488.pdf",
+      "sha256": "82c1f884277326faa93d0bc39b6044e3ca34ae08bb2762a2bfb26833b448f30d",
+      "bytes": 157889,
+      "issue_package_date": "2005-04-14",
+      "observed_utc": "2026-12-09T23:45:32.579609+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "06-6692": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2006-08-18/pdf/06-6692.pdf",
+      "sha256": "208c95cda3d57b5417f3f8628bf1a54f7ed595759cc261395af059b779e81fbc",
+      "bytes": 11627188,
+      "issue_package_date": "2006-08-18",
+      "observed_utc": "2026-12-09T23:45:34.435548+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2015-19049": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2015-08-17/pdf/2015-19049.pdf",
+      "sha256": "f9062c183f387011fbbd7c2b2ea1ca15222256a6db5da32488769a6442b7935d",
+      "bytes": 3291660,
+      "issue_package_date": "2015-08-17",
+      "observed_utc": "2026-12-09T23:45:35.418654+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1988-03-02": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1988-03-02/pdf/FR-1988-03-02.pdf",
+      "sha256": "f28e4b44659719142a59ec563ee5578c076fb8e4d2305cf293a2930e13b10e6c",
+      "bytes": 55768956,
+      "issue_package_date": "1988-03-02",
+      "observed_utc": "2026-12-09T23:45:34.853990+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2018-24238": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2018-11-14/pdf/2018-24238.pdf",
+      "sha256": "6579fed879b2528ea411180f28a150db9a0d0df2943de952f0c2c220b39dbd0c",
+      "bytes": 927798,
+      "issue_package_date": "2018-11-14",
+      "observed_utc": "2026-12-09T23:45:35.813456+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "02-32503": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-31/pdf/02-32503.pdf",
+      "sha256": "691909ec279a5f1b1008ff74bc663e93c832d26de141aafe79b6fe9736a52943",
+      "bytes": 1668402,
+      "issue_package_date": "2002-12-31",
+      "observed_utc": "2026-12-09T23:45:32.129964+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2014-26182": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2014-11-06/pdf/2014-26182.pdf",
+      "sha256": "7fc44fe6e82b8c999b0211ead43303e3c40b84c931258e4c73ca888c07d88a68",
+      "bytes": 5124085,
+      "issue_package_date": "2014-11-06",
+      "observed_utc": "2026-12-09T23:45:34.890532+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "03-30152": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2003-12-05/pdf/03-30152.pdf",
+      "sha256": "7bd68df4b22152cbd16c6f1b4a890fcaaf7dfa1f63b0b03c9e13e8132014479b",
+      "bytes": 144091,
+      "issue_package_date": "2003-12-05",
+      "observed_utc": "2026-12-09T23:48:09.833527+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "03-30122": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2003-12-03/pdf/03-30122.pdf",
+      "sha256": "a4978916a123df4f73deaf0bd92891f71704d21269707fec68cbda423d0ce5b8",
+      "bytes": 148616,
+      "issue_package_date": "2003-12-03",
+      "observed_utc": "2026-12-09T23:45:32.304122+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2014-26183": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2014-11-13/pdf/2014-26183.pdf",
+      "sha256": "16e00ac6a212d636fb6afb74024dc11bf5815784948e2260c897b2bd515f7449",
+      "bytes": 29229357,
+      "issue_package_date": "2014-11-13",
+      "observed_utc": "2026-12-09T23:45:37.605758+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2016-26668": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2016-11-15/pdf/2016-26668.pdf",
+      "sha256": "2a702b8e9f65d3cbfea3980522e56884713bea8084daa3fdc0596f52a157326e",
+      "bytes": 2075153,
+      "issue_package_date": "2016-11-15",
+      "observed_utc": "2026-12-09T23:45:49.037543+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2015-31883": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2015-12-24/pdf/2015-31883.pdf",
+      "sha256": "c4476d0dd27b7623616f59ac32c1f17418a94502ce2d4194c5156fa8af27b6f1",
+      "bytes": 758382,
+      "issue_package_date": "2015-12-24",
+      "observed_utc": "2026-12-09T23:45:35.203491+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2016-18680": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2016-09-06/pdf/2016-18680.pdf",
+      "sha256": "719fd3901fb1b9f013361ded25f24793455d658479afa82ab848dd3d7aa278a1",
+      "bytes": 385158,
+      "issue_package_date": "2016-09-06",
+      "observed_utc": "2026-12-09T23:45:35.632147+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2014-11734": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2014-05-23/pdf/2014-11734.pdf",
+      "sha256": "2176c27d93bf3aa54cc2b5cbab44741542b17f71c808ad07f3f6479a2296b9ef",
+      "bytes": 770265,
+      "issue_package_date": "2014-05-23",
+      "observed_utc": "2026-12-09T23:48:10.167043+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2015-12351": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2015-05-26/pdf/2015-12351.pdf",
+      "sha256": "90a376b3373d2ac94d645ce4b00c61b8c7e8773535ea1bfac42792c82a138ec5",
+      "bytes": 302071,
+      "issue_package_date": "2015-05-26",
+      "observed_utc": "2026-12-09T23:45:34.984417+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2018-07179": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2018-04-16/pdf/2018-07179.pdf",
+      "sha256": "b4d1370a79e9aad302f087e666809804e653d9e6c8f12ebb07ad42c1eb202f47",
+      "bytes": 2925021,
+      "issue_package_date": "2018-04-16",
+      "observed_utc": "2026-12-09T23:45:35.886976+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "E8-26213": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2008-11-19/pdf/E8-26213.pdf",
+      "sha256": "0115707bd4142f8cf0e6bc1495c30043ea221d2a74fc778aed18b2a0c85ed507",
+      "bytes": 20842582,
+      "issue_package_date": "2008-11-19",
+      "observed_utc": "2026-12-09T23:48:12.343901+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "E8-26563": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2008-11-12/pdf/E8-26563.pdf",
+      "sha256": "aa7542f2eb9cf929292d6e03b604e9a9c495febb17c074c5db292f183e817962",
+      "bytes": 145209,
+      "issue_package_date": "2008-11-12",
+      "observed_utc": "2026-12-09T23:45:33.908713+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2012-11543": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2012-05-16/pdf/2012-11543.pdf",
+      "sha256": "25f59391656453850f7688a69a5e81a072acbb1df858d97459ed9a8c89e2fd8f",
+      "bytes": 345578,
+      "issue_package_date": "2012-05-16",
+      "observed_utc": "2026-12-09T23:45:34.236594+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "E8-26798": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2008-11-12/pdf/E8-26798.pdf",
+      "sha256": "b5695b4f0caaf03a336e036c57f979e24908ade479bbc6c5c28402b31ee6a264",
+      "bytes": 151142,
+      "issue_package_date": "2008-11-12",
+      "observed_utc": "2026-12-09T23:45:34.058031+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1979-03-23": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1979-03-23/pdf/FR-1979-03-23.pdf",
+      "sha256": "81d1a9e489665ec6afd5def5620f02920320ac0ebf8fb990e5cb08af22534beb",
+      "bytes": 84488759,
+      "issue_package_date": "1979-03-23",
+      "observed_utc": "2026-12-09T23:45:30.671280+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2024-00895": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-02-08/pdf/2024-00895.pdf",
+      "sha256": "e9b51bc7b47ddbbf878f515ecb6c1b50e65c49e16129daade8aca39933e7c695",
+      "bytes": 17334855,
+      "issue_package_date": "2024-02-08",
+      "observed_utc": "2026-12-09T23:45:37.668004+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1980-02-11": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1980-02-11/pdf/FR-1980-02-11.pdf",
+      "sha256": "2f75d0d4d0d66c54e15cee30aa2109eb3f8884b1a2b06628ec12242f3f56dd16",
+      "bytes": 88214265,
+      "issue_package_date": "1980-02-11",
+      "observed_utc": "2026-12-09T23:45:58.593497+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1984-03-09": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1984-03-09/pdf/FR-1984-03-09.pdf",
+      "sha256": "10f4b4e948aa7196cfb16dff9754f075d8414032eabf2c8b0361b817ce1695f0",
+      "bytes": 81481543,
+      "issue_package_date": "1984-03-09",
+      "observed_utc": "2026-12-09T23:45:32.303436+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1981-11-04": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1981-11-04/pdf/FR-1981-11-04.pdf",
+      "sha256": "d5802cc52150de6725a1aee866d63478460adb207f68c7bac478efbe3cb2ded4",
+      "bytes": 33454222,
+      "issue_package_date": "1981-11-04",
+      "observed_utc": "2026-12-09T23:45:24.489657+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2024-06566": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-02/pdf/2024-06566.pdf",
+      "sha256": "2016a60b74de89982aa3d25bdd961e1825866342adbc1b19ab58ad483e16f781",
+      "bytes": 12856761,
+      "issue_package_date": "2024-04-02",
+      "observed_utc": "2026-12-09T23:45:37.410888+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "97-24266": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1997-09-11/pdf/97-24266.pdf",
+      "sha256": "0e495ba3e138ac7ee5b6c31358686afab0d7b6cb805f947e20abbcec98156d6c",
+      "bytes": 149692,
+      "issue_package_date": "1997-09-11",
+      "observed_utc": "2026-12-09T23:45:48.549826+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1977-09-22": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1977-09-22/pdf/FR-1977-09-22.pdf",
+      "sha256": "341b38a15b393d1be29d1b74015ea536945324920531e7fdae4e0a0af2ff0e07",
+      "bytes": 83613509,
+      "issue_package_date": "1977-09-22",
+      "observed_utc": "2026-12-09T23:45:29.762745+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "X97-30923": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1997-09-23/pdf/X97-30923.pdf",
+      "sha256": "bf3cdca2fe6b32fa114fa291f068214f40a71b35d34427958bd082a9ecfb73cd",
+      "bytes": 103630,
+      "issue_package_date": "1997-09-23",
+      "observed_utc": "2026-12-09T23:45:48.549684+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1983-02-08": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1983-02-08/pdf/FR-1983-02-08.pdf",
+      "sha256": "9da47160586befb7acd7b898a69b212c59625d6b0dda7a750b876154bd1ac01f",
+      "bytes": 27651617,
+      "issue_package_date": "1983-02-08",
+      "observed_utc": "2026-12-09T23:45:23.656122+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1988-12-02": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1988-12-02/pdf/FR-1988-12-02.pdf",
+      "sha256": "f68917b04a812cba8907245b32a39ef76aea8086f5b8328dc3bffa88af0d0d51",
+      "bytes": 70580109,
+      "issue_package_date": "1988-12-02",
+      "observed_utc": "2026-12-09T23:45:55.834598+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "97-34220": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1998-01-05/pdf/97-34220.pdf",
+      "sha256": "82b89c79233775aaa416d25192e4229b513b34d5680aacf75b6f86cc865cd33a",
+      "bytes": 4897212,
+      "issue_package_date": "1998-01-05",
+      "observed_utc": "2026-12-09T23:48:10.667775+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "FR-1989-11-24": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-1989-11-24/pdf/FR-1989-11-24.pdf",
+      "sha256": "695770306ea177cda0aa940c40cf9e01d5e7737f7e255de0f363ea250faa8401",
+      "bytes": 45593932,
+      "issue_package_date": "1989-11-24",
+      "observed_utc": "2026-12-09T23:45:35.450730+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2024-08273": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-05-10/pdf/2024-08273.pdf",
+      "sha256": "00109b8075c9c1d07fb0b7b87c537742d6806ce9997cd7a40f73efe272656b07",
+      "bytes": 6805434,
+      "issue_package_date": "2024-05-10",
+      "observed_utc": "2026-12-09T23:45:36.719527+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    },
+    "2016-01274": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2016-02-01/pdf/2016-01274.pdf",
+      "sha256": "e76950e223adcba974b56d67bf8be9a50fdb570eb338aa8712aa75428a295fa7",
+      "bytes": 1054121,
+      "issue_package_date": "2016-02-01",
+      "observed_utc": "2026-12-09T23:45:35.577712+00:00",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and hashed the exact edition from the official endpoint."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The official public endpoint served the retained bytes at the recorded observation."
+      }
+    }
+  }
+}

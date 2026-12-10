@@ -7,3 +7,329 @@
 'Rules.States.no_child_threshold_after_19' depends on axioms: [propext, Quot.sound]
 'Rules.Waivers.below_published_minimum' depends on axioms: [propext]
 'Rules.NorthDakota.amendment_changes_age_result' does not depend on any axioms
+'Rules.Crossover.crossover_witness' does not depend on any axioms
+'Rules.Crossover.payment_within_limits' depends on axioms: [propext]
+'Rules.Crossover.draft_conflict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules.Crossover.revision_preserves_baseline' does not depend on any axioms
+'Rules.StatePrograms.chip_preserves_family_cap' depends on axioms: [propext, Quot.sound]
+'Rules.StatePrograms.bhp_csr_increment' depends on axioms: [propext, Quot.sound]
+'Rules.StatePrograms.bhp_below_fpl_zero' depends on axioms: [propext, Quot.sound]
+'Rules.StatePrograms.wa_payment_conserves_balance' depends on axioms: [propext, Quot.sound]
+'Rules.FederalCare.tricare_secondary_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules.FederalCare.alaska_contract_controls' does not depend on any axioms
+'Rules.FederalCare.medicaid_payment_exhausts_prc' does not depend on any axioms
+'Rules.PhysicianFee.published_iowa_99213_rates' does not depend on any axioms
+'Rules.PhysicianFee.iowa_payment_bounds' depends on axioms: [propext, Quot.sound]
+'Rules.InpatientPayment.unit_wage_restores_standard_amount' depends on axioms: [propext, Quot.sound]
+'Rules.InpatientPayment.pneumonia_without_cc_case' does not depend on any axioms
+'Rules.SourceTime.unknown_access_withheld' depends on axioms: [propext]
+'Rules.SourceTime.future_access_withheld' depends on axioms: [propext]
+'Rules.SourceTime.packet_requires_each_edition' depends on axioms: [propext, Quot.sound]
+'Rules.PlanPayments.no_local_savings' depends on axioms: [propext, Quot.sound]
+'Rules.PlanPayments.drug_allocation_balances' depends on axioms: [propext, Quot.sound]
+'Rules.PlanPayments.out_of_pocket_stops' depends on axioms: [propext, Quot.sound]
+'Rules.PlanPayments.cms_reinsurance_example' does not depend on any axioms
+'Rules.MedicaidRateReview.hospital_group_witness' does not depend on any axioms
+'Rules.MedicaidRateReview.rate_range_witness' does not depend on any axioms
+'Rules.LocalCoverage.national_precedes_local' does not depend on any axioms
+'Rules.LocalCoverage.palmetto_lab_witness' does not depend on any axioms
+'Rules.MedicareClaim.payment_conservation' depends on axioms: [propext, Quot.sound]
+'Rules.MedicareClaim.assigned_lab_cost_sharing_zero' does not depend on any axioms
+'Rules.PublishedFee.published_fee_shares' depends on axioms: [propext]
+'Rules.Demonstration.past_ninety_is_too_early' depends on axioms: [propext, Quot.sound]
+'Rules.Demonstration.positive_day_within_ninety' depends on axioms: [propext, Quot.sound]
+'Rules.SkilledNursing.unknown_facts_require_review' depends on axioms: [propext, Quot.sound]
+'Rules.HospitalPricing.transfer_fraction_bounded' depends on axioms: [propext, Quot.sound]
+'Rules.HospitalPricing.table_quality_unit' depends on axioms: [propext]
+'Rules.HospitalPricing.transition_example' does not depend on any axioms
+'Rules.HospitalPricing.special_only_postacute' does not depend on any axioms
+'Rules.HospitalPricing.neonatal_transfer_full' does not depend on any axioms
+'Rules.CoverageEdition.proposal_never_operative' does not depend on any axioms
+'Rules.CoverageEdition.twenty_treatments_stop' does not depend on any axioms
+'Rules.StateFee.official_99214_primary' does not depend on any axioms
+'Rules.StateFee.official_99214_crossover' does not depend on any axioms
+'Rules.StateFee.primary_payer_conservation' depends on axioms: [propext]
+'Rules.FederalMatch.split_conserves' depends on axioms: [propext]
+'Rules.FederalMatch.remainder_after_limit' depends on axioms: [propext, Quot.sound]
+'Rules.FederalMatch.family_planning_cost_sharing_zero' depends on axioms: [propext]
+'Rules.FederalMatch.table_has_56_unique_jurisdictions' does not depend on any axioms
+'Rules.FederalMatch.table_rates_within_statutory_bounds' does not depend on any axioms
+'Rules.DrugRebate.prior_quarter_never_exceeds_amp' depends on axioms: [propext]
+'Rules.DrugRebate.later_pricing_packet_withheld' depends on axioms: [propext, Quot.sound]
+'Rules.DrugRebate.cap_change' does not depend on any axioms
+'Rules.DrugRebate.special_minimum_and_generic' does not depend on any axioms
+'Rules.DrugRebate.cms_line_extension_example' does not depend on any axioms
+'Rules.DrugRebate.generic_inflation_example' does not depend on any axioms
+'Rules.DrugBenefit.shares_conserved' depends on axioms: [propext, Quot.sound]
+'Rules.DrugBenefit.corridor_witness' does not depend on any axioms
+'Rules.LaboratoryPricing.lab_payment_capped_by_charge' depends on axioms: [propext]
+'Rules.PartACost.new_year_coinsurance' depends on axioms: [propext, Quot.sound]
+'Rules.PartACost.new_year_first_deductible_once' depends on axioms: [propext, Quot.sound]
+'Rules.PartACost.reserve_boundary' does not depend on any axioms
+'Rules.PartACost.snf_day_twenty_one' depends on axioms: [propext, Quot.sound]
+'Rules.AccessReview.four_percent_witness' does not depend on any axioms
+'Rules.AccessReview.exact_four_percent' depends on axioms: [propext]
+'Rules.MedicalLoss.cms_ltss_example' does not depend on any axioms
+'Rules.MedicalLoss.noncredible_presumption' does not depend on any axioms
+'Rules.MedicalLoss.no_automatic_remittance' does not depend on any axioms
+'Rules.CoverageEdition.eleven_weeks_excluded' does not depend on any axioms
+'Rules.CoverageEdition.physician_does_not_require_auxiliary_credentials' does not depend on any axioms
+'Rules.OutpatientAPC.covered_shares_sum' depends on axioms: [propext, Quot.sound]
+'Rules.OutpatientAPC.capped_copayment' depends on axioms: [propext]
+'Rules.OutpatientAPC.hospital_010011_example' does not depend on any axioms
+'Rules.OutpatientAPC.packaged_redirects' does not depend on any axioms
+'Rules.PharmacyClaim.allowed_le_formula' depends on axioms: [propext]
+'Rules.PharmacyClaim.allowed_le_usual' depends on axioms: [propext]
+'Rules.PharmacyClaim.allowed_le_gross' depends on axioms: [propext]
+'Rules.PharmacyClaim.fee_boundary' does not depend on any axioms
+'Rules.AdvantageRisk.normalization_unit_pair' does not depend on any axioms
+'Rules.AdvantageRisk.demographic_example_exact' does not depend on any axioms
+'Rules.AdvantageRisk.raw_score_monotone' does not depend on any axioms
+'Rules.AdvantageRisk.retained_rebate_added_in_full' depends on axioms: [propext]
+'Rules.CoverageEdition.future_additional_requires_review' depends on axioms: [propext, Quot.sound]
+'Rules.CoverageEdition.inconsistent_same_year_counts_require_review' depends on axioms: [propext, Quot.sound]
+'Rules.CoverageEdition.ncd_termination_day_is_outside' does not depend on any axioms
+'Rules.AccessReview.failed_threshold_preserves_concern_evidence' does not depend on any axioms
+'Rules.LaboratoryPricing.pap_year_boundary' does not depend on any axioms
+'Rules.LaboratoryPricing.pap_payment_capped_by_charge' depends on axioms: [propext]
+'Rules.LaboratoryPricing.pap_missing_prices' depends on axioms: [propext]
+'Rules.ThirdParty.prenatal_boundary' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.secondary_limited' does not depend on any axioms
+'Rules.ThirdParty.pediatric_clock' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.override_requires_record' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.recovery_thresholds' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.primary_satisfies_state_ceiling' depends on axioms: [propext, Quot.sound]
+'Rules.LabCollection.collection_year_witness' does not depend on any axioms
+'Rules.LabCollection.no_travel_without_paid_collection' depends on axioms: [propext]
+'Rules.LabCollection.travel_threshold_witness' does not depend on any axioms
+'Rules.LabCollection.proration_conserves_trip_amount' depends on axioms: [propext]
+'Rules.StateCrossover.july_editions_change_payment' does not depend on any axioms
+'Rules.StateCrossover.service_class_changes_payment' does not depend on any axioms
+'Rules.StateCrossover.drug_correction_preserves_full_coinsurance' does not depend on any axioms
+'Rules.Hospice.combined_visits_capped' depends on axioms: [propext]
+'Rules.Hospice.eighth_day_no_add_on' depends on axioms: [propext]
+'Rules.Hospice.autauga_payment' does not depend on any axioms
+'Rules.Hospice.new_tier' does not depend on any axioms
+'Rules.Hospice.future_death_withheld' depends on axioms: [propext, Quot.sound]
+'Rules.Dialysis.adult_age_boundaries' does not depend on any axioms
+'Rules.Dialysis.quarterly_post_tdapa' does not depend on any axioms
+'Rules.Dialysis.payment_balances' depends on axioms: [propext, Quot.sound]
+'Rules.Dialysis.alabama_illustration' does not depend on any axioms
+'Rules.EPSDT.state_listing_independent' depends on axioms: [propext, Quot.sound]
+'Rules.EPSDT.independent_need_survives_previous_screen' does not depend on any axioms
+'Rules.EPSDT.no_rendered_service_no_tpl' does not depend on any axioms
+'Rules.EPSDT.annual_and_age_boundary' depends on axioms: [propext, Quot.sound]
+'Rules.EPSDT.optional_service_required' depends on axioms: [propext, Quot.sound]
+'Rules.Dialysis.correction_delta' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.unpaid_through_processing_required' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.early_override_does_not_mature' depends on axioms: [propext, Quot.sound]
+'Rules.ThirdParty.unpaid_primary_liability_bars_collection' depends on axioms: [propext, Quot.sound]
+'Rules.EPSDT.treatment_requires_line_classification' does not depend on any axioms
+'Rules.EPSDT.scheduling_independent_of_clinical_review' does not depend on any axioms
+'Rules.SouthernCrossover.same_remittance_different_state_amounts' does not depend on any axioms
+'Rules.SouthernCrossover.part_a_and_part_b_deductibles_differ' does not depend on any axioms
+'Rules.SouthernCrossover.early_record_withheld' does not depend on any axioms
+'Rules.SouthernCrossover.counselor_readings_differ_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules.SouthernCrossover.counselor_exception_witness' does not depend on any axioms
+'Rules.HomeHealth.threshold_boundary' does not depend on any axioms
+'Rules.HomeHealth.initial_lupa_premium' does not depend on any axioms
+'Rules.HomeHealth.partial_period_prorated' does not depend on any axioms
+'Rules.HomeHealth.unknown_quality_withholds' does not depend on any axioms
+'Rules.InpatientRehab.transfer_at_average_is_full' depends on axioms: [propext]
+'Rules.InpatientRehab.short_transfer_retains_submitted' depends on axioms: [propext]
+'Rules.PacificCrossover.ca_published_nursing_example' does not depend on any axioms
+'Rules.PacificCrossover.professional_ceiling_and_zero' does not depend on any axioms
+'Rules.PacificCrossover.wa_fqhc_coinsurance' does not depend on any axioms
+'Rules.InpatientRehab.rural_missouri_correction_witness' does not depend on any axioms
+'Rules.LungScreening.expanded_threshold_witness' does not depend on any axioms
+'Rules.LungScreening.annual_screen_month_boundary' does not depend on any axioms
+'Rules.LungScreening.expansion_and_implementation_have_distinct_dates' does not depend on any axioms
+'Rules.HomeHealth.capDay_total_le' depends on axioms: [propext, Quot.sound]
+'Rules.HomeHealth.exact_outlier_pool_is_payable' does not depend on any axioms
+'Rules.HomeHealth.manual_step_four_reverses_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rules.InpatientRehab.reconciliation_threshold_boundaries' does not depend on any axioms
+'Rules.InpatientRehab.unchanged_outlier_principal' depends on axioms: [propext]
+'Rules.InpatientRehab.near_threshold_cent_witness' does not depend on any axioms
+'Rules.AdditionalCrossover.minnesota_credential_changes_state_share' does not depend on any axioms
+'Rules.AdditionalCrossover.minnesota_manual_example' does not depend on any axioms
+'Rules.AdditionalCrossover.alabama_hospital_percentage' does not depend on any axioms
+'Rules.AdditionalCrossover.ohio_third_party_and_discretion' does not depend on any axioms
+'Rules.PreventableConditions.postdischarge_treatment_has_ordinary_review' does not depend on any axioms
+'Rules.PreventableConditions.preexisting_never_reduces_this_provider' does not depend on any axioms
+'Rules.PreventableConditions.review_flag_is_separate_from_payment' does not depend on any axioms
+'Rules.SnfPDPM.daily_factor_boundaries' does not depend on any axioms
+'Rules.SnfPDPM.b20_group_cases' does not depend on any axioms
+'Rules.SnfPDPM.urban_day_three_witness' does not depend on any axioms
+'Rules.SnfPDPM.missouri_wage_correction_witness' does not depend on any axioms
+'Rules.EasternCrossover.uncovered_service_uses_eighty_percent' does not depend on any axioms
+'Rules.EasternCrossover.nj_insurer_limits_remaining_share' does not depend on any axioms
+'Rules.EasternCrossover.ma_january_transport_and_cutoff' does not depend on any axioms
+'Rules.EasternCrossover.illinois_allowed_in_paid_field_witness' does not depend on any axioms
+'Rules.HomeHealthValue.neutral_preserves_cents' depends on axioms: [propext, Quot.sound]
+'Rules.HomeHealthValue.disagreeing_factors_withhold' depends on axioms: [propext]
+'Rules.HomeHealthValue.separate_rounding_changes_payment' does not depend on any axioms
+'Rules.HospiceCaps.exact_twenty_percent' does not depend on any axioms
+'Rules.HospiceCaps.redding_2012_control' does not depend on any axioms
+'Rules.HospiceCaps.redding_2018_sensitivity' does not depend on any axioms
+'Rules.HospiceCaps.fractional_share_changes_with_later_data' does not depend on any axioms
+'Rules.HospiceCaps.aggregate_equality_has_no_excess' does not depend on any axioms
+'Rules.PartDLowIncome.reconciles' depends on axioms: [propext, Quot.sound]
+'Rules.PartDLowIncome.noInstitutionalCopayment' depends on axioms: [propext]
+'Rules.PartDLowIncome.corrected2024Resource' does not depend on any axioms
+'Rules.PartDLowIncome.twoTable2Readings' does not depend on any axioms
+'Rules.RegionalCrossover.arkansas_part_b_hospital_reversion' does not depend on any axioms
+'Rules.RegionalCrossover.maryland_deductible_survives_no_fee_room' does not depend on any axioms
+'Rules.RegionalCrossover.montana_published_dialysis_example' does not depend on any axioms
+'Rules.RegionalCrossover.utah_and_virginia_fallbacks' does not depend on any axioms
+'Rules.RegionalCrossover.utah_four_and_five_medicare_units' does not depend on any axioms
+'Rules.HomeHealthGroup.behavioral_threshold' does not depend on any axioms
+'Rules.HomeHealthGroup.score_uses_first_seven_risks' does not depend on any axioms
+'Rules.HomeHealthGroup.same_subchapter_no_comorbidity' depends on axioms: [propext, Quot.sound]
+'Rules.HomeHealthTiming.sixty_day_neighbor' does not depend on any axioms
+'Rules.HomeHealthTiming.same_day_and_day_fourteen' does not depend on any axioms
+'Rules.HomeHealthTiming.later_cancel_changes_view' does not depend on any axioms
+'Rules.InpatientPsychiatry.day_one_ed_only' does not depend on any axioms
+'Rules.InpatientPsychiatry.admission_age_boundaries' does not depend on any axioms
+'Rules.InpatientPsychiatry.duplicate_condition_once' depends on axioms: [propext]
+'Rules.InpatientPsychiatry.urban_case_witness' depends on axioms: [propext]
+'Rules.InterstateCrossover.oklahoma_dialysis_superseded' does not depend on any axioms
+'Rules.InterstateCrossover.oklahoma_eligible_transport_receives_full_sharing' does not depend on any axioms
+'Rules.InterstateCrossover.oregon_pure_deductible' does not depend on any axioms
+'Rules.InterstateCrossover.north_carolina_unknown_comparator' does not depend on any axioms
+'Rules.InterstateCrossover.tennessee_professional_ceiling_after_other_payment' does not depend on any axioms
+'Rules.HistoricalCost.ninthAnnualDay' does not depend on any axioms
+'Rules.HistoricalCost.maximumAnnualSNF' does not depend on any axioms
+'Rules.HistoricalCost.reserveHistoryPreserved' does not depend on any axioms
+'Rules.HistoricalCost.thirtyDayBreak' does not depend on any axioms
+'Rules.HistoricalCost.januaryDecemberProtection' does not depend on any axioms
+'Rules.HomeHealthNotice.maximum_penalty' depends on axioms: [propext, Quot.sound]
+'Rules.HomeHealthNotice.purged_anniversary_boundary' does not depend on any axioms
+'Rules.HomeHealthNotice.line_on_receipt_is_payable' does not depend on any axioms
+'Rules.LongTermHospital.missing_prior_blocks' does not depend on any axioms
+'Rules.LongTermHospital.icu_boundary' does not depend on any axioms
+'Rules.LongTermHospital.rehab_exclusion' does not depend on any axioms
+'Rules.LongTermHospital.cost_threshold_boundary' depends on axioms: [propext]
+'Rules.ClinicCrossover.wyoming_same_service_different_processing' does not depend on any axioms
+'Rules.ClinicCrossover.wyoming_penny_for_qualifying_zero_line' does not depend on any axioms
+'Rules.ClinicCrossover.missouri_hospital_class_changes_payment' does not depend on any axioms
+'Rules.ClinicCrossover.district_part_a_medicare_drg_binds' does not depend on any axioms
+'Rules.ClinicCrossover.hawaii_site_changes_payment' does not depend on any axioms
+'Rules.ClinicCrossover.louisiana_prevents_second_payment_for_bundled_supplies' does not depend on any axioms
+'Rules.PartDLowIncome.territorialResidence' does not depend on any axioms
+'Rules.TerritorialCoordination.unknownAdoption' does not depend on any axioms
+'Rules.TerritorialCoordination.adoptedProgramEndsException' does not depend on any axioms
+'Rules.AcuteInpatient.burn_boundaries' does not depend on any axioms
+'Rules.AcuteInpatient.combined_gate' depends on axioms: [propext]
+'Rules.AcuteInpatient.small_hospital_cap' depends on axioms: [propext]
+'Rules.AcuteInpatient.no_performance_adjustment' depends on axioms: [propext, Quot.sound]
+'Rules.HomeOxygen.room_air_boundary' does not depend on any axioms
+'Rules.HomeOxygen.same_day_abg_controls' does not depend on any axioms
+'Rules.HomeOxygen.ordinary_anniversary' does not depend on any axioms
+'Rules.TerritoryAllotment.first_three_quarters_start_in_january' depends on axioms: [propext]
+'Rules.TerritoryAllotment.fy2008_uses_2007_base' depends on axioms: [propext]
+'Rules.TerritoryAllotment.suspended_period_has_no_separate_admin_limit' depends on axioms: [propext]
+'Rules.TerritoryAllotment.administration_limited_by_remaining_tenth' depends on axioms: [propext]
+'Rules.TerritoryAllotment.grant_balance_limits_regular_fmap' depends on axioms: [propext]
+'Rules.LowIncomeDrugChange.genericRequiresNoForecast' does not depend on any axioms
+'Rules.LowIncomeDrugChange.separatesPreferredFromGeneric' does not depend on any axioms
+'Rules.HawaiiHealthCenter.pps_rate_boundaries' does not depend on any axioms
+'Rules.HawaiiHealthCenter.quarterly_exclusions_affect_gap' depends on axioms: [propext]
+'Rules.HawaiiHealthCenter.recoupment_is_limited_to_next_estimate' depends on axioms: [propext]
+'Rules.HawaiiHealthCenter.ordinary_filing_reference' does not depend on any axioms
+'Rules.WheelchairPayment.noExtraWhenCovered' depends on axioms: [propext]
+'Rules.WheelchairPayment.differenceBound' does not depend on any axioms
+'Rules.OutpatientTherapy.threshold_equality' does not depend on any axioms
+'Rules.OutpatientTherapy.pt_speech_share_balance' does not depend on any axioms
+'Rules.OutpatientTherapy.medical_review_boundary' does not depend on any axioms
+'Rules.StatePlanCrossover.indiana_icn_differs_from_sum_of_detail_prices' does not depend on any axioms
+'Rules.StatePlanCrossover.indiana_waiver_service_day_changes_payment' does not depend on any axioms
+'Rules.StatePlanCrossover.indiana_4095_provider_changes_corrected_processing' does not depend on any axioms
+'Rules.StatePlanCrossover.michigan_contractual_adjustment_limits_state_payment' does not depend on any axioms
+'Rules.StatePlanCrossover.michigan_within_three_limits' depends on axioms: [propext]
+'Rules.MedicaidDSH.transition_uses_start' does not depend on any axioms
+'Rules.MedicaidDSH.qualifying_hospital_uses_higher' does not depend on any axioms
+'Rules.MedicaidDSH.negative_ucc_caps_excess_at_paid' depends on axioms: [propext]
+'Rules.MedicaidDSH.uncovered_service_differs_from_denial' does not depend on any axioms
+'Rules.MedicaidDSH.september_completion_report_deadline' does not depend on any axioms
+'Rules.GroundAmbulance.rural_cap' does not depend on any axioms
+'Rules.GroundAmbulance.electronic_reporting_threshold' does not depend on any axioms
+'Rules.GroundAmbulance.fractional_mileage' does not depend on any axioms
+'Rules.PayerCrossover.arizona_snf_boundary' does not depend on any axioms
+'Rules.PayerCrossover.vermont_review_boundary' does not depend on any axioms
+'Rules.PayerCrossover.vermont_prior_payment_includes_part_b_contractual' does not depend on any axioms
+'Rules.PayerCrossover.rhode_island_exact_ratio_and_fraction' does not depend on any axioms
+'Rules.PayerCrossover.comparable_limit_changes_payment' does not depend on any axioms
+'Rules.PayerCrossover.reproduces_oig_sample_table' does not depend on any axioms
+'Rules.AirAmbulance.wing_codes_distinct' does not depend on any axioms
+'Rules.AirAmbulance.nearer_hospital_caps_distance' does not depend on any axioms
+'Rules.NationalDSH.july_and_october_select_different_years' does not depend on any axioms
+'Rules.NationalDSH.first_three_lists_were_retroactive' does not depend on any axioms
+'Rules.NationalDSH.either_qualifying_measure' depends on axioms: [propext]
+'Rules.MilitaryRelocation.denialWithHearing' does not depend on any axioms
+'Rules.MilitaryRelocation.unenrolledNeedsList' does not depend on any axioms
+'Rules.MilitaryRelocation.twelveMonthsIncludesAnniversary' does not depend on any axioms
+'Rules.DSHModernization.effective_start_boundary' does not depend on any axioms
+'Rules.DSHModernization.pool_then_apply_floor' does not depend on any axioms
+'Rules.DSHModernization.excluded_payer_types' does not depend on any axioms
+'Rules.DSHModernization.prior_state_protection' does not depend on any axioms
+'Rules.CoinsuranceCrossover.idaho_starred_exception_can_exceed_sharing' does not depend on any axioms
+'Rules.CoinsuranceCrossover.limited_at_equality_and_high_fee' does not depend on any axioms
+'Rules.CoinsuranceCrossover.sd_drg_deductible_caps_high_gap' does not depend on any axioms
+'Rules.CoinsuranceCrossover.equal_sd_comparator_is_explicit' does not depend on any axioms
+'Rules.CoinsuranceCrossover.reported_nevada_cohort_excludes_equalities' does not depend on any axioms
+'Rules.InterstateProvider.incompleteRoutesDoNotCombine' does not depend on any axioms
+'Rules.InterstateProvider.exclusionControlsIndependentRoutes' does not depend on any axioms
+'Rules.InterstateProvider.childBoundary' does not depend on any axioms
+'Rules.InterstateProvider.fiveYearBoundary' does not depend on any axioms
+'Rules.CrossoverComparisons.south_carolina_three_quarters_before_credit' does not depend on any axioms
+'Rules.CrossoverComparisons.south_carolina_no_fractional_rounding' does not depend on any axioms
+'Rules.CrossoverComparisons.source_disagreement_withholds_unified_amount' does not depend on any axioms
+'Rules.DSHAllotment.october_changes_federal_fiscal_year' does not depend on any axioms
+'Rules.DSHAllotment.ffy2023_phased_match' does not depend on any axioms
+'Rules.DSHAllotment.tennessee_split_sums_to_annual' does not depend on any axioms
+'Rules.DSHAllotment.amendment_removes_fy2027_national_cut' does not depend on any axioms
+'Rules.CrossoverLedgers.later_rate_preserves_georgia_ceiling' does not depend on any axioms
+'Rules.CrossoverLedgers.north_dakota_calendar_boundaries' does not depend on any axioms
+'Rules.CrossoverLedgers.georgia_base_and_outpatient_product' does not depend on any axioms
+'Rules.CrossoverLedgers.maine_different_candidates_not_payable' does not depend on any axioms
+'Rules.ExpeditedDrug.modern_missing_statement' does not depend on any axioms
+'Rules.ExpeditedDrug.exact_forwarding_boundary' depends on axioms: [propext]
+'Rules.ExpeditedDrug.no_full_extra_day' depends on axioms: [propext]
+'Rules.DSHExpenditure.signed_rows_reduce_reported_total' does not depend on any axioms
+'Rules.DSHExpenditure.equal_printed_amounts_do_not_trigger_screen' depends on axioms: [propext]
+'Rules.DSHExpenditure.missing_federal_detail_stays_unknown' does not depend on any axioms
+'Rules.MinnesotaDSH.february_last_service' does not depend on any axioms
+'Rules.MinnesotaDSH.strict_percent_floor' does not depend on any axioms
+'Rules.MinnesotaDSH.weight_specific_to_contracted_pool' depends on axioms: [propext]
+'Rules.MinnesotaDSH.may_extends_services_and_increases_state_funding' does not depend on any axioms
+'Rules.ExpeditedDrugNotice.favorableConfirmationChanged' does not depend on any axioms
+'Rules.ExpeditedDrugNotice.thirdDayIncludesItsLastMinute' does not depend on any axioms
+'Rules.ExpeditedDrugNotice.earlyOralHasMoreThanSeventyTwoHours' does not depend on any axioms
+'Rules.ExpeditedDrugNotice.favorableContentChanges' does not depend on any axioms
+'Rules.DSHIMD.published_limbs_bound_total' depends on axioms: [propext]
+'Rules.DSHIMD.no_1995_mental_spending_zeroes_ceiling' depends on axioms: [propext]
+'Rules.WisconsinCostSharing.ineligible_visit' depends on axioms: [propext]
+'Rules.WisconsinCostSharing.preexisting_full_refund' depends on axioms: [propext]
+'Rules.HomeHealthEncounter.inclusive_encounter_window' does not depend on any axioms
+'Rules.HomeHealthEncounter.different_physician_changes' does not depend on any axioms
+'Rules.HomeHealthEncounter.competing_outpatient_readings' does not depend on any axioms
+'Rules.HomeHealthEncounter.transition_needs_review' does not depend on any axioms
+'Rules.IrfAssessment.repeal_removes_reduction' depends on axioms: [propext]
+'Rules.IrfAssessment.missing_assessment_holds' does not depend on any axioms
+'Rules.IrfAssessment.historical_day_28' depends on axioms: [propext]
+'Rules.IrfAssessment.case_mix_mismatch_reprices' depends on axioms: [propext]
+'Rules.HistoricalFMAP.protection_preserves_prior' depends on axioms: [propext]
+'Rules.TexasCrossoverHistory.ambulance_scope_changed_twice' does not depend on any axioms
+'Rules.TexasCrossoverHistory.historical_renal_deductible_change' does not depend on any axioms
+'Rules.TexasCrossoverHistory.divisor_capped_at_six' does not depend on any axioms
+'Rules.FMAPAnnual.annual_october_boundary' does not depend on any axioms
+'Rules.FMAPAnnual.revised_louisiana' does not depend on any axioms
+'Rules.FMAPAnnual.nebraska_adjustment' does not depend on any axioms
+'Rules.FMAPAnnual.no_national_disaster_default' does not depend on any axioms
+'Rules.PartBPremiums.no_forecast_for_2028' does not depend on any axioms
+'Rules.PartBPremiums.july_1983_boundary' does not depend on any axioms
+'Rules.PartBPremiums.july_1973_letter' does not depend on any axioms
+'Rules.PartBPremiums.dime_benchmark' does not depend on any axioms
+'Rules.FMAPUtah.issued_and_corrected' does not depend on any axioms
+'Rules.FMAPUtah.correction_matches_base_formula' does not depend on any axioms
+'Rules.FMAPUtah.confined_to_utah_fy2018' does not depend on any axioms

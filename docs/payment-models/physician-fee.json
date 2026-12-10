@@ -1,0 +1,150 @@
+{
+  "sources": [
+    {
+      "id": "mpfs-2025-final",
+      "edition": "CY 2025 PFS final rule, CMS-1807-F, 89 FR 97710",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "federal_regulation",
+      "pinpoint": "DATES and CY 2025 PFS conversion factor discussion, 89 FR 97712",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-09/pdf/2024-25382.pdf",
+      "sha256": "de2c534516e8749009affbb66884e1430db2c0f37931fe62e125137d0ba108d9",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-02-01",
+      "window_note": "January 1 regulatory effective date. The modeled conversion factor is for CY 2025. The reviewed window covers the January release.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed edition was retrieved at the official public URL during this project review. The publisher issue or update date is distinct from this observation."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The December 9, 2026 review downloaded the GovInfo issue PDF, inspected the effective date and conversion factor, and recorded the digest of these bytes."
+      }
+    },
+    {
+      "id": "mpfs-2025-jan-rvu",
+      "edition": "CMS RVU25A, January 2025, ZIP labeled updated January 10",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "federal_fee_schedule",
+      "pinpoint": "RVU25A.pdf formula on p. 2; PPRRVU25_JAN.csv code 99213, blank modifier, status A; GPCI2025.csv MAC 05102 / locality 00",
+      "url": "https://www.cms.gov/files/zip/rvu25a-updated-01/10/2025.zip",
+      "sha256": "8871f447d1dfce9df46c155c5170f7ad68a580e49c5492a73e56d7978fd159e6",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-02-01",
+      "window_note": "January CY 2025 service-date release. January 10 is the CMS update label. Supersession of this specific code or locality was not assessed beyond January.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed edition was retrieved at the official public URL during this project review. The publisher issue or update date is distinct from this observation."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved CMS RVU25A, January 2025, ZIP labeled updated January 10 and inspected the indicated provisions or data rows during the December 9, 2026 project review."
+      }
+    },
+    {
+      "id": "mpfs-2025-jan-prices",
+      "edition": "CMS PFREV25A, January 2025, ZIP labeled updated January 10",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "published_fee_schedule_benchmark",
+      "pinpoint": "PFALL25.txt: 2025, MAC 05102, locality 00, code 99213, blank modifier; PF25PA.pdf layout for the nonfacility and facility dollar columns",
+      "url": "https://www.cms.gov/files/zip/pfrev25a-updated-01/10/2025.zip",
+      "sha256": "38b377e41611150c78915333f06ea26ac25f3ed3b2ae61cf560c712ec20c1387",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-02-01",
+      "window_note": "January 2025 payment amount release. Used to check the computed fee, with review bounded to January.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed edition was retrieved at the official public URL during this project review. The publisher issue or update date is distinct from this observation."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved CMS PFREV25A, January 2025, ZIP labeled updated January 10 and inspected the indicated provisions or data rows during the December 9, 2026 project review."
+      }
+    },
+    {
+      "id": "mpfs-basis-usc-2024",
+      "edition": "2024 United States Code, 42 USC 1395w-4",
+      "issuer": "United States Congress",
+      "role": "federal_statute",
+      "pinpoint": "42 USC 1395w-4(a)(1)(A) and (B), payment basis, and (a)(3) on participation",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395w-4.htm",
+      "sha256": "b2378eed175b1037e850aa6c82e5292bb361734f9042d5d22ea2127c5fb0bd8a",
+      "effective_from": "1992-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-02-01",
+      "window_note": "Subsection (a)(1) gives the service-year start as 1992. Only the ordinary participating-physician branch in January 2025 is reviewed.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed edition was retrieved at the official public URL during this project review. The publisher issue or update date is distinct from this observation."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved 2024 United States Code, 42 USC 1395w-4 and inspected the indicated provisions or data rows during the December 9, 2026 project review."
+      }
+    },
+    {
+      "id": "mpfs-partb-410152-2024",
+      "edition": "October 1, 2024 CFR, 42 CFR 410.152",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS",
+      "role": "federal_regulation",
+      "pinpoint": "42 CFR 410.152(a), (b)(4), ordinary Part B payment after deductible for an individual physician",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-sec410-152.pdf",
+      "sha256": "6dcb45983522f5f4d7400ee12c232b897628be2c3e8f185bd1c6d78debfb9f5a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-02-01",
+      "window_note": "Historical annual CFR edition of the standard payment fraction applied for this January 2025 reconstruction. Subparagraph (b)(4) is also present in the 2025 annual edition. Original commencement and supersession dates have not been established.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The hashed edition was retrieved at the official public URL during this project review. The publisher issue or update date is distinct from this observation."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved October 1, 2024 CFR, 42 CFR 410.152 and inspected the indicated provisions or data rows during the December 9, 2026 project review."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-ia-99213",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Iowa 99213 professional fee and standard Part B shares, January 2025",
+      "lean": "Rules.PhysicianFee.iowa99213",
+      "requirements": [
+        {
+          "source": "mpfs-2025-final",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-2025-jan-rvu",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-basis-usc-2024",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-partb-410152-2024",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "mpfs-2025-jan-prices"
+      ],
+      "scope": "One covered Original Medicare assigned 99213 service, no modifier, ordinary participating physician in Iowa MAC 05102 locality 00. POS 11 and 22, January 2025. Part B deductible met. Fee and allowed amount in cents, unadjusted Medicare and standard coinsurance in fifths of a cent. Other payer and billing protections, hospital facility claims and payment adjustments require separate determinations.",
+      "inputs": [
+        "place_of_service",
+        "actual_charge_cents"
+      ]
+    }
+  ]
+}

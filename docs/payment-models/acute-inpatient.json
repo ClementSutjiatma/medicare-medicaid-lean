@@ -1,0 +1,599 @@
+{
+  "sources": [
+    {
+      "id": "acute-1886",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395ww.pdf",
+      "edition": "42 USC 1395ww, 2024 US Code",
+      "issuer": "US Congress / GPO",
+      "role": "statute",
+      "pinpoint": "§1886(d)(5), (g), (o), (p) and (q), case and cost outliers, capital, IME/DSH and quality adjustments.",
+      "sha256": "96b9336c48cfe5ca32a66455de49aee3ccd4dd5ab56d1b66f5a659546c8ce3b7",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-transfer",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-sec412-4.pdf",
+      "edition": "42 CFR 412.4, Oct 1 2024 edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "Discharge and transfer classifications, qualifying postacute destinations, ordinary and special transfer formulas.",
+      "sha256": "b83596f5a75e87a53685b42272b23b9196cb842cb828794d18a0062bdb6c3b41",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-412f",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-part412-subpartF.pdf",
+      "edition": "42 CFR part 412 subpart F, Oct 1 2024 edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "§§412.80, .84 and .86. Outlier cost, charge threshold, marginal cost and burn cases.",
+      "sha256": "32beea7e517ea8ca770ed1de1b1316df1e9bbd53499b5097fa7dc8a4906f5899",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-412m",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-part412-subpartM.pdf",
+      "edition": "42 CFR part 412 subpart M, Oct 1 2024 edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "§§412.308, .312, .316, .320 and .322. Federal capital rate, geographic, IME and DSH factors; capital outliers.",
+      "sha256": "cb6f84f588290596836dc5f41e22332d7f3f1751e12bd4fdb16cb4d936aee54e",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-412i",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-part412-subpartI.pdf",
+      "edition": "42 CFR part 412 subpart I, Oct 1 2024 edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "Hospital inpatient quality, VBP, readmission reduction and HAC programs. Uses effective PSF program adjustments.",
+      "sha256": "7e49d2b046b2441eef707e8b11aa2e5ccd90eb80802b5fff4c0cbf2025ad774f",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-fy25-final",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-28/pdf/2024-17021.pdf",
+      "edition": "CMS-1808-F, 89 FR 68986",
+      "issuer": "CMS / GPO",
+      "role": "final rule",
+      "pinpoint": "FY2025 acute national operating/capital rates, DRG weights, disproportionate share, quality programs and outliers.",
+      "sha256": "aac45bd9f1fa2b8361acda033d71629683fc64253ec1a02da1f4486d874711b0",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2024-08-28",
+        "evidence": "Federal Register journal publication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-fy25-cn",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-02/pdf/2024-22501.pdf",
+      "edition": "CMS-1808-CN2, 89 FR 80098",
+      "issuer": "CMS / GPO",
+      "role": "correction",
+      "pinpoint": "Rate-setting data and corrected Table 5 weights. Published Oct 2, relates back to original FY2025 rule.",
+      "sha256": "851bd13719a07216a8c132c55e5aa92475137bf01d361839be9e1faa9b0d5e67",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2024-10-02",
+        "evidence": "Federal Register journal publication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-fy25-ifc",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-03/pdf/2024-22765.pdf",
+      "edition": "CMS-1808-IFC, 89 FR 80405",
+      "issuer": "CMS / GPO",
+      "role": "interim final rule",
+      "pinpoint": "Removal of low-wage hospital policy, updated standardized rates, non-budget-neutral transitional exception and outlier fixed loss.",
+      "sha256": "33404d1f002ff09a5c48ed815036a2fdfab7774b005844ec835c4a10f2463de8",
+      "effective_from": "2024-09-30",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2024-10-03",
+        "evidence": "Federal Register journal publication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-fy25-cr",
+      "url": "https://www.cms.gov/files/document/r12869cp.pdf",
+      "edition": "CMS Rev. 12869, CR 13734",
+      "issuer": "CMS",
+      "role": "operational instruction",
+      "pinpoint": "October 8 replacement of Sept 12 transmittal. Wage transition, quality, HRRP/VBP, providers and capital.",
+      "sha256": "6d396205a44e236884e6e97476952d053d817f38be0ab80da616e8cbaf89b914",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      },
+      "issued_on": "2024-10-08",
+      "implementation_on": "2024-10-07"
+    },
+    {
+      "id": "acute-table5-fy25",
+      "url": "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-5.zip",
+      "edition": "CMS original and corrected FY2025 Table 5",
+      "issuer": "CMS",
+      "role": "rate table",
+      "pinpoint": "All fiscal-year grouped keys, corrected weight after cap, geometric LOS and transfer flags.",
+      "sha256": "d5e0a0bd231412e1828ee3d1629cc1da2c0731b93fad1585a1aaa3ade9f798ed",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-table2-ifc-fy25",
+      "url": "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-tables-2-3-and-4a-and-4b.zip",
+      "edition": "CMS FY2025 IFC Table 2, nested wage archive",
+      "issuer": "CMS",
+      "role": "rate table",
+      "pinpoint": "Provider, county, final wage after cap, separate transitional exception comparator.",
+      "sha256": "3619bef84c6e8d93cf067a45b6ecb64d93282dcf41bf733a38e562fe53b12172",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-ccr-fy25",
+      "url": "https://www.cms.gov/files/zip/fy-2025-ipps-fr-mac-implementation-file-1.zip",
+      "edition": "CMS FY2025 MAC implementation file 1",
+      "issuer": "CMS",
+      "role": "rate table",
+      "pinpoint": "FY2025 operating CCR ceiling 1.283 and capital CCR ceiling 0.132. Includes annual payment factors.",
+      "sha256": "174a044d47a6d1bc1bb2d6a8afdf9834949be6b616ad96e21ad9df0ad4c30a0e",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-grouper-fy25",
+      "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/ms-drg-classifications-and-software",
+      "edition": "CMS MS-DRG grouper edition schedule",
+      "issuer": "CMS",
+      "role": "grouper schedule",
+      "pinpoint": "Version 42.0 and April 1, 2025 version 42.1. Group assignment requires separately established clinical coding.",
+      "sha256": "1e60e3bc26f218915934a1b9d943628cb4836caaa3c320255d30756031a87355",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-ipsf-20251205",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/prospmedicarefeesvcpmtgen/downloads/inp-psf.zip",
+      "edition": "CMS October 2025 Inpatient PSF, Dec 5 update",
+      "issuer": "CMS",
+      "role": "provider table",
+      "pinpoint": "IPSF_INP_2025-12-05.csv, discharge-date CCN row, issued after FY2025 service. Distinguishes row-effective, export, update and reviewer access.",
+      "sha256": "dd245f3d013fa12de3a1710248a1bfebfe10cf77685736e87633498130b8d812",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-pricer-src-fy25",
+      "url": "https://www.cms.gov/files/zip/ipps-pricer-2027-0-v2-14-1-java-source-code.zip",
+      "edition": "CMS IPPS Pricer 2027.0 v2.14.1, FY2025.1",
+      "issuer": "CMS",
+      "role": "implementation",
+      "pinpoint": "FY2025 source, distribution rules, component/combined cost thresholds, two CCRs, dual rates, statutory adjustments, cents.",
+      "sha256": "0cec6be936546262a9d11027c90a6c186a87afca832cea85e4904d51cb77530b",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-pricer-exe-fy25",
+      "url": "https://www.cms.gov/files/zip/ipps-pricer-2027-0-v2-14-1-executable-jar.zip",
+      "edition": "CMS IPPS Pricer 2027.0 v2.14.1 executable",
+      "issuer": "CMS",
+      "role": "validation",
+      "pinpoint": "Independent FY2025.1 final claim totals and operating/capital component outputs.",
+      "sha256": "f101f1ab6c960735e4f044814dfc854cdd6d0da8d6f6dc2b7bc06833fcf01410",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      }
+    },
+    {
+      "id": "acute-low-oct",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ42/pdf/PLAW-118publ42.pdf",
+      "edition": "Pub L 118-42, div G §306",
+      "issuer": "US Congress / GPO",
+      "role": "statute",
+      "pinpoint": "Extends the temporary low-volume methodology through Dec 31, 2024.",
+      "sha256": "eddb25e8906bcd98fe5e33b81f1cdf1981139283e2b6fb7182b5841df3a8dc50",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "Reviewed discharges in the successive statutory extension. Enactment and exact-edition access are dated separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      },
+      "approved_on": "2024-03-09"
+    },
+    {
+      "id": "acute-low-jan",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ158/pdf/PLAW-118publ158.pdf",
+      "edition": "American Relief Act, 2025, Pub L 118-158 §3201",
+      "issuer": "US Congress / GPO",
+      "role": "statute",
+      "pinpoint": "Extends low-volume adjustments through Mar 31, 2025.",
+      "sha256": "877a8a57794a5501bbe25361241b00ecb63d838a0edeb91be9f8c5666af0b7f3",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "Reviewed discharges in the successive statutory extension. Enactment and exact-edition access are dated separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      },
+      "approved_on": "2024-12-21"
+    },
+    {
+      "id": "acute-low-apr",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ4/pdf/PLAW-119publ4.pdf",
+      "edition": "Pub L 119-4 §2201",
+      "issuer": "US Congress / GPO",
+      "role": "statute",
+      "pinpoint": "Extends low-volume adjustments through Sep 30, 2025.",
+      "sha256": "441462a094dff550bab6185cf8ff4024550540bcb490b3715b265a9d182c94e4",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Reviewed discharges in the successive statutory extension. Enactment and exact-edition access are dated separately.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      },
+      "approved_on": "2025-03-15"
+    },
+    {
+      "id": "acute-lv-cr13949",
+      "url": "https://www.cms.gov/files/document/r13035otn.pdf",
+      "edition": "CMS Rev 13035, CR 13949",
+      "issuer": "CMS",
+      "role": "operational instruction",
+      "pinpoint": "PSF instructions, Jan 8 implementation, claims starting Jan 1.",
+      "sha256": "fc4a016dba891d454cb8e5bccce5a31b7cd46a4b49401178dcfce09b964c047b",
+      "effective_from": "2025-01-08",
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-04-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      },
+      "issued_on": "2025-01-06",
+      "implementation_on": "2025-01-08"
+    },
+    {
+      "id": "acute-lv-cr14045",
+      "url": "https://www.cms.gov/files/document/r13151otn.pdf",
+      "edition": "CMS Rev 13151, CR 14045",
+      "issuer": "CMS",
+      "role": "operational instruction",
+      "pinpoint": "Payment continuity, continuing >15-road-mile eligibility and prospective new determinations.",
+      "sha256": "7bcf1cfb70d2f4f27eccac8b3c4519ba9fa20b3266aa7912a0ad90ad8a95a8ef",
+      "effective_from": "2025-04-01",
+      "effective_until": null,
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY2025 discharge interval. The spring grouper switch, provider row, and issue or access dates are separate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition observed and SHA-256 verified December 9, 2026. Earlier public availability of these bytes has not been established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired and hashed this exact edition on December 9, 2026."
+      },
+      "issued_on": "2025-05-05",
+      "implementation_on": "2025-05-19"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-ipps-claim-fy2025",
+      "title": "FY2025 acute inpatient federal operating and capital PPS claim",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.AcuteInpatient.price",
+      "lean_date_arguments": [
+        "discharge"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "admission",
+        "grouper",
+        "drg",
+        "weight_10000",
+        "geometric_los_10",
+        "days",
+        "disposition",
+        "postacute",
+        "special",
+        "update",
+        "wage_10000",
+        "geo_10000",
+        "exception_wage_10000",
+        "exception_geo_10000",
+        "op_ccr_1000",
+        "cap_ccr_1000",
+        "op_ime_billion",
+        "cap_ime_billion",
+        "dsh_share_10000",
+        "dsh_limited",
+        "cap_dsh_10000",
+        "uncompensated_cents",
+        "charges_cents",
+        "low_volume_million",
+        "hrr_10000",
+        "vbp_100b",
+        "hac",
+        "facts_record",
+        "ordinary_facts"
+      ],
+      "requirements": [
+        {
+          "source": "acute-1886",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-transfer",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-412f",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-412m",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-412i",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-fy25-final",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-fy25-cn",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-fy25-ifc",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-fy25-cr",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-table5-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-table2-ifc-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-ccr-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-grouper-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-ipsf-20251205",
+          "event": "discharge"
+        },
+        {
+          "source": "acute-pricer-src-fy25",
+          "event": "discharge"
+        }
+      ],
+      "source_series": [
+        {
+          "name": "low_volume_statutory_extension",
+          "event": "discharge",
+          "editions": [
+            "acute-low-oct",
+            "acute-low-jan",
+            "acute-low-apr"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "acute-pricer-exe-fy25",
+        "acute-lv-cr13949",
+        "acute-lv-cr14045"
+      ],
+      "scope": "Fully covered ordinary contiguous-US Original Medicare acute inpatient discharge, national-rate non-waiver type-00 hospital, capital method B, approved PSF CCRs within ceiling, established FY2025 grouper and ordinary claim with no NTAP, islet, no-cost product or other special payment. Price operating and capital shares, ordinary or special transfer, distinct CCRs/outliers, DSH/IME, uncompensated care, low volume and established VBP/HRRP/HAC. Separate ordinary wage and transitional Pricer scenarios. Excludes other hospital types, AK/HI/MD/PR, interrupted or exhausted benefits, DSH/CCR settlement and remittance."
+    }
+  ]
+}

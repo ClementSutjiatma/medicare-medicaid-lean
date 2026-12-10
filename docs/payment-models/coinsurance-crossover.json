@@ -1,0 +1,948 @@
+{
+  "sources": [
+    {
+      "id": "ak-spa-93-016-hospital",
+      "issuer": "Alaska Department of Health / HCFA",
+      "edition": "Alaska TN 93-016, Supplement 1 to Attachment 4.19-B",
+      "role": "approved_state_plan",
+      "pinpoint": "Pages 1–3. The general table selects Medicare rates and page 3 specifies the inpatient and outpatient hospital lesser-of override. Signed footer supersedes TN 91-013. No nonhospital claim is priced from this scan.",
+      "url": "https://health.alaska.gov/media/2grg4pus/msp-section-419-attachment-b-supplement-01.pdf",
+      "sha256": "1a7eb99293ca500b790b046aa97a53f7a4f242f7ecc1f73a0fe3e4e06c30c9a5",
+      "effective_from": "1993-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "approved_on": "1993-12-27"
+    },
+    {
+      "id": "de-sp-302-sharing",
+      "issuer": "Delaware DHSS / HCFA",
+      "edition": "SP 302, Supplement 1 to Attachment 4.19-B",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement pages 1–3 list state-plan rates for QMB and QMB-plus A/B, use Medicare rates for Medicare-only benefits and give no page-3 exception. The separate outpatient hospital UPL methodology excludes crossover claims.",
+      "url": "https://dhss.delaware.gov/wp-content/uploads/sites/11/2026/06/Attachment-4.11-A-to-Attachment-7.7.c-COVID-19-Treatment-at-section-1905a4F-of-the-Social-Security-Act.pdf",
+      "sha256": "7cdbbddcc19e0a7392b6014aab0fde401b4c9b392f68d7405eb394d9ccd54eec",
+      "effective_from": "1992-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "approved_on": "1992-12-18"
+    },
+    {
+      "id": "de-dmap-manual-897",
+      "issuer": "Delaware DMAP",
+      "edition": "General Policy Manual, provider library entry 897, December 2024 file",
+      "role": "state_provider_instruction",
+      "pinpoint": "Sections 4.4.1.1–.6 require positive Medicare patient responsibility, state payment zero at/above its allowance, full sharing for Medicare-only services and participating-provider acceptance. Scope excludes other insurance, copays and denied services.",
+      "url": "https://medicaidpublications.dhss.delaware.gov/docs/DesktopModules/Bring2mind/DMX/API/Entries/Download?Command=Core_Download&EntryId=897&language=en-US&PortalId=0&TabId=94",
+      "sha256": "84a9636035323ec589fbda116c469d622f633e0f4d246546fab0f38d253d8bcf",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "de-spa-09-002-upl",
+      "issuer": "Delaware DHSS / CMS",
+      "edition": "DE 09-002, approved Attachment 4.19-B, outpatient hospital UPL methodology",
+      "role": "approved_state_plan",
+      "pinpoint": "Attachment 4.19-B outpatient hospital upper payment limit methodology excludes crossover claims from the facility demonstration. The signed approval package establishes April 1, 2009 as effective.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/DE/DE-09-002.pdf",
+      "sha256": "28572005a1a76abec794bd65463534a7a930121a34d9551907f4bf0825779906",
+      "effective_from": "2009-04-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "de-register-16-867-upl",
+      "issuer": "Delaware Register of Regulations",
+      "edition": "16 DE Reg. 867, February 1, 2013 final order",
+      "role": "state_regulation",
+      "pinpoint": "Final order effective February 10, 2013 carries the outpatient UPL exclusion. The underlying approved SPA already contained this language in 2009. The later state order is no evidence it first arose in 2013.",
+      "url": "https://archive.regulations.delaware.gov/register/february2013/final/16%20DE%20Reg%20867%2002-01-13.htm",
+      "sha256": "febf344093c0c1fba754648721d15b7059fd06f09c7f98538735ed0da880df66",
+      "effective_from": "2013-02-10",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2013-02-01",
+        "evidence": "The state archive identifies this as the February 1, 2013 issue, volume 16, Delaware Register of Regulations, p. 867."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "id-usc-2014-1902n",
+      "issuer": "Congress / GovInfo",
+      "edition": "2014 U.S. Code, 42 USC §1396a(n)",
+      "role": "federal_statute",
+      "pinpoint": "Subsection (n) state cost-sharing payments and bar on residual QMB liability, reviewed for the bounded December 2015 episode.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2014-title42/pdf/USCODE-2014-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "df2104595037c587ce2d87dbcfee7376e63ab8dc2c089fad2206b86fb394add0",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2015-12-02",
+      "reviewed_until": "2016-01-01",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "id-spa-15-0009-coordination",
+      "issuer": "Idaho Department of Health and Welfare / CMS",
+      "edition": "ID 15-0009, Form 179 and Supplement 1 to Attachment 4.19-B",
+      "role": "approved_state_plan",
+      "pinpoint": "Form 179 item 10 applies to claims submitted on or after December 2, 2015. Pages 2–3 of the supplement distinguish MR from NR and starred Part A SNF cells. The cover letter is dated February 24; its digital signature is dated February 26.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/ID/ID-15-0009.pdf",
+      "sha256": "7298c81ce8459062e39054e4e778ccf0579c02937541dfe0dc9c250160834656",
+      "effective_from": "2015-12-02",
+      "effective_until": null,
+      "reviewed_from": "2015-12-02",
+      "reviewed_until": "2016-01-01",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "approved_on": "2016-02-24",
+      "digital_signature_on": "2016-02-26",
+      "received_on": "2015-12-31"
+    },
+    {
+      "id": "nv-msm100-20260729-qmb",
+      "issuer": "Nevada Medicaid",
+      "edition": "MSM Chapter 100, compilation effective July 29, 2026",
+      "role": "state_provider_instruction",
+      "pinpoint": "Section 104.1(A)–(C). It caps combined payment, pays Medicare sharing for Medicare-only or unpriced services, and excludes certain added benefits. The compiled edition preserves earlier section dates.",
+      "url": "https://www.nevadamedicaid.nv.gov/siteassets/content/resources/adminsupport/manuals/msm/c100/msm_100_26_07_29.2.pdf",
+      "sha256": "98e1c07fb5111a03ebb92956916129bf396b37691c7c5dbf0845b9a2fe68a6ce",
+      "effective_from": "2026-07-29",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-08-24",
+        "evidence": "Nevada Medicaid Web Announcement 3992, publicly issued August 24, confirms posting of this July 29 chapter revision and links to the public manual."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nv-msm4100-20260729-psych",
+      "issuer": "Nevada Medicaid",
+      "edition": "MSM Chapter 4100, compilation effective July 29, 2026",
+      "role": "state_provider_instruction",
+      "pinpoint": "Sections 4107(F) and 4108(F), reimbursement. The special freestanding psychiatric hospital rule uses the lesser of Medicare deductible and prospective per-diem total less Medicare; recipients 21–64 require QMB. Section 4107(F) carries a November 26, 2025 footer. The earlier July 2024 edition contains the same formula.",
+      "url": "https://www.nevadamedicaid.nv.gov/siteassets/content/resources/adminsupport/manuals/msm/c4100/msm_4100_26_07_29.pdf",
+      "sha256": "14dda254a143408c3e5caf4867571f3ae75701f3b3f299da7f4f116505e7cf61",
+      "effective_from": "2026-07-29",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-08-24",
+        "evidence": "Nevada Medicaid Web Announcement 3992, publicly issued August 24, confirms posting of this July 29 chapter revision and links to the public manual."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nv-notice-3992-msm",
+      "issuer": "Nevada Medicaid",
+      "edition": "Nevada Medicaid Web Announcement 3992, August 24, 2026",
+      "role": "state_provider_instruction",
+      "pinpoint": "Documents public release of current Chapters 100 and 4100 and the July 28 hearing and July 29 effective dates.",
+      "url": "https://www.medicaid.nv.gov/Downloads/provider/web_announcement_3992_20260824.pdf",
+      "sha256": "2b0a1c474eec6c20fe8a3c79ea7a8350e2367f039a373b49f12c4b9828557206",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-08-24",
+        "evidence": "Dated state Web Announcement 3992 issued to providers."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nv-notice-3454-msm",
+      "issuer": "Nevada Medicaid",
+      "edition": "Web Announcement 3454, October 3, 2024",
+      "role": "state_provider_instruction",
+      "pinpoint": "Documents posting of the earlier Chapter 4100 effective July 31, 2024. July 29, 2026 is the date of the later compilation and does not identify inception of this formula.",
+      "url": "https://www.medicaid.nv.gov/Downloads/provider/web_announcement_3454_20241003.pdf",
+      "sha256": "22364826c91526f7b27c377c6f7fe9bd1cb0c4f8b27b90eb4112b8124c887c71",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2024-10-03",
+        "evidence": "Dated state Web Announcement 3454 issued to providers."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nv-notice-2864-reprocess",
+      "issuer": "Nevada Medicaid",
+      "edition": "Nevada Medicaid Web Announcement 2864, August 9, 2022",
+      "role": "state_agency_error_report",
+      "pinpoint": "Announcement identifies original processing period, affected facility claims, reprocessing, two remittance dates and potential other edits. No member identifier, paid amount or service-date cohort is published.",
+      "url": "https://www.medicaid.nv.gov/Downloads/provider/web_announcement_2864_20220809.pdf",
+      "sha256": "8d3b8bc625575e0238c883b86bf25c86d87d7982a3bddadbb43b655427405c03",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2019-02-04",
+      "reviewed_until": "2021-11-16",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2022-08-09",
+        "evidence": "Dated Web Announcement 2864 issued to providers. The issuing portal identifies the notice as a public communication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "reported_history": {
+        "affected_processing_from": "2019-02-04",
+        "affected_processing_through": "2021-11-15",
+        "announced_on": "2022-08-09",
+        "scheduled_remittance_dates": [
+          "2022-08-12",
+          "2022-08-19"
+        ],
+        "first_affected_service_date": null,
+        "individual_claim_outcome": null
+      }
+    },
+    {
+      "id": "nv-notice-3081-zero-primary",
+      "issuer": "Nevada Medicaid",
+      "edition": "Web Announcement 3081, May 22, 2023",
+      "role": "state_provider_instruction",
+      "pinpoint": "Later separate provider notice for error codes 4366 and 4367 where positive Medicare coinsurance accompanied a zero Medicare-paid amount; conditional FFS resubmission with the relevant adjustment codes is available. This is a different issue from 2864.",
+      "url": "https://www.medicaid.nv.gov/Downloads/provider/web_announcement_3081_20230522.pdf",
+      "sha256": "c0c65f1dfe14436aa5e6b395220e6beb5190bdae3bca106c0c02e04dd3769c09",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2023-05-22",
+        "evidence": "Dated public Web Announcement 3081."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "sd-spa-24-0014-qmb",
+      "issuer": "South Dakota DSS / CMS",
+      "edition": "SD 24-0014, approved Supplement 1 to Attachment 4.19-B",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement pp. 1–3, QMB/QMB-plus MR across A/B/C, MR defined up to the full Medicare rate; p. 3 marked N/A. Other claim classes and Medicare Advantage are outside these calculations.",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/SD-24-0014.pdf",
+      "sha256": "b9d895587faafe82f05c2c4fa6115b5291ab5c624c00b7bda6f0f74b2c193188",
+      "effective_from": "2024-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "approved_on": "2024-10-23"
+    },
+    {
+      "id": "sd-arsd-6716260701-qmb",
+      "issuer": "South Dakota Legislative Research Council",
+      "edition": "ARSD 67:16:26:07.01, current text",
+      "role": "state_regulation",
+      "pinpoint": "Physician/outpatient allowed Medicare EOB is paid; inpatient coinsurance and deductibles are subject to chapter 67:16:03. Medicare denials for lack of medical necessity or claim submission requirements are excluded. Last cited edition, 17 SDR 194.",
+      "url": "https://sdlegislature.gov/api/Rules/Rule/67%3A16%3A26.html?all=true",
+      "sha256": "89c21856206dbaa64432cfc7daf15d8daea745ced9352bde89a04beb1a624a5e",
+      "effective_from": "1991-06-24",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "sd-arsd-6716030615-drg",
+      "issuer": "South Dakota Legislative Research Council",
+      "edition": "ARSD 67:16:03:06.15, 52 SDR 126",
+      "role": "state_regulation",
+      "pinpoint": "State DRG calculation is based on service date, pays the gap up to Medicare inpatient deductible if Medicare paid less and zero if Medicare paid more; equal comparison is unstated. Source history identifies a 2001 predecessor.",
+      "url": "https://sdlegislature.gov/api/Rules/Rule/67%3A16%3A03%3A06.15.html",
+      "sha256": "07f40faaf65afbf8abfa86ac624c895bba8d42dd88150c9e9e86aaeffbc47387",
+      "effective_from": "2026-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "predecessor_effective": "2001-08-01"
+    },
+    {
+      "id": "sd-arsd-67160460-snf",
+      "issuer": "South Dakota Legislative Research Council",
+      "edition": "ARSD 67:16:04:60(5), 50 SDR 11",
+      "role": "state_regulation",
+      "pinpoint": "Subsection (5) pays the Medicare coinsurance rate, distinct from resident assessment and ordinary private/out-of-state per diems. Latest edition effective August 7, 2023.",
+      "url": "https://sdlegislature.gov/api/Rules/Rule/67%3A16%3A04%3A60.html",
+      "sha256": "19b661381762155bdfd6ea0cfe73990d52a774298ab5d420bea6fc511ad61a4c",
+      "effective_from": "2023-08-07",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "sd-inpatient-manual-202607",
+      "issuer": "South Dakota DSS",
+      "edition": "Inpatient Hospital Services, July 2026 billing and policy manual",
+      "role": "state_provider_instruction",
+      "pinpoint": "Medicare Crossover subsection repeats the greater/less DRG comparison and inpatient deductible cap. Verify hospital reimbursement class and state rate derived for the service day; hospital classes have different base methods.",
+      "url": "https://dss.sd.gov/docs/medicaid/providers/billingmanuals/Institutional/Inpatient_Hospital_Services.pdf",
+      "sha256": "c77c4300edeeae2847df49db4b5e60a939a3d6b9e87c611416775c761c396f9e",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "sd-cms-2026-inpatient-deductible",
+      "issuer": "CMS",
+      "edition": "MM14279, CY 2026 Medicare cost-sharing",
+      "role": "cms_billing_instruction",
+      "pinpoint": "Page 2 establishes $1,736 Part A inpatient deductible per benefit period and $217 daily for covered Part A SNF days 21–100.",
+      "url": "https://www.cms.gov/files/document/mm14279-medicare-deductible-coinsurance-premium-rates-cy-2026-update.pdf",
+      "sha256": "7085899baca54c0515f3b8c2c988b9138df0064145b5704b27a2cbb0b35e2115",
+      "effective_from": "2026-01-01",
+      "effective_until": "2027-01-01",
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ak-qmb-hospital-exception",
+      "title": "Alaska hospital exception to the general Medicare-rate table",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ak-spa-93-016-hospital",
+          "event": "service"
+        },
+        {
+          "source": "ak-spa-93-016-hospital",
+          "event": "claim_submission"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_allowance",
+        "age",
+        "benefit_day",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "claim_submission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Use an assigned, approved Original Medicare A/B claim from a participating provider, with QMB status verified for the service day. All amounts integer cents. Verify allowance for this payment unit, no other insurance, no primary withholding or adjustments and no applicable Medicaid copay. Dated record IDs and amount reconciliation required. Only an inpatient hospital Part A stay or outpatient hospital Part B line with a verified state schedule applying to the same service. Other facility and nonhospital classes remain outside scope."
+    },
+    {
+      "id": "de-qmb-plan-crossover",
+      "title": "Delaware state rate and Medicare-only exception",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "de-sp-302-sharing",
+          "event": "service"
+        },
+        {
+          "source": "de-dmap-manual-897",
+          "event": "claim_submission"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_allowance",
+        "age",
+        "benefit_day",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "claim_submission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Use an assigned, approved Original Medicare A/B claim from a participating provider, with QMB status verified for the service day. All amounts integer cents. Verify allowance for this payment unit, no other insurance, no primary withholding or adjustments and no applicable Medicaid copay. Dated record IDs and amount reconciliation required. Only a covered office B line, covered inpatient A stay or confirmed Medicare-only B benefit. State rate below Medicare pays zero. A missing comparable amount does not prove that the service is Medicare-only."
+    },
+    {
+      "id": "de-qmb-outpatient-upl",
+      "title": "Delaware outpatient crossover payment and UPL reporting exclusion",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "de-sp-302-sharing",
+          "event": "service"
+        },
+        {
+          "source": "de-spa-09-002-upl",
+          "event": "service"
+        },
+        {
+          "source": "de-register-16-867-upl",
+          "event": "service"
+        },
+        {
+          "source": "de-dmap-manual-897",
+          "event": "claim_submission"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_allowance",
+        "age",
+        "benefit_day",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "claim_submission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Use an assigned, approved Original Medicare A/B claim from a participating provider, with QMB status verified for the service day. All amounts integer cents. Verify allowance for this payment unit, no other insurance, no primary withholding or adjustments and no applicable Medicaid copay. Dated record IDs and amount reconciliation required. Price one Medicaid-covered outpatient hospital service; exclude the crossover line in its entirety from the outpatient hospital UPL demonstration. No facility aggregate or overpayment determination."
+    },
+    {
+      "id": "id-qmb-december-2015",
+      "title": "Idaho December 2015 crossover submission and starred SNF exception",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.settle",
+      "requirements": [
+        {
+          "source": "id-usc-2014-1902n",
+          "event": "service"
+        },
+        {
+          "source": "id-spa-15-0009-coordination",
+          "event": "service"
+        },
+        {
+          "source": "id-spa-15-0009-coordination",
+          "event": "claim_submission"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_allowance",
+        "age",
+        "benefit_day",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "claim_submission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Use an assigned, approved Original Medicare A/B claim from a participating provider, with QMB status verified for the service day. All amounts integer cents. Verify allowance for this payment unit, no other insurance, no primary withholding or adjustments and no applicable Medicaid copay. Dated record IDs and amount reconciliation required. Restrict both service and initial submission to December 2–31, 2015. Item 10 of Form 179 keys implementation to claim submission. Only QMB-only and QMB-plus, no other third party, ordinary medical office, inpatient hospital or covered Part A SNF payment unit. Supply the verified same-unit Medicaid rate for QMB-plus SNF or Part B office."
+    },
+    {
+      "id": "nv-qmb-fee-limits",
+      "title": "Nevada fee limit and separately confirmed missing-rate exception",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "nv-msm100-20260729-qmb",
+          "event": "service"
+        },
+        {
+          "source": "nv-msm100-20260729-qmb",
+          "event": "claim_submission"
+        }
+      ],
+      "validation_sources": [
+        "nv-notice-3992-msm",
+        "nv-notice-3081-zero-primary"
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_allowance",
+        "age",
+        "benefit_day",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "claim_submission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Use an assigned, approved Original Medicare A/B claim from a participating provider, with QMB status verified for the service day. All amounts integer cents. Verify allowance for this payment unit, no other insurance, no primary withholding or adjustments and no applicable Medicaid copay. Dated record IDs and amount reconciliation required. Enrolled FFS office provider. The two fallback classes require affirmative state classification as Medicare-only or no established rate; an unknown allowance does not establish either exception. Exclude Medicare Advantage added benefits."
+    },
+    {
+      "id": "nv-qmb-inpatient-psychiatric",
+      "title": "Nevada covered freestanding psychiatric crossover for QMB ages 21–64",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "nv-msm100-20260729-qmb",
+          "event": "service"
+        },
+        {
+          "source": "nv-msm4100-20260729-psych",
+          "event": "service"
+        },
+        {
+          "source": "nv-msm4100-20260729-psych",
+          "event": "claim_submission"
+        }
+      ],
+      "validation_sources": [
+        "nv-notice-3454-msm",
+        "nv-notice-3992-msm"
+      ],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_allowance",
+        "age",
+        "benefit_day",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "claim_submission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Use an assigned, approved Original Medicare A/B claim from a participating provider, with QMB status verified for the service day. All amounts integer cents. Verify allowance for this payment unit, no other insurance, no primary withholding or adjustments and no applicable Medicaid copay. Dated record IDs and amount reconciliation required. Verify covered, authorized, enrolled freestanding psychiatric inpatient stay under sections 4107/4108, including eligibility and specialty-specific restrictions. Supply actual Medicare deductible on the primary EOMB and total applicable prospective state per-diem payment for all certified days. Exclude outpatient, denied, administrative-day or mixed-rate cases."
+    },
+    {
+      "id": "sd-qmb-office",
+      "title": "South Dakota physician claims from the Medicare EOB",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "sd-spa-24-0014-qmb",
+          "event": "service"
+        },
+        {
+          "source": "sd-arsd-6716260701-qmb",
+          "event": "service"
+        },
+        {
+          "source": "sd-arsd-6716260701-qmb",
+          "event": "claim_submission"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_allowance",
+        "age",
+        "benefit_day",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "claim_submission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Use an assigned, approved Original Medicare A/B claim from a participating provider, with QMB status verified for the service day. All amounts integer cents. Verify allowance for this payment unit, no other insurance, no primary withholding or adjustments and no applicable Medicaid copay. Dated record IDs and amount reconciliation required. Physician office line allowed by Medicare. Verify ordinary outpatient FFS and arm’s-length assigned Medicare remittance under ARSD 67:16:26:07.01."
+    },
+    {
+      "id": "sd-qmb-snf-daily",
+      "title": "South Dakota covered SNF day at the Medicare coinsurance rate",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "sd-spa-24-0014-qmb",
+          "event": "service"
+        },
+        {
+          "source": "sd-arsd-67160460-snf",
+          "event": "service"
+        },
+        {
+          "source": "sd-cms-2026-inpatient-deductible",
+          "event": "service"
+        },
+        {
+          "source": "sd-arsd-67160460-snf",
+          "event": "claim_submission"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_allowance",
+        "age",
+        "benefit_day",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "claim_submission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Use an assigned, approved Original Medicare A/B claim from a participating provider, with QMB status verified for the service day. All amounts integer cents. Verify allowance for this payment unit, no other insurance, no primary withholding or adjustments and no applicable Medicaid copay. Dated record IDs and amount reconciliation required. Single covered SNF Part A day, benefit day 21–100 in CY2026, no other payer or deduction. The state rule pays the Medicare daily coinsurance."
+    },
+    {
+      "id": "sd-qmb-drg-reconciliation",
+      "title": "South Dakota DRG inpatient instruction and Medicare-rate benchmark",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "sd-spa-24-0014-qmb",
+          "event": "service"
+        },
+        {
+          "source": "sd-arsd-6716260701-qmb",
+          "event": "service"
+        },
+        {
+          "source": "sd-arsd-6716030615-drg",
+          "event": "service"
+        },
+        {
+          "source": "sd-cms-2026-inpatient-deductible",
+          "event": "service"
+        },
+        {
+          "source": "sd-inpatient-manual-202607",
+          "event": "claim_submission"
+        }
+      ],
+      "validation_sources": [],
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "same_unit_state_allowance",
+        "age",
+        "benefit_day",
+        "observed_medicaid"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "claim_submission"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Use an assigned, approved Original Medicare A/B claim from a participating provider, with QMB status verified for the service day. All amounts integer cents. Verify allowance for this payment unit, no other insurance, no primary withholding or adjustments and no applicable Medicaid copay. Dated record IDs and amount reconciliation required. Chapter 26 refers inpatient claims to chapter 3. Compute under ARSD 67:16:03:06.15, compare to the approved MR ceiling. Return the instruction amount when consistent with that ceiling; preserve unresolved equality and any instruction above claim sharing. Supply the provider-specific state DRG amount on the service date; exclude all non-DRG hospitals and units. A difference from full sharing alone establishes no improper payment."
+    },
+    {
+      "id": "nv-hospital-crossover-reprocessing-2864",
+      "title": "Nevada 2864 original-processing cohort replay",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CoinsuranceCrossover.noticeMatch",
+      "requirements": [
+        {
+          "source": "nv-notice-2864-reprocess",
+          "event": "original_processing"
+        }
+      ],
+      "validation_sources": [
+        "nv-notice-2864-reprocess",
+        "nv-notice-3081-zero-primary"
+      ],
+      "inputs": [
+        "claim_class",
+        "medicaid_allowed",
+        "medicare_sharing",
+        "original_medicaid_paid",
+        "remittance_record",
+        "facts_verified"
+      ],
+      "lean_date_arguments": [
+        "original_processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Compare a verified original remittance to the agency-reported processed-claim cohort, February 4, 2019 through November 15, 2021 inclusive. Only inpatient/outpatient crossover forms, state allowance strictly greater than sharing and original state payment strictly below it. The announcement does not identify QMB subtype, service day, payment adjustment amount or clinical edits. No inference of individual repayment or new error."
+    }
+  ]
+}

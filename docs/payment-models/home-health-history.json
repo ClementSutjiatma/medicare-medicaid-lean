@@ -1,0 +1,185 @@
+{
+  "sources": [
+    {
+      "id": "hh-history-cr11721",
+      "edition": "CMS R10086CP, home health PDGM manual maintenance",
+      "issuer": "CMS",
+      "role": "operational guidance",
+      "pinpoint": "Historical §§10.1.19.2 and 10.1.19.3 (Recoding Based on Inpatient Stay Information), 30-day sequence and 14-day inpatient admission lookback, 032G adjustments, dates of covered prior stays. Confirm through the 2025 grouper and chapter 10.",
+      "url": "https://www.cms.gov/files/document/r10086cp.pdf",
+      "sha256": "9a23e8aa4978f7ec8a21634feecfa7501ff91a9ad9a6949d000d931071c583c9",
+      "issued_on": "2020-05-01",
+      "effective_from": "2020-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The two CY2025 service dates, the date Medicare processes the claim, and reviewer access are separate. CR12657 applies by processing date. Its project review interval includes 2026 processing of CY2025 claims.",
+      "public_by": {
+        "date": "2020-05-01",
+        "evidence": "The CMS transmittal gives this issuance date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer retrieved and inspected the official PDF and verified its hash."
+      },
+      "implementation_date": "2020-10-05"
+    },
+    {
+      "id": "hh-history-cr12085",
+      "edition": "CMS R10596OTN, correction to period sequence edits, CR 12085",
+      "issuer": "CMS",
+      "role": "operational correction",
+      "pinpoint": "Requirements 12085.1–12085.3: CMS reported incorrect payments under PDGM when CWF bypassed LUPA claims. Contractors manually recoded affected claims brought to their attention.",
+      "url": "https://www.cms.gov/files/document/r10596otn.pdf",
+      "sha256": "58fbcc07afc6d125ba27107695ad0105d148902a169ecb58c78da25d40e2d159",
+      "issued_on": "2021-03-16",
+      "effective_from": "2020-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The two CY2025 service dates, the date Medicare processes the claim, and reviewer access are separate. CR12657 applies by processing date. Its project review interval includes 2026 processing of CY2025 claims.",
+      "public_by": {
+        "date": "2021-03-16",
+        "evidence": "The CMS transmittal gives this issuance date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer retrieved and inspected the official PDF and verified its hash."
+      },
+      "implementation_date": "2021-07-06"
+    },
+    {
+      "id": "hh-history-cr12657",
+      "edition": "CMS R11341CP, corrections to HH billing and calculation of 60-day gaps, CR 12657",
+      "issuer": "CMS",
+      "role": "operational correction",
+      "pinpoint": "Processing-date instruction. Background and requirement 12657.2 describe MAC-identified inconsistency and the canceled-neighbor exception to the LUPA add-on edit.",
+      "url": "https://www.cms.gov/files/document/r11341cp.pdf",
+      "sha256": "e0de195a820be67ee09d55c2dd6e037f78f4dae96c8225d854b0e34bc7850736",
+      "issued_on": "2022-04-07",
+      "effective_from": "2022-10-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2027-01-01",
+      "window_note": "The two CY2025 service dates, the date Medicare processes the claim, and reviewer access are separate. CR12657 applies by processing date. Its project review interval includes 2026 processing of CY2025 claims.",
+      "public_by": {
+        "date": "2022-04-07",
+        "evidence": "The CMS transmittal gives this issuance date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer retrieved and inspected the official PDF and verified its hash."
+      },
+      "implementation_date": "2022-10-03"
+    },
+    {
+      "id": "hh-history-se19028",
+      "edition": "MLN Matters SE19028, Medicare PDGM overview",
+      "issuer": "CMS",
+      "role": "operational guidance",
+      "pinpoint": "Pages 3–4 describe late post-acute admissions and the gap as at least 60 days. R10086CP specifies its inclusive date counting and provides a day-60/day-61 example.",
+      "url": "https://www.cms.gov/sites/default/files/2019-11/SE19028.pdf",
+      "sha256": "e6deef3ac7ea43ddb9c5d32632731ecc5bb299e273347f63539378407fab496a",
+      "issued_on": "2019-11-22",
+      "effective_from": "2020-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The two CY2025 service dates, the date Medicare processes the claim, and reviewer access are separate. CR12657 applies by processing date. Its project review interval includes 2026 processing of CY2025 claims.",
+      "public_by": {
+        "date": "2019-11-22",
+        "evidence": "The CMS article gives this release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer retrieved and inspected the official PDF and verified its hash."
+      }
+    },
+    {
+      "id": "hh-history-mln12085",
+      "edition": "MLN Matters MM12085, provider notice of CWF sequence edit correction",
+      "issuer": "CMS",
+      "role": "reported implementation error",
+      "pinpoint": "Provider Action Needed, Background and Document History. CMS describes actual payment errors and manual recoding linked to the older CWF LUPA bypass. Initial article release March 17, 2021.",
+      "url": "https://www.cms.gov/files/document/mm12085.pdf",
+      "sha256": "45c5831e0d535911f60f73ce9caa65cb098e405bfd75e23275fee2cae991043a",
+      "issued_on": "2021-03-17",
+      "effective_from": "2020-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The two CY2025 service dates, the date Medicare processes the claim, and reviewer access are separate. CR12657 applies by processing date. Its project review interval includes 2026 processing of CY2025 claims.",
+      "public_by": {
+        "date": "2021-03-17",
+        "evidence": "The article document history dates its initial release to March 17, 2021."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer retrieved and inspected the official PDF and verified its hash."
+      },
+      "implementation_date": "2021-07-06"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-home-health-history-2025",
+      "title": "CY 2025 home health period timing and institutional source from dated claim history",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HomeHealthTiming.resolve",
+      "requirements": [
+        {
+          "source": "hh-ssa1895-2024",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-iom104ch10",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-history-cr11721",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-history-cr12085",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-history-cr12657",
+          "event": "processing"
+        }
+      ],
+      "source_series": [
+        {
+          "name": "grouper_for_from_date",
+          "event": "period_start",
+          "editions": [
+            "hh-group-06025",
+            "hh-group-06125"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "hh-history-se19028",
+        "hh-history-mln12085"
+      ],
+      "lean_date_arguments": [
+        "period_start",
+        "period_end",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "admission",
+        "claim_record",
+        "hh_snapshot",
+        "stay_snapshot",
+        "hh_history",
+        "stay_history",
+        "occurrences"
+      ],
+      "scope": "Reconstruct expected early/late timing and initial or continuing institution/community admission source for final CY2025 HH PPS claims. Use separately dated, linked CWF history, current claim occurrence codes, processing event and review cutoff. Supports revised and canceled periods/stays; independently gates timing and referral. Optional wrapper supplies the results to national HIPPS grouping and claim pricing. Actual recoding and settlement require the MAC record."
+    }
+  ]
+}

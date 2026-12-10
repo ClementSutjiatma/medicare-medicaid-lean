@@ -1,0 +1,23 @@
+# Published Medicare physician prices by locality, January 2025
+
+Look up the participating professional price for one January service, using the five-digit CMS carrier, two-digit locality, unmodified five-character code, and applicable office (nonfacility) or facility setting. The reader scans CMS's verified `PFALL25.txt` in `PFREV25A`. It returns a single matching row with its release digest, member name, one-based line number, row digest and selected column. Only the identifiers needed for the supplied lookup appear in the output. The data remain in the local evidence cache. [CMS January national payment file](https://www.cms.gov/medicare/payment/fee-schedules/physician/national-payment-amount-file/pfrev25a)
+
+From the repository root, using the repository's pinned Lean toolchain and a Python 3.11+ environment, run:
+
+```sh
+python3 scripts/payment_evidence.py ./payment-evidence --method medicare-pfs-published-2025-jan
+python3 scripts/published_fee.py --cache ./payment-evidence \
+  --service 2025-01-15 --as-of 2026-12-09 \
+  --carrier 05102 --locality 00 --code 99213 --setting office \
+  --charge-cents 10000 --standard-line yes
+```
+
+The Iowa case selects row 985415 and an $83.40 office fee. With a $100 charge, Medicare's unadjusted share is $66.72 and standard coinsurance is $16.68. `--setting facility` selects the $60.36 professional fee on the same row. The Alabama office case uses `--carrier 10112 --locality 00` and obtains $81.86 from row 985439. These prices are the published professional amounts for the selected setting. The standard patient share can be affected by other coverage and billing protections. [Previously verified Iowa RVU calculation](physician-fee.md)
+
+`--standard-line yes` means a single covered Original Medicare line for an enrolled participating physician, billed on assignment, deductible already satisfied, in a setting where this published column applies. The reviewer has established service-level coverage, standard cost sharing, independent payment eligibility and absence of special reductions, multiple-procedure or bundling rules, or other payment adjustments. `no` and `unknown` return a review requirement. The model computes the lesser of the billed and published amounts and retains the 80/20 shares in exact fifths of a cent before downstream claim rounding. For status T, the reviewer must also explicitly confirm `--status-conditions yes` to establish that the provider billed no other payable PFS service that day. R requires contractor coverage and pricing review. The release's `RVU25A.pdf` defines these statuses. [CMS January RVU release](https://www.cms.gov/medicare/payment/fee-schedules/physician/pfs-relative-value-files/rvu25a)
+
+CMS sometimes publishes a positive price in a setting marked NA in RVU25A. For example, Iowa code 99223 has $158.40 in the nonfacility column. CMS identifies this as an initial hospital care code. The wrapper checks the blank-modifier national RVU record for the same code and status. A selected-setting NA flag returns a review requirement because CMS says the procedure is rarely or never performed there. Missing or duplicate rows, a status mismatch, an unfamiliar flag and a zero price also withhold payment. Both matching source rows and their hashes appear in successful results.
+
+Of the 995,715 price records with year 2025, 792,975 distinct blank-modifier carrier/locality/code rows have status A or T, a matching RVU status, and a positive amount in at least one setting with no NA indicator. These span 109 carrier/locality pairs and 7,275 codes, with 792,103 A rows and 872 T rows. There are 356,866 eligible nonfacility prices and 670,677 eligible facility prices before individual claim conditions. Another 436,109 positive nonfacility prices and 122,298 positive facility prices are withheld for the setting indicator. The scope of the result is the specific calendar release and the confirmed claim facts. Actual person-level coverage, other payment methods, nonparticipating physicians, modifiers, provider incentives and adjustments require additional rules.
+
+The wrapper checks the service date against this January edition and checks reviewer or public access against `--as-of` before opening either cached release. On success it invokes the same gated Lean calculation as the other payment methods. Direct `payment_review.py calculate` or `replay` on this method accepts a supplied price and labels the result conditional. Use the wrapper for the row-backed calculation. It supplies the CMS rate rather than accepting it as an input. [Authority records](published-fee.json) · [Amount calculation](../../Rules/PublishedFee.lean)

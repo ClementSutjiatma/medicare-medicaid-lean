@@ -1,0 +1,634 @@
+{
+  "sources": [
+    {
+      "id": "ga-spa22-0009-nf-ceiling",
+      "issuer": "Georgia DCH / CMS",
+      "edition": "GA 22-0009, Supplement 2 to Attachment 4.19-D",
+      "role": "approved_state_plan",
+      "pinpoint": "Approved nursing facility methods include the facility per diem in effect on crossover dates of service and no subsequent per-diem re-adjustment. The 2022 amendment updates the rate-setting cost reports and does not establish when the crossover provision first began.",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/GA-22-0009.pdf",
+      "sha256": "d8e414d825b28908d0fa88a394414b3f455d284a81b9e1833917273d27cc9ce0",
+      "effective_from": "2022-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "ga-oct2026-nursing-crossover",
+      "issuer": "Georgia Department of Community Health",
+      "edition": "Nursing Facility Services, October 1, 2026",
+      "role": "state_provider_instruction",
+      "pinpoint": "Section 1004 pp. 107–108 confirms the date-of-service facility-specific maximum and no subsequent adjustment merely for later rate adjustments.",
+      "url": "https://www.mmis.georgia.gov/portal/Portals/0/StaticContent/Public/ALL/Handbooks/Nursing%20Facility%20Services-Q4-October%202026%2020260918182114.pdf",
+      "sha256": "9a49954c4e70d71e71a2dbca0ca4df489a7be294b2b73ef26390b67b72e41f44",
+      "effective_from": "2026-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "ga-oct2026-hospital-crossover",
+      "issuer": "Georgia Department of Community Health",
+      "edition": "Hospital Services, October 1, 2026",
+      "role": "state_provider_instruction",
+      "pinpoint": "Sections 1001.7.1–1001.8.6 specify the per-case ceiling, the 85.6% hospital-specific base with capital and GME, and the payment-date outpatient percent of charges. Admission language in 1001.7.2 reaches back to 1997. Use enrolled Georgia hospitals without copays, outside liabilities, special rates or adjustments.",
+      "url": "https://www.mmis.georgia.gov/portal/Portals/0/StaticContent/Public/ALL/Handbooks/Hospital%20Services%20Q4%20-October%202026%2020260917213633.pdf",
+      "sha256": "f7c8aef748db45936d320f8d502726471226b87ec00754929dd846e6dfb61106",
+      "effective_from": "2026-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "me-mbm-ch1-sec107-costsharing",
+      "issuer": "Maine Secretary of State / Maine DHHS",
+      "edition": "MaineCare Benefits Manual, Chapter I, §1.07, official SOS chapter",
+      "role": "state_regulation",
+      "pinpoint": "Sections 1.07-5(A)–(E), 1.07-6 and 1.07-7. Listed physicians bill Medicare-rate sharing. Unlisted assigned providers are capped by the lower allowance. QMB-only hospital/nursing limitation effective January 1, 2014 expressly depends upon CMS approval. Approval of that specific limitation has not been established in this record.",
+      "url": "https://www1.maine.gov/sos/sites/maine.gov.sos/files/inline-files/c1s001.docx",
+      "sha256": "e20e65998c7ea9b488ada5e472e406324c1c2334a77b4408ab7295482a27e332",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "me-ca1-14-1557-failure-start",
+      "issuer": "United States Court of Appeals for the First Circuit",
+      "edition": "Maine Medical Center v. Burwell, 775 F.3d 470 (1st Cir. 2015), start of failure",
+      "role": "judicial_decision",
+      "pinpoint": "Opinion pp. 8–10 and 13–15 documents the failure to process this hospital’s crossover claims and issue RAs, and the resulting dispute over documentation of Medicare bad debt. The actual Medicaid balance and each patient’s QMB status were not established. The award disallowed was Medicare bad debt in FY2002–03.",
+      "url": "https://media.ca1.uscourts.gov/pdf.opinions/14-1557P-01A.pdf",
+      "sha256": "b1854945c38adfe4b71a6000226a394dfcf8e6386ef48221837a0d20e4300cab",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2001-11-15",
+      "reviewed_until": "2001-11-16",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2015-01-05",
+        "evidence": "Published First Circuit opinion bears issuance date January 5, 2015, docket 14-1557."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "reported_history": {
+        "first_failure": "2001-11-15",
+        "last_failure": "2003-08-21",
+        "opinion_date": "2015-01-05",
+        "medicare_bad_debt_disallowance_dollars": 2859083,
+        "owed_medicaid_dollars": null,
+        "original_cause": null
+      }
+    },
+    {
+      "id": "me-ca1-14-1557-failure-end",
+      "issuer": "United States Court of Appeals for the First Circuit",
+      "edition": "Maine Medical Center v. Burwell, end of documented failure",
+      "role": "judicial_decision",
+      "pinpoint": "Same opinion identifies August 21, 2003 as the end of the documented failure interval for the hospital. This endpoint does not identify an individual service or the date MaineCare first learned its cause.",
+      "url": "https://media.ca1.uscourts.gov/pdf.opinions/14-1557P-01A.pdf",
+      "sha256": "b1854945c38adfe4b71a6000226a394dfcf8e6386ef48221837a0d20e4300cab",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2003-08-21",
+      "reviewed_until": "2003-08-22",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2015-01-05",
+        "evidence": "Published First Circuit opinion bears issuance date January 5, 2015, docket 14-1557."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nm-nmac-8302212-duals",
+      "issuer": "New Mexico State Records Center and Archives",
+      "edition": "8.302.2.12 NMAC, billing for dual-eligible Medicaid recipients",
+      "role": "state_regulation",
+      "pinpoint": "Section 8.302.2.12 requires Medicare first, assignment, and primary responsibility subject to MAD limits; no residual QMB billing. It also prints a conditional Medicare Part B psych-reduction provision. CMS abolished that general Medicare limitation for 2014 forward.",
+      "url": "https://www.srca.nm.gov/wp-content/uploads/attachments/08.302.0002.pdf",
+      "sha256": "f63c53fbd9973cedcdabf979a0f6c2d069991413b6d016ae96381f0fda8646f7",
+      "effective_from": "2017-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nm-nmac-8302310-tpl",
+      "issuer": "New Mexico State Records Center and Archives",
+      "edition": "8.302.3.10 NMAC, payment provisions",
+      "role": "state_regulation",
+      "pinpoint": "For comparable methodologies, pay the state allowance minus primary up to the patient-responsibility amount. In a state-DRG hospital, the comparator is the lower of billed charges or allowed state DRG minus insurer payment.",
+      "url": "https://www.srca.nm.gov/wp-content/uploads/attachments/08.302.0003.pdf",
+      "sha256": "dc73e7df0e2a106dc465a8394c6d33234ab72f71178601bea46b362759b4bc82",
+      "effective_from": "2018-05-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "cms-r60gi-psych-phaseout",
+      "issuer": "CMS",
+      "edition": "Medicare Transmittal 60, outpatient mental health treatment limitation",
+      "role": "cms_billing_instruction",
+      "pinpoint": "Section 30, changes in Medicare cost sharing for outpatient mental health treatment through the elimination of the limitation in 2014. A state formula conditioned on an actual Medicare psych reduction cannot establish a current reduction on its own.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/downloads/R60GI.pdf",
+      "sha256": "a1c13da33219a5c46b0e10fc81abd2ca8c2d4af4c5886151f8b8c2ea7f3a98a3",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nd-jan2026-original-crossover",
+      "issuer": "North Dakota HHS",
+      "edition": "Crossover Claims, ND Medicaid Billing and Policy Manual, January 2026",
+      "role": "state_provider_instruction",
+      "pinpoint": "Pages 1–5 require enrollment by the service date, verified member, correct professional claim and line-level payer fields. Original crossovers must be received within 180 days of Medicare EOB, with limited retroactive-eligibility extensions. January identifies the edition, not an evidenced first legal effective day.",
+      "url": "https://www.hhs.nd.gov/sites/default/files/documents/medicaid-policies/crossover-claims.pdf",
+      "sha256": "ca13de147780a682a030644d7828a260aa3192c62eea4ba86bf25d565be2eede",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-06-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nd-jan2026-tpl-filing",
+      "issuer": "North Dakota HHS",
+      "edition": "Third Party Liability, January 2026 edition",
+      "role": "state_provider_instruction",
+      "pinpoint": "Pages 3–4 instruct manual billing after 60 days have passed when absent from the Medicaid RA as paid, pended or denied. Payment is member responsibility up to Medicaid allowed and zero if third party exceeds it. The manual does not expressly resolve all partial-gap comparisons.",
+      "url": "https://www.hhs.nd.gov/sites/www/files/documents/medicaid-policies/third-party-liability-tpl.pdf",
+      "sha256": "896ae16bfcd8c14f94e673b46dce5ae52ae7c275d1c2845df49421db5fffa45d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-06-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "nd-usc2024-qmb-credit",
+      "issuer": "Congress / GovInfo",
+      "edition": "2024 U.S. Code §1396a(n), reviewed June–December 2026",
+      "role": "federal_statute",
+      "pinpoint": "Section 1902(n) limits remaining QMB liability after Medicare and state payment. Required on date of service.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "cffdff2f51631553f379c4cc539eda3eeddf3d4c5f51b3911d38f491a028ea5e",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-06-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    },
+    {
+      "id": "wv-spa9306-medicare-coverage",
+      "issuer": "West Virginia BMS / HCFA",
+      "edition": "WV plan §3.2, pp. 29b–c, TN 93-06",
+      "role": "approved_state_plan",
+      "pinpoint": "Distinguishes QMB-only from QMB-plus and extends Medicare cost-sharing coverage. The plan cross-references Supplement 1 to Attachment 4.19-B; chapter 600 supplies the calculation.",
+      "url": "https://bms.wv.gov/media/34386/download?inline=",
+      "sha256": "df229079562111b499bf6f11299e7d4ba538b482d7baa84c99480aa545399e6f",
+      "effective_from": "1993-04-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      },
+      "approved_on": "1993-08-24"
+    },
+    {
+      "id": "wv-chapter600-coordination",
+      "issuer": "West Virginia Bureau for Medical Services",
+      "edition": "BMS Manual, Chapter 600 reimbursement methodologies",
+      "role": "state_provider_instruction",
+      "pinpoint": "Section 620.3 addresses Medicare A/B and no billing above applicable Medicaid allowance. The earlier TPL examples on printed p. 8 give $30 and $0 expected for $100 state allowance and $50 insurance payment; these are published arithmetic examples, not identified Medicare remittances.",
+      "url": "https://bms.wv.gov/sites/default/files/2025-07/bms_manuals_Chapter_600%20Reimbursement%20Methodologies%20%281%29.pdf",
+      "sha256": "69cfd986d1e503f7d8832c66fa5b2998f87dfe315c1280b96aba0c7c03bb4f7d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Finite reviewed event period; its endpoint does not establish legal repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact publisher copy was observed by this date. A signature, transmittal or effective date alone does not establish the release date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project fetched and verified the publisher artifact on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ga-qmb-facility-ledger",
+      "title": "Georgia inpatient, outpatient percent and dated nursing ceiling",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverLedgers.settle",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "state_amount",
+        "second_comparator",
+        "payment_date_percent_bps",
+        "subsequent_state_amount",
+        "filing_status",
+        "original_eomb_issue",
+        "provider_submission",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ga-spa22-0009-nf-ceiling",
+          "event": "service"
+        },
+        {
+          "source": "ga-oct2026-nursing-crossover",
+          "event": "service"
+        },
+        {
+          "source": "ga-oct2026-hospital-crossover",
+          "event": "service"
+        },
+        {
+          "source": "ga-oct2026-hospital-crossover",
+          "event": "payment"
+        }
+      ],
+      "validation_sources": [],
+      "lean_date_arguments": [
+        "service",
+        "payment"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify assigned Original Medicare, same-unit fee/rate, participating provider, final EOMB and QMB coverage at service. No competing payer or withholding, Medicaid copay, patient liability, special rate or unpaid Medicare service. Provide dated records and an observed Medicaid payment only if traceable to the same claim. Enrolled in-state DRG hospital. Input the state hospital-specific base including capital/GME as state_amount and actual applicable per-case limit as second_comparator. For outpatient, verify percent-of-charges rate on the payment date. Show both caps when instructions 1001.7 and 1001.8 diverge. For a single SNF day, the state rate on the service day is a maximum only. No payable amount is inferred solely from that ceiling."
+    },
+    {
+      "id": "me-qmb-listed-providers",
+      "title": "Maine listed physician, other assigned provider and conditional hospital limit",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverLedgers.settle",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "state_amount",
+        "second_comparator",
+        "payment_date_percent_bps",
+        "subsequent_state_amount",
+        "filing_status",
+        "original_eomb_issue",
+        "provider_submission",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "me-mbm-ch1-sec107-costsharing",
+          "event": "service"
+        },
+        {
+          "source": "me-mbm-ch1-sec107-costsharing",
+          "event": "payment"
+        }
+      ],
+      "validation_sources": [
+        "me-ca1-14-1557-failure-start"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "payment"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify assigned Original Medicare, same-unit fee/rate, participating provider, final EOMB and QMB coverage at service. No competing payer or withholding, Medicaid copay, patient liability, special rate or unpaid Medicare service. Provide dated records and an observed Medicaid payment only if traceable to the same claim. Assigned physician or separately verified provider outside the §1.07-5(A) list, excluding Indian Health Centers, DME nonassignment, capitation and special chapters. Where QMB-only hospital amounts differ, establish the specific federal approval mentioned in §1.07-5(D) before concluding what is due."
+    },
+    {
+      "id": "nm-qmb-office-hospital",
+      "title": "New Mexico assigned professional line and state DRG hospital comparator",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverLedgers.settle",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "state_amount",
+        "second_comparator",
+        "payment_date_percent_bps",
+        "subsequent_state_amount",
+        "filing_status",
+        "original_eomb_issue",
+        "provider_submission",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "nm-nmac-8302212-duals",
+          "event": "service"
+        },
+        {
+          "source": "nm-nmac-8302310-tpl",
+          "event": "service"
+        },
+        {
+          "source": "nm-nmac-8302212-duals",
+          "event": "payment"
+        }
+      ],
+      "validation_sources": [
+        "cms-r60gi-psych-phaseout"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "payment"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify assigned Original Medicare, same-unit fee/rate, participating provider, final EOMB and QMB coverage at service. No competing payer or withholding, Medicaid copay, patient liability, special rate or unpaid Medicare service. Provide dated records and an observed Medicaid payment only if traceable to the same claim. Direct MAD FFS. On the office line, verify comparable payment methods. For a DRG hospital claim, state_amount is the approved state DRG payment and second_comparator is the billed charge. Return both the hospital differential and the same-unit Medicare sharing cap if they diverge. Medicare behavioral-health psych-reduction cases and managed care remain unmodeled."
+    },
+    {
+      "id": "nd-qmb-professional-filing",
+      "title": "North Dakota failed-auto paper professional claim and receipt deadline",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverLedgers.settle",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "state_amount",
+        "second_comparator",
+        "payment_date_percent_bps",
+        "subsequent_state_amount",
+        "filing_status",
+        "original_eomb_issue",
+        "provider_submission",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "nd-usc2024-qmb-credit",
+          "event": "service"
+        },
+        {
+          "source": "nd-jan2026-original-crossover",
+          "event": "service"
+        },
+        {
+          "source": "nd-jan2026-original-crossover",
+          "event": "state_receipt"
+        },
+        {
+          "source": "nd-jan2026-tpl-filing",
+          "event": "state_receipt"
+        }
+      ],
+      "validation_sources": [],
+      "lean_date_arguments": [
+        "service",
+        "state_receipt"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify assigned Original Medicare, same-unit fee/rate, participating provider, final EOMB and QMB coverage at service. No competing payer or withholding, Medicaid copay, patient liability, special rate or unpaid Medicare service. Provide dated records and an observed Medicaid payment only if traceable to the same claim. Only an original manually submitted professional paper claim with absent paid/pended/denied Medicaid remittance and no retroactive eligibility exception. Distinguish original Medicare EOMB issue, provider submission and payer receipt; require at least 60 elapsed days before submission and receipt within 180. state_amount is the lesser of documented usual charge and calculated ND fee. Actual adjudication is unresolved where competing readings of the manual differ. Exclude client-share liability and supplements."
+    },
+    {
+      "id": "wv-qmb-third-party-payment",
+      "title": "West Virginia provider manual lesser-of and printed calculation examples",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.CrossoverLedgers.settle",
+      "inputs": [
+        "program",
+        "coverage_from",
+        "coverage_through",
+        "membership_record",
+        "remittance_record",
+        "classification_record",
+        "facts_verified",
+        "service_class",
+        "medicare_approved",
+        "medicare_paid",
+        "deductible",
+        "coinsurance",
+        "state_amount",
+        "second_comparator",
+        "payment_date_percent_bps",
+        "subsequent_state_amount",
+        "filing_status",
+        "original_eomb_issue",
+        "provider_submission",
+        "observed_medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "wv-spa9306-medicare-coverage",
+          "event": "service"
+        },
+        {
+          "source": "wv-chapter600-coordination",
+          "event": "payment"
+        }
+      ],
+      "validation_sources": [],
+      "lean_date_arguments": [
+        "service",
+        "payment"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Verify assigned Original Medicare, same-unit fee/rate, participating provider, final EOMB and QMB coverage at service. No competing payer or withholding, Medicaid copay, patient liability, special rate or unpaid Medicare service. Provide dated records and an observed Medicaid payment only if traceable to the same claim. Original Medicare is sole primary, with no additional supplemental payment. The example facts reproduce West Virginia’s general TPL illustrations using hypothetical balanced Medicare remittances and QMB membership; the state did not identify them as individual Medicare claims."
+    },
+    {
+      "id": "me-crossover-failed-remittances-2001-2003",
+      "title": "Maine Medical Center actual crossover processing failure and Medicare bad-debt dispute",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "runCrossoverLedgers",
+      "inputs": [
+        "judicial_record"
+      ],
+      "requirements": [
+        {
+          "source": "me-ca1-14-1557-failure-start",
+          "event": "failure_start"
+        },
+        {
+          "source": "me-ca1-14-1557-failure-end",
+          "event": "failure_end"
+        }
+      ],
+      "validation_sources": [
+        "me-ca1-14-1557-failure-start"
+      ],
+      "lean_date_arguments": [
+        "failure_start",
+        "failure_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Publicly reported court record. Dates bound this hospital’s documented processing failure. The First Circuit affirmed the denial of Medicare bad debt reimbursement; its amount is not a Medicaid crossover liability, and the opinion does not identify a software root cause or an individual’s QMB status."
+    }
+  ]
+}

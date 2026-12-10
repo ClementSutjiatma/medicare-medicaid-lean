@@ -1,0 +1,608 @@
+{
+  "sources": [
+    {
+      "id": "irf-ssa1886j-2024",
+      "edition": "2024 U.S. Code, 42 USC 1395ww(j)",
+      "issuer": "United States Congress / GPO",
+      "role": "statute",
+      "pinpoint": "SSA §1886(j)(1)–(4), inpatient rehabilitation prospective payments, case mix, wage and additional factors.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395ww.pdf",
+      "sha256": "96b9336c48cfe5ca32a66455de49aee3ccd4dd5ab56d1b66f5a659546c8ce3b7",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-412p-2024",
+      "edition": "42 CFR part 412, subpart P, October 1, 2024 annual edition",
+      "issuer": "CMS / GPO",
+      "role": "regulation",
+      "pinpoint": "§§412.602, 412.618(b), 412.620, 412.622, 412.624(e)–(g), IRF coverage, CMGs, geographic adjustments, transfers and interrupted stays.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-part412-subpartP.pdf",
+      "sha256": "a296286fc9588b93f86ed8ba35e7fbff62040d5b6a361d306aa5e484683ff4ae",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-fy25-final",
+      "edition": "CMS-1804-F, 89 FR 64276 (August 6, 2024)",
+      "issuer": "CMS",
+      "role": "annual final rule",
+      "pinpoint": "Sections IV and VI, including final CMG relative weights and ALOS, wage areas, labor share, transition and the $18,907 conversion factor (Table 10). Outlier provisions at 89 FR 64308–10, $12,043 fixed loss, CCR ceiling 1.50, urban/rural defaults 0.405/0.485.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-06/pdf/2024-16911.pdf",
+      "sha256": "73ce4e9eb4b2015b3e2444d908377784186f675ab4f19fa8a445e7afcf9f54c8",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2024-08-06",
+        "evidence": "Federal Register publication on August 6, 2024."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-fy25-correction",
+      "edition": "CMS-1804-CN, 89 FR 80131 (October 2, 2024)",
+      "issuer": "CMS",
+      "role": "correction notice",
+      "pinpoint": "Corrected computation intermediate and rural Table B geographic wage entries. Effective October 1, 2024.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-02/pdf/2024-22497.pdf",
+      "sha256": "2c3f72f9e0f6af6d4b84c278616b1b50d96df3218c00d0ac3b2ed3dfe4d02b1a",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2024-10-02",
+        "evidence": "Federal Register publication October 2, 2024."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-fy25-cmg",
+      "edition": "FY 2025 CMS-1804-F data, September 3 update",
+      "issuer": "CMS",
+      "role": "official case-mix rate file",
+      "pinpoint": "508_Compliant_Files/FY25_FR_CMG_ALOS_STDEV_508.csv, national relative weights and ALOS by assigned CMG and tier.",
+      "url": "https://www.cms.gov/files/zip/fy-2025-irf-pps-data-files-final-updated-9/3/24.zip",
+      "sha256": "d06dca29f9686ba129ca0ca470e15e38335b821641380dea60839c50b26afb2f",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-fy25-corrected-wages",
+      "edition": "FY 2025 CMS-1804-CN data files",
+      "issuer": "CMS",
+      "role": "corrected geographic rate file",
+      "pinpoint": "Corrected Tables A and B, uncapped geographic wage by urban CBSA and rural SSA state code; file note requires provider-level 5% cap.",
+      "url": "https://www.cms.gov/files/zip/fy-2025-irf-pps-data-files-correction-notice.zip",
+      "sha256": "461f4489944f632e62c26ed2c53d553cc366259d4b7460d0cf18277889edfae6",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-psf-oct2025",
+      "edition": "IRF historical provider specific file, October 1, 2025 export",
+      "issuer": "CMS",
+      "role": "provider-specific inputs",
+      "pinpoint": "IPSF_IRF_2025-10-01.csv, dated MAC data keyed by CCN and effectiveDate, supplemental wage, quality, actual CBSA, SSI/Medicaid/teaching ratios, and termination.",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/prospmedicarefeesvcpmtgen/downloads/irf-psf.zip",
+      "sha256": "e87846f28d3f96704f75c37ba4f4c4577ecd809bb3b930024752ba8d237a293f",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-psf-guide",
+      "edition": "Provider Data Service, Directions for Downloading Historical PSF Data",
+      "issuer": "CMS",
+      "role": "provider file guidance",
+      "pinpoint": "Sections 2 and 5 cover effective dates and facility types. Rows are matched by the most recent effective PSF record on or before discharge.",
+      "url": "https://pds.webpricer.cms.gov/UserGuideHistoricalPSFData.pdf",
+      "sha256": "615a1935c1f5f38dfa75c6d263b42c662f47503c140513fbac73d0b19f19760a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-cr13699",
+      "edition": "Pub 100-04, Transmittal 12799, CR 13699",
+      "issuer": "CMS",
+      "role": "contractor instruction",
+      "pinpoint": "Replaces 12704 on August 16, 2024. FY discharges, PSF updates to actual area, prior-year final wage index, cap and rural transition indicators.",
+      "url": "https://www.cms.gov/files/document/r12799cp.pdf",
+      "sha256": "43d1b5ba28fe4a02b1fefc9daf28fa3cd58b6d1db727446d4ab61b1228d20e90",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publicly retrieved during the December 9, 2026 review. The August 16, 2024 date is the transmittal date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-cp-2673",
+      "edition": "Medicare Claims Processing Manual chapter 3, transmittal 2673",
+      "issuer": "CMS",
+      "role": "manual",
+      "pinpoint": "§§140.2.3–140.2.5, CMGs, short non-transfer, orthopaedic and other death groups, qualifying transfers, same-IRF interruptions and initial assessment.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/Downloads/R2673CP.pdf",
+      "sha256": "0dcd995bfcee1f9f0c492edde370efea8439f0b8b2ef7230ce9794656ab3a4be",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-pricer-source-fy25",
+      "edition": "IRF Pricer 2027.0 v2.10.1 Java source, selected FY 2025.0 branch",
+      "issuer": "CMS",
+      "role": "implementation source",
+      "pinpoint": "Irf2025PricerContext, Irf2020CalculateStandardPayment, Irf2025ApplySupplementalWageIndex, Irf2025DetermineRuralAdjustment, CalculateFederalPaymentAmount, CalculateLowIncomePaymentPercent, CalculateTeachPercent and payment components. Outlier calculations in DefaultOutlierCalculation and FinalizeOutlierPayment, including six-decimal threshold and final cent rounding.",
+      "url": "https://www.cms.gov/files/zip/irf-pricer-2027-0-v2-10-1-java-source-code.zip",
+      "sha256": "8e60687be0749404ce6524201d05532c045939d6e496c4f76068d39a6575c04c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-pricer-binary-fy25",
+      "edition": "IRF Pricer 2027.0 v2.10.1 executable, selected FY 2025.0",
+      "issuer": "CMS",
+      "role": "independent numerical validation",
+      "pinpoint": "Common BigDecimalUtils truncateDecimals and pow. Verified published executable returned FY 2025.0 oracle results for four synthetic claims at CCN 013025.",
+      "url": "https://www.cms.gov/files/zip/irf-pricer-2027-0-v2-10-1-executable-jar.zip",
+      "sha256": "b0901eaeb85a98d488e69ad1b8e1d03b6777b96ea4af8a87ea09bccbf940d25b",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact downloadable edition inspected in this review on December 9, 2026. Earlier availability of this byte-identical release is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-fy25-correction-inspection",
+      "edition": "Public inspection copy of CMS-1804-CN, FR Doc. 2024-22497",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "public inspection of forthcoming correction",
+      "pinpoint": "Federal Register filing stamp on final page establishes filing on September 27, 2024 at 4:15 p.m., ahead of the October 1 payment effective date and October 2 publication.",
+      "url": "https://public-inspection.federalregister.gov/2024-22497.pdf",
+      "sha256": "e2683234a706667910858efe9d5657ce5cdd6eeb121b5125c706eb1d8ef1ba7c",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "FY 2025 final discharge is the reviewed event (end exclusive). Snapshot, source code and validation releases can postdate the discharge. Each selected provider row also needs its own effective date. This review window does not assert enactment or repeal dates.",
+      "public_by": {
+        "date": "2024-09-27",
+        "evidence": "OFR public-inspection copy ends with filing stamp 9/27/2024 4:15 pm and the October 2 publication date. The released copy also documents the Missouri omission."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded these exact bytes from the linked endpoint and inspected the cited material for this historical calculation."
+      }
+    },
+    {
+      "id": "irf-recon-cr7192",
+      "edition": "Pub. 100-04, Rev. 2111, CR 7192",
+      "issuer": "CMS",
+      "role": "claims_manual_transmittal",
+      "pinpoint": "Ch. 3 §§140.2.7–140.2.9. National default or alternative, reporting-period standard, worked ten-percentage-point and weighted historical examples, discretion and time value.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/downloads/R2111CP.pdf",
+      "sha256": "1b2ad3ebbcd3c5e734cba6bf0cfd8be2cbf33e53166e0728f175ff4d41a14e6d",
+      "issued_on": "2010-12-03",
+      "effective_from": "2011-04-01",
+      "implementation_on": "2011-04-04",
+      "effective_until": null,
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Reconciliation action in July through September 2025. Claim discharge is a separately dated event and can precede this procedural edition.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this exact archived transmittal on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact file was verified on the public CMS endpoint by this date. The issue date alone does not establish prior access to these bytes."
+      }
+    },
+    {
+      "id": "irf-recon-r13050",
+      "edition": "Pub. 100-04, Rev. 13050",
+      "issuer": "CMS",
+      "role": "claims_manual_transmittal",
+      "pinpoint": "Ch. 3 §140.2.10, steps 1–12. CMS approval, historical PSF update of CCR only, paid uncancelled 11X claim, original and revised value code 17, signed principal and separate time value.",
+      "url": "https://www.cms.gov/files/document/r13050cp.pdf",
+      "sha256": "26981b835676b576bb3635e12c5d0cebc9f6cd165f22b2cf15b5f6c594d03810",
+      "issued_on": "2025-01-16",
+      "effective_from": "2025-07-01",
+      "implementation_on": "2025-07-07",
+      "effective_until": null,
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Reconciliation action in July through September 2025. Claim discharge is a separately dated event and can precede this procedural edition.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified this exact archived transmittal on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact file was verified on the public CMS endpoint by this date. The issue date alone does not establish prior access to these bytes."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-irf-pps-fy2025",
+      "families": [
+        "Medicare"
+      ],
+      "title": "FY 2025 inpatient rehabilitation facility prospective payment component",
+      "lean": "Rules.InpatientRehab.calculate",
+      "lean_date_arguments": [
+        "discharge"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "admission",
+        "disposition",
+        "interruption",
+        "cmg",
+        "weight_10000",
+        "alos",
+        "quality",
+        "wage_10000",
+        "rural_10000",
+        "lip_10000",
+        "teaching_10000",
+        "facts_record",
+        "ordinary_facts"
+      ],
+      "requirements": [
+        {
+          "source": "irf-ssa1886j-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-412p-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-final",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-correction",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-cmg",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-corrected-wages",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-oct2025",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-guide",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cr13699",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cp-2673",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pricer-source-fy25",
+          "event": "discharge"
+        }
+      ],
+      "validation_sources": [
+        "irf-pricer-binary-fy25",
+        "irf-fy25-correction-inspection"
+      ],
+      "scope": "FY 2025 Original Medicare IRF PPS, full federal rate, established eligibility, initial assessment and covered days, verified covered days. Standard discharge, short qualifying transfer, short nontransfer, special death CMGs, and one same-facility interruption. Includes QRP rate, provider wage protection, rural transition, low-income and teaching components; excludes outliers, pass-throughs, edits and remittance. scripts/inpatient_rehab.py verifies a CMS CMG row, a corrected area wage and a dated historical provider record; direct arithmetic is conditional on supplied factors."
+    },
+    {
+      "id": "medicare-irf-outlier-fy2025",
+      "families": [
+        "Medicare"
+      ],
+      "title": "FY 2025 IRF claim-specific high-cost outlier and gross prospective payment",
+      "lean": "Rules.InpatientRehab.outlierPayment",
+      "lean_date_arguments": [
+        "discharge"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "admission",
+        "disposition",
+        "interruption",
+        "cmg",
+        "weight_10000",
+        "alos",
+        "quality",
+        "wage_10000",
+        "rural_10000",
+        "lip_10000",
+        "teaching_10000",
+        "facts_record",
+        "ordinary_facts",
+        "covered_charges_cents",
+        "ccr_1000",
+        "ccr_basis",
+        "outlier_indicator"
+      ],
+      "requirements": [
+        {
+          "source": "irf-ssa1886j-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-412p-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-final",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-correction",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-cmg",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-corrected-wages",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-oct2025",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-guide",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cr13699",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cp-2673",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pricer-source-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pai-fr2017",
+          "event": "discharge"
+        }
+      ],
+      "validation_sources": [
+        "irf-pricer-binary-fy25",
+        "irf-fy25-correction-inspection"
+      ],
+      "scope": "Same FY 2025, established Original Medicare IRF classification, all covered days, full federal ordinary facility premises as the prospective component. Applies documented allowable covered charges and approved/provider/default CCR in thousandths; verified special-payment indicators 0–3. For national-default the claim record verifies new IRF/no first report, above-ceiling, or unavailable accurate data with no approved alternative. Includes the case outlier before benefit cost sharing, sequestration, other payers, and cost reporting settlement."
+    },
+    {
+      "id": "medicare-irf-outlier-reconciliation-fy2025",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Approved IRF outlier case repricing at cost report reconciliation",
+      "lean": "Rules.InpatientRehab.reconciliationPrincipal",
+      "lean_date_arguments": [
+        "discharge",
+        "reconciliation"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "admission",
+        "disposition",
+        "interruption",
+        "cmg",
+        "weight_10000",
+        "alos",
+        "quality",
+        "wage_10000",
+        "rural_10000",
+        "lip_10000",
+        "teaching_10000",
+        "facts_record",
+        "ordinary_facts",
+        "covered_charges_cents",
+        "ccr_1000",
+        "ccr_basis",
+        "outlier_indicator",
+        "period_from",
+        "period_through",
+        "weighted_prior_ccr_1000",
+        "settled_ccr_1000",
+        "period_outliers_cents",
+        "paid_outlier_cents",
+        "approval",
+        "paid_claim",
+        "settlement_record"
+      ],
+      "requirements": [
+        {
+          "source": "irf-ssa1886j-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-412p-2024",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-final",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-correction",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-cmg",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-fy25-corrected-wages",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-oct2025",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-psf-guide",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cr13699",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-cp-2673",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-pricer-source-fy25",
+          "event": "discharge"
+        },
+        {
+          "source": "irf-recon-cr7192",
+          "event": "reconciliation"
+        },
+        {
+          "source": "irf-recon-r13050",
+          "event": "reconciliation"
+        },
+        {
+          "source": "irf-pai-fr2017",
+          "event": "discharge"
+        }
+      ],
+      "validation_sources": [
+        "irf-pricer-binary-fy25",
+        "irf-fy25-correction-inspection"
+      ],
+      "scope": "FY 2025 discharge with a July–September 2025 reconciliation action. Requires an evidenced completed report period containing the discharge, total facility outliers, single or verified day-weighted original period CCR, actual settled CCR, documented approval as applicable, a paid FISS 11X claim with blank cancellation date, and paid value code 17 matching the original replay. Ordinary approved referral requires at least ten percentage points in either direction and more than $500,000; discretion-approved requires documented CMS approvals for discretionary reconciliation. Computes the signed pre-interest one-claim adjustment only. Excludes reopened cost reports and aggregate settlement including time value of money."
+    }
+  ]
+}

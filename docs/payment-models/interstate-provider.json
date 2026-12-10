@@ -1,0 +1,114 @@
+{
+  "sources": [
+    {
+      "id": "interstate-pl11975-sec6101",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf",
+      "sha256": "9b88b6b6c18916adb4efea89642e96d00a0071109b47c2213d9154f87873267d",
+      "issuer": "Congress",
+      "edition": "Public Law 119-75",
+      "role": "statute",
+      "pinpoint": "Division J §6101(a)–(c), 140 Stat. 637–638. New SSA §1902(kk)(10)(A),(B), related §1902(a)(77), and the effective-date clause.",
+      "enacted_on": "2026-02-03",
+      "effective_from": "2029-02-03",
+      "effective_until": null,
+      "reviewed_from": "2029-02-03",
+      "reviewed_until": "2035-02-03",
+      "window_note": "Section 6101(c) sets effectiveness three years after the February 3, 2026 enactment. The finite project window supports first five-year terms and anniversary checks.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+      }
+    },
+    {
+      "id": "interstate-cms-call-20260224",
+      "url": "https://www.medicaid.gov/resources-for-states/downloads/covid19allstatecall02242026.pdf",
+      "sha256": "5cbb213ffb7b055cd39c6c3f4a6c201d59e2cef6bdc0f2b98b9ede90e448bfd2",
+      "issuer": "CMS",
+      "edition": "February 24, 2026 CMS All State Call",
+      "role": "agency implementation summary",
+      "pinpoint": "Slide 12, §6101, ages, limited requirements, five-year enrollment and three-year effective-date delay.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2029-02-03",
+      "reviewed_until": "2035-02-03",
+      "window_note": "Corroboration of the enactment only.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+      },
+      "issued_on": "2026-02-24"
+    },
+    {
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc42@119-154.zip",
+      "sha256": "0727cf35d5ef5f6520b1c15f3bdb70c9feb9b17eb12f37b36be67c566948423f",
+      "issuer": "Office of the Law Revision Counsel, U.S. House of Representatives",
+      "edition": "U.S. Code, Title 42, OLRC release current through Public Law 119-154 (December 2, 2026)",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+      },
+      "id": "interstate-olrc-119154-sec6101",
+      "role": "statutory editorial history",
+      "pinpoint": "usc42.xml, /us/usc/t42/s1396a. notes/note[1] prints prospective statutory text; notes/note[7] cites §6101(c).",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Prospective codification and timing corroborate the enacted text. The compilation cutoff is December 2, 2026.",
+      "reviewed_from": "2029-02-03",
+      "reviewed_until": "2035-02-03"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-interstate-provider-enrollment-2029",
+      "title": "Federal Medicaid streamlined interstate provider enrollment for an individual under 21",
+      "lean": "Rules.InterstateProvider.qualifiedProvider",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "evidence_mode",
+        "record",
+        "provider_home",
+        "receiving_state",
+        "medicare_route",
+        "home_medicaid_route",
+        "federal_exclusions_clear",
+        "state_exclusions_clear",
+        "termination_kk8a_clear",
+        "age",
+        "enrolled_in_receiving_plan",
+        "activity",
+        "required_information",
+        "actual_enrollment",
+        "intervening_action"
+      ],
+      "requirements": [
+        {
+          "source": "interstate-pl11975-sec6101",
+          "event": "decision"
+        }
+      ],
+      "validation_sources": [
+        "interstate-cms-call-20260224",
+        "interstate-olrc-119154-sec6101"
+      ],
+      "lean_date_arguments": [
+        "decision"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Federal process for an eligible out-of-state provider seeking to furnish, order, prescribe, refer or certify eligibility for items and services for a qualifying Medicaid enrollee under 21. Evaluates two independent limited-risk screening pathways, exclusions, state/territory boundaries, the minimum necessary screening/enrollment ceiling and the five-year term when actual enrollment through this process is established. Medicare enrollment is evidence for one route. State payment, beneficiary liability, actual provider enrollment and CHIP administration require separate determinations."
+    }
+  ]
+}

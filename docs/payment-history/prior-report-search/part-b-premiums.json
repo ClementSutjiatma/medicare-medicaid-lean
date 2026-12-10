@@ -1,0 +1,429 @@
+{
+  "queries": [
+    {
+      "q": "\"514.90\" \"156.20\" Medicare 1994 \"premium\" SSA erroneous surcharge 280",
+      "batch": "combined-1"
+    },
+    {
+      "q": "\"514.90\" \"528.50\" \"1994\" Medicare \"surcharge\" SSA correction OIG GAO 280",
+      "batch": "combined-1"
+    },
+    {
+      "q": "\"10138\" \"premium\" \"5.60\" Medicare POMS July 1971 1973 template erroneous SSA letter discrepancies",
+      "batch": "combined-1"
+    },
+    {
+      "q": "Medicare supplementary medical insurance premium \"July and August 1973\" \"6.10\" 1974 Trustees 1973 rate freeze",
+      "batch": "combined-1"
+    },
+    {
+      "q": "site:oig.ssa.gov Medicare incorrect \"surcharge\" premium Part B late enrollment 1994 notice discrepancy standard monthly premium overcharged",
+      "batch": "combined-2"
+    },
+    {
+      "q": "site:gao.gov 1973 Medicare \"premium\" freeze July August incorrect notices supplementary medical insurance",
+      "batch": "combined-2"
+    },
+    {
+      "q": "site:govinfo.gov Medicare supplementary medical insurance July 1973 premium \"$5.80\" \"$6.10\" issue 1973 1974 announcement price freeze SSA public records congressional",
+      "batch": "combined-2"
+    },
+    {
+      "q": "site:ssa.gov POMS \"Premium Rates for Medical Insurance\" \"July 1, 1970\" 5.30 July 1972 erroneous paragraph 10138 correction",
+      "batch": "combined-2"
+    },
+    {
+      "q": "site:govinfo.gov 1973 Medicare medical insurance premium \"$6.10\" July 1973 August 13 1973 federal register supplementary medical premium refund premium deducted from social security checks 1973",
+      "batch": "individual-3.1",
+      "returned_top_urls": [
+        "https://www.govinfo.gov/content/pkg/CPRT-95HPRT34720O/pdf/CPRT-95HPRT34720O.pdf#page=28",
+        "https://www.govinfo.gov/content/pkg/CDOC-105hdoc244/pdf/CDOC-105hdoc244.pdf#page=33",
+        "https://www.govinfo.gov/content/pkg/SERIALSET-13526_00_00-006-0076-0000/pdf/SERIALSET-13526_00_00-006-0076-0000.pdf#page=19",
+        "https://www.govinfo.gov/content/pkg/SERIALSET-13875_00_00-024-0194-0000/pdf/SERIALSET-13875_00_00-024-0194-0000.pdf#page=20",
+        "https://www.govinfo.gov/content/pkg/CDOC-111hdoc138/pdf/CDOC-111hdoc138.pdf#page=115",
+        "https://www.govinfo.gov/content/pkg/CDOC-109hdoc102/pdf/CDOC-109hdoc102.pdf#page=171",
+        "https://www.govinfo.gov/content/pkg/GPO-CPRT-106WPRT61710/html/GPO-CPRT-106WPRT61710-2-2.htm",
+        "https://www.govinfo.gov/content/pkg/CPRT-105WPRT7/html/CPRT-105WPRT7-Section2.htm",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-Y1_2-1e1221278ea6425d5f1880d0f696c875/html/GOVPUB-Y1_2-1e1221278ea6425d5f1880d0f696c875.htm",
+        "https://www.govinfo.gov/content/pkg/CFR-2003-title41-vol2/html/CFR-2003-title41-vol2.htm"
+      ]
+    },
+    {
+      "q": "before:1975-01-01 1973 1974 Medicare freeze Part B August $6.10 July $5.80 Congressional record SSA deducted $6.30 refunds actual news",
+      "batch": "individual-3.2",
+      "returned_top_urls": [
+        "https://www.everycrsreport.com/files/20180508_R40082_3d88272f8a40de61c30c43a1bef8c2b0a5bbc3b1.pdf#page=43",
+        "https://www.ssa.gov/history/1970.html",
+        "https://www.everycrsreport.com/files/20160804_R40082_fab14ee19787841da5080e561a48d17fd6646a7f.pdf#page=43",
+        "https://www.everycrsreport.com/reports/R40082.html",
+        "https://www.everycrsreport.com/files/20060505_RL32582_ca9408e41ba3883e5f25bf1314402164fef82d65.pdf#page=7",
+        "https://www.ssa.gov/policy/docs/ssb/v39n7/v39n7p3.pdf#page=11",
+        "https://www.everycrsreport.com/files/20040914_RL32582_cd0c39c1f047850034003cd00b375d3529542e44.pdf#page=7",
+        "https://www.govinfo.gov/content/pkg/CPRT-94HPRT49217O/pdf/CPRT-94HPRT49217O.pdf#page=42",
+        "https://www.everycrsreport.com/files/20190404_R40082_e77f49cde9dc9c5e4121b65d85d5872c9c385d69.html",
+        "https://www.everycrsreport.com/files/2021-06-15_R40082_96e36d766eeed2b407a2d551a40203c3d860b9a4.html"
+      ]
+    },
+    {
+      "q": "\"HI 01001.014\" \"1994\" \"280%\" SSA POMS 1994 $514.90 correction prior edition 1994 Medicare late enrollment penalty surcharge",
+      "batch": "individual-3.3",
+      "returned_top_urls": [
+        "https://secure.ssa.gov/poms.nsf/lnx/0601001014",
+        "https://secure.ssa.gov/apps10/poms.NSF/lnx/0601001014",
+        "https://secure.ssa.gov/apps10/poms.nsf/links/0601001014"
+      ]
+    },
+    {
+      "q": "\"NL 00711.200\" \"10138\" Medicare correction premium notice erroneous typo July August 1971 1973",
+      "batch": "individual-3.4",
+      "returned_top_urls": [
+        "https://secure.ssa.gov/apps10/poms.NSF/lnx/0900711200",
+        "https://secure.ssa.gov/poms.Nsf/lnx/0900711200",
+        "https://secure.ssa.gov/poms.nsf/lnx/0900711200"
+      ]
+    },
+    {
+      "q": "site:ssa.gov/history/reports/trust/1974/1974sup.pdf 1974 'Federal Supplementary Medical Insurance' board trustees submitted 1974 July freeze",
+      "batch": "individual-4.1",
+      "returned_top_urls": [
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=1",
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=6",
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=3",
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=7",
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=8",
+        "https://www.ssa.gov/history/archives/mrpapers.html",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2001/8a.pdf#page=2",
+        "https://www.ssa.gov/OP_Home/ssact/title18/1841.htm",
+        "https://www.ssa.gov/OP_Home/ssact/index-S.htm",
+        "https://www.ssa.gov/history/ssa/lbjappendG3.html"
+      ]
+    },
+    {
+      "q": "1974 annual report federal supplementary medical insurance trust fund House Document 1974 House Document Board trustees 1974 Govinfo 1974 September 1973 annual supplement medical insurance report 93rd Congress",
+      "batch": "individual-4.2",
+      "returned_top_urls": [
+        "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-ac12402b68682ac62b98da9b163e9c6d/pdf/GOVPUB-GP3-ac12402b68682ac62b98da9b163e9c6d.pdf#page=53",
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=6",
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=3",
+        "https://upload.wikimedia.org/wikipedia/commons/4/4e/Annual_report_of_the_Board_of_Trustees_of_the_Federal_Supplementary_Medical_Insurance_Trust_Fund_-_communication_from_the_Board_of_Trustees%2C_Federal_Supplementary_Medical_Trust_Fund_%28IA_annualreportofbo19unit%29.pdf#page=30",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-ec32a838ef1bd039a28c4062bc9fdf8d/pdf/GOVPUB-GP3-ec32a838ef1bd039a28c4062bc9fdf8d.pdf#page=42",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-8c0de06bf886396496b777552f612b9f/pdf/GOVPUB-GP3-8c0de06bf886396496b777552f612b9f.pdf#page=42",
+        "https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/ReportsTrustFunds/Trustees-Reports-Items/1970-1974",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-GA-716b6aa8cdb9ac89619580998886fb4b/html/GOVPUB-GA-716b6aa8cdb9ac89619580998886fb4b.htm",
+        "https://www.govinfo.gov/app/details/CPRT-93SPRT39959",
+        "https://www.govinfo.gov/app/details/CPRT-93SPRT40896O"
+      ]
+    },
+    {
+      "q": "1973 Medicare supplementary medical insurance premium freeze July August Federal Register medical insurance premium effective September 1 1973 announcement date Nixon health stabilization 1973",
+      "batch": "individual-4.3",
+      "returned_top_urls": [
+        "https://www.ssa.gov/history/1970.html",
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=8",
+        "https://www.fordlibrarymuseum.gov/library/document/0047/phw19741209-03.pdf#page=3",
+        "https://www.govinfo.gov/content/pkg/FR-1974-01-31/pdf/FR-1974-01-31.pdf#page=15",
+        "https://www.govinfo.gov/content/pkg/STATUTE-86/pdf/STATUTE-86-Pg1329.pdf#page=47",
+        "https://tile.loc.gov/storage-services/service/ll/fedreg/fr039/fr039022/fr039022.pdf#page=15",
+        "https://upload.wikimedia.org/wikipedia/commons/1/12/Federal_Register_1973-06-28-_Vol_38_Iss_124_%28IA_sim_federal-register-find_1973-06-28_38_124%29.pdf#page=27",
+        "https://uscode.house.gov/us/usc/119-118/t42/s1395r/",
+        "https://www.everycrsreport.com/reports/R40082.html",
+        "https://usc-cdn.house.gov/view.xhtml?edition=prelim&num=0&req=granuleid%3AUSC-prelim-title42-section1395r"
+      ]
+    },
+    {
+      "q": "1994 Medicare late enrollment surcharge standard monthly premium incorrect audit GAO SSA OIG $514.90 280 percent mistake notices manual financial error beneficiary insurance 1994",
+      "batch": "individual-4.4",
+      "returned_top_urls": [
+        "https://oig-files.ssa.gov/audits/full/A-07-16-50135.pdf#page=7",
+        "https://oig-files.ssa.gov/audits/full/A-07-16-50135.pdf#page=8",
+        "https://edit.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/buyin_c05.pdf#page=7",
+        "https://www.govinfo.gov/content/pkg/CFR-2002-title42-vol2/pdf/CFR-2002-title42-vol2-chapIV-subchapB.pdf#page=139",
+        "https://www.govinfo.gov/content/pkg/FR-1993-11-08/pdf/FR-1993-11-08.pdf#page=122",
+        "https://www.govinfo.gov/content/pkg/CFR-2012-title42-vol2/pdf/CFR-2012-title42-vol2-chapIV-subchapB.pdf#page=199",
+        "https://oig.ssa.gov/news-releases/2026-04-23-report-ssa-oig-estimates-millions-in-incorrect-medicare-part-b-premium-penalties-due-to-processing-errors/",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/xhtml/CFR-2024-title42-vol2-part406.html",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2003/prog_desc.html",
+        "https://secure.ssa.gov/apps10/poms.nsf/lnx/0601005010"
+      ]
+    },
+    {
+      "q": "site:govinfo.gov \"6.10\" \"premium\" \"1973\" medicare \"August\" 38 FR July August September monthly supplementary medical insurance rate freeze reduced 6.30",
+      "batch": "individual-5.1",
+      "returned_top_urls": [
+        "https://www.govinfo.gov/content/pkg/CDOC-105hdoc244/pdf/CDOC-105hdoc244.pdf#page=33",
+        "https://www.govinfo.gov/content/pkg/SERIALSET-13526_00_00-006-0076-0000/pdf/SERIALSET-13526_00_00-006-0076-0000.pdf#page=19",
+        "https://www.govinfo.gov/content/pkg/SERIALSET-13875_00_00-024-0194-0000/pdf/SERIALSET-13875_00_00-024-0194-0000.pdf#page=20",
+        "https://www.govinfo.gov/content/pkg/CDOC-106hdoc219/pdf/CDOC-106hdoc219.pdf#page=31",
+        "https://www.govinfo.gov/content/pkg/CDOC-109hdoc102/pdf/CDOC-109hdoc102.pdf#page=171",
+        "https://www.govinfo.gov/content/pkg/CDOC-111hdoc138/pdf/CDOC-111hdoc138.pdf#page=115",
+        "https://www.govinfo.gov/content/pkg/GPO-CPRT-106WPRT61710/html/GPO-CPRT-106WPRT61710-2-2.htm",
+        "https://www.govinfo.gov/content/pkg/CPRT-105WPRT7/html/CPRT-105WPRT7-Section2.htm",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title41-vol4/xhtml/CFR-2024-title41-vol4.html",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/xhtml/CFR-2024-title44-vol1.html"
+      ]
+    },
+    {
+      "q": "\"1973\" \"July\" \"August\" \"$6.10\" supplementary medical insurance Medicare 1973 refund retroactive premium freeze checks 1973 since",
+      "batch": "individual-5.2",
+      "returned_top_urls": [
+        "https://www.governmentattic.org/30docs/RRBrcm3rcm9DCM12_2016-2017.pdf#page=73",
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=8",
+        "https://www.ssa.gov/policy/docs/ssb/v39n7/v39n7p3.pdf#page=11",
+        "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2019/05/Chapter-8.pdf#page=50",
+        "https://socialsecurity.gov/policy/docs/statcomps/supplement/2002/supp02.pdf#page=144",
+        "https://www.cms.gov/research-statistics-data-and-systems/statistics-trends-and-reports/reportstrustfunds/downloads/tr1999smi.pdf#page=28",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2005/2b-2c.html",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2006/2b-2c.html",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2009/2b-2c.html",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2008/2b-2c.html"
+      ]
+    },
+    {
+      "q": "\"Accuracy of the Social Security Administration’s Manual Billing Process to Collect Medicare Premiums\" SSA OIG 2017 recipients date incorrect individual Medicare premiums audit 2017 BIC",
+      "batch": "individual-5.3",
+      "returned_top_urls": [
+        "https://www.oversight.gov/sites/default/files/documents/reports/2017-07/A-07-16-50135.pdf#page=3",
+        "https://oig-files.ssa.gov/audits/full/A-07-16-50135.pdf#page=3",
+        "https://oig-files.ssa.gov/audits/full/A-07-16-50135.pdf#page=8",
+        "https://oig-files.ssa.gov/audits/full/A-07-16-50135.pdf#page=2",
+        "https://oig-files.ssa.gov/audits/full/A-07-16-50135.pdf#page=7",
+        "https://oig-files.ssa.gov/audits/full/A-07-16-50135.pdf#page=13",
+        "https://oig.ssa.gov/audit-reports/2016-09-26-audits-and-investigations-audit-reports-A-07-16-50135/",
+        "https://www.oversight.gov/reports/federal?f%5B0%5D=agency-reviewed%3A79&page=2746",
+        "https://www.oversight.gov/reports/federal?f%5B0%5D=agency-reviewed%3A79&page=2751",
+        "https://oig.ssa.gov/audit-reports/improve-prevention-improper-payments/page/3/"
+      ]
+    },
+    {
+      "q": "\"HI 01001.014\" POMS transmittal 2025 TN 62 2026 change Part B premiums and surcharges in effect after 1989 correction Exhibit A 1994 $514.90 updated",
+      "batch": "individual-5.4",
+      "returned_top_urls": [
+        "https://secure.ssa.gov/poms.nsf/lnx/0601001014",
+        "https://secure.ssa.gov/apps10/poms.NSF/lnx/0601001014",
+        "https://secure.ssa.gov/apps10/poms.nsf/links/0601001014",
+        "https://secure.ssa.gov/apps10/poms.nSf/lnx/0601001000",
+        "https://fedlaws.org/historical-medicare-part-b-premiums-1966-to-2026/",
+        "https://secure.ssa.gov/apps10/poms.nsf/links/0601001000",
+        "https://secure.ssa.gov/poms.nsf/lnx/0601001000",
+        "https://www.voronoiapp.com/healthcare/Charted-Medicare-Part-B-Premiums-vs-Social-Security-COLAs-2000-2026-9241",
+        "https://legalclarity.org/historical-medicare-part-b-premiums-1966-to-2026/",
+        "https://dollarvisor.com/blog/medicare-late-enrollment-penalty/"
+      ]
+    },
+    {
+      "q": "\"Federal Supplementary Medical Insurance Trust Fund\" \"93-315\" serial set 1974 volume number serialset H. Doc. 315 volume 1974 93d congress 2d session 1974 \"315\" supplementary",
+      "batch": "individual-6.1",
+      "returned_top_urls": [
+        "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=1",
+        "https://www.govinfo.gov/content/pkg/GPO-CRECB-1974-pt13/pdf/GPO-CRECB-1974-pt13-4-1.pdf#page=29",
+        "https://www.scribd.com/document/444948465/Social-Security-Trustees-Report-2019"
+      ]
+    },
+    {
+      "q": "\"Federal supplementary medical insurance trust fund\" June 3 1974 \"315\" site:govinfo.gov SERIALSET-130",
+      "batch": "individual-6.2",
+      "returned_top_urls": [
+        "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-8c0de06bf886396496b777552f612b9f/pdf/GOVPUB-GP3-8c0de06bf886396496b777552f612b9f.pdf#page=42",
+        "https://www.govinfo.gov/media/93-2num.pdf#page=23",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-ac12402b68682ac62b98da9b163e9c6d/pdf/GOVPUB-GP3-ac12402b68682ac62b98da9b163e9c6d.pdf#page=53",
+        "https://www.govinfo.gov/content/pkg/GPO-CRECB-1974-pt13/pdf/GPO-CRECB-1974-pt13-4-1.pdf#page=29",
+        "https://www.govinfo.gov/content/pkg/SERIALSET-12724_03_00-004-0394-0000/pdf/SERIALSET-12724_03_00-004-0394-0000.pdf#page=14",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-T63-c4b6a671489623a18dd8a1593a436783/pdf/GOVPUB-T63-c4b6a671489623a18dd8a1593a436783.pdf#page=53",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partB.htm",
+        "https://www.govinfo.gov/content/pkg/USCODE-2010-title42/html/USCODE-2010-title42-chap7-subchapXVIII.htm",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-FS-234a18a99e70407b465d50af4f2010af/html/GOVPUB-FS-234a18a99e70407b465d50af4f2010af.htm",
+        "https://www.govinfo.gov/content/pkg/GAOREPORTS-AIMD-98-127/html/GAOREPORTS-AIMD-98-127.htm"
+      ]
+    },
+    {
+      "q": "\"Medicare\" \"medical insurance premium\" July August 1973 \"$6.10\" site:ssa.gov 1973 news 1973 announcement court freeze",
+      "batch": "individual-6.3",
+      "returned_top_urls": [
+        "https://www.ssa.gov/policy/docs/ssb/v67n3/v67n3p73.html"
+      ]
+    },
+    {
+      "q": "site:oig.ssa.gov OR site:oig.hhs.gov OR site:gao.gov OR site:oversight.gov \"HI 01001.014\" surcharge premium calculation error \"1994\" OR \"10138\" Medicare 1973 beneficiary",
+      "batch": "individual-6.4",
+      "returned_top_urls": []
+    },
+    {
+      "q": "\"514.90\" \"280%\" \"1994\" Medicare surcharge \"incorrect\" OR \"error\" OR \"typo\" OR \"correction\"",
+      "batch": "individual-7.1",
+      "returned_top_urls": [
+        "https://egazette.servantsofknowledge.in/details/in.gazette.gujarat.1993.202112310244149627/",
+        "https://www.sec.gov/Archives/edgar/data/1116134/000119312507211016/d20f.htm",
+        "https://www.govinfo.gov/content/pkg/CFR-1999-title22-vol2/html/CFR-1999-title22-vol2.htm",
+        "https://data.berkeleyearth.org/station-list/station/43648",
+        "https://studylib.net/doc/10933067/",
+        "https://statutes.laws.com/2027/minnesota/500-515-b/",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/701788?af=R&mobileUi=0",
+        "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=kfMOsAnh63QV%2Bv720OaVK%2Ffu%2FaUkOlqvkZ5UgI3S14K5SIWGcVtt3otcfEg2ixu%2FF1ThtvPjOIVgby9j1sRFicEEXBdaYGmZFA3GdWA6oBE%3D"
+      ]
+    },
+    {
+      "q": "\"514.90\" \"156.20\" Medicare Part B 1994 late enrollment any site appeal court recalculated surcharge",
+      "batch": "individual-7.2",
+      "returned_top_urls": [
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2025/supplement25.pdf#page=189",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2000/supp00.pdf#page=227",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2014/supplement14.pdf#page=306",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2002/supp02.pdf#page=237",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2019/supplement19.pdf#page=259",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2001/supp01.pdf#page=234",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2006/5f.html",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2003/5f.html",
+        "https://www.ssa.gov/policy/docs/statcomps/supplement/2012/5f.html",
+        "https://www.calculateme.com/length/meters/to-feet/156"
+      ]
+    },
+    {
+      "q": "\"10138\" \"1973\" \"NL 00711.200\" \"incorrect\" OR \"error\" OR \"appeal\" SSA Medicare letter July August",
+      "batch": "individual-7.3",
+      "returned_top_urls": []
+    },
+    {
+      "q": "site:gao.gov OR site:oig.ssa.gov OR site:oig.hhs.gov OR site:oversight.gov \"premium\" \"514.90\" 1994 Medicare late enrollment",
+      "batch": "individual-7.4",
+      "returned_top_urls": []
+    }
+  ],
+  "batched_returned_urls": {
+    "combined-1": [
+      "https://www.ssa.gov/history/reports/trust/1974/1974sup.pdf#page=8",
+      "https://www.cms.gov/research-statistics-data-and-systems/statistics-trends-and-reports/reportstrustfunds/downloads/tr1996smi.pdf#page=26",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e7/Annual_report_of_the_Board_of_Trustees_of_the_Federal_Supplementary_Medical_Insurance_Trust_Fund_-_communication_from_the_Board_of_Trustees%2C_Federal_Supplementary_Medical_Trust_Fund_%28IA_annualreportofbo19unit_2%29.pdf#page=26",
+      "https://www.ssa.gov/history/reports/trust/1980/1980sup.pdf#page=10",
+      "https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/ReportsTrustFunds/Downloads/TR1996SMI.pdf#page=26",
+      "https://upload.wikimedia.org/wikipedia/commons/4/4e/Annual_report_of_the_Board_of_Trustees_of_the_Federal_Supplementary_Medical_Insurance_Trust_Fund_-_communication_from_the_Board_of_Trustees%2C_Federal_Supplementary_Medical_Trust_Fund_%28IA_annualreportofbo19unit%29.pdf#page=42",
+      "https://secure.ssa.gov/poms.nsf/lnx/0601001014",
+      "https://www.scribd.com/document/35418998/2010-Medicare-Trustees-Report",
+      "https://www.ssa.gov/policy/docs/statcomps/supplement/2004/2b-2c.html",
+      "https://publications.gc.ca/site/eng/weeklyAcquisitionList/list/2017/17-20/20170515-20170519.html?wbdisable=true",
+      "https://fraser.stlouisfed.org/title/annual-report-secretary-treasury-state-finances-194/annual-report-secretary-treasury-state-finances-fiscal-year-ended-june-30-1974-5615/fulltext",
+      "https://hansard.parliament.uk/commons/1974-11-13/debates/aa29e193-c794-43ad-a745-1d167240ae4b/CommonsChamber",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4193484/",
+      "https://pacificislandsmonthly.com/issues/1973-09-01-nla.obj-337039292.html",
+      "https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/september-1973-21466/fulltext",
+      "https://www.scribd.com/document/735483726/service-guide-cn-north"
+    ],
+    "combined-2": [
+      "https://www.govinfo.gov/content/pkg/CPRT-95HPRT34720O/pdf/CPRT-95HPRT34720O.pdf#page=28",
+      "https://secure.ssa.gov/apps10/poms.NSF/lnx/0900711200",
+      "https://www.govinfo.gov/content/pkg/SERIALSET-13875_00_00-024-0194-0000/pdf/SERIALSET-13875_00_00-024-0194-0000.pdf#page=20",
+      "https://www.govinfo.gov/content/pkg/GPO-CPRT-106WPRT61710/html/GPO-CPRT-106WPRT61710-2-2.htm",
+      "https://www.govinfo.gov/content/pkg/GPO-CRECB-1906-pt6-v40/pdf/GPO-CRECB-1906-pt6-v40-9-2.pdf#page=64",
+      "https://www.govinfo.gov/content/pkg/FR-1974-08-01/pdf/FR-1974-08-01.pdf#page=7",
+      "https://www.govinfo.gov/content/pkg/FR-1975-08-01/pdf/FR-1975-08-01.pdf#page=11",
+      "https://www.govinfo.gov/content/pkg/GPO-CRECB-1974-pt25/pdf/GPO-CRECB-1974-pt25-1-1.pdf#page=65",
+      "https://www.gao.gov/products/b-186802",
+      "https://www.gao.gov/products/gao-08-816r",
+      "https://www.gao.gov/assets/a278319.html",
+      "https://www.gao.gov/products/fgmsd-80-8",
+      "https://www.gao.gov/products/b-335684",
+      "https://www.gao.gov/assets/a94349.html",
+      "https://www.gao.gov/assets/a299564.html",
+      "https://files.gao.gov/reports/GAO-26-108041/index.html"
+    ]
+  },
+  "search_started_at_utc_by": "2026-12-10T02:23:51+00:00",
+  "search_review_completed_at_utc": "2026-12-10T02:30:27.263959+00:00",
+  "civil_date": "2026-12-09",
+  "timezone": "America/New_York",
+  "scope": "Indexed public agency, legislative, audit and government-record sources addressing two specific observed SSA source discrepancies. Unrestricted discovery queries were also screened for references leading to primary reports. Each query ran on the local civil date above within the recorded UTC review interval; timestamps were not independently recorded per query.",
+  "targets": [
+    {
+      "target": "SSA POMS HI 01001.014 Exhibit A, 1994, 280% row",
+      "observed_cents": 51490,
+      "base_cents": 4110,
+      "comparison_cents": 15620,
+      "comparison_method": "ordinary rounded base times 3.8, before any historical or individual exception",
+      "specific_preexisting_report_identified": false
+    },
+    {
+      "target": "SSA POMS NL 00711.200 ¶10138, July 1971–June 1972 and July–August 1973",
+      "discrepant_months": 14,
+      "specific_preexisting_report_identified": false,
+      "contemporaneous_reporting_of_underlying_rates": true
+    }
+  ],
+  "relevant_primary_sources": [
+    {
+      "id": "premium-ssa-post89",
+      "url": "https://secure.ssa.gov/poms.nsf/lnx/0601001014",
+      "sha256": "b1ab64d4bd019e903941ab513372d838fd1bfab36d1e35e8a54c060fc2be4364",
+      "classification": "target operational table",
+      "pinpoint": "HI 01001.014 exhibits A–G. 1998/2000 starred cells have one-year applicability. 2027–28 columns blank."
+    },
+    {
+      "id": "premium-ssa-letter",
+      "url": "https://secure.ssa.gov/poms.nsf/lnx/0900711200",
+      "sha256": "53aeee2297fb8c61ec001bc936f15c0b077af5155098ab0ca38bb90dc08829b0",
+      "classification": "target notice paragraph",
+      "pinpoint": "NL 00711.200, paragraph 10138, seven published historic premium ranges. Basic (11-81) is a section-level label."
+    },
+    {
+      "id": "premium-ssa-pre89",
+      "url": "https://secure.ssa.gov/poms.nsf/lnx/0601001012",
+      "sha256": "9880a595a959bf1fe3d345dd7409102d47053d60aa14527f2813b9895d472b84",
+      "classification": "independent agency rate exhibit, no specific allegation located",
+      "pinpoint": "HI 01001.012 B.1–7. The 160% cell starts July 1983 and the starred 1984–88 cells start in July."
+    },
+    {
+      "id": "premium-fr-1994",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1994-05-25/html/94-12461.htm",
+      "sha256": "d81b19e949af62ef60a87f02bb56ddb5e9b56e63112df35b66e78ccaa7f34578",
+      "classification": "1994 legislated base confirmation, no specific allegation located",
+      "pinpoint": "42 CFR 408.20(b)(3) and publication explanation. Revises CFR to record the fixed 1991–1995 premiums."
+    },
+    {
+      "id": "premium-fr-1974-3933",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1974-01-31/pdf/FR-1974-01-31.pdf",
+      "sha256": "c712ee41ce23df811b7c56dcc5e7ea25f6cc99979bb1e8ddd8c6878dd337003d",
+      "classification": "contemporaneous official restatement of early rates, including July 1971 increase",
+      "pinpoint": "Federal Register printed p.3933, PDF p.15, 20 CFR 405.902(a)(1). Table in text gives $5.30 from July 1970 through June 1971, $5.60 from July 1971 through June 1972 and $5.80 from July 1972 through June 1973. The preamble explicitly describes retrospective premium dates."
+    },
+    {
+      "id": "premium-trustees-1974",
+      "url": "https://www.cms.gov/research-statistics-data-and-systems/statistics-trends-and-reports/reportstrustfunds/downloads/tr1974smi.zip",
+      "sha256": "dd84df924d077155e17a1c780ebd2ab366417e77ff93c0cfdf5e5c12e78e3096",
+      "classification": "contemporaneous report of the 1973 rate freeze",
+      "pinpoint": "SMI1974_Scanned.pdf, printed p.3 / PDF p.10, table 1, fiscal-year rows and note 1. Shows $5.60 for FY1972 and, under Phase III stabilization, $5.80 in July 1973, $6.10 in August, $6.30 from September. Reconstructed companion PDF p.11. SSA split scan is paginated differently (PDF p.8)."
+    },
+    {
+      "id": "premium-trustees-1989",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-13937_00_00-008-0057-0000/pdf/SERIALSET-13937_00_00-008-0057-0000.pdf",
+      "sha256": "3084d84a69c080fa6445286ed5afb282f0883679a0eb9563b0bd6ec509e1968b",
+      "classification": "later historical rate record",
+      "pinpoint": "Table 1, printed p.15, July 1966–1989 and footnotes. July and August 1973 exceptions. Common basic and catastrophic premium components."
+    },
+    {
+      "id": "premium-trustees-2000",
+      "url": "https://www.cms.gov/research-statistics-data-and-systems/statistics-trends-and-reports/reportstrustfunds/downloads/tr2000smi.pdf",
+      "sha256": "5aeb04214fff83174843dd71c0a51f9e695fa616fb1e3fdb820a5e9fdda83762",
+      "classification": "later historical rate record",
+      "pinpoint": "Table II.B1, pp.21–22. Includes monthly periods from July 1966 through 2000 and notes to 1973 and 1989."
+    },
+    {
+      "id": "ssa-oig-a-07-16-50135",
+      "url": "https://www.oversight.gov/sites/default/files/documents/reports/2017-07/A-07-16-50135.pdf",
+      "agency_landing_page": "https://oig.ssa.gov/audit-reports/2016-09-26-audits-and-investigations-audit-reports-A-07-16-50135/",
+      "report_date": "2016-09",
+      "title": "Accuracy of the Social Security Administration’s Manual Billing Process to Collect Medicare Premiums",
+      "sha256": "9a29a89c9515c398f02bc67f7862561b98460d9ce9839386cdfa5d83e75d8725",
+      "download_completed_at_utc": "2026-12-10T02:26:09.757304+00:00",
+      "pinpoint": "Printed pp. 2–4, summary and findings. Population where the monthly benefit was lower than the monthly Medicare premium.",
+      "classification": "Related premium billing error report, mechanism different or unlinked",
+      "finding": "120 of 250 reviewed beneficiaries had a premium calculation error. The report describes errors in benefit amounts withheld, premiums owed, system inputs and updates. The inspected text does not identify either POMS paragraph, the 1994 280% cell or the 1971–73 template as a cause.",
+      "inspected_native_full_text": true
+    }
+  ],
+  "limits": [
+    "A negative indexed search neither establishes novelty nor identifies the first edition containing the text. Amount strings can recur in unrelated years and programs.",
+    "Prior reports may be unindexed or unpublished, stored as images, use different terminology, or exist in SSA internal change-control records, litigation files, private reviews or individual notices. The scope does not include such inaccessible records.",
+    "A report explaining Phase III rate changes, a regulation restating past rates, or an audit documenting other billing failures does not establish earlier reporting of these two discrepancies.",
+    "No beneficiary notice, remittance, incident-to-individual linkage or benefit adjustment was provided. A historical or individual late-enrollment assessment, including whether the 280% row can apply in 1994, remains unresolved.",
+    "Some discovery results and the SSA split scan were viewed through a public search index. Artifact hashes below refer only to fully retrieved originals. Two time-limited, incomplete large downloads were excluded. CMS provides a complete original 1974 scan and a later reconstructed PDF, and the scan was visually inspected.",
+    "A related 1974 trustees recommendation about a drafting error and an inadvertent FY1976 premium freeze concerns a different year and provision. It does not report the July/August 1973 notice discrepancy."
+  ]
+}

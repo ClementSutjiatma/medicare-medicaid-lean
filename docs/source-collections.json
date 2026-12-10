@@ -1,0 +1,612 @@
+[
+  {
+    "id": "govinfo-ssa-18",
+    "url": "https://www.govinfo.gov/bulkdata/COMPS/COMPS-8768.xml",
+    "sha256": "e6b7e4a40579c4a7813c99a6ab5df25dc36878b80fc76139e6275ae25ef65b64",
+    "edition": "Social Security Act, Title XVIII, GovInfo USLM XML, COMPS-8768",
+    "issuer": "GovInfo / Office of the Legislative Counsel",
+    "role": "statutory source collection",
+    "pinpoint": "USLM title and its identified sections and subdivisions.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  },
+  {
+    "id": "govinfo-ssa-19",
+    "url": "https://www.govinfo.gov/bulkdata/COMPS/COMPS-8765.xml",
+    "sha256": "b378c42b9e79255a14f862fefd000ab845c96c21decc3aa4929bc1bb1eb70dde",
+    "edition": "Social Security Act, Title XIX, GovInfo USLM XML, COMPS-8765",
+    "issuer": "GovInfo / Office of the Legislative Counsel",
+    "role": "statutory source collection",
+    "pinpoint": "USLM title and its identified sections and subdivisions.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  },
+  {
+    "id": "govinfo-cfr42-2025-vol2",
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-42/CFR-2025-title42-vol2.xml",
+    "sha256": "6e343d2b0fbb7812c6d137f22b152b47cc03eab30073af25e991ac6370de7185",
+    "edition": "2025 annual Title 42 CFR, volume 2, revised October 1",
+    "issuer": "GovInfo / Office of the Federal Register",
+    "role": "regulatory source collection",
+    "pinpoint": "Annual edition, all section elements in published parts 400 through 456.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  },
+  {
+    "id": "govinfo-cfr42-2025-vol3",
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-42/CFR-2025-title42-vol3.xml",
+    "sha256": "f0877672a118a0ded243228a332c5e6ea435017fd3e183ebb43a0625dca541fc",
+    "edition": "2025 annual Title 42 CFR, volume 3, revised October 1",
+    "issuer": "GovInfo / Office of the Federal Register",
+    "role": "regulatory source collection",
+    "pinpoint": "Annual edition, all section elements in published parts 400 through 456.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  },
+  {
+    "id": "govinfo-cfr42-2025-vol4",
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-42/CFR-2025-title42-vol4.xml",
+    "sha256": "4cf41a8e31c0078dd51b6cbbad7ebb23adbc7ccb3adda4f3c2ad8e234837340e",
+    "edition": "2025 annual Title 42 CFR, volume 4, revised October 1",
+    "issuer": "GovInfo / Office of the Federal Register",
+    "role": "regulatory source collection",
+    "pinpoint": "Annual edition, all section elements in published parts 400 through 456.",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The reviewer retrieved and verified the SHA-256 of this release from the named official endpoint on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official server exposed these exact bytes during inspection. The dated compilation label alone does not establish first public access."
+    }
+  },
+  {
+    "id": "olrc-usc42-119-118",
+    "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/118/xml_usc42@119-118.zip",
+    "sha256": "3b34b46f068d0311d077ae2260d2440196e9c701bc6a8d05d75017f12add1268",
+    "edition": "U.S. Code, Title 42, OLRC release current through Public Law 119-118 (September 30, 2026)",
+    "issuer": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "role": "U.S. Code source credits and editorial amendment history",
+    "pinpoint": "Chapter 7, subchapters XVIII and XIX, direct code sections, source credits, amendment paragraphs, effective-date and prospective-amendment notes.",
+    "archive_member": "usc42.xml",
+    "current_through_public_law": "119-118",
+    "current_through_date": "2026-09-30",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+    }
+  },
+  {
+    "id": "olrc-usc42-119-154",
+    "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc42@119-154.zip",
+    "sha256": "0727cf35d5ef5f6520b1c15f3bdb70c9feb9b17eb12f37b36be67c566948423f",
+    "edition": "U.S. Code, Title 42, OLRC release current through Public Law 119-154 (December 2, 2026)",
+    "issuer": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "role": "U.S. Code source credits and editorial amendment history",
+    "pinpoint": "Chapter 7, subchapters XVIII and XIX, direct code sections, source credits, amendment paragraphs, effective-date and prospective-amendment notes.",
+    "archive_member": "usc42.xml",
+    "current_through_public_law": "119-154",
+    "current_through_date": "2026-12-02",
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+    },
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+    }
+  },
+  {
+    "id": "loc-usc1970-sup5-title42-front",
+    "edition": "1970 U.S. Code, Supplement V, volume III title page",
+    "url": "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1970-02800/uscode1970-028000001/uscode1970-028000001.pdf",
+    "sha256": "3e56576b4814a1137d7ccc180f1db1795674f929d41d5aa72234d49eccad92ae",
+    "issuer": "Office of the Law Revision Counsel / Library of Congress",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Volume III includes Title 42 and identifies the supplement’s January 21, 1971–January 18, 1976 coverage. Imprint year 1976.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "edition_current_through": "1976-01-18",
+    "printed_or_enactment_year": 1976
+  },
+  {
+    "id": "loc-usc1970-sup5-title42-ch7",
+    "edition": "1970 U.S. Code, Supplement V, Title 42, chapter 7",
+    "url": "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1970-02804/uscode1970-028042007/uscode1970-028042007.pdf",
+    "sha256": "4257a9f0d6ba262d2a7d71442eeb81aaef29cfa6c5bf1c4918273ca485f2643a",
+    "issuer": "Office of the Law Revision Counsel / Library of Congress",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Printed page 3377 (PDF page 134), §1395i-1, References in Text. The printed image shows 49 Stat. 967 for the August 29, 1935 chapter 812 Act.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "edition_current_through": "1976-01-18",
+    "printed_or_enactment_year": 1976
+  },
+  {
+    "id": "loc-usc1976-title-front",
+    "edition": "1976 U.S. Code, main edition title page",
+    "url": "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1976-00100/uscode1976-001000001/uscode1976-001000001.pdf",
+    "sha256": "0ccab608e18f7390b19363da173e2f62f05019bdaf30d433fd4e93b13ea5b121",
+    "issuer": "Office of the Law Revision Counsel / Library of Congress",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "The title page states laws in force January 3, 1977. Government Printing Office imprint year 1977.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "edition_current_through": "1977-01-03",
+    "printed_or_enactment_year": 1977
+  },
+  {
+    "id": "loc-usc1976-title42-ch7",
+    "edition": "1976 U.S. Code, Title 42, chapter 7",
+    "url": "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1976-01004/uscode1976-010042007/uscode1976-010042007.pdf",
+    "sha256": "8b913b9c3de6880ddeb947f17e10cd3babd3b7a9d9638c9391695f19eb226e92",
+    "issuer": "Office of the Law Revision Counsel / Library of Congress",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Printed page 793 (PDF page 363), §1395i-1, References in Text. The printed image gives 49 Stat. 867 for the same dated chapter.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "edition_current_through": "1977-01-03",
+    "printed_or_enactment_year": 1977
+  },
+  {
+    "id": "govinfo-usc1998-1395i1",
+    "edition": "1994 U.S. Code and Supplement IV, 1998 annual compilation, §1395i-1",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-1998-title42/pdf/USCODE-1998-title42-chap7-subchapXVIII-partA-sec1395i-1.pdf",
+    "sha256": "abe317d63352df3877e2d0c5ea5ff30833b61974c0cbeaa3d9d6643397714b46",
+    "issuer": "Office of the Law Revision Counsel / GovInfo",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Printed page 1760 (PDF page 2), §1395i-1 References in Text gives 49 Stat. 867.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    }
+  },
+  {
+    "id": "govinfo-usc2000-1395i1",
+    "edition": "2000 U.S. Code, 42 USC §1395i-1, Authorization of appropriations",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-2000-title42/pdf/USCODE-2000-title42-chap7-subchapXVIII-partA-sec1395i-1.pdf",
+    "sha256": "11022e8d142aa83375d93d59ff9d8ed18604c9f02cb752815ea6ab4fd209ad95",
+    "issuer": "Office of the Law Revision Counsel / GovInfo",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "Printed page 1914 (PDF page 2), §1395i-1 References in Text gives 49 Stat. 867.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    }
+  },
+  {
+    "id": "govinfo-stat49-p867-image",
+    "edition": "Statutes at Large, volume 49, printed page 867",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg867-3.pdf",
+    "sha256": "de9be2762c085ab1575ee48e4afe411b6a5b42e64ffc644233a9c19cd5ab607a",
+    "issuer": "GovInfo / U.S. Government Publishing Office",
+    "role": "historical primary-source citation comparison",
+    "pinpoint": "First page of STATUTE-49-Pg867-3. The running head places printed page 867 at August 26, 1935, chapters 693–695, including postal legislation.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "The official repository served these exact checked bytes by this date. The edition or printing year does not identify the first day of public access."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "The project retrieved and verified the original file from its named public source on this date."
+    },
+    "printed_or_enactment_year": 1935
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-01",
+    "sha256": "5876a6405f7b3bcd342a2e18f68a841bdb9789a50ac06f75028459388a1392b7",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-01-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-01",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-02",
+    "sha256": "68ef502220b6485c7a5d639b672b09dab5c72207541a3054fa155cc864db15bf",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-02-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-02",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-03",
+    "sha256": "f5ccf7312460077ff3c881533f5a5d9ff7034f597e670a6d2dafcc4daa2011ee",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-03-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-03",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 151.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-04",
+    "sha256": "bd6e15125a42b72bacb66e6878f05c146047a4d29456a6bafe8ab26000ffcdbe",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-04-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-04",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-05",
+    "sha256": "74913ad312649a0d4db255da1b5d4db1b07a9fc1f30bd8f71f1a46707d492178",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-05-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-05",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-06",
+    "sha256": "4f91e3d087d00abc4fc48703100011720461b45a435e45ded29a7f5aea7d4283",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-06-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-06",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-07",
+    "sha256": "51781c19f222a10613ad1615637387f49b0cf7aeaabfaefc9586fe00b3156ee3",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-07-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-07",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-08",
+    "sha256": "adac01a3e4594b3ee125e147c3598b21fb64c33d5fc2f6480b0f80639e39de36",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-08-TMPPM_0.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-08",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-09",
+    "sha256": "b359db3cbdbd0e6d4678eba45e72bea67d55b7fa0ddc500e47e15b89a6c17170",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-09-TMPPM_0.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-09",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-10",
+    "sha256": "a021b81cbe174e284bef442e0747702cca01bd4331dc36ea589de7df20626523",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-10-TMPPM_0.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-10",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-11",
+    "sha256": "ee8416b39a5026d6d3f4de3fa6d2d1c95f14de471f8378337a0d0ffd347ee59c",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-11-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-11",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-12",
+    "sha256": "547c0a0d732097ca12ae7c9ec636e9a008f0d8057c6d51e8cc883dd5b7dc0e6c",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-12-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-12",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-01-05",
+    "sha256": "c23fe7d2f48844602e31424b1724d04464a54d24f95fd8fce74075da2e2143cf",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1637384/m2/1/high_res_d/0105is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-01-05",
+    "pinpoint": "Weekly issue, 106 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-01-05",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-01-12",
+    "sha256": "80028be157a4c96aef2d4c351f36b1691b3301db9da1644e28785dd385988b9c",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1637385/m2/1/high_res_d/0112is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-01-12",
+    "pinpoint": "Weekly issue, 86 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-01-12",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-01-19",
+    "sha256": "f1e5e1f4f381d58fa9d1a6637dda8be0292df18bba8106951f9235f519c74f88",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1637386/m2/1/high_res_d/0119is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-01-19",
+    "pinpoint": "Weekly issue, 112 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-01-19",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-01-26",
+    "sha256": "66f388c3ade31f60f313ffda882cca45c5e7c6947e4d55bfdffe3113b291be4c",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1645760/m2/1/high_res_d/0126is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-01-26",
+    "pinpoint": "Weekly issue, 152 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-01-26",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-02-02",
+    "sha256": "82828b3863af58ed4655ac89b06d1ef51f337cd734b95290836aaeed5fc76f1d",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1645761/m2/1/high_res_d/0202is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-02-02",
+    "pinpoint": "Weekly issue, 152 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-02-02",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-02-09",
+    "sha256": "6bd8791809890371ac615b3960b7d3c0d70f9967f3e47942cc4a687da45ce47f",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1657758/m2/1/high_res_d/0209is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-02-09",
+    "pinpoint": "Weekly issue, 208 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-02-09",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-02-16",
+    "sha256": "7d5e210706e950d0d7356114e57abfbd938a414b4de732b1bb0522091993ef93",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1657764/m2/1/high_res_d/0216is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-02-16",
+    "pinpoint": "Weekly issue, 130 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-02-16",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-02-23",
+    "sha256": "c092256a6223ad45fcea5cdfe47a3bd93c415af4e25b63c68b64a95cda988af9",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1657769/m2/1/high_res_d/0223is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-02-23",
+    "pinpoint": "Weekly issue, 228 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-02-23",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-03-01",
+    "sha256": "70b9d0189c242687909de6a5fc8de272b39a814cc9ae119dda0dcac81675e593",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1680812/m2/1/high_res_d/0301is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-03-01",
+    "pinpoint": "Weekly issue, 192 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-03-01",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  }
+]

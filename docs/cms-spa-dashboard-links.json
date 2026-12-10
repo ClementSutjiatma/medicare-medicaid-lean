@@ -1,0 +1,291 @@
+{
+  "reviewer_access_observed": "2026-12-09",
+  "public_access_observed_by": "2026-12-09",
+  "first_mislink_date": null,
+  "index_sha256": "a30a894b11f6e591d04c941cc906d4989245d86a64abcdb8d461c25e0ebc7fdd",
+  "filters": "Case-insensitive 1915c followed by non-space characters and json in linked_documents. All 16,808 index rows scanned. Every selected listing and payload was independently retrieved by URL. Only the exact target is characterized.",
+  "rows": [
+    {
+      "node": "109666",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-29/109666",
+      "listing_sha256": "6fb7d97163652a6345c381d82f9734f7089144366f1496ff4ee4f2b45d6267f5",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: SC-21-0002",
+      "jurisdiction": "South Carolina",
+      "target_url": "https://www.medicaid.gov/media/file/1915crenewpercapprovestate081620210.json",
+      "target_sha256": "9129480cbdf9110e2ab5bde99379cf3d29aee29cedc3e93d0c4dc72b4d69894a",
+      "target_bytes": 171,
+      "field_sets": [
+        "Appr,Perc,Year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109556",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-25/109556",
+      "listing_sha256": "bb18aed29a05477c5ab0ee6bcc54002c96587b85016a145ba048b13f98911911",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: NH-21-0013",
+      "jurisdiction": "New Hampshire",
+      "target_url": "https://www.medicaid.gov/media/file/1915crenewpercapprove2021-07-02.json-3",
+      "target_sha256": "a06d1c88c87b7f340588094852104d9ad62afa13acf723bc5be15648f5f37199",
+      "target_bytes": 181,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109571",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-25/109571",
+      "listing_sha256": "949b24b909aabfb6fc55f1b89373d21ba491c10644bad335313f9a79eaab3c05",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: NH-21-0015",
+      "jurisdiction": "New Hampshire",
+      "target_url": "https://www.medicaid.gov/media/file/1915camendpercapprove2021-07-02.json-4",
+      "target_sha256": "9f9bfbb7d5ebde5c2a77426ec0144d4ad5c4bca83f9c4695dbcdf0577174b750",
+      "target_bytes": 187,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109581",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-25/109581",
+      "listing_sha256": "2a930c6bdfa29b3d731bbb54b2f38881983b6740c7d95774ff7f93e163dd4f97",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: NH-21-0010",
+      "jurisdiction": "New Hampshire",
+      "target_url": "https://www.medicaid.gov/media/file/1915crenewpercapprove2021-07-02.json-4",
+      "target_sha256": "a06d1c88c87b7f340588094852104d9ad62afa13acf723bc5be15648f5f37199",
+      "target_bytes": 181,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109616",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-28/109616",
+      "listing_sha256": "be76ed4a48caa1e160018bc5695d3b334449256ebc138760209c7d499d058560",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: NH-21-0018",
+      "jurisdiction": "New Hampshire",
+      "target_url": "https://www.medicaid.gov/media/file/1915camenddaysrai.json",
+      "target_sha256": "73597667868c908a0aad70a0afd358083f0dcf32072b324d55a661a2d2776d24",
+      "target_bytes": 336,
+      "field_sets": [
+        "appr,date,index,value,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "110161",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-07-22/110161",
+      "listing_sha256": "25f3ed88a94050a8f26c7db19e12639dbed941b8e2bbd7cdde05baf5aed60f78",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: MN-20-0016",
+      "jurisdiction": "Minnesota",
+      "target_url": "https://www.medicaid.gov/media/file/1915camendpercapprove2021-07-02.json-2",
+      "target_sha256": "9f9bfbb7d5ebde5c2a77426ec0144d4ad5c4bca83f9c4695dbcdf0577174b750",
+      "target_bytes": 187,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109521",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-24/109521",
+      "listing_sha256": "8e947cfc73aebc65150618ca7321c7702e2db411f0ade957b437294bba5ac53e",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: VT-21-0002",
+      "jurisdiction": "Vermont",
+      "target_url": "https://www.medicaid.gov/media/file/1915crenewpercapprove2021-07-02.json-2",
+      "target_sha256": "b29c267dabd5df24e609374a4e4bc493af9f560ef5b2fc3505a7f08d30c0bad9",
+      "target_bytes": 171,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109526",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-24/109526",
+      "listing_sha256": "5cf446e5adbad62266498b830e03f27057df2906441c3749a92d8ab839c73b48",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: MN-20-00016",
+      "jurisdiction": "Minnesota",
+      "target_url": "https://www.medicaid.gov/media/file/1915camendpercapprove2021-07-02.json-2",
+      "target_sha256": "9f9bfbb7d5ebde5c2a77426ec0144d4ad5c4bca83f9c4695dbcdf0577174b750",
+      "target_bytes": 187,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109371",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-23/109371",
+      "listing_sha256": "90a2bbb9d203b1f9b168ff3479db96c8409fb1b8b0ff8b08c5d97029fc2fec2d",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: UT-20-0013",
+      "jurisdiction": "Utah",
+      "target_url": "https://www.medicaid.gov/media/file/1915camendpercapprove.json",
+      "target_sha256": "07ed2b9a7e347f24e22c1304f2f54733b05b2b8825f11245438b89939b190ccb",
+      "target_bytes": 187,
+      "field_sets": [
+        "Appr,Perc,Year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109421",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-24/109421",
+      "listing_sha256": "d8c9f1c6207de835e2b7d1b9f133456ec5b9790a5b1cf8d03373500be9c92d70",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: ME-21-0002",
+      "jurisdiction": "Maine",
+      "target_url": "https://www.medicaid.gov/media/file/1915crenewdaysapprove2021-07-02.json-0",
+      "target_sha256": "dc1b71ead939ff10da095db65c3cd922ae1547f6778f77f8dd188e26e0e87654",
+      "target_bytes": 338,
+      "field_sets": [
+        "appr,date,index,value,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109441",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-24/109441",
+      "listing_sha256": "0ae8ac233992850838222b2ce6717df382ca91c057e6176ef525a4ca659c9cb5",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: NH-21-0007",
+      "jurisdiction": "New Hampshire",
+      "target_url": "https://www.medicaid.gov/media/file/1915crenewdaysapprove2021-07-02.json-1",
+      "target_sha256": "dc1b71ead939ff10da095db65c3cd922ae1547f6778f77f8dd188e26e0e87654",
+      "target_bytes": 338,
+      "field_sets": [
+        "appr,date,index,value,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109446",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-24/109446",
+      "listing_sha256": "ba169ec8b4dafa19c3a074f5602f827460d8aa5269927b7f56cbdcd20e93d156",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: NH-21-0008",
+      "jurisdiction": "New Hampshire",
+      "target_url": "https://www.medicaid.gov/media/file/1915camendpercapprove2021-07-02.json",
+      "target_sha256": "9f9bfbb7d5ebde5c2a77426ec0144d4ad5c4bca83f9c4695dbcdf0577174b750",
+      "target_bytes": 187,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109451",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-24/109451",
+      "listing_sha256": "f0369fbef2e8d39ba2c6622303c9b979ccd7f104fe4058d023dfc3383dda1276",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: NH-21-0009",
+      "jurisdiction": "New Hampshire",
+      "target_url": "https://www.medicaid.gov/media/file/1915crenewpercapprove2021-07-02.json",
+      "target_sha256": "b29c267dabd5df24e609374a4e4bc493af9f560ef5b2fc3505a7f08d30c0bad9",
+      "target_bytes": 171,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109496",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-24/109496",
+      "listing_sha256": "6db605d1f50f0b1b5d32579626b4700c463201897d73a15af5f238583eb582a6",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: LA-21-0004",
+      "jurisdiction": "Louisiana",
+      "target_url": "https://www.medicaid.gov/media/file/1915crenewpercapprove2021-07-02.json-1",
+      "target_sha256": "b29c267dabd5df24e609374a4e4bc493af9f560ef5b2fc3505a7f08d30c0bad9",
+      "target_bytes": 171,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109341",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-22/109341",
+      "listing_sha256": "9386a1900f824fe9a563534627d77725b8bfe891b623baef727d50150273a7ec",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: MA-21-0004",
+      "jurisdiction": "Massachusetts",
+      "target_url": "https://www.medicaid.gov/media/file/1915c-amend-perc-approve-07012021.json",
+      "target_sha256": "62276e910cc3d3fbd73356f8d89314826b396cb2b568effc136abba9e9bbabb5",
+      "target_bytes": 192,
+      "field_sets": [
+        "appr,value,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109376",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-23/109376",
+      "listing_sha256": "e9b2304de4bd69532fa9553e25a14d40dbbca21988a6a867c793b11aaed8efcc",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: AK-21-0003",
+      "jurisdiction": "Alaska",
+      "target_url": "https://www.medicaid.gov/media/file/1915c-amend-perc-approve-07012021.json-0",
+      "target_sha256": "07ed2b9a7e347f24e22c1304f2f54733b05b2b8825f11245438b89939b190ccb",
+      "target_bytes": 187,
+      "field_sets": [
+        "Appr,Perc,Year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109506",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-24/109506",
+      "listing_sha256": "34c71abf15b3d1ac392c40bd4653e226235974182d1c847abc4e10ce10be0aa4",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: NH-20-0005",
+      "jurisdiction": "New Hampshire",
+      "target_url": "https://www.medicaid.gov/media/file/1915camendpercapprove2021-07-02.json-1",
+      "target_sha256": "9f9bfbb7d5ebde5c2a77426ec0144d4ad5c4bca83f9c4695dbcdf0577174b750",
+      "target_bytes": 187,
+      "field_sets": [
+        "Appr,Perc,year"
+      ],
+      "row_count": 5
+    },
+    {
+      "node": "109406",
+      "listing_url": "https://www.medicaid.gov/medicaid-spa/2021-06-24/109406",
+      "listing_sha256": "5517e7864fa511fbcb34e5c217306670c325dc571e5711b375f7f78e5f7d02cc",
+      "linked_under_approval_heading": true,
+      "title": "Transmittal Number: NM-21-0001",
+      "jurisdiction": "New Mexico",
+      "target_url": "https://www.medicaid.gov/media/file/1915camenddaysapprove2021-07-02.json",
+      "target_sha256": "be45b426bf2db8892613605704c4d7f39811f21c24109af45cf2ca019f63b4a9",
+      "target_bytes": 342,
+      "field_sets": [
+        "appr,date,index,value,year"
+      ],
+      "row_count": 5
+    }
+  ],
+  "original_payloads": {
+    "9129480cbdf9110e2ab5bde99379cf3d29aee29cedc3e93d0c4dc72b4d69894a": "[{\"Year\":2016,\"Perc\":42,\"Appr\":43},{\"Year\":2017,\"Perc\":37,\"Appr\":81},{\"Year\":2018,\"Perc\":68,\"Appr\":53},{\"Year\":2019,\"Perc\":81,\"Appr\":52},{\"Year\":2020,\"Perc\":73,\"Appr\":29}]",
+    "a06d1c88c87b7f340588094852104d9ad62afa13acf723bc5be15648f5f37199": "[{\"year\":\"2016\",\"Perc\":42,\"Appr\":43},{\"year\":\"2017\",\"Perc\":37,\"Appr\":81},{\"year\":\"2018\",\"Perc\":68,\"Appr\":53},{\"year\":\"2019\",\"Perc\":81,\"Appr\":52},{\"year\":\"2020\",\"Perc\":73,\"Appr\":29}]",
+    "9f9bfbb7d5ebde5c2a77426ec0144d4ad5c4bca83f9c4695dbcdf0577174b750": "[{\"year\":\"2016\",\"Perc\":74,\"Appr\":150},{\"year\":\"2017\",\"Perc\":66,\"Appr\":195},{\"year\":\"2018\",\"Perc\":91,\"Appr\":211},{\"year\":\"2019\",\"Perc\":96,\"Appr\":199},{\"year\":\"2020*\",\"Perc\":99,\"Appr\":154}]",
+    "73597667868c908a0aad70a0afd358083f0dcf32072b324d55a661a2d2776d24": "[{\"index\":1,\"year\":\"2016\",\"value\":53,\"date\":\"2016-01-01\",\"appr\":39},{\"index\":2,\"year\":\"2017\",\"value\":105,\"date\":\"2017-01-01\",\"appr\":66},{\"index\":3,\"year\":\"2018\",\"value\":24,\"date\":\"2018-01-01\",\"appr\":19},{\"index\":4,\"year\":\"2019\",\"value\":83,\"date\":\"2019-01-01\",\"appr\":8},{\"index\":5,\"year\":\"2020*\",\"value\":28,\"date\":\"2020-01-01\",\"appr\":2}]",
+    "b29c267dabd5df24e609374a4e4bc493af9f560ef5b2fc3505a7f08d30c0bad9": "[{\"year\":2016,\"Perc\":42,\"Appr\":43},{\"year\":2017,\"Perc\":37,\"Appr\":81},{\"year\":2018,\"Perc\":68,\"Appr\":53},{\"year\":2019,\"Perc\":81,\"Appr\":52},{\"year\":2020,\"Perc\":73,\"Appr\":29}]",
+    "07ed2b9a7e347f24e22c1304f2f54733b05b2b8825f11245438b89939b190ccb": "[{\"Year\":\"2016\",\"Perc\":74,\"Appr\":150},{\"Year\":\"2017\",\"Perc\":66,\"Appr\":195},{\"Year\":\"2018\",\"Perc\":91,\"Appr\":211},{\"Year\":\"2019\",\"Perc\":96,\"Appr\":199},{\"Year\":\"2020*\",\"Perc\":99,\"Appr\":154}]",
+    "dc1b71ead939ff10da095db65c3cd922ae1547f6778f77f8dd188e26e0e87654": "[{\"index\":1,\"year\":\"2016\",\"value\":135,\"date\":\"2016-01-01\",\"appr\":43},{\"index\":2,\"year\":\"2017\",\"value\":181,\"date\":\"2017-01-01\",\"appr\":81},{\"index\":3,\"year\":\"2018\",\"value\":83,\"date\":\"2018-01-01\",\"appr\":53},{\"index\":4,\"year\":\"2019\",\"value\":79,\"date\":\"2019-01-01\",\"appr\":52},{\"index\":5,\"year\":\"2020\",\"value\":80,\"date\":\"2020-01-01\",\"appr\":29}]",
+    "62276e910cc3d3fbd73356f8d89314826b396cb2b568effc136abba9e9bbabb5": "[{\"year\":\"2016\",\"value\":74,\"appr\":150},{\"year\":\"2017\",\"value\":66,\"appr\":195},{\"year\":\"2018\",\"value\":91,\"appr\":211},{\"year\":\"2019\",\"value\":96,\"appr\":199},{\"year\":\"2020*\",\"value\":99,\"appr\":154}]",
+    "be45b426bf2db8892613605704c4d7f39811f21c24109af45cf2ca019f63b4a9": "[{\"index\":1,\"year\":\"2016\",\"value\":78,\"date\":\"2016-01-01\",\"appr\":150},{\"index\":2,\"year\":\"2017\",\"value\":69,\"date\":\"2017-01-01\",\"appr\":195},{\"index\":3,\"year\":\"2018\",\"value\":56,\"date\":\"2018-01-01\",\"appr\":211},{\"index\":4,\"year\":\"2019\",\"value\":49,\"date\":\"2019-01-01\",\"appr\":199},{\"index\":5,\"year\":\"2020*\",\"value\":63,\"date\":\"2020-01-01\",\"appr\":154}]"
+  },
+  "scope_note": "Each verified CMS File 1 link yielded a five-row aggregate JSON array. An incorrect link does not establish whether the amendment was approved, when a file was linked, whether a reviewer received an approved copy elsewhere, or that a claim was affected. The two Minnesota identifiers MN-20-0016 and MN-20-00016 point to the same file."
+}

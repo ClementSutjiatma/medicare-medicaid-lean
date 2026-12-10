@@ -1,0 +1,360 @@
+{
+  "sources": [
+    {
+      "id": "clfs-414507",
+      "sha256": "3fb94c81c1879142294b18e2f674c86f1fe1fb9d81bc69f7bebb06304aaf4119",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec414-507.pdf",
+      "edition": "42 CFR 414.507, 2025 annual edition",
+      "issuer": "CMS / GovInfo",
+      "role": "federal regulation",
+      "pinpoint": "National methodology for applicable CDLTs; excludes separately priced or special-payment cases.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      },
+      "window_note": "Reviewed service dates are specific to these provisions or the quarterly file. No common original legal effective date is inferred."
+    },
+    {
+      "id": "clfs-414507-2024",
+      "sha256": "21625c67d12907c8f2e613630a854005b2a47baf18c97db973897b0fa771307e",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol3/pdf/CFR-2024-title42-vol3-sec414-507.pdf",
+      "edition": "42 CFR 414.507, 2024 annual edition",
+      "issuer": "CMS / GovInfo",
+      "role": "federal regulation",
+      "pinpoint": "National methodology for applicable CDLTs.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      },
+      "window_note": "Reviewed service dates are specific to these provisions or the quarterly file. No common original legal effective date is inferred."
+    },
+    {
+      "id": "clfs-assigned-1395l-2024-25",
+      "edition": "42 U.S.C. \u00a7 1395l, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "42 USC 1395l(a)(1)(D)(i), (b)(3) and (8), (h)(7). Assigned clinical laboratory test amount, actual-charge cap, deductible exceptions and Pap payment minimum.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395l.pdf",
+      "sha256": "544c020cd855eb7067f8656d8f94ccc0e63125ef961d037e11f000ab3c5c11d9",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Selected assigned diagnostic lab payment and cost-sharing clauses. Each calendar-year payment rule and pricing file receives a separate dated check.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "clfs-2024-q3-national",
+      "sha256": "babc0d2aa31aa4677fc81691fd87f65fd4c7b01853b9f580c7a9dd99543a9e93",
+      "url": "https://www.cms.gov/files/zip/24clabq3.zip",
+      "edition": "CMS national CLFS CY2024 Q3",
+      "issuer": "CMS",
+      "role": "federal fee schedule",
+      "pinpoint": "Quarterly CSV, national N rows, HCPCS/modifier, effective date, positive rate.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-07-01",
+      "reviewed_until": "2024-10-01",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      },
+      "window_note": "Reviewed service dates are specific to these provisions or the quarterly file. No common original legal effective date is inferred."
+    },
+    {
+      "id": "clfs-2025-q2-national",
+      "sha256": "d64b505154aa9bdf2aec015cf8cd3f9c56f9ae3bdfdd631dd445ce26dff8a5e5",
+      "url": "https://www.cms.gov/files/zip/25clabq2.zip",
+      "edition": "CMS national CLFS CY2025 Q2",
+      "issuer": "CMS",
+      "role": "federal fee schedule",
+      "pinpoint": "Quarterly CSV, national N rows, HCPCS/modifier, effective date, positive rate.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-07-01",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      },
+      "window_note": "Reviewed service dates are specific to these provisions or the quarterly file. No common original legal effective date is inferred."
+    },
+    {
+      "id": "clfs-2025-q4-national",
+      "sha256": "5a17e6a714f303a97f9b7bd705d73d28bda17e2bc0b5e5ec3fb1bf73eeaf53e9",
+      "url": "https://www.cms.gov/files/zip/25clabq4.zip",
+      "edition": "CMS national CLFS CY2025 Q4",
+      "issuer": "CMS",
+      "role": "federal fee schedule",
+      "pinpoint": "Quarterly CSV, national N rows, HCPCS/modifier, effective date, positive rate.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      },
+      "window_note": "Reviewed service dates are specific to these provisions or the quarterly file. No common original legal effective date is inferred."
+    },
+    {
+      "id": "clfs-2024-q2-national",
+      "sha256": "8a80c9449dfaa3ff27b0721f8ff411828b35877e4f6c6bb76b30c264fdd77171",
+      "url": "https://www.cms.gov/files/zip/24CLABQ2.zip",
+      "edition": "CMS national CLFS 24CLABQ2",
+      "issuer": "CMS",
+      "role": "federal fee schedule",
+      "pinpoint": "CLFS 2024 Q2V1.csv, 2000 data rows. Positive national price, effective code/modifier, one unit.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-04-01",
+      "reviewed_until": "2024-07-01",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      },
+      "window_note": "Reviewed service dates are specific to these provisions or the quarterly file. No common original legal effective date is inferred.",
+      "publisher_download_page": "https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs/files/24clabq2",
+      "license_url": "https://www.cms.gov/apps/ama/license.asp?file=/files/zip/24CLABQ2.zip"
+    },
+    {
+      "id": "clfs-2025-q1-national",
+      "sha256": "03002de131d1cf0dce7334ef017335e6b47b1bdb550ee76e6eb6097af98b36b3",
+      "url": "https://www.cms.gov/files/zip/25clabq1.zip",
+      "edition": "CMS national CLFS 25CLABQ1",
+      "issuer": "CMS",
+      "role": "federal fee schedule",
+      "pinpoint": "CLFS 2025 Q1V1.csv, 2087 data rows. Positive national price, effective code/modifier, one unit.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-04-01",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      },
+      "window_note": "Reviewed service dates are specific to these provisions or the quarterly file. No common original legal effective date is inferred.",
+      "publisher_download_page": "https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs/files/25clabq1",
+      "license_url": "https://www.cms.gov/apps/ama/license.asp?file=/files/zip/25clabq1.zip"
+    },
+    {
+      "id": "clfs-2025-q3-national",
+      "sha256": "5a3a4dfbdc37aa29d47396f36b0da46eb20f4063ce2efed925b73dfe55625799",
+      "url": "https://www.cms.gov/files/zip/25clabq3v2.zip",
+      "edition": "CMS national CLFS 25CLABQ3V2",
+      "issuer": "CMS",
+      "role": "federal fee schedule",
+      "pinpoint": "CLFS 2025 Q3V2.csv, 2126 data rows. Positive national price, effective code/modifier, one unit.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      },
+      "window_note": "Reviewed service dates are specific to these provisions or the quarterly file. No common original legal effective date is inferred.",
+      "publisher_download_page": "https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs/files/25clabq3",
+      "license_url": "https://www.cms.gov/apps/ama/license.asp?file=/files/zip/25clabq3v2.zip"
+    },
+    {
+      "id": "clfs-special-cr13467-2024",
+      "edition": "Transmittal 12426, CR 13467, issued December 21, 2023",
+      "issuer": "CMS",
+      "role": "Annual CMS contractor payment guidance",
+      "pinpoint": "Attachment, Clinical Laboratory Fee Schedule Update to Fees and Pricing Information. Identifies 22 Pap minimum-payment codes, four specimen collection codes and two travel codes.",
+      "url": "https://www.cms.gov/files/document/r12426cp.pdf",
+      "sha256": "bfab89ab8c5c669d9a7b2c7644cf7db98f98b3b71e07091fea62a8fea9cfffe4",
+      "effective_from": "2024-01-01",
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "The transmittal specifies a January 1, 2024 service effective date and January 2, 2024 implementation date. This review covers its calendar-year instructions. The stop is a review boundary. The scope check sends these codes to separate review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved the exact PDF from the public CMS transmittal endpoint. The date printed on the instruction is the issue date. No earlier public access date for these bytes was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified the official transmittal and inspected the identified code groups and payment instructions."
+      }
+    },
+    {
+      "id": "clfs-special-cr13889-2025",
+      "edition": "Transmittal 12992, CR 13889, issued December 13, 2024",
+      "issuer": "CMS",
+      "role": "Annual CMS contractor payment guidance",
+      "pinpoint": "Attachment, Clinical Laboratory Fee Schedule Update to Fees and Pricing Information. Same categories, including the $18.19 Pap minimum for 2025.",
+      "url": "https://www.cms.gov/files/document/r12992cp.pdf",
+      "sha256": "9be530591f3c1dfdf5182fabfdc0f7670957562e5fa0352f44e3d89cf1ad5df6",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The transmittal specifies a January 1, 2025 service effective date and January 6, 2025 implementation date. This review covers its calendar-year instructions. The stop is a review boundary. The scope check sends these codes to separate review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved the exact PDF from the public CMS transmittal endpoint. The date printed on the instruction is the issue date. No earlier public access date for these bytes was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified the official transmittal and inspected the identified code groups and payment instructions."
+      }
+    },
+    {
+      "id": "clfs-special-iom16-2025",
+      "edition": "Transmittal 13078, CR 13947, issued February 21, 2025",
+      "issuer": "CMS",
+      "role": "CMS operational manual revision",
+      "pinpoint": "Medicare Claims Processing Manual, chapter 16, \u00a7\u00a760.1 and 60.2. Distinct specimen collection and travel rules, including who collects, setting, encounter and travel units.",
+      "url": "https://www.cms.gov/files/document/r13078cp.pdf",
+      "sha256": "11dbacc0c00b48ab50b34722717caa8db8128e8997ad0bd0c5037d46903bfd68",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The transmittal specifies a January 1, 2025 service effective date and March 25, 2025 implementation date. This review covers its calendar-year instructions. The stop is a review boundary. The scope check sends these codes to separate review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved the exact PDF from the public CMS transmittal endpoint. The date printed on the instruction is the issue date. No earlier public access date for these bytes was established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified the official transmittal and inspected the identified code groups and payment instructions."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-national-clfs",
+      "title": "National CLFS rate selected by service quarter and code",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.LaboratoryPricing.price",
+      "scope": "One covered assigned independent-laboratory diagnostic test priced on the national CLFS, ordinary one unit and no modifiers except the specifically documented QW classification. Excludes hospital packaging, tests priced separately, services with other payment rules, interest and sequestration. Missing periods and local L rows require review.",
+      "inputs": [
+        "fee_cents",
+        "charge_cents",
+        "standard_line"
+      ],
+      "requirements": [
+        {
+          "event": "service",
+          "source": "clfs-assigned-1395l-2024-25"
+        }
+      ],
+      "source_series": [
+        {
+          "event": "service",
+          "editions": [
+            "clfs-2024-q1-82306",
+            "cms-clfs-2024q4-g0328",
+            "clfs-2024-q3-national",
+            "clfs-2025-q2-national",
+            "clfs-2025-q4-national",
+            "clfs-2024-q2-national",
+            "clfs-2025-q1-national",
+            "clfs-2025-q3-national"
+          ],
+          "name": "fee_release"
+        },
+        {
+          "event": "service",
+          "editions": [
+            "clfs-414507-2024",
+            "clfs-414507"
+          ],
+          "name": "payment_regulation"
+        }
+      ],
+      "validation_sources": [
+        "clfs-special-cr13467-2024",
+        "clfs-special-cr13889-2025",
+        "clfs-special-iom16-2025"
+      ]
+    },
+    {
+      "id": "medicare-clfs-pap-minimum",
+      "title": "Medicare clinical laboratory Pap payment with annual minimum, 2024\u20132025",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.LaboratoryPricing.papPrice",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "scope": "One covered, assigned, separately payable technical laboratory Pap service in the 22-code list of the annual CMS instruction. Standard line confirms the correct service, units, coverage limits, enrollment and payment setting, correct fee locality, and absence of other payers or adjustments. Local fee and national limitation are independently established positive cents for this code, locality and date. The annual floor applies after comparing the two, the charge caps the resulting allowance, and gross Medicare pays the full allowance before downstream adjustments. An isolated national file row does not supply both inputs.",
+      "inputs": [
+        "code",
+        "local_fee_cents",
+        "national_limit_cents",
+        "charge_cents",
+        "standard_line"
+      ],
+      "requirements": [
+        {
+          "source": "clfs-assigned-1395l-2024-25",
+          "event": "service"
+        }
+      ],
+      "source_series": [
+        {
+          "name": "annual_pap_instruction",
+          "event": "service",
+          "editions": [
+            "clfs-special-cr13467-2024",
+            "clfs-special-cr13889-2025"
+          ]
+        }
+      ]
+    }
+  ]
+}

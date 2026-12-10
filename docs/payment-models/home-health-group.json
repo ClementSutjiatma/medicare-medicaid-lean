@@ -1,0 +1,211 @@
+{
+  "sources": [
+    {
+      "id": "hh-group-06025",
+      "edition": "CMS Home Health Grouper Software v06.0.25, January 2025",
+      "issuer": "CMS",
+      "role": "payment classification tables and implementation",
+      "pinpoint": "January package. Versions/06025/RT, Claim_Layout, batch and PC User Manual Table 6 and the posted TestDataV06025 vectors.",
+      "url": "https://www.cms.gov/files/zip/jan-2025-hh-pps-grouper-software-hh-pdgm-v06025-posted-11/04/2024.zip",
+      "sha256": "c8286504c74d9637fec2fa3df8e0c0ed9ff14ade544dd6d8f046a4488c05277e",
+      "effective_from": "2025-01-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The version is selected by claim From date. A finite project review interval on a rescinded text describes retrospective relevance and does not enact that text.",
+      "public_by": {
+        "date": "2024-11-04",
+        "evidence": "CMS lists this exact release and a posted date on its Home Health Grouper Software page."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded and checksum-verified the official edition."
+      }
+    },
+    {
+      "id": "hh-group-06125",
+      "edition": "CMS Home Health Grouper Software v06.1.25, October 2025",
+      "issuer": "CMS",
+      "role": "payment classification tables and implementation",
+      "pinpoint": "October package. Versions/06125/RT, Versions/Version_Range.txt, updated batch and PC User Manual Table 6 and TestDataV06125 vectors.",
+      "url": "https://www.cms.gov/files/zip/oct-2025-hh-pps-grouper-software-hh-pdgm-v06125-posted-8/15/2025.zip",
+      "sha256": "8f138611c737dadcd3d60a69676df6b0473bf864acc4b8eec2a91c7bb10e3b2e",
+      "effective_from": "2025-10-01",
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The version is selected by claim From date. A finite project review interval on a rescinded text describes retrospective relevance and does not enact that text.",
+      "public_by": {
+        "date": "2025-08-15",
+        "evidence": "CMS lists this exact release and a posted date on its Home Health Grouper Software page."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded and checksum-verified the official edition."
+      }
+    },
+    {
+      "id": "hh-group-cr13730",
+      "edition": "CMS R12793CP, CR 13730, January HH Grouper update",
+      "issuer": "CMS",
+      "role": "contractor instruction",
+      "pinpoint": "Policy and requirement 13730.1, type-of-bill 032x other than 32A/320, version 06.0.25 by claim From date.",
+      "url": "https://www.cms.gov/files/document/r12793cp.pdf",
+      "sha256": "3cb95f370b0cb677870c7b1efe19f56a75c6a7ae622ba3d69d52962e3b39eb98",
+      "effective_from": "2025-01-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The version is selected by claim From date. A finite project review interval on a rescinded text describes retrospective relevance and does not enact that text.",
+      "public_by": {
+        "date": "2024-08-15",
+        "evidence": "Dated CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded and checksum-verified the official edition."
+      }
+    },
+    {
+      "id": "hh-group-cr14067",
+      "edition": "CMS R13214CP, CR 14067, October HH Grouper update",
+      "issuer": "CMS",
+      "role": "contractor instruction",
+      "pinpoint": "Background confirms no April update was needed. Policy and requirement 14067.1 adopt v06.1.25 by October 1 From date.",
+      "url": "https://www.cms.gov/files/document/r13214cp.pdf",
+      "sha256": "07b86de73e2c8657b102d8f9174905936105db033c2331997a2a27cc118577a3",
+      "effective_from": "2025-10-01",
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The version is selected by claim From date. A finite project review interval on a rescinded text describes retrospective relevance and does not enact that text.",
+      "public_by": {
+        "date": "2025-05-09",
+        "evidence": "Dated CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded and checksum-verified the official edition."
+      }
+    },
+    {
+      "id": "hh-group-cr13892-original",
+      "edition": "CMS R12982CP, original transmittal, November 27, 2024",
+      "issuer": "CMS",
+      "role": "historical corroboration",
+      "pinpoint": "Historical proposed April implementation instruction. CMS subsequently rescinded this transmittal.",
+      "url": "https://www.cms.gov/files/document/r12982cp.pdf",
+      "sha256": "856041770dbcd2a3d6e3cac9ca0f2a971e6045b247948a194f5b1b695eb5f995",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The version is selected by claim From date. A finite project review interval on a rescinded text describes retrospective relevance and does not enact that text.",
+      "public_by": {
+        "date": "2024-11-27",
+        "evidence": "Dated CMS transmittal."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded and checksum-verified the official edition."
+      }
+    },
+    {
+      "id": "hh-group-cr13892-rescinded",
+      "edition": "CMS R12982CP, rescission notice",
+      "issuer": "CMS",
+      "role": "historical corroboration",
+      "pinpoint": "Notice explicitly rescinds CR 13892 without replacement. The printed November 27, 2024 date belongs to the original transmittal. The October CR independently confirms no April change.",
+      "url": "https://www.cms.gov/files/document/r12982cp.pdf-0",
+      "sha256": "8d7cbb5951ef8177d70adfa4ce36c99a844a7ea3513c7740c07333b234061b4d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The version is selected by claim From date. A finite project review interval on a rescinded text describes retrospective relevance and does not enact that text.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the public rescission PDF by this date. An earlier public date for this exact PDF is unverified."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer downloaded and checksum-verified the official edition."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-home-health-group-2025",
+      "title": "CY 2025 Medicare home health HIPPS classification from reconciled diagnosis and OASIS data",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HomeHealthGroup.assign",
+      "requirements": [
+        {
+          "source": "hh-ssa1895-2024",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-cfr484-2025",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-fr1803f-2025",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-iom104ch10",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-pdgm-weights-2025",
+          "event": "period_start"
+        }
+      ],
+      "source_series": [
+        {
+          "name": "grouper_edition",
+          "event": "period_start",
+          "editions": [
+            "hh-group-06025",
+            "hh-group-06125"
+          ]
+        },
+        {
+          "name": "contractor_instruction",
+          "event": "period_start",
+          "editions": [
+            "hh-group-cr13730",
+            "hh-group-cr14067"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "hh-group-cr13892-original",
+        "hh-group-cr13892-rescinded",
+        "hh-fr1803cn-2025"
+      ],
+      "lean_date_arguments": [
+        "period_start",
+        "period_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "edition",
+        "claim_record",
+        "assessment_record",
+        "timing_record",
+        "bill_type",
+        "timing",
+        "referral",
+        "risk",
+        "adls",
+        "pdx_profile",
+        "sdx_profiles",
+        "interaction_pairs"
+      ],
+      "scope": "Original Medicare HH PPS final 0329 or replacement 0327 claim. For claim From and Through in CY2025, compute all five HIPPS characters from separately dated and matched claim, OASIS and FISS records, published ICD-10-CM data, functional thresholds and comorbidity interactions. The wrapper joins weight and LUPA rows and can feed the payment method. An unresolved code crossing the October boundary requires predecessor review. FISS occurrence and timing determinations, raw certification and OASIS acceptance remain external."
+    }
+  ]
+}

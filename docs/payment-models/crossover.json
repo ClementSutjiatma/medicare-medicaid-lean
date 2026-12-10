@@ -1,0 +1,80 @@
+{
+  "sources": [
+    {
+      "id": "us-1396a-n-2017",
+      "edition": "2017 United States Code, Title 42, §1396a",
+      "issuer": "United States Congress (Office of the Law Revision Counsel compilation)",
+      "role": "federal_statute",
+      "pinpoint": "42 U.S.C. §1396a(n)(1)–(3), printed p. 3524. Application note for Pub. L. 105-33 §4714(c), printed p. 3557.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2017-title42/pdf/USCODE-2017-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "be9c5a3a62d1f48e91ea3475d41f24120a4d146bf2ecb84301ab21cf0a2f1c05",
+      "effective_from": "1997-08-05",
+      "effective_until": null,
+      "window_note": "The applicability note covers services furnished from enactment. This model uses the ordinary on-or-after branch and truncates review at October 13, 2017, the Iowa approval date. Earlier litigation and later service dates require another review. The 2017 compilation is later evidence of the clause.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The 2017 govinfo PDF was retrieved from the listed public URL for this project review and hashed with SHA-256 (be9c5a3a62d1f48e91ea3475d41f24120a4d146bf2ecb84301ab21cf0a2f1c05). This establishes access by the observation date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The 2017 govinfo PDF was retrieved from the listed public URL for this project review and hashed with SHA-256 (be9c5a3a62d1f48e91ea3475d41f24120a4d146bf2ecb84301ab21cf0a2f1c05). This establishes access by the observation date."
+      },
+      "reviewed_from": "2017-07-01",
+      "reviewed_until": "2017-10-14"
+    },
+    {
+      "id": "ia-spa-17-004-qmb",
+      "edition": "Iowa SPA 17-004, approved pages (also numbered 17-0004 in the letter)",
+      "issuer": "Iowa Medicaid, approved by the Centers for Medicare & Medicaid Services",
+      "role": "approved_state_plan",
+      "pinpoint": "Plan p. 29c(i), Supplement 1 to Attachment 4.19-B pp. 2–4, specifically the Medicaid state-plan-covered services paragraph on p. 3 and equality rule on p. 4. Approval letter on PDF p. 2.",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/IA/IA-17-004.pdf",
+      "sha256": "8dec13efd1e48afdc30d0d7a5e7761be3a1324c7a1d97a19b4985bdb5e498acc",
+      "approved_on": "2017-10-13",
+      "effective_from": "2017-07-01",
+      "effective_until": null,
+      "window_note": "CMS approved July 1 as the effective date on October 13. The upper bound is the end of the project reconstruction window through approval day. Supersession after approval has not been investigated.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The approved Iowa package was retrieved from the listed public URL for this project review and hashed with SHA-256 (8dec13efd1e48afdc30d0d7a5e7761be3a1324c7a1d97a19b4985bdb5e498acc). This establishes access by the observation date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The approved Iowa package was retrieved from the listed public URL for this project review and hashed with SHA-256 (8dec13efd1e48afdc30d0d7a5e7761be3a1324c7a1d97a19b4985bdb5e498acc). This establishes access by the observation date."
+      },
+      "reviewed_from": "2017-07-01",
+      "reviewed_until": "2017-10-14"
+    }
+  ],
+  "methods": [
+    {
+      "id": "qmb-crossover",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "title": "Iowa QMB Part B professional crossover",
+      "lean": "Rules.Crossover.iowaClaim",
+      "requirements": [
+        {
+          "source": "us-1396a-n-2017",
+          "event": "service"
+        },
+        {
+          "source": "ia-spa-17-004-qmb",
+          "event": "service"
+        }
+      ],
+      "scope": "Historical Iowa Medicaid state-plan-covered Original Medicare Part B professional service for a QMB, with reconciled adjudicated amounts, no other payer and no nominal Medicaid copayment. Both editions require service date and knowledge cutoff gates. State rate is an input.",
+      "inputs": [
+        "approved",
+        "medicare",
+        "coinsurance",
+        "medicaid_fee"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "sources": [
+    {
+      "id": "ny-qmb-1396an-2014",
+      "edition": "2014 edition, 42 USC 1396a",
+      "issuer": "U.S. Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "§1396a(a)(25) on third-party liability and (n)(1)–(3), particularly (n)(3)(A)–(B), payment in full and protection against beneficiary liability under the state payment limitation.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2014-title42/pdf/USCODE-2014-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "df2104595037c587ce2d87dbcfee7376e63ab8dc2c089fad2206b86fb394add0",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2015-06-01",
+      "reviewed_until": "2016-05-01",
+      "window_note": "The finite project window covers June 2015 through April 2016 as applicable. The July 1, 2015 successor governs its service dates retroactively. An unknown legal endpoint is separate from the limit of the review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version at the named public agency endpoint was downloaded and hashed on this review date. An approval or issue date alone does not date access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these bytes and inspected the pinpoint and recorded SHA-256 on this date."
+      }
+    },
+    {
+      "id": "ny-spa-11-32-coinsurance",
+      "edition": "New York TN 11-32; approved December 19, 2011",
+      "issuer": "CMS / New York State Department of Health",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 to Attachment 4.19-B p. 3, archived PDF p. 3, paragraphs 1–6. The ordinary physician > fee and ≤ fee branches differ from Article 28. Superseded on this page by TN 15-0038.",
+      "url": "https://healthweb-back.health.ny.gov/regulations/state_plans/status/non-inst/approved/docs/app_2011-12-23_spa_11-32.pdf",
+      "sha256": "41b0798b144c794f039bc7dec50c8ed857907cfe37bd337c102fd23a203552cc",
+      "effective_from": "2011-10-01",
+      "effective_until": "2015-07-01",
+      "reviewed_from": "2015-06-01",
+      "reviewed_until": "2015-07-01",
+      "window_note": "The finite project window covers June 2015 through April 2016 as applicable. The July 1, 2015 successor governs its service dates retroactively. An unknown legal endpoint is separate from the limit of the review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version at the named public agency endpoint was downloaded and hashed on this review date. An approval or issue date alone does not date access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these bytes and inspected the pinpoint and recorded SHA-256 on this date."
+      }
+    },
+    {
+      "id": "ny-spa-15-38-coinsurance",
+      "edition": "New York TN 15-0038; approved December 9, 2015",
+      "issuer": "CMS / New York State Department of Health",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 to Attachment 4.19-B p. 3, archived PDF p. 3, paragraphs 1–6; CMS approval and service-effective date appear in the approval package. Redlined former language is separately visible.",
+      "url": "https://healthweb-back.health.ny.gov/regulations/state_plans/status/non-inst/approved/docs/app_2015-12-15_spa_15-38.pdf",
+      "sha256": "8ef8923783d3e8ac7a0da49659ef8e156fa650db40d94b20135eacb636ae735e",
+      "effective_from": "2015-07-01",
+      "effective_until": null,
+      "reviewed_from": "2015-07-01",
+      "reviewed_until": "2016-05-01",
+      "window_note": "The finite project window covers June 2015 through April 2016 as applicable. The July 1, 2015 successor governs its service dates retroactively. An unknown legal endpoint is separate from the limit of the review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version at the named public agency endpoint was downloaded and hashed on this review date. An approval or issue date alone does not date access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these bytes and inspected the pinpoint and recorded SHA-256 on this date."
+      }
+    },
+    {
+      "id": "ny-provider-jun15-crossover",
+      "edition": "New York State Medicaid Update, June 2015, vol. 31 no. 6",
+      "issuer": "New York State Department of Health",
+      "role": "state_provider_instruction",
+      "pinpoint": "Revised Reimbursement Methodology for Practitioners Providing Services to Medicare/Medicaid Dually Eligible Individuals. Prior vs July service rule, exceptions, Medicare-first billing, acceptance as payment in full and prohibition on collecting the unpaid Part B amounts.",
+      "url": "https://healthweb-back.health.ny.gov/health_care/medicaid/program/update/2015/2015-06.htm",
+      "sha256": "6f769bc345a2f559c92c054f69f7a00996bb894eb3ffef5f2b0071821a830c9b",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2015-06-01",
+      "reviewed_until": "2016-05-01",
+      "window_note": "The finite project window covers June 2015 through April 2016 as applicable. The July 1, 2015 successor governs its service dates retroactively. An unknown legal endpoint is separate from the limit of the review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version at the named public agency endpoint was downloaded and hashed on this review date. An approval or issue date alone does not date access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these bytes and inspected the pinpoint and recorded SHA-256 on this date."
+      }
+    },
+    {
+      "id": "ny-apr16-crossover-correction",
+      "edition": "New York State Medicaid Update, April 2016, vol. 32 no. 4",
+      "issuer": "New York State Department of Health",
+      "role": "state_correction_notice",
+      "pinpoint": "eMedNY Corrections to Reimbursement Methodology for Physician Administered Drugs Provided to Medicare/Medicaid Dually Eligible Individuals. Retroactive full coinsurance, reported January deployment error and planned late-April correction.",
+      "url": "https://healthweb-back.health.ny.gov/health_care/medicaid/program/update/2016/2016-04.htm",
+      "sha256": "66c286f8e553dc4ade4d9c0afb2d48e318938ed911ddd0d3dfbf46197ab2a91f",
+      "effective_from": "2015-07-01",
+      "effective_until": null,
+      "reviewed_from": "2015-07-01",
+      "reviewed_until": "2016-05-01",
+      "window_note": "The finite project window covers June 2015 through April 2016 as applicable. The July 1, 2015 successor governs its service dates retroactively. An unknown legal endpoint is separate from the limit of the review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version at the named public agency endpoint was downloaded and hashed on this review date. An approval or issue date alone does not date access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these bytes and inspected the pinpoint and recorded SHA-256 on this date."
+      },
+      "reported_history": {
+        "jurisdiction": "New York",
+        "issue": "eMedNY reduced coinsurance payments too far for some physician-administered drugs when it implemented the new general crossover policy.",
+        "first_affected_service": "2015-07-01",
+        "reported_implementation_month": "2016-01",
+        "configuration_change_date": null,
+        "report_month": "2016-04",
+        "scheduled_correction": "late April 2016",
+        "verified_completion_date": null,
+        "individual_claim_identified": false,
+        "relationship": "The correction notice establishes a class of implementation errors and directs full coinsurance for the affected service class. It gives no individual claim amount. The examples in this registry are synthetic."
+      }
+    },
+    {
+      "id": "ny-osc-17s36-crossover",
+      "edition": "Report 2017-S-36, December 2018",
+      "issuer": "Office of the New York State Comptroller",
+      "role": "independent_state_audit",
+      "pinpoint": "Executive Summary and Audit Findings and Recommendations. Direct-to-eMedNY practitioner claim data, June 1, 2012–May 31, 2017; questionable and improper payments. Independent input-integrity evidence.",
+      "url": "https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2019-17s36.pdf",
+      "sha256": "3e593e832ef9ec9f9e3180fd3ad08358bbf28794fd2ae3d1a008b943455f4186",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2015-06-01",
+      "reviewed_until": "2016-05-01",
+      "window_note": "The finite project window covers June 2015 through April 2016 as applicable. The July 1, 2015 successor governs its service dates retroactively. An unknown legal endpoint is separate from the limit of the review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact version at the named public agency endpoint was downloaded and hashed on this review date. An approval or issue date alone does not date access to these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved these bytes and inspected the pinpoint and recorded SHA-256 on this date."
+      },
+      "reported_history": {
+        "jurisdiction": "New York",
+        "issue": "The Comptroller identified up to $8.7 million in questionable or improper Medicaid Part B cost-sharing payments on practitioner claims submitted directly to eMedNY.",
+        "audit_period_from": "2012-06-01",
+        "audit_period_through": "2017-05-31",
+        "report_month": "2018-12",
+        "individual_claim_identified_in_project": false,
+        "relationship": "Separate audit of Medicare remittance evidence and directly billed claims. It does not quantify the eMedNY physician-drug underpayment or validate a synthetic case."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ny-qmb-part-b-coinsurance",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "title": "New York Original Medicare Part B crossover by service class and plan edition",
+      "lean": "Rules.StateCrossover.settle",
+      "requirements": [
+        {
+          "source": "ny-qmb-1396an-2014",
+          "event": "service"
+        },
+        {
+          "source": "ny-provider-jun15-crossover",
+          "event": "service"
+        }
+      ],
+      "scope": "New York Medicaid FFS and QMB, Original Medicare Part B, one active ordinary state-plan-covered line with deductible met, no Medicaid nominal copay, no other payer and no special clinic enhancement. Established gross allowance, coinsurance, state comparison basis and actual remittance are separate. The amount for the physician/practitioner and nonspecial Article 28 route needs the Medicaid-only fee. Retrospective June 2015–April 2016.",
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "medicare_approved",
+        "coinsurance",
+        "deductible",
+        "medicare_for_ny",
+        "medicare_cash",
+        "medicaid_rate"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "source_series": [
+        {
+          "name": "ny_approved_supplement",
+          "event": "service",
+          "editions": [
+            "ny-spa-11-32-coinsurance",
+            "ny-spa-15-38-coinsurance"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "ny-apr16-crossover-correction",
+        "ny-osc-17s36-crossover"
+      ]
+    },
+    {
+      "id": "ny-qmb-physician-drug-correction",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "title": "Corrected New York physician-administered drug crossover under the April 2016 notice",
+      "lean": "Rules.StateCrossover.settle",
+      "requirements": [
+        {
+          "source": "ny-qmb-1396an-2014",
+          "event": "service"
+        },
+        {
+          "source": "ny-spa-15-38-coinsurance",
+          "event": "service"
+        },
+        {
+          "source": "ny-apr16-crossover-correction",
+          "event": "service"
+        }
+      ],
+      "scope": "State-directed retroactive full coinsurance for an otherwise eligible, separately billed physician-administered drug, Medicaid FFS/QMB and Original Medicare Part B. Verified nonpharmacy practitioner billing and reconciled amounts required. July 2015–April 2016 service dates; the actual original eMedNY remittance and correction completion are not inferred.",
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "medicare_approved",
+        "coinsurance",
+        "deductible",
+        "medicare_for_ny",
+        "medicare_cash",
+        "medicaid_rate"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    }
+  ]
+}

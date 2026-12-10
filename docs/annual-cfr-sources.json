@@ -1,0 +1,1641 @@
+[
+  {
+    "id": "cfr42-archive-1996",
+    "kind": "annual_zip",
+    "edition_year": 1996,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/1996/title-42/CFR-1996-title-42.zip",
+    "sha256": "74e6c654402256d2852b9345500fc7d9a7ab8f578275935bce7772c2f6413b01",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-1996-title42-vol1.xml",
+      "CFR-1996-title42-vol2.xml",
+      "CFR-1996-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-1997",
+    "kind": "annual_zip",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/1997/title-42/CFR-1997-title-42.zip",
+    "sha256": "e814c3916f917024364d544a59ba1f3fb7b0f522c20e64020c6e479498a3cea7",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-1997-title42-vol1.xml",
+      "CFR-1997-title42-vol2.xml",
+      "CFR-1997-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-1997-part400",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part400.xml",
+    "sha256": "34e47041395d1dff41f01ae50c84b5f83d4854a5155809ed30fe491ec6d7d64b",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 400
+  },
+  {
+    "id": "cfr42-archive-1997-part401",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part401.xml",
+    "sha256": "a4683ba2edc4993ace1158978d98950b12ce4ab3cce07b481bbf134399849c88",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 401
+  },
+  {
+    "id": "cfr42-archive-1997-part402",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part402.xml",
+    "sha256": "9f29620cd02a586af4ad8b4e2213f0e69a6a545d19f0b3a862c09f4584c219fb",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 402
+  },
+  {
+    "id": "cfr42-archive-1997-part403",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part403.xml",
+    "sha256": "9c1c1423df1c2091464d8537a2e34a485ad5d98f1be7d864e7fc2a556b6ef346",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 403
+  },
+  {
+    "id": "cfr42-archive-1997-part405",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part405.xml",
+    "sha256": "e08197e27904b89a6cdb41e6dc60cfe8f652408a2f6374de2e6b8a9ec5bc2a8c",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 405
+  },
+  {
+    "id": "cfr42-archive-1997-part406",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part406.xml",
+    "sha256": "0ce92be5bd524a52b402808b1bbd365452e30d95377baa1f75c071d508abcdd0",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 406
+  },
+  {
+    "id": "cfr42-archive-1997-part407",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part407.xml",
+    "sha256": "cfd82f2d46ca5432f8f0dee3f6d021b6135ac7483da085ad67a1b199b4a4f36d",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 407
+  },
+  {
+    "id": "cfr42-archive-1997-part408",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part408.xml",
+    "sha256": "71d66eae6599203cbda2bd5a2b94910ba590379914eef3825529d25242a9a95e",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 408
+  },
+  {
+    "id": "cfr42-archive-1997-part409",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part409.xml",
+    "sha256": "8ab22dcf39d26e3ea20baa6166fe21945d076421c6548db4fb91ab916c4c2338",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 409
+  },
+  {
+    "id": "cfr42-archive-1997-part410",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part410.xml",
+    "sha256": "7bc21109186ecfc69677e5f9051cfd3498f090c4ae078a8f2c4732a42cf10e74",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 410
+  },
+  {
+    "id": "cfr42-archive-1997-part411",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part411.xml",
+    "sha256": "c283d0c30b1757f614eaaa41557e454345787cb43740a6e471607dee2d843580",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 411
+  },
+  {
+    "id": "cfr42-archive-1997-part412",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part412.xml",
+    "sha256": "028d7f4f55566dad0de2a812bf35678997afb0c2aa51898e0d3dee643ce372d6",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 412
+  },
+  {
+    "id": "cfr42-archive-1997-part413",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part413.xml",
+    "sha256": "4af25d2909b083f42514ff0c06a109742ada548a9b49805289f0535ce2e7e0b0",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 413
+  },
+  {
+    "id": "cfr42-archive-1997-part414",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part414.xml",
+    "sha256": "798616dfb0abd1d167b448eb46a60a95405e33cddc1933a136e3a20638d6ea88",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 414
+  },
+  {
+    "id": "cfr42-archive-1997-part415",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part415.xml",
+    "sha256": "39b1bdc6c6c8a46429528126ef859c5240e90f0d3510a2f6c61a4f284a9d79b6",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 415
+  },
+  {
+    "id": "cfr42-archive-1997-part416",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part416.xml",
+    "sha256": "ceb49a7c67d84ce8f0d00a01d0163aa6c1eb8f39c2eee618235896854f3817ea",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 416
+  },
+  {
+    "id": "cfr42-archive-1997-part417",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part417.xml",
+    "sha256": "95b2b45d80b5b1f3e5d8f2f2c6b6780240479f9034e68790448f72a98499fde2",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 417
+  },
+  {
+    "id": "cfr42-archive-1997-part418",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part418.xml",
+    "sha256": "a004cf683c888728ab3b324528f7f3771a28e4890d2581ea1e53b86c6d43f06d",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 418
+  },
+  {
+    "id": "cfr42-archive-1997-part420",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part420.xml",
+    "sha256": "a44861a70797a7da2843fccd11079cb62308051081e73c900d9ac74d7b08f823",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 420
+  },
+  {
+    "id": "cfr42-archive-1997-part421",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part421.xml",
+    "sha256": "a48953861f54abf7badddc845b24995d96856c0629b7c3d00da6e50df8c2ff99",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 421
+  },
+  {
+    "id": "cfr42-archive-1997-part424",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol2/xml/CFR-1997-title42-vol2-part424.xml",
+    "sha256": "52ae6c6946880db68a0153ff44928f562bc9af3703ffbb7021bcd7ee5b3a6ee1",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 424
+  },
+  {
+    "id": "cfr42-archive-1997-part430",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part430.xml",
+    "sha256": "c4b612b1a2eb889b14a3cad1084493960e3707594f396d6f5ada7d6d2eaeb0c0",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 430
+  },
+  {
+    "id": "cfr42-archive-1997-part431",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part431.xml",
+    "sha256": "277bd61e00c2d7a235ea2fd8af1fbf99557311484ea18f1a40c05850666cb2a4",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 431
+  },
+  {
+    "id": "cfr42-archive-1997-part432",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part432.xml",
+    "sha256": "58d40ac66a7a0be84723d94ffd1c2abc0208ca45aabd17be1befc6a45fec7f1e",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 432
+  },
+  {
+    "id": "cfr42-archive-1997-part433",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part433.xml",
+    "sha256": "5ef638b9779f571e3a5b3a421e5a1cbcbe40b9db4fe9f346c6b0a57949e0ff15",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 433
+  },
+  {
+    "id": "cfr42-archive-1997-part434",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part434.xml",
+    "sha256": "fe3e71591a669858f26750d52e65b6e1f12ffeb273441373676f6103756493b6",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 434
+  },
+  {
+    "id": "cfr42-archive-1997-part435",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part435.xml",
+    "sha256": "e8a78b4b6c990d9e19ade6e50680c9fa18daf0d23dd9040d4caeafd8307bb2b7",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 435
+  },
+  {
+    "id": "cfr42-archive-1997-part436",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part436.xml",
+    "sha256": "bbc2aefd825fdf5d7905d1a792ee11ef1fb8063fcbf80de75cd7cbe6ea59fb40",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 436
+  },
+  {
+    "id": "cfr42-archive-1997-part440",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part440.xml",
+    "sha256": "df58dcabe4d059814e99c81f9d594596a0898fd87ce966b2e99391e32f77ff59",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 440
+  },
+  {
+    "id": "cfr42-archive-1997-part441",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part441.xml",
+    "sha256": "a68a0cfa0b6f36713319b6b2ae7c0ad709aaede31b65502c6f253c267d334b34",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 441
+  },
+  {
+    "id": "cfr42-archive-1997-part442",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part442.xml",
+    "sha256": "da9023d2d10b30ad3d0ce5714c92e1a19aef6a59ae61e9645dda9074a000ab9e",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 442
+  },
+  {
+    "id": "cfr42-archive-1997-part447",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part447.xml",
+    "sha256": "ab88f7a980cd4a91040159d798b26ab3985909b552872302ee58796697060ba4",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 447
+  },
+  {
+    "id": "cfr42-archive-1997-part455",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part455.xml",
+    "sha256": "3141ecd1a9c6d894d72ede4f8c01e1c5c1508adeb6d008131a26047cee380167",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 455
+  },
+  {
+    "id": "cfr42-archive-1997-part456",
+    "kind": "part_xml",
+    "edition_year": 1997,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-1997-title42-vol3/xml/CFR-1997-title42-vol3-part456.xml",
+    "sha256": "5426fd3c251badf422334b4aa672649a55317ea0534521f00bfbea693f8df8e3",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 456
+  },
+  {
+    "id": "cfr42-archive-1998",
+    "kind": "annual_zip",
+    "edition_year": 1998,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/1998/title-42/CFR-1998-title-42.zip",
+    "sha256": "6c611a1c7d52feafa4d422a8bbb1c39b489eb3af8d85e628eff87ffaff41221d",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-1998-title42-vol1.xml",
+      "CFR-1998-title42-vol2.xml",
+      "CFR-1998-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-1999",
+    "kind": "annual_zip",
+    "edition_year": 1999,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/1999/title-42/CFR-1999-title-42.zip",
+    "sha256": "256874ebca377a78a155282ec4f50594ff0d54fae0aa5a4ecb52143c54c0875d",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-1999-title42-vol1.xml",
+      "CFR-1999-title42-vol2.xml",
+      "CFR-1999-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2000",
+    "kind": "annual_zip",
+    "edition_year": 2000,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2000/title-42/CFR-2000-title-42.zip",
+    "sha256": "834c5eacbcb19f94a3ebec8f178280f5c32a03fd93de947d3993a37dd3337632",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2000-title42-vol1.xml",
+      "CFR-2000-title42-vol2.xml",
+      "CFR-2000-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2001",
+    "kind": "annual_zip",
+    "edition_year": 2001,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2001/title-42/CFR-2001-title-42.zip",
+    "sha256": "e9da48a174e8ec47a1a830a3f5929ee1ea0045d2089024107bc00c54f07d156a",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2001-title42-vol1.xml",
+      "CFR-2001-title42-vol2.xml",
+      "CFR-2001-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2002",
+    "kind": "annual_zip",
+    "edition_year": 2002,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2002/title-42/CFR-2002-title-42.zip",
+    "sha256": "a3ead52c59d2c42ed27dc1716a317c87521681d1f74018f06e73ebda10f07fb0",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2002-title42-vol1.xml",
+      "CFR-2002-title42-vol2.xml",
+      "CFR-2002-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2003",
+    "kind": "annual_zip",
+    "edition_year": 2003,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2003/title-42/CFR-2003-title-42.zip",
+    "sha256": "351bc123be4f1e17a3692b04ed67ed27e2e82eb907ee9ae2368504ad4e397193",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2003-title42-vol1.xml",
+      "CFR-2003-title42-vol2.xml",
+      "CFR-2003-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2004",
+    "kind": "annual_zip",
+    "edition_year": 2004,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2004/title-42/CFR-2004-title-42.zip",
+    "sha256": "48b2a9b237bf4d1d35f9becbe0feadf41b53b36d94cc2a3c046fb77fe27c1ae7",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2004-title42-vol1.xml",
+      "CFR-2004-title42-vol2.xml",
+      "CFR-2004-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2005",
+    "kind": "annual_zip",
+    "edition_year": 2005,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2005/title-42/CFR-2005-title-42.zip",
+    "sha256": "80bf30d8431bd1f032d28bd197282baeb82f42b71c6c344bff6dfe1e59b5051c",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2005-title42-vol1.xml",
+      "CFR-2005-title42-vol2.xml",
+      "CFR-2005-title42-vol3.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2006",
+    "kind": "annual_zip",
+    "edition_year": 2006,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2006/title-42/CFR-2006-title-42.zip",
+    "sha256": "a500f2d3e948e55268915f17c979357d0afe9c128a106158771edfd51e9dc018",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2006-title42-vol1.xml",
+      "CFR-2006-title42-vol2.xml",
+      "CFR-2006-title42-vol3.xml",
+      "CFR-2006-title42-vol4.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2007",
+    "kind": "annual_zip",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2007/title-42/CFR-2007-title-42.zip",
+    "sha256": "955c9c799a19ac1356629e0de1652714002121562ceaaa2c6f05305a0f699c25",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2007-title42-vol1.xml",
+      "CFR-2007-title42-vol2.xml",
+      "CFR-2007-title42-vol4.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2007-part414",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part414.htm",
+    "sha256": "2914c5f8699951822f147a97e5bf4a9f03f661f94ab0e6472130de1fdd6e648c",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 414
+  },
+  {
+    "id": "cfr42-archive-2007-part415",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part415.htm",
+    "sha256": "3d8348d2c6af41f4d78edeb507934555cf0e03085f275610e764e0a5cdcee1ff",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 415
+  },
+  {
+    "id": "cfr42-archive-2007-part416",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part416.htm",
+    "sha256": "3f20ed9c571d0e1d45afb69a485edecde7bb857b3e48891259988ec926de573c",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 416
+  },
+  {
+    "id": "cfr42-archive-2007-part417",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part417.htm",
+    "sha256": "e9d216b21b9408c0a58b0a24c10bf3e8fbf9b7770bb0401cb79e92b5d3a4b137",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 417
+  },
+  {
+    "id": "cfr42-archive-2007-part418",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part418.htm",
+    "sha256": "134615b7cf2369420de1170393d1e0665baa4dad9b2ab1695d3b99a7ae77bffe",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 418
+  },
+  {
+    "id": "cfr42-archive-2007-part419",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part419.htm",
+    "sha256": "197e1dcba12a60478f95ceddb2a35e905f30f54b8b77299c400c58d551506e07",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 419
+  },
+  {
+    "id": "cfr42-archive-2007-part420",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part420.htm",
+    "sha256": "1a1cb504d94004ca74ce7007c70461f6924d31ff42d0804756ff69f0fade8b0b",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 420
+  },
+  {
+    "id": "cfr42-archive-2007-part421",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part421.htm",
+    "sha256": "df7358bd6743640f881cba46a0750471c39b7c644291e41058ab94a696d7ab78",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 421
+  },
+  {
+    "id": "cfr42-archive-2007-part422",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part422.htm",
+    "sha256": "7b1b3434a779501e80390895de867c7ed7379295f8b3d230b210707a4fbac3e0",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 422
+  },
+  {
+    "id": "cfr42-archive-2007-part423",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part423.htm",
+    "sha256": "3141c9c1ba6355d4658f621bbad4765f199c618d8875f958ffd281b9edb1fe66",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 423
+  },
+  {
+    "id": "cfr42-archive-2007-part424",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part424.htm",
+    "sha256": "8194100dcd1452f110aa76ea0250cf0b0529f69198bb7023be866a99c272fd0f",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 424
+  },
+  {
+    "id": "cfr42-archive-2007-part426",
+    "kind": "part_html",
+    "edition_year": 2007,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2007-title42-vol3/html/CFR-2007-title42-vol3-part426.htm",
+    "sha256": "57e63823a92b2bcfee099a306e7896c56946081c44e1b5a49e12310eeaa765bf",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 3,
+    "part": 426
+  },
+  {
+    "id": "cfr42-archive-2008",
+    "kind": "annual_zip",
+    "edition_year": 2008,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2008/title-42/CFR-2008-title-42.zip",
+    "sha256": "58b914c7a570d6adad218701b93b0bfcf9ec13d02c116aab889ac206cb6b81ed",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2008-title42-vol1.xml",
+      "CFR-2008-title42-vol2.xml",
+      "CFR-2008-title42-vol3.xml",
+      "CFR-2008-title42-vol4.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2009",
+    "kind": "annual_zip",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2009/title-42/CFR-2009-title-42.zip",
+    "sha256": "c4c30d65600dfca862d42655cb5596fd57d2a1fd6e9db100fb5d871a8ec72ff9",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2009-title42-vol1.xml",
+      "CFR-2009-title42-vol2.xml",
+      "CFR-2009-title42-vol3.xml",
+      "CFR-2009-title42-vol4.xml",
+      "CFR-2009-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2009-part400",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part400.xml",
+    "sha256": "e7066bc1af4d2b12e8a9f9f8b5b73bf57130f6c76ca5bf912aeb4beb0306a173",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 400
+  },
+  {
+    "id": "cfr42-archive-2009-part401",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part401.xml",
+    "sha256": "7a3e9054c5062a9befeb8ffaafa38c30eb3e23e49c0d5261e06655ada58cc21d",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 401
+  },
+  {
+    "id": "cfr42-archive-2009-part402",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part402.xml",
+    "sha256": "e387139589b4743a3b7128f4b0a516a957854f20ea130e78c50e41c0d31ff349",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 402
+  },
+  {
+    "id": "cfr42-archive-2009-part403",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part403.xml",
+    "sha256": "c3c37cf2a11b08b0fc2e092b2bf2ebdfaf64496cf15e815df0d9dab457bbeade",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 403
+  },
+  {
+    "id": "cfr42-archive-2009-part405",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part405.xml",
+    "sha256": "2495cd39e23a879b9c405d19dd8725206a1c430b776846d42e41a322f3215101",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 405
+  },
+  {
+    "id": "cfr42-archive-2009-part406",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part406.xml",
+    "sha256": "5091e0dd63de232a92651539497b251072c6c91a98b1d60ab102bf0b51e5a097",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 406
+  },
+  {
+    "id": "cfr42-archive-2009-part407",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part407.xml",
+    "sha256": "2f2cfc77099fba9c70928f4b4993e93484be1cd6914c50c541609110cef55116",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 407
+  },
+  {
+    "id": "cfr42-archive-2009-part408",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part408.xml",
+    "sha256": "21e79a28b1aaa4a7aec019e4277aeabf02b8d8524c6d66bea042dd22fbd5e4f3",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 408
+  },
+  {
+    "id": "cfr42-archive-2009-part409",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part409.xml",
+    "sha256": "f31c7640f7f263f7ccd00b8a84853f137ad1d994dc5f2317fcabf759bda5c86c",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 409
+  },
+  {
+    "id": "cfr42-archive-2009-part410",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part410.xml",
+    "sha256": "cab9ecf02ca05970b9b2502c90c41cbb2957ea12a697fe531d3b0a3f6640e57b",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 410
+  },
+  {
+    "id": "cfr42-archive-2009-part411",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part411.xml",
+    "sha256": "08ea3684f48bfec110003c87791fa68f01423a748e917a1191c73d33980d901f",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 411
+  },
+  {
+    "id": "cfr42-archive-2009-part412",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part412.xml",
+    "sha256": "f76414e5bed5eea499ff75e2b29181981912ae797942091b07499ea8fcf5921e",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 412
+  },
+  {
+    "id": "cfr42-archive-2009-part413",
+    "kind": "part_xml",
+    "edition_year": 2009,
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2009-title42-vol2/xml/CFR-2009-title42-vol2-part413.xml",
+    "sha256": "6348d538478bb9c8351998f54628962ac55357a20a240a14488a1cc4dc6de2d3",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "volume": 2,
+    "part": 413
+  },
+  {
+    "id": "cfr42-archive-2010",
+    "kind": "annual_zip",
+    "edition_year": 2010,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2010/title-42/CFR-2010-title-42.zip",
+    "sha256": "2ec17793b92c16e575c61b061cda08619c9fce9be41be58f4f3253a03bda9f2e",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2010-title42-vol1.xml",
+      "CFR-2010-title42-vol2.xml",
+      "CFR-2010-title42-vol3.xml",
+      "CFR-2010-title42-vol4.xml",
+      "CFR-2010-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2011",
+    "kind": "annual_zip",
+    "edition_year": 2011,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2011/title-42/CFR-2011-title-42.zip",
+    "sha256": "438ef06fff2b32a645e54ffe7686e1cc20eeb701ec5e8c3cccb2c4070f23738e",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2011-title42-vol1.xml",
+      "CFR-2011-title42-vol2.xml",
+      "CFR-2011-title42-vol3.xml",
+      "CFR-2011-title42-vol4.xml",
+      "CFR-2011-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2012",
+    "kind": "annual_zip",
+    "edition_year": 2012,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2012/title-42/CFR-2012-title-42.zip",
+    "sha256": "c96c75fc38c426b6ebe23dbbdc0219bdafa3ab94fb061c6b8052c7b515f6a5cd",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2012-title42-vol1.xml",
+      "CFR-2012-title42-vol2.xml",
+      "CFR-2012-title42-vol3.xml",
+      "CFR-2012-title42-vol4.xml",
+      "CFR-2012-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2013",
+    "kind": "annual_zip",
+    "edition_year": 2013,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2013/title-42/CFR-2013-title-42.zip",
+    "sha256": "af05002786f552f8ad0c6f3967842d3310b3ad72af8bd0ead25e9a6e44ff1b31",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2013-title42-vol1.xml",
+      "CFR-2013-title42-vol2.xml",
+      "CFR-2013-title42-vol3.xml",
+      "CFR-2013-title42-vol4.xml",
+      "CFR-2013-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2014",
+    "kind": "annual_zip",
+    "edition_year": 2014,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2014/title-42/CFR-2014-title-42.zip",
+    "sha256": "c784a93c217ff62aa7cf72114fb0110ca3520bec23eab0d22b59877cfb60903a",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2014-title42-vol1.xml",
+      "CFR-2014-title42-vol2.xml",
+      "CFR-2014-title42-vol3.xml",
+      "CFR-2014-title42-vol4.xml",
+      "CFR-2014-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2015",
+    "kind": "annual_zip",
+    "edition_year": 2015,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2015/title-42/CFR-2015-title-42.zip",
+    "sha256": "cf35d49683eb64907f9f9ba7e8ad9211c04e649746c4f1005ad3825dbebfb312",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2015-title42-vol1.xml",
+      "CFR-2015-title42-vol2.xml",
+      "CFR-2015-title42-vol3.xml",
+      "CFR-2015-title42-vol4.xml",
+      "CFR-2015-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2016",
+    "kind": "annual_zip",
+    "edition_year": 2016,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2016/title-42/CFR-2016-title-42.zip",
+    "sha256": "3fe00e74e1e699e0992384207a1c05ff4d4cd86ad0a4c440677a10fcddf132e7",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2016-title42-vol1.xml",
+      "CFR-2016-title42-vol2.xml",
+      "CFR-2016-title42-vol3.xml",
+      "CFR-2016-title42-vol4.xml",
+      "CFR-2016-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2017",
+    "kind": "annual_zip",
+    "edition_year": 2017,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2017/title-42/CFR-2017-title-42.zip",
+    "sha256": "095fc5998c4fe64c6f78f5ee1b05ff791befa5713027b0e6a0bef933f2af0748",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2017-title42-vol1.xml",
+      "CFR-2017-title42-vol2.xml",
+      "CFR-2017-title42-vol3.xml",
+      "CFR-2017-title42-vol4.xml",
+      "CFR-2017-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2018",
+    "kind": "annual_zip",
+    "edition_year": 2018,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2018/title-42/CFR-2018-title-42.zip",
+    "sha256": "afb64bbb1c96c80683c5101a9cdfaf0e2f5323da210ed3b5e03aa1e283c13c94",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2018-title42-vol1.xml",
+      "CFR-2018-title42-vol2.xml",
+      "CFR-2018-title42-vol3.xml",
+      "CFR-2018-title42-vol4.xml",
+      "CFR-2018-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2019",
+    "kind": "annual_zip",
+    "edition_year": 2019,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-42/CFR-2019-title-42.zip",
+    "sha256": "1ae432b660bfa94589b0b21bd1f722d96fc78ef462131a3a990ab70abb688214",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2019-title42-vol1.xml",
+      "CFR-2019-title42-vol2.xml",
+      "CFR-2019-title42-vol3.xml",
+      "CFR-2019-title42-vol4.xml",
+      "CFR-2019-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2020",
+    "kind": "annual_zip",
+    "edition_year": 2020,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2020/title-42/CFR-2020-title-42.zip",
+    "sha256": "b3039871e6d15d0fdb0fa3a2f2d2947d7d59ce5d41d65c2265b0028b80b682c1",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2020-title42-vol1.xml",
+      "CFR-2020-title42-vol2.xml",
+      "CFR-2020-title42-vol3.xml",
+      "CFR-2020-title42-vol4.xml",
+      "CFR-2020-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2021",
+    "kind": "annual_zip",
+    "edition_year": 2021,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-42/CFR-2021-title-42.zip",
+    "sha256": "f95bffcb03bd97b9bd9dd0cdc88a24b2f8d9134768945791f2989ad8d1f8b758",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2021-title42-vol1.xml",
+      "CFR-2021-title42-vol2.xml",
+      "CFR-2021-title42-vol3.xml",
+      "CFR-2021-title42-vol4.xml",
+      "CFR-2021-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2022",
+    "kind": "annual_zip",
+    "edition_year": 2022,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2022/title-42/CFR-2022-title-42.zip",
+    "sha256": "17c33c453d1b3c873db7dc98638925a3eb69bc251790e99a63b6a800b8d626d2",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2022-title42-vol1.xml",
+      "CFR-2022-title42-vol2.xml",
+      "CFR-2022-title42-vol3.xml",
+      "CFR-2022-title42-vol4.xml",
+      "CFR-2022-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2023",
+    "kind": "annual_zip",
+    "edition_year": 2023,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title-42.zip",
+    "sha256": "12446eab513f30c69da908de0082d5c4fa6ca69803448b407d90e2e24c9ef713",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2023-title42-vol1.xml",
+      "CFR-2023-title42-vol2.xml",
+      "CFR-2023-title42-vol3.xml",
+      "CFR-2023-title42-vol4.xml",
+      "CFR-2023-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2024",
+    "kind": "annual_zip",
+    "edition_year": 2024,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title-42.zip",
+    "sha256": "ced99be2051b66afbb05e9f3330747e6b15312a6e932368550e205de64daf4f7",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2024-title42-vol1.xml",
+      "CFR-2024-title42-vol2.xml",
+      "CFR-2024-title42-vol3.xml",
+      "CFR-2024-title42-vol4.xml",
+      "CFR-2024-title42-vol5.xml"
+    ]
+  },
+  {
+    "id": "cfr42-archive-2025",
+    "kind": "annual_zip",
+    "edition_year": 2025,
+    "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-42/CFR-2025-title-42.zip",
+    "sha256": "8a3269dfc7b7c757a7b094e241da14631b7452b5f71a53b58afe564a296d8b8e",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "GovInfo served the exact retained edition to this project by this day."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "This project fetched and digest-verified the source on this date."
+    },
+    "members": [
+      "CFR-2025-title42-vol1.xml",
+      "CFR-2025-title42-vol2.xml",
+      "CFR-2025-title42-vol3.xml",
+      "CFR-2025-title42-vol4.xml",
+      "CFR-2025-title42-vol5.xml"
+    ]
+  }
+]

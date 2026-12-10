@@ -1,0 +1,318 @@
+{
+  "sources": [
+    {
+      "id": "ma-risk-1853-2023",
+      "edition": "2023 U.S. Code, title 42",
+      "issuer": "Congress / OLRC",
+      "role": "federal statute",
+      "pinpoint": "42 USC 1395w-23(a)(1)(B)–(C), local bid/benchmark and demographic, health status and coding-pattern adjustments",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/pdf/USCODE-2023-title42-chap7-subchapXVIII-partC-sec1395w-23.pdf",
+      "sha256": "3b5bc8c5445394867f92bcb43ade1a080c19de24c5e513bc97c2d1401c8219fd",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Compared corresponding provisions across the 2023 and 2024 U.S. Code and the 2024 and 2025 CFR annual editions. The CY 2025 Rate Announcement applies those authorities to this payment year. The annual window limits this model.",
+      "public_by": {
+        "date": "2024-09-25",
+        "evidence": "GovInfo package MODS dateIngested and recordCreationDate evidence public repository availability of this edition, separately from the as-of date printed on the compilation. https://www.govinfo.gov/metadata/pkg/USCODE-2023-title42/mods.xml"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    },
+    {
+      "id": "ma-risk-1853-2024",
+      "edition": "2024 U.S. Code, title 42",
+      "issuer": "Congress / OLRC",
+      "role": "statutory continuity check",
+      "pinpoint": "42 USC 1395w-23(a)(1)(B)–(C), same payment branches and risk authority",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partC-sec1395w-23.pdf",
+      "sha256": "714539ce5b79f524316f8217647400c7636b3631054f89e3c5cb38c0c4a6d2eb",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Compared corresponding provisions across the 2023 and 2024 U.S. Code and the 2024 and 2025 CFR annual editions. The CY 2025 Rate Announcement applies those authorities to this payment year. The annual window limits this model.",
+      "public_by": {
+        "date": "2026-03-11",
+        "evidence": "GovInfo package MODS dateIngested and recordCreationDate evidence public repository availability of this edition, separately from the as-of date printed on the compilation. https://www.govinfo.gov/metadata/pkg/USCODE-2024-title42/mods.xml"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    },
+    {
+      "id": "ma-risk-cfr-304-2024",
+      "edition": "2024 annual CFR, title 42, volume 3",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 422.304(a)(1)–(3), (b)–(c), advance monthly original FFS benefits, rebate and exceptions",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol3/pdf/CFR-2024-title42-vol3-sec422-304.pdf",
+      "sha256": "807a756d4a34becac541f7f7d0c8bda7e055573a48b6ab9f1bcbf4356ab1b8bd",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Compared corresponding provisions across the 2023 and 2024 U.S. Code and the 2024 and 2025 CFR annual editions. The CY 2025 Rate Announcement applies those authorities to this payment year. The annual window limits this model.",
+      "public_by": {
+        "date": "2025-02-13",
+        "evidence": "GovInfo package MODS dateIngested and recordCreationDate evidence public repository availability of this edition, separately from the as-of date printed on the compilation. https://www.govinfo.gov/metadata/pkg/CFR-2024-title42-vol3/mods.xml"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    },
+    {
+      "id": "ma-risk-cfr-308-2024",
+      "edition": "2024 annual CFR, title 42, volume 3",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 422.308(c)(1)–(2), (d)(2), (e), demographic and health status adjustments, intra-service area variation, effect of risk on basic premium",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol3/pdf/CFR-2024-title42-vol3-sec422-308.pdf",
+      "sha256": "edc6362617ecb17e9be6f49ec0f922167b7f28e6c34bb4abe918c7582b5092ee",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Compared corresponding provisions across the 2023 and 2024 U.S. Code and the 2024 and 2025 CFR annual editions. The CY 2025 Rate Announcement applies those authorities to this payment year. The annual window limits this model.",
+      "public_by": {
+        "date": "2025-02-13",
+        "evidence": "GovInfo package MODS dateIngested and recordCreationDate evidence public repository availability of this edition, separately from the as-of date printed on the compilation. https://www.govinfo.gov/metadata/pkg/CFR-2024-title42-vol3/mods.xml"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    },
+    {
+      "id": "ma-risk-cfr-304-2025",
+      "edition": "2025 annual CFR, title 42, volume 3",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "regulatory continuity check",
+      "pinpoint": "42 CFR 422.304(a)(1)–(3), (b)–(c), advance monthly original FFS benefits, rebate and exceptions",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-304.pdf",
+      "sha256": "42040912c9413fbd6a08990dfcdd342c231e538a72aa6f8353e7f17527bb93f9",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Compared corresponding provisions across the 2023 and 2024 U.S. Code and the 2024 and 2025 CFR annual editions. The CY 2025 Rate Announcement applies those authorities to this payment year. The annual window limits this model.",
+      "public_by": {
+        "date": "2026-07-31",
+        "evidence": "GovInfo package MODS dateIngested and recordCreationDate evidence public repository availability of this edition, separately from the as-of date printed on the compilation. https://www.govinfo.gov/metadata/pkg/CFR-2025-title42-vol3/mods.xml"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    },
+    {
+      "id": "ma-risk-cfr-308-2025",
+      "edition": "2025 annual CFR, title 42, volume 3",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "regulatory continuity check",
+      "pinpoint": "42 CFR 422.308(c)(1)–(2), (d)(2), (e), demographic and health status adjustments, intra-service area variation, effect of risk on basic premium",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-308.pdf",
+      "sha256": "2d02379264e40011ad8170fc4b845f6c2373c5c2b48b847a90e9c8d57c19ffc3",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Compared corresponding provisions across the 2023 and 2024 U.S. Code and the 2024 and 2025 CFR annual editions. The CY 2025 Rate Announcement applies those authorities to this payment year. The annual window limits this model.",
+      "public_by": {
+        "date": "2026-07-31",
+        "evidence": "GovInfo package MODS dateIngested and recordCreationDate evidence public repository availability of this edition, separately from the as-of date printed on the compilation. https://www.govinfo.gov/metadata/pkg/CFR-2025-title42-vol3/mods.xml"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    },
+    {
+      "id": "ma-risk-final-cy2025",
+      "edition": "CY 2025 Rate Announcement, April 1, 2024",
+      "issuer": "CMS",
+      "role": "final annual payment methodology",
+      "pinpoint": "pp. 4–5 and attachment III §§ J–N, 67% 2024 model, 33% 2020 model, normalization, coding adjustment, PACE/ESRD/frailty rules",
+      "url": "https://www.cms.gov/files/document/2025-announcement.pdf",
+      "sha256": "b01d8d6c1a60210fd7576069506276b96b7c3714ff1a86b394ee6b4789a5bad6",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The final CY 2025 policy applies to payment months January through December 2025, irrespective of publication on April 1, 2024.",
+      "public_by": {
+        "date": "2024-04-01",
+        "evidence": "CMS announced public release on April 1, 2024. https://www.cms.gov/newsroom/fact-sheets/2025-medicare-advantage-part-d-rate-announcement"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    },
+    {
+      "id": "ma-risk-normalization-explanation",
+      "edition": "CY 2025 Advance Notice, January 31, 2024",
+      "issuer": "CMS",
+      "role": "incorporated technical explanation in advance notice",
+      "pinpoint": "p. 58, normalization divides the individual raw score by the model-specific factor. Final Rate Announcement p. 5 adopts the proposed normalization factors.",
+      "url": "https://www.cms.gov/files/document/advancenoticeofmethodologicalchangesforcalendaryear2025january312024508g.pdf",
+      "sha256": "e42dacf3091dd9c039fe244e2a16cade2a18596335b1e2eaea7286d525f0aed0",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Use only to explain the normalization operation adopted for CY 2025 in the April final Rate Announcement. The proposal has no independent effective interval.",
+      "public_by": {
+        "date": "2024-01-31",
+        "evidence": "The April 1 final Rate Announcement p. 1 identifies January 31, 2024 as publication of the Advance Notice."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    },
+    {
+      "id": "ma-risk-hpms-bids-2025",
+      "edition": "April 8, 2024 HPMS memorandum on beneficiary-level files for 2025 Part C bids",
+      "issuer": "CMS, Medicare Plan Payment Group",
+      "role": "operational validation",
+      "pinpoint": "p. 3, items 3–6, raw file omits normalization and coding adjustment; separate models, normalizers and blend. The distributed historical scores are for bidding.",
+      "url": "https://www.cms.gov/files/document/2025hpmsmemorisk-scoresforpartcandesrdbidding508g.pdf-0",
+      "sha256": "9b520a4aa39fe0971e96904ab5528fcb5ca8943781284786278c5659d889c8eb",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Supports distinguishing stages and model scores within the CY 2025 review. The memorandum does not supply enrollee scores for an actual 2025 payment month.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public download verified by SHA-256 on the review date. Earlier public availability of this particular edition was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    },
+    {
+      "id": "ma-risk-cms-coefficients-2025",
+      "edition": "2025 midyear/final CMS model software, V2425.86.P1 and V2825.115.T1",
+      "issuer": "CMS",
+      "role": "CMS implementation data used for demographic example",
+      "pinpoint": "Nested model ZIPs: C2419P1M.csv and C2824T2N.csv; CNA_F70_74 is 0.386 and 0.395 respectively.",
+      "url": "https://www.cms.gov/files/zip/2025-midyear/final-model-software.zip",
+      "sha256": "94c369dc8a0cb06bdd9d6363994ab668f9b8821e6e6dedc84d209729b1f64c05",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "These coefficient tables corroborate the example for the 2025 midyear/final model run. They are optional validation for two scores supplied independently and do not establish any individual enrollment history.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public download verified by SHA-256 on the review date. Earlier public availability of this particular edition was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved and hashed the official file and checked the cited text or coefficient records on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "families": [
+        "Medicare"
+      ],
+      "lean_date_arguments": [
+        "payment"
+      ],
+      "id": "ma-partc-risk-2025",
+      "title": "CY 2025 ordinary community continuing-enrollee Part C risk factor",
+      "lean": "Rules.AdvantageRisk.score2025",
+      "requirements": [
+        {
+          "source": "ma-risk-1853-2023",
+          "event": "payment"
+        },
+        {
+          "source": "ma-risk-cfr-308-2024",
+          "event": "payment"
+        },
+        {
+          "source": "ma-risk-final-cy2025",
+          "event": "payment"
+        },
+        {
+          "source": "ma-risk-normalization-explanation",
+          "event": "payment"
+        }
+      ],
+      "validation_sources": [
+        "ma-risk-1853-2024",
+        "ma-risk-cfr-308-2025",
+        "ma-risk-hpms-bids-2025",
+        "ma-risk-cms-coefficients-2025"
+      ],
+      "inputs": [
+        "population",
+        "raw2020",
+        "raw2024"
+      ],
+      "scope": "Monthly community continuing, non-ESRD, non-PACE, no frailty adjustment. Inputs are model-specific unnormalized scores for the correct run and segment in decimal units (four decimal places maximum), or unknown. Output is the exact normalized, blended and coding-adjusted Part C factor."
+    },
+    {
+      "families": [
+        "Medicare"
+      ],
+      "lean_date_arguments": [
+        "payment"
+      ],
+      "id": "ma-local-basic-payment-2025",
+      "title": "CY 2025 local Medicare Advantage basic monthly payment component",
+      "lean": "Rules.AdvantageRisk.localPayment",
+      "requirements": [
+        {
+          "source": "ma-risk-1853-2023",
+          "event": "payment"
+        },
+        {
+          "source": "ma-risk-cfr-308-2024",
+          "event": "payment"
+        },
+        {
+          "source": "ma-risk-final-cy2025",
+          "event": "payment"
+        },
+        {
+          "source": "ma-risk-normalization-explanation",
+          "event": "payment"
+        },
+        {
+          "source": "ma-risk-cfr-304-2024",
+          "event": "payment"
+        }
+      ],
+      "validation_sources": [
+        "ma-risk-1853-2024",
+        "ma-risk-cfr-308-2025",
+        "ma-risk-hpms-bids-2025",
+        "ma-risk-cms-coefficients-2025",
+        "ma-risk-cfr-304-2025"
+      ],
+      "inputs": [
+        "population",
+        "raw2020",
+        "raw2024",
+        "plan",
+        "bid_cents",
+        "benchmark_cents",
+        "rebate_cents",
+        "partb_credit_cents"
+      ],
+      "scope": "MA organization payment for original FFS benefits. The single-county-standard case affirms unit comparison risk, no special or intra-area adjustment and no basic beneficiary premium. At/below-benchmark only. Supply approved unadjusted non-drug monthly bid, benchmark, approved rebate and allocation to Part B premium in cents. Output is exact pre-remittance cents. Unknown amounts, special cases, or a bid above benchmark go to review."
+    }
+  ]
+}

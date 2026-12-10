@@ -1,0 +1,366 @@
+{
+  "sources": [
+    {
+      "id": "ia-physician-plan-5a",
+      "edition": "Iowa state plan, Attachment 4.19-B compilation titled May 22, 2024, retained physician page IA-11-026",
+      "issuer": "Iowa Department of Health and Human Services",
+      "role": "approved_state_plan",
+      "pinpoint": "Attachment 4.19-B, printed page 6, item 5a (PDF page 12): physician fee schedule.",
+      "url": "https://hhs.iowa.gov/media/10350/download",
+      "sha256": "4071683725b1f7a2a2e2748645e19cd76f72576314ad3d7a972a8ddf3b871ceb",
+      "effective_from": "2011-10-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "Effective date printed on the cited page. Its physician method is independently confirmed by January 2025 IAC 79.1(7) and the state rate archive. Other pages in this compilation have separate amendment histories.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      },
+      "approved_on": "2012-07-18"
+    },
+    {
+      "id": "ia-20250108-physician-coverage",
+      "edition": "Iowa Administrative Code 441 chapter 78, January 8, 2025 archive",
+      "issuer": "Iowa Legislature, Administrative Code",
+      "role": "state_regulation",
+      "pinpoint": "441 IAC 78.1 opening paragraphs, physician office coverage subject to medical necessity, lawful scope, exclusions.",
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/01-08-2025.441.78.pdf",
+      "sha256": "c4c0d34458e48e8705b2fbca30068408c42d548c94961498d7a89af79916d7bc",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "January 8 archive carries an August 21, 2024 page 1. Review bounded to the January claim window; original commencement and end of the cited clauses were not individually established.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      }
+    },
+    {
+      "id": "ia-20250108-physician-payment",
+      "edition": "Iowa Administrative Code 441 chapter 79, January 8, 2025 archive",
+      "issuer": "Iowa Legislature, Administrative Code",
+      "role": "state_regulation",
+      "pinpoint": "441 IAC 79.1 opening paragraph, (1)(c), (7)(a)-(b), (13)(d),(e),(h) and (22)(a)-(b); actual charge cap, facility differential, age exemption, crossover amount.",
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/01-08-2025.441.79.pdf",
+      "sha256": "6cddf352c2358faeeec06b0854edf61a3b29880e6856f00e5519401596019f4c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "January 8 archive carries March 8, 2023 headers on the cited pages. Review bounded to January 8 through January 21 inclusive; clause-specific original commencement and supersession are unverified.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      }
+    },
+    {
+      "id": "ia-202501-physician-fees",
+      "edition": "Medicaid Provider Fee Schedules, January 2025 archived extracts",
+      "issuer": "Iowa Department of Health and Human Services / State Library of Iowa",
+      "role": "state_fee_schedule",
+      "pinpoint": "January 2025 Fee Schedule/Files - 01062025/C02.CSV and Files - 01212025/C02.CSV, rows 14827/14828 including header. Provider type 02 MD, type of service 1, code 99213, blank modifier. F=43.23, X=30.61.",
+      "url": "https://publications.iowa.gov/52566/1/January%202025%20Fee%20Schedule.zip",
+      "sha256": "a2f1b709f2f80ff0d985f9c23ecdaf4207985dde5c59d5f99d0b30c808b45595",
+      "effective_from": "2024-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "Both January extracts record January 1, 2024 as the start of the F row and 99999999 as the open end sentinel. The receipt of the exact archived bytes is evidenced separately. No conclusion about historical claims before the January 2025 review window.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      }
+    },
+    {
+      "id": "ia-20240705-all-provider-manual",
+      "edition": "July 5, 2024 All Providers Manual, General Letter 8-AP-507",
+      "issuer": "Iowa Department of Health and Human Services",
+      "role": "provider_manual",
+      "pinpoint": "Chapter I preamble, pages 26-27 (eligibility and restrictions), 37-40 (eligibility under both programs, assignment, payer order, and copays).",
+      "url": "https://hhs.iowa.gov/media/13832/download?inline=",
+      "sha256": "d7dd182c743c38c19a7f24eb77d4771e9c4fe50cecac849186f887517dd424ce",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "Manual revision is dated July 5, 2024. The cited operational instructions are consistent with the state rules in the reviewed January 2025 edition. The document date is not a claim-wide enactment or an observed download date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      }
+    },
+    {
+      "id": "ia-office-site-factor",
+      "edition": "Informational Letter 1880-MC-FFS, January 29, 2018",
+      "issuer": "Iowa Department of Human Services",
+      "role": "provider_guidance",
+      "pinpoint": "Page 1, explanation of the pricing factor X for site-of-service differentials. Office and facility are distinguished under 441 IAC 79.1(7)(b).",
+      "url": "https://secureapp.dhs.state.ia.us/impa/Information/ViewDocument.aspx?viewdocument=%28a6e4d8be-1c73-45df-b037-e1933640f31b%29",
+      "sha256": "cd8c77e58f552f8a8d7474dba662412df0e88ce77ce1209ae5a5cfde2af94f78",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "Historical documentation of the meaning of X. The 2018 rate update is not used as a dollar rate in this model. The January 2025 fee archive and administrative code provide the two prices and the contemporary facility-reduction rule.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      }
+    },
+    {
+      "id": "ia-qmb-plan-supplement",
+      "edition": "Iowa state plan Supplement 1 to Attachment 4.19-B, IA-17-004",
+      "issuer": "Iowa Department of Health and Human Services",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement pages 2-4, QMB Plus, Medicaid-covered services and no payment at or above the Medicaid fee.",
+      "url": "https://hhs.iowa.gov/media/10351/download?inline=",
+      "sha256": "5de3639f9ceb4deb309204f27bff5c5e387e81693387da997b99d27a15f45c08",
+      "effective_from": "2017-07-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "The approved supplement, July 2024 provider manual and January 2025 administrative rule independently support the method for this service window. The earlier approved amendment is also recorded for the separate 2017 reconstruction.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      },
+      "approved_on": "2017-10-13"
+    },
+    {
+      "id": "us-1396a-n-2024",
+      "edition": "2024 United States Code, Title 42, section 1396a",
+      "issuer": "United States Congress",
+      "role": "federal_statute",
+      "pinpoint": "42 USC 1396a(n)(2)-(3), state limits and payment-in-full protection.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396a.htm",
+      "sha256": "f4c255820fa765cd0d0f0b1f7aeb8466ae379e62ce1a0ea8135caa6e2d3b6126",
+      "effective_from": "1997-08-05",
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "1997 applicability note, Pub. L. 105-33 section 4714(c). The 2024 edition supports the cited provision for the January 2025 claim window.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      }
+    },
+    {
+      "id": "ia-2024-em-rate-error",
+      "edition": "Informational Letter 2636-MC-FFS, October 10, 2024",
+      "issuer": "Iowa Department of Health and Human Services",
+      "role": "agency_reported_payment_error",
+      "pinpoint": "Pages 1-2, erroneous update, March 1 effective date and October 9 website correction; following code table includes 99213 and the impacted provider-type list includes 02.",
+      "url": "https://secureapp.dhs.state.ia.us/IMPA/Information/ViewDocument.aspx?viewdocument=07b376e8-0054-40ec-9536-e138abd3de58",
+      "sha256": "5b1373ec88a3328a98a0eeecc7ed1736e630b3ebde217d080e9896d22c9c6683",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "Retrospective validation for the January example. The affected-service, website correction and letter dates belong to the reported history. The notice supplies no operative 2025 rate.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      },
+      "reported_history": {
+        "jurisdiction": "Iowa",
+        "issue": "Incorrect rates on certain evaluation and management fee schedules. The issuer lists provider type 02 and procedure 99213 among the affected entries.",
+        "first_affected_service": "2024-03-01",
+        "configuration_change_date": null,
+        "website_corrected": "2024-10-09",
+        "report_issued": "2024-10-10",
+        "individual_claim_identified": false,
+        "relationship": "The January 2025 synthetic case uses the same service code and separate January fee files. The notice corroborates the earlier class of schedule errors."
+      }
+    },
+    {
+      "id": "cms-children-esrd-2024",
+      "edition": "CMS Product 11392, Medicare for Children with End-Stage Renal Disease, March 2024 file",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "beneficiary_guidance",
+      "pinpoint": "Pages 2-3, child qualification through ESRD, family work or benefits, application, waiting period and Original Medicare enrollment.",
+      "url": "https://www.medicare.gov/sites/default/files/2024-03/11392-getting-started-medicare-for-children-with-end-stage-renal-disease.pdf",
+      "sha256": "1516d5abd9c003034438d894b8b9a57ab9b93ea53f886c9ae7f11bc2c4f71d28",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "Context for the synthetic minor QMB witness. No legal effective interval inferred from the publication date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ia-medicaid-ffs-99213",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "Iowa Medicaid-primary 99213 office claim for a copay-exempt member",
+      "lean": "Rules.MedicaidClaim.medicaidPrimary",
+      "requirements": [
+        {
+          "source": "ia-physician-plan-5a",
+          "event": "service"
+        },
+        {
+          "source": "ia-20250108-physician-coverage",
+          "event": "service"
+        },
+        {
+          "source": "ia-20250108-physician-payment",
+          "event": "service"
+        },
+        {
+          "source": "ia-202501-physician-fees",
+          "event": "service"
+        },
+        {
+          "source": "ia-20240705-all-provider-manual",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "ia-office-site-factor",
+        "ia-2024-em-rate-error"
+      ],
+      "scope": "One otherwise covered, appropriately coded, medically necessary, unmodified 99213 professional line by an enrolled allopathic physician in a private Iowa office, POS 11, ordinary fee schedule. Age under 21, confirmed full-benefit FFS on the service day, no spenddown, special payment arrangements or third payer. Amounts are gross USD cents before remittance adjustments. Medicaid is the sole payer. Age, coverage, clinical and billing evidence are claim inputs.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "coverage_program",
+        "age_years",
+        "place_of_service",
+        "enrolled_md",
+        "necessary_visit",
+        "billing_clear",
+        "coordination_clear",
+        "charge_cents"
+      ]
+    },
+    {
+      "id": "ia-medicaid-qmb-99213",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "title": "Iowa full-benefit QMB 99213 office claim with a computed Medicare allowance",
+      "lean": "Rules.MedicaidClaim.qmbCrossover",
+      "requirements": [
+        {
+          "source": "ia-physician-plan-5a",
+          "event": "service"
+        },
+        {
+          "source": "ia-20250108-physician-coverage",
+          "event": "service"
+        },
+        {
+          "source": "ia-20250108-physician-payment",
+          "event": "service"
+        },
+        {
+          "source": "ia-202501-physician-fees",
+          "event": "service"
+        },
+        {
+          "source": "ia-20240705-all-provider-manual",
+          "event": "service"
+        },
+        {
+          "source": "ia-qmb-plan-supplement",
+          "event": "service"
+        },
+        {
+          "source": "us-1396a-n-2024",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-2025-final",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-2025-jan-rvu",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-basis-usc-2024",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-partb-410152-2024",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "ia-office-site-factor",
+        "ia-2024-em-rate-error",
+        "cms-children-esrd-2024",
+        "mpfs-2025-jan-prices"
+      ],
+      "scope": "One otherwise covered, appropriately coded, medically necessary, unmodified 99213 professional line by an enrolled allopathic physician in a private Iowa office, POS 11, ordinary fee schedule. Age under 21, confirmed full-benefit FFS on the service day, no spenddown, special payment arrangements or third payer. Amounts are gross USD cents before remittance adjustments. Full-benefit QMB and assigned Original Medicare Part B, Medicare primary and deductible met, standard exact-cent split. Other remittances require review.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "coverage_program",
+        "age_years",
+        "place_of_service",
+        "enrolled_md",
+        "necessary_visit",
+        "billing_clear",
+        "coordination_clear",
+        "charge_cents",
+        "medicare_status"
+      ]
+    }
+  ]
+}

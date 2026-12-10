@@ -1,0 +1,101 @@
+{
+  "reviewed_at_utc": "2026-12-10T02:32:38.041488+00:00",
+  "reviewer_local_date": "2026-12-09",
+  "timezone": "America/New_York",
+  "question": "Do contemporaneous authorities, later federal financial reports or Florida records explicitly identify the blank FY1987 protected-rate cell or the rate used for a quarterly ordinary Medicaid expenditure?",
+  "queries": [
+    "Florida Medicaid \"55.54\" \"56.16\" 1987 hold harmless matching quarterly Florida FY 1987",
+    "\"39915\" \"Florida\" Medicaid 1987 matching correction percentage fiscal year Florida 55.54 56.16 federal share Department of Health",
+    "Florida \"56.16\" 1987 Medicaid federal matching appropriation fiscal 1986-87 claims Florida state legislature quarter governor",
+    "site:govinfo.gov \"39915\" 1986 federal medical assistance percentages correction Florida Medicaid November 3 1986 1987",
+    "\"MEDICAID VENDOR PAYMENTS FOR FY 1987\" FLORIDA federal share percent Florida state characteristics HCFA Florida vendor payments 1987 1988",
+    "\"Analysis of State Medicaid Program Characteristics\" 1988 fiscal year 1987 Medicaid vendor payments state Florida HCFA table Florida 55.54",
+    "1988 1989 1990 Medicaid source book federal state expenditures fiscal year 1987 Florida federal share state total Florida HCFA-64 congress Green Book vendor federal payments Florida 1987 millions",
+    "Florida Medicaid 1987 \"federal share\" Florida legislative archives FY 1987 fiscal 1986-87 1987-88 Medicaid dollars Florida Social Services appropriation 1987 AHCA annual"
+  ],
+  "inspected_sources": [
+    {
+      "id": "fmap-history-aspe",
+      "edition": "Federal percentages and federal medical assistance percentages, FY1961–FY2011",
+      "issuer": "HHS Office of the Assistant Secretary for Planning and Evaluation",
+      "url": "https://aspe.hhs.gov/federal-percentages-federal-medical-assistance-percentages-fy-1961-fy-2011",
+      "sha256": "d4069c4e03b425c28f6b2dc7fcb65ec5c605900cde2efd87eb9ff6ab092f721d",
+      "pinpoint": "All 50 state rows. Medicaid series begins in the fmfy6667 column, separate older non-Medicaid percentages, FY1987 explicit starred cells and two wholly blank FY2012 columns."
+    },
+    {
+      "id": "fmap-history-hcfa1992",
+      "edition": "Health Care Financing Review 1992 Annual Supplement, chapter 14, table 14.11",
+      "issuer": "Health Care Financing Administration",
+      "url": "https://www.cms.gov/research-statistics-data-and-systems/research/healthcarefinancingreview/downloads/cms1191230dl.pdf",
+      "sha256": "89763c7b803c584812a7c03dc4618ecde7b32ccf04f71923b3a297d714e7fe38",
+      "pinpoint": "Printed p. 300. Publishes state funding percentages labeled by fiscal year; FL 1986 56.16, 1987 55.54. The table is not a quarterly expenditure voucher."
+    },
+    {
+      "id": "fmap-history-fl-mitson-preliminary",
+      "edition": "670 F. Supp. 1568, 1569 (S.D. Fla. Oct. 5, 1987); Harvard Caselaw Access Project reporter JSON",
+      "issuer": "U.S. District Court for the Southern District of Florida; Harvard Caselaw Access Project reproduction",
+      "url": "https://static.case.law/f-supp/670/cases/1568-01.json",
+      "sha256": "313f404de935c10382e2ee9c2f0b121d4180b01340f30226257a0d46b2d0aaf3",
+      "pinpoint": "Preliminary-injunction order shortly after FY1987. Court describes Florida Medicaid Institutional Care Payments for nursing-home residents as 56.16% federally funded. The litigation concerns eligibility; no quarterly Medicaid settlement or statewide federal disallowance is adjudicated."
+    },
+    {
+      "id": "fmap-history-fl-mitson-final",
+      "edition": "674 F. Supp. 851, 853 (S.D. Fla. Dec. 1, 1987); Harvard Caselaw Access Project reporter JSON",
+      "issuer": "U.S. District Court for the Southern District of Florida; Harvard Caselaw Access Project reproduction",
+      "url": "https://static.case.law/f-supp/674/cases/0851-01.json",
+      "sha256": "366c0ce9343701336ad4bd13a5f028a7e3b6d92e86c38cb734d8f4f3a44ff590",
+      "pinpoint": "Final order following the Nov. 16 evidentiary hearing. Repeats the October 5 order’s description of the same program at 56.16%. Same case, carried-forward background, not a second independent accounting observation. The court declined to enjoin prospective federal sanctions without evidence of a penalty."
+    },
+    {
+      "id": "fmap-history-reference-correction",
+      "edition": "Tax Reform Act of 1986, Public Law 99-514",
+      "issuer": "Congress / U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg2085.pdf",
+      "sha256": "68159dcfde1670b78ee9f08ab97dee8caa345a1163eab1ea9a5a04e6ab9ab303",
+      "pinpoint": "Section 1895(c)(6), 100 Stat. 2936, corrects the reference in COBRA section 9528(a) to section 1101(a)(8)(B). Section 1895(e), 100 Stat. 2940, governs timing. No numerical rate or repeal of the FY1987 no-loss protection appears in this technical amendment."
+    },
+    {
+      "id": "fmap-history-hcfa1992-expenditures",
+      "edition": "Health Care Financing Review, 1992 Annual Supplement, chapter 13",
+      "issuer": "Health Care Financing Administration",
+      "url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Research/HealthCareFinancingReview/Downloads/CMS1191228dl.pdf",
+      "sha256": "d0810ba8fa12d6b6e97eacb2a2ce4c6432fde07aa3476e178ff933b826016d53",
+      "pinpoint": "Table 13.6, printed p. 277 (PDF p. 7), Florida FY1987. Chapter introduction, printed p. 271, identifies the source as Form HCFA-64. Table 13.6 reports Medicaid payments in millions of dollars."
+    },
+    {
+      "id": "fmap-history-hcfa-fy1989",
+      "edition": "HCFA Data Compendium, Fiscal Year 1989, table dated 1988-02",
+      "issuer": "U.S. Department of Health and Human Services, Health Care Financing Administration, Bureau of Data Management and Strategy, Office of Statistics and Data Management",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/HCFA_data_compendium_-_fiscal_year_..._%28IA_hcfadatacompendi1989unit%29.pdf",
+      "sha256": "e06e7a4d3731334df7b81c9a67ec77f58630e3e3b98117e493e0e64262e9b32c",
+      "pinpoint": "State Data, \"Medical Assistance Payments Expenditures,\" printed pp. 127–128 (PDF pp. 187–188). Fiscal-year Florida row, total payments computable for federal funding and net adjusted federal share. Footnote (B) on p. 128 attributes the FY1987 columns to Form HCFA-25, Medicaid Program Budget Report, state estimates submitted November 1987. Florida reports 1,211,310 and 680,864 in thousands of dollars. The FY1985 and FY1986 columns use HCFA-64. Prepared for HCFA leadership as a briefing reference (PDF p. 3)."
+    },
+    {
+      "id": "fmap-history-hcfa-fy1990",
+      "edition": "HCFA Data Compendium, Fiscal Year 1990, table dated 1989-05",
+      "issuer": "U.S. Department of Health and Human Services, Health Care Financing Administration, Bureau of Data Management and Strategy, Office of Statistics and Data Management",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/HCFA_data_compendium_-_fiscal_year_..._%28IA_hcfadatacompendi1990unit%29.pdf",
+      "sha256": "99a68ef3f93e1ede4369d4657b31e9c608758dc612c2c2ee3513e7fa9570e999",
+      "pinpoint": "State Data, \"Medical Assistance Payments Expenditures,\" printed pp. 142–143 (PDF pp. 209–210). Fiscal-year Florida row, total payments computable for federal funding and net adjusted federal share. Footnote (A) on p. 143 attributes the FY1986 and FY1987 columns to Form HCFA-64 line 11, net reported expenditures. The net federal share includes HCFA adjustments. Florida reports 1,211,310 and 684,430 in thousands of dollars for FY1987. The FY1988 columns instead use November 1988 Form HCFA-25 estimates. The cover verso describes this as an uncleared internal staff report."
+    },
+    {
+      "id": "fmap-history-hcfa-fy1991",
+      "edition": "HCFA Data Compendium, Fiscal Year 1991, table dated 1990-03",
+      "issuer": "U.S. Department of Health and Human Services, Health Care Financing Administration, Bureau of Data Management and Strategy, Office of Statistics and Data Management",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/HCFA_data_compendium_-_fiscal_year_..._%28IA_hcfadatacompendi1991unit%29.pdf",
+      "sha256": "194d7dad45149c935b237aa72a914079fe13a543ccb91e2a3799d6f98270018b",
+      "pinpoint": "State Data, \"Medical Assistance Payments/Expenditures,\" printed pp. 138–139 (PDF pp. 200–201). Fiscal-year Florida row, total payments computable for federal funding and net adjusted federal share. Notes on p. 139 attribute FY1987 and FY1988 to Form HCFA-64 line 11, net reported expenditures. The net federal share includes HCFA adjustments. Florida reports 1,211,310 and 684,430 in thousands of dollars for FY1987. The FY1989 columns instead use November 1989 Form HCFA-25 estimates. The cover verso describes this as an uncleared internal staff report. The FY1990 edition prints the same FY1987 line-11 figures."
+    }
+  ],
+  "findings": [
+    "The statutory same-base calculation gives 56.16% for Florida under the stated ordinary FY1987 expenditure assumptions. The half-open review interval begins October 1, 1986 and ends October 1, 1987.",
+    "The HHS historical table includes 55.54% and leaves the Florida protected-rate cell blank. The retrospective HCFA financing table also prints 55.54%.",
+    "Two 1987 district court orders discuss the 56.16% rate in a particular Florida institutional program.",
+    "Two HCFA staff compendia repeat a Form-64 annual net adjusted federal share of $684,430,000. This aggregate includes adjustments. The earlier $680,864,000 was a budget estimate. It would be improper to apply the 0.62 percentage-point difference to the whole annual total.",
+    "The reviewed materials do not explicitly identify the blank HHS cell as an error or establish a specific quarterly underpayment. The 1984 Michigan correction affects a different state and is an example of a reported source error."
+  ],
+  "limits": [
+    "Ranked public search and traced report references may omit unindexed letters, scans and state records. Only positive published observations are asserted.",
+    "Annual federal and state totals are rounded or aggregated across claim types and prior-period adjustments. A quarterly ordinary expenditure, corresponding grant award and adjustments remain necessary to attribute a payment effect."
+  ]
+}

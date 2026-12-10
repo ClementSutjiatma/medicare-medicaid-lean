@@ -1,0 +1,83 @@
+{
+  "sources": [
+    {
+      "id": "territorial-dsnp-cy27-fr",
+      "edition": "91 FR 17384, CMS-4212-F, published April 6, 2026",
+      "issuer": "CMS",
+      "role": "final rule and historical explanation",
+      "pinpoint": "91 FR 17532–17537 and 17582. Section 422.514(h)(3)(iv) exempts a qualifying territory only from (h)(1)(i). The preamble reports mandatory and optional MSP groups and then-current adoption.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-06/pdf/2026-06600.pdf",
+      "sha256": "2ac62237bee760d8a96b0491ec9c04eac6525a7e3872e935c6349e30f347dd58",
+      "effective_from": "2026-06-01",
+      "effective_until": null,
+      "reviewed_from": "2027-01-01",
+      "reviewed_until": "2028-01-01",
+      "window_note": "Final rule legally effective June 1, applicable to coverage January 1, 2027. Reviewed here for contract year 2027.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-04-06",
+        "evidence": "Publication of the final rule in the Federal Register."
+      },
+      "issued_on": "2026-04-06"
+    },
+    {
+      "id": "territorial-msp-cms-faq-april2026",
+      "edition": "CMS FAQ on §422.514(h), updated April 2026",
+      "issuer": "CMS",
+      "role": "operational guidance",
+      "pinpoint": "Question 11 distinguishes mandatory and optional MSPs, reports no territorial adoption at issuance, and discusses §1860D-14(a)(3)(F).",
+      "url": "https://www.cms.gov/files/document/cy-2027-updates-514hfaqs.pdf",
+      "sha256": "26576f67e7a1fc4ef7df68ca623592c0aea71bb9e18f480fc99918b5880add3c",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2027-01-01",
+      "reviewed_until": "2028-01-01",
+      "window_note": "The FAQ labels its edition April 2026 and describes the CY2027 rule. The reported non-adoption is a contemporary observation.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and verified these specific publisher bytes on December 9, 2026."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact CMS file was publicly retrievable on the project capture date. The cover identifies the month of its update."
+      },
+      "issued_on": null
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-dsnp-territory-one-plan-2027",
+      "title": "CY2027 D-SNP single-plan territorial exception",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.TerritorialCoordination.onePlanTerritoryException",
+      "requirements": [
+        {
+          "source": "territorial-dsnp-cy27-fr",
+          "event": "contract"
+        }
+      ],
+      "validation_sources": [
+        "territorial-msp-cms-faq-april2026"
+      ],
+      "inputs": [
+        "operating_jurisdiction",
+        "organization_subject_to_h1",
+        "territory_adopted_msp",
+        "record_effective_from",
+        "record_effective_through",
+        "record_available"
+      ],
+      "lean_date_arguments": [
+        "contract"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Only the territorial exception in 42 CFR 422.514(h)(3)(iv) to the (h)(1)(i) single-plan limit. The dated record establishes the organizational and territorial facts for the contract date. Other exceptions, new-enrollee limits and actual D-SNP contracts remain separate."
+    }
+  ]
+}

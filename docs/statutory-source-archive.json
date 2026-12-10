@@ -1,0 +1,4765 @@
+{
+  "basis": "olrc-usc42-119-154",
+  "basis_sha256": "0727cf35d5ef5f6520b1c15f3bdb70c9feb9b17eb12f37b36be67c566948423f",
+  "scope": "Explicit /us/pl and dated /us/act references in href or origin attributes anywhere in the 200 named Medicare and Medicaid Code sections, including their notes and quoted provisions. Each reference is reduced to its public law number or chapter and date.",
+  "public_by_evidence": "GovInfo served the exact PDF and official MODS record to this project on the stated date. Earlier public access is unresolved unless separately evidenced.",
+  "reviewer_by_evidence": "The project obtained, hash-verified and matched both GovInfo artifacts to the cited law on the stated date.",
+  "catalog_date_note": "The catalog date identifies the law. Service applicability and historical audience access require independent evidence.",
+  "records": [
+    {
+      "reference": "/us/act/1935-08-14/ch531",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg620.pdf",
+        "sha256": "5296895a2ffc7ded77892a07776be42ccab20f64d3cac65b48dea4b97c31d7d2"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-49/STATUTE-49-Pg620/mods.xml",
+        "sha256": "5a977664d56360da6c9cb76b76e6b09c6e4450c54b1daf293ac6b1be617c6cf7"
+      },
+      "law_date_in_catalog": "1935-08-14",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/act/1935-08-29/ch812",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg967-2.pdf",
+        "sha256": "c4f94b90720834a794ce750dfbfb0f2afe85414866a874bd09d5445540a73db4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-49/STATUTE-49-Pg967-2/mods.xml",
+        "sha256": "2fe84e3c6a44ef528849d804ee1bb54cd18419665a3aeca1ba3a4ac0939ca560"
+      },
+      "law_date_in_catalog": "1935-08-29",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/act/1937-06-24/ch382",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-50/pdf/STATUTE-50-Pg307.pdf",
+        "sha256": "bd910796ae8b84b8682030eb7f7d6bb301ceb5a01dd9527ca6f48e06190417db"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-50/STATUTE-50-Pg307/mods.xml",
+        "sha256": "f26ce7b1be24f21d0613daccbe46fdbc1324a1dee46cd1261731bb4b5dd244d0"
+      },
+      "law_date_in_catalog": "1937-06-24",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/act/1937-09-01/ch896",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-50/pdf/STATUTE-50-Pg888.pdf",
+        "sha256": "e9e28785d1f76d1c26ec65980196df24ebae3829a3478bfcd9eedfd3a80b7c47"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-50/STATUTE-50-Pg888/mods.xml",
+        "sha256": "f4f164e62075239e51552ac6edd38ed32c9812b3681a2e83644fe33e63347954"
+      },
+      "law_date_in_catalog": "1937-09-01",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/act/1938-06-25/ch675",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-52/pdf/STATUTE-52-Pg1040-2.pdf",
+        "sha256": "9ff063ce323d7aa4d8f79503f28154e4843b48329c15744256c3e1b5a08c9c1e"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-52/STATUTE-52-Pg1040-2/mods.xml",
+        "sha256": "f2339fd258a7742fa6a26bf991a5e0a5e59a1c9a4342956278fc4aa22178fe01"
+      },
+      "law_date_in_catalog": "1938-06-25",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/act/1938-06-25/ch676",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-52/pdf/STATUTE-52-Pg1060.pdf",
+        "sha256": "e43cb6756f72ee8305c229ecde4f82f0746b3f67d785974025bdff0c4cfcde00"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-52/STATUTE-52-Pg1060/mods.xml",
+        "sha256": "f98bfac911d9c4c8a9ef2d666d5abe56620ea6b36b666abe63ce09a4168c00c0"
+      },
+      "law_date_in_catalog": "1938-06-25",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/act/1944-07-01/ch373",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-58/pdf/STATUTE-58-Pg682-2.pdf",
+        "sha256": "04245bd33931822fdfcd5c90a3c949f983ef1f0480c6828c1a2988af24b7e8cb"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-58/STATUTE-58-Pg682-2/mods.xml",
+        "sha256": "ba3596a9016ac23e8010a6737e5a3bd1c2f594486f20991873d428492e146b3c"
+      },
+      "law_date_in_catalog": "1944-07-01",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/act/1946-06-04/ch281",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-60/pdf/STATUTE-60-Pg230-2.pdf",
+        "sha256": "1e98c82ec0b8ab099332325bdfe6cafefcebd65daf29e6c2ada44e49d146430f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-60/STATUTE-60-Pg230-2/mods.xml",
+        "sha256": "f14d20231a159f0b42f82ca3d9639223aba9c385bd6ac4068f4ddb3f7a63ce37"
+      },
+      "law_date_in_catalog": "1946-06-04",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/act/1952-06-27/ch477",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-66/pdf/STATUTE-66-Pg163.pdf",
+        "sha256": "aea3833bb2b39688fce6c33ec34f43248c0988ca2c7567d67ccd364abaf92280"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-66/STATUTE-66-Pg163/mods.xml",
+        "sha256": "b84dc4dbeede21e38025cd32b74667a5b94e50a35a7bf56de8c325262a6f786e"
+      },
+      "law_date_in_catalog": "1952-06-27",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/119",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-101/pdf/STATUTE-101-Pg754.pdf",
+        "sha256": "bde25f168c1191f63f398e00b1899f64acef02da7bb31319d2d6e85d232d512e"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-101/STATUTE-101-Pg754/mods.xml",
+        "sha256": "bab3a72944dda5d69d2e0cec8d47dd516ac1dabcb0a1e1b79fa4c368e15a9c20"
+      },
+      "law_date_in_catalog": "1987-09-29",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/123",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-101/pdf/STATUTE-101-Pg794.pdf",
+        "sha256": "dd420a06ef9d80e7608c84d44b0058ff87da4779cc59edefb07000fe73d09823"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-101/STATUTE-101-Pg794/mods.xml",
+        "sha256": "fc782f8f1eb43743f40b94a4a28457c9da33182ea7ef0166529712dea140df44"
+      },
+      "law_date_in_catalog": "1987-10-05",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/177",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-101/pdf/STATUTE-101-Pg986.pdf",
+        "sha256": "f7947ed3fec80c18175926988d9ea7c2873f21fc34599fb964ba9468aeeefd85"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-101/STATUTE-101-Pg986/mods.xml",
+        "sha256": "b706d2aaf9dd8e5a85f169340f55d7d942e58999a6935e5397b7c2c471a27e8c"
+      },
+      "law_date_in_catalog": "1987-12-01",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/203",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-101/pdf/STATUTE-101-Pg1330.pdf",
+        "sha256": "d6db9b3e2cf96a864a10ac36a816ad3cdfcf2322a72452b19cef86c94563f759"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-101/STATUTE-101-Pg1330/mods.xml",
+        "sha256": "d853f6b84569122289eb019d772fb4a858b7e8576f1733ddd9d766cb856bfc22"
+      },
+      "law_date_in_catalog": "1987-12-22",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/234",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-101/pdf/STATUTE-101-Pg1719.pdf",
+        "sha256": "781534830a033518f2d1b87443f9a26fe4e1680952ce2f478bdae94cc2e2b893"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-101/STATUTE-101-Pg1719/mods.xml",
+        "sha256": "c940a58b4b8e3f4795a14fca99c589f6c35698dcdb8b2cabb9daa8bd18be4ff3"
+      },
+      "law_date_in_catalog": "1988-01-06",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/360",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg683.pdf",
+        "sha256": "35d7844e03d20846aaf414b6ecdc415e0a63f1a0a68acd06b20b619e55d3bad7"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-102/STATUTE-102-Pg683/mods.xml",
+        "sha256": "9605554170af51ac1da3b4c55ebb3dcbca5de6add289f9dd1925c01833dd2d0d"
+      },
+      "law_date_in_catalog": "1988-07-01",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/485",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg2343.pdf",
+        "sha256": "12173dea81c15d0e68aac8ef2623da99c0f3f752fc5e1421c373bb392fb6f7df"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-102/STATUTE-102-Pg2343/mods.xml",
+        "sha256": "6d7bfd4e6acc5341488f8aeb43968bd5e4ea896db6351735b586b223597645ce"
+      },
+      "law_date_in_catalog": "1988-10-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/517",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg2578.pdf",
+        "sha256": "fb753a52c5390bb89ef59fcbc57657a6aa5b5e5a92a7b922e23725ef2d894054"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-102/STATUTE-102-Pg2578/mods.xml",
+        "sha256": "68b0603d66d2b888d0f61d9312d32b97613b63a4c8a7362104865de0477bd456"
+      },
+      "law_date_in_catalog": "1988-10-24",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/578",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg2903.pdf",
+        "sha256": "99a3561e4fc969ccd557e75361a8cbda33f1c690c85f6cf951a9acfa565e4993"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-102/STATUTE-102-Pg2903/mods.xml",
+        "sha256": "91856656e96fbfc4cfcd394eab982f711c8db834bb44d49803fbf3016387b0b8"
+      },
+      "law_date_in_catalog": "1988-10-31",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/647",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg3342.pdf",
+        "sha256": "e8a5ee6e337e668f3eaec1389f54616f7a112eed0521a1d2d1f02a373f586d5a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-102/STATUTE-102-Pg3342/mods.xml",
+        "sha256": "66b66fe2fbe880376b7b581ff0c9a9503b4f043dbf261f4822a5702c46ff8f36"
+      },
+      "law_date_in_catalog": "1988-11-10",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/713",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg4784.pdf",
+        "sha256": "8ed5e7545aeab56b6710c4fe151ebbccb4b92eec4f4e31078655722d21cb2027"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-102/STATUTE-102-Pg4784/mods.xml",
+        "sha256": "4a7287fe2373e1ee41eff1fc6f44365b8c32d43473ae86345ca4fcb10d6a037f"
+      },
+      "law_date_in_catalog": "1988-11-23",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/77",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-101/pdf/STATUTE-101-Pg482.pdf",
+        "sha256": "e51d02ec6a5bc46a23bee27546df271e97a346132808649415431092d626812a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-101/STATUTE-101-Pg482/mods.xml",
+        "sha256": "6f34faca604f42f94753d012226a0417bbde4e4d2751ba4b9ca2944325337d23"
+      },
+      "law_date_in_catalog": "1987-07-22",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/100/93",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-101/pdf/STATUTE-101-Pg680.pdf",
+        "sha256": "47981fbd88c81bc62f468b69ab8a03292ddf860f722acf24156a36970b4e3524"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-101/STATUTE-101-Pg680/mods.xml",
+        "sha256": "7592c4f358e25a64d5e47a3acf1049d5ec955641a15253ee0d52ae5e945c6b7f"
+      },
+      "law_date_in_catalog": "1987-08-18",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/101/234",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-103/pdf/STATUTE-103-Pg1979.pdf",
+        "sha256": "282170e603d7dbee1f5b032b07051c84b7b54f8bf2a725ba107fdd4815cb53d5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-103/STATUTE-103-Pg1979/mods.xml",
+        "sha256": "e7d9ecb0212cd15b0e3396b49cd332c32a55bd541d34a1b381cecb492c1e0840"
+      },
+      "law_date_in_catalog": "1989-12-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/101/239",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-103/pdf/STATUTE-103-Pg2106.pdf",
+        "sha256": "ef366fa24f43e926217a13cbd454b64a076eaef9d43e8127a868fc2dd3c2699e"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-103/STATUTE-103-Pg2106/mods.xml",
+        "sha256": "81732472870991689e5d029b7016f03c0979a0b9d61ec6c89b3bf6c32f97446a"
+      },
+      "law_date_in_catalog": "1989-12-19",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/101/403",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg867.pdf",
+        "sha256": "41d9efde313513cb5908bcf9423c911d4b066167dd03e43e70ee9ee60fb3dae8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-104/STATUTE-104-Pg867/mods.xml",
+        "sha256": "9afe6a48696f71d5b59f23e9e977889c52fc85f8fcd2a01e6a6b3c048b5711d2"
+      },
+      "law_date_in_catalog": "1990-10-01",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/101/508",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg1388.pdf",
+        "sha256": "be952b86e3d8317e46d011d017ea6828524162df90b7208c2f3df7a32676dc24"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-104/STATUTE-104-Pg1388/mods.xml",
+        "sha256": "5b2e001e8ce7dfd7222b3aa5dee829490500a410ce3e75845414096254c4efe2"
+      },
+      "law_date_in_catalog": "1990-11-05",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/101/509",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg1389.pdf",
+        "sha256": "e0521ef7635b94fd3d52952d62a888d2e31714718d55f7c2112835f6b10c4dda"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-104/STATUTE-104-Pg1389/mods.xml",
+        "sha256": "2a5a9419f4d4bb75eca610f8356e30a8e07ea766ec81360f31c2eb47ce3bf6a9"
+      },
+      "law_date_in_catalog": "1990-11-05",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/101/597",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg3013.pdf",
+        "sha256": "6b6c1475b509337b64e651180d8d92d374f425c7e52b6302d6b8f992c127d86b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-104/STATUTE-104-Pg3013/mods.xml",
+        "sha256": "544d004d1877844da732947dfe434686e48ad5611af963466c2edcf127cb3cdd"
+      },
+      "law_date_in_catalog": "1990-11-16",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/102/119",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-105/pdf/STATUTE-105-Pg587.pdf",
+        "sha256": "6cdbbbe0060ede67a686f20e985dba561344f7f5897e9cae6e2579bffa8fbc03"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-105/STATUTE-105-Pg587/mods.xml",
+        "sha256": "2bdca8bc0abef1e5fe43e2780bed5460f7294d017bbdcbb1e48fd6fe23015c10"
+      },
+      "law_date_in_catalog": "1991-10-07",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/102/234",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-105/pdf/STATUTE-105-Pg1793.pdf",
+        "sha256": "9759e89357a097497187d38ad1c2b0c2d5c7b44e8e834e11727cbcbee7093a55"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-105/STATUTE-105-Pg1793/mods.xml",
+        "sha256": "06b79f833c20e8207d1563f3ae920119ca98bbced728da8081536eb97d588b7f"
+      },
+      "law_date_in_catalog": "1991-12-12",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/102/375",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-106/pdf/STATUTE-106-Pg1195.pdf",
+        "sha256": "8ffdda426a65006dc11f6ffc5c66ab2eb50b796f66f313501f325b1690c5ae53"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-106/STATUTE-106-Pg1195/mods.xml",
+        "sha256": "9998673a052d3f2c5c60a55e708e9214ebb952b5ab10ca6926b0f1dedf4d1242"
+      },
+      "law_date_in_catalog": "1992-09-30",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/102/408",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-106/pdf/STATUTE-106-Pg1992.pdf",
+        "sha256": "bb75c10aa5900f85c40160833965c19ab048d7f48ec133666eb5ce5c9e652585"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-106/STATUTE-106-Pg1992/mods.xml",
+        "sha256": "4626901d6476daaeed0e097265af559062dfc82f2862fa264cd6835b286e54fc"
+      },
+      "law_date_in_catalog": "1992-10-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/102/54",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-105/pdf/STATUTE-105-Pg267.pdf",
+        "sha256": "185c08400f579d6974af5abdc7c82266857a8eca03f7909551db3ac903c04abf"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-105/STATUTE-105-Pg267/mods.xml",
+        "sha256": "76f26beb0ad663d2935e78ce8f30e6be2e707b32eea9957a740d85ed6bd80d84"
+      },
+      "law_date_in_catalog": "1991-06-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/102/573",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-106/pdf/STATUTE-106-Pg4526.pdf",
+        "sha256": "b0926fc01b7a675f3cb3525730afc5bf923599b701db4125c4af8a81152a5c30"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-106/STATUTE-106-Pg4526/mods.xml",
+        "sha256": "ec5ed8beb1692e0400a56da068aaa85d2bcb36e209915f4e4f639fc759e6248f"
+      },
+      "law_date_in_catalog": "1992-10-29",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/102/585",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-106/pdf/STATUTE-106-Pg4943.pdf",
+        "sha256": "ead8d5536d743b002b3e812c7278f58a644ec491f1d6491e7e4da0a045b5c1e9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-106/STATUTE-106-Pg4943/mods.xml",
+        "sha256": "5f57b6341c31ca8a1b846ce2b9e36322d613a2450df9569d491d20d2250e3e15"
+      },
+      "law_date_in_catalog": "1992-11-04",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/102/83",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-105/pdf/STATUTE-105-Pg378.pdf",
+        "sha256": "d228100a41d120d8bbce6883f4e74f2d87565022ce4371400bcc49b8c461278f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-105/STATUTE-105-Pg378/mods.xml",
+        "sha256": "2e0fc6e8e5ec337dec1c72e27393d5d53dc580b28e5087854d1eff93d93a59d3"
+      },
+      "law_date_in_catalog": "1991-08-06",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/103/171",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1988.pdf",
+        "sha256": "56902c4e8b8aa65b920c19a4868b9348f566e40496035e68da7c401cfdd078e5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-107/STATUTE-107-Pg1988/mods.xml",
+        "sha256": "6ca169c6813391c491bda98644990d68b878f042dee03678e0c9ef07fa6cb915"
+      },
+      "law_date_in_catalog": "1993-12-02",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/103/18",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg53.pdf",
+        "sha256": "e3cb007b31f62917590e91970035ee7ce629891dba68da99bb44a3e078f37466"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-107/STATUTE-107-Pg53/mods.xml",
+        "sha256": "d6518d9adef05a38a814237efa6aa5a1aae3ed6004562d6fe8f5246f652da631"
+      },
+      "law_date_in_catalog": "1993-04-12",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/103/252",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-108/pdf/STATUTE-108-Pg623.pdf",
+        "sha256": "a7d69d6777e1f591b775ca04baab54fe6d53870191e3e87b58f7694f491ae95e"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-108/STATUTE-108-Pg623/mods.xml",
+        "sha256": "984dba1dc1999497fe6ce790ee008e1e03b8e3aca7f1b618bb513ad4dd2f31f9"
+      },
+      "law_date_in_catalog": "1994-05-18",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/103/296",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-108/pdf/STATUTE-108-Pg1464.pdf",
+        "sha256": "6f12734227f5cfe40851672cf659df983a140eb6ad310e7b9b1dacb73fc0b5df"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-108/STATUTE-108-Pg1464/mods.xml",
+        "sha256": "258fb994b7a02fee0122cf959a50bf4e631308e23bfef995f2827a873cae8d9e"
+      },
+      "law_date_in_catalog": "1994-08-15",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/103/432",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-108/pdf/STATUTE-108-Pg4398.pdf",
+        "sha256": "7f36d234dbf63e751ec98b9d34a69f5f0a837b2a59229edeca2aef07e8b6dd44"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-108/STATUTE-108-Pg4398/mods.xml",
+        "sha256": "9496d871cd948494273715ea523987b81475933cc2d04677aef3e0bb528a1570"
+      },
+      "law_date_in_catalog": "1994-10-31",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/103/437",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-108/pdf/STATUTE-108-Pg4581.pdf",
+        "sha256": "ae4c11a4547f3c5b0ca144e4e75a552ab45b4675a48242529b1a087a916ed7bc"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-108/STATUTE-108-Pg4581/mods.xml",
+        "sha256": "1ac9343dde1aee0cf62e050a3cff41211f525f26477e33e7e5de7c26d79617c3"
+      },
+      "law_date_in_catalog": "1994-11-02",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/103/448",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-108/pdf/STATUTE-108-Pg4699.pdf",
+        "sha256": "2af75053c1fdb01668c4692027f03b2d45d440427f19acabc64c6fdb60b2b367"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-108/STATUTE-108-Pg4699/mods.xml",
+        "sha256": "c1ff767ddcb10a588b809039865f2a201cf11f2af4e2d2f26f2aed20502178d1"
+      },
+      "law_date_in_catalog": "1994-11-02",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/103/66",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg312.pdf",
+        "sha256": "da2019293df36e19762ee03c28daa24aba730f396896e934e1025e71f4da3711"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-107/STATUTE-107-Pg312/mods.xml",
+        "sha256": "20ecbc901fd42302e59e2536ca9eaa3c91bce403cb928f55d47bb2520ec526de"
+      },
+      "law_date_in_catalog": "1993-08-10",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/113",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ113/pdf/PLAW-104publ113.pdf",
+        "sha256": "a2895541af6551c9641ce6b1214e3b8ae657afbd3ada801fd5091684a0eb12d8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ113/mods.xml",
+        "sha256": "df9ecd33bc1b8b39d9a0dc673b518d668c1e1464f368e094080e483765e284e4"
+      },
+      "law_date_in_catalog": "1996-03-07",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/134",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ134/pdf/PLAW-104publ134.pdf",
+        "sha256": "88c76588acbe2e14aaaf56b4cf50d0143f47e84f46e013a450a7837f72b4a874"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ134/mods.xml",
+        "sha256": "c037e936052d4d0614f72bc9ccde29a42e7c7f9c07621ceba2bb75c544879b3f"
+      },
+      "law_date_in_catalog": "1996-04-26",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/14",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ14/pdf/PLAW-104publ14.pdf",
+        "sha256": "6a6c8d9ad908b167b2ad45166798f911ab7da304d4cec2da855fe269063fb332"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ14/mods.xml",
+        "sha256": "9bdd6ebaaeb6fd90f8c0972e0dc469f09bbfc227a1d71f2781d19f48752e5d1b"
+      },
+      "law_date_in_catalog": "1995-06-03",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/140",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ140/pdf/PLAW-104publ140.pdf",
+        "sha256": "dd07543b81f2e98d857bfdea75b11d8e11d114744b8b9ee9bc04838eaa4dae2d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ140/mods.xml",
+        "sha256": "0e5f1d7e39a2e4e2d61918997c6aac8db7920ab89fd5514f51fa32335acd2f37"
+      },
+      "law_date_in_catalog": "1996-05-02",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/191",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ191/pdf/PLAW-104publ191.pdf",
+        "sha256": "377ed1f8520e1f3b31b8a24b713f9c9833a03f4a862edbd50ea51c57b66084d4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ191/mods.xml",
+        "sha256": "98e592251f47bfca370854bc1f53a228f076aef076272d93aa7872b4a27d62e0"
+      },
+      "law_date_in_catalog": "1996-08-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/193",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ193/pdf/PLAW-104publ193.pdf",
+        "sha256": "f85123e346f5a40cde18b5e3615b1c60ff368d6bdfaa8abf5843e425d92ffe7b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ193/mods.xml",
+        "sha256": "0ea25fc245d00e601bc8b97233be17a07b8519f2ee444fb6bf5a01af1c5ed439"
+      },
+      "law_date_in_catalog": "1996-08-22",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/224",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ224/pdf/PLAW-104publ224.pdf",
+        "sha256": "7fe280ec2c920524fd6f2665c9c94de1f4ebab3f94b0c2d9f36b2aedb3585e02"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ224/mods.xml",
+        "sha256": "2d57c7dc6338b0a7e1eaeab1e0a9521ce9b7e5d9e8a18ca31a80bbd319e018bd"
+      },
+      "law_date_in_catalog": "1996-10-02",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/226",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ226/pdf/PLAW-104publ226.pdf",
+        "sha256": "05a7ab10f3e265093d8113c1706563a894edef73290ad29bc0a9afbf99d1dd31"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ226/mods.xml",
+        "sha256": "0177d51df5501e87a1dbcd8d6168c0a51d4cc8d6fa1b968f23e55127594790bd"
+      },
+      "law_date_in_catalog": "1996-10-02",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/240",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ240/pdf/PLAW-104publ240.pdf",
+        "sha256": "517c6691b62f27c059053cf4d2b4aed8969af388f6f17809378b12c12749655a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ240/mods.xml",
+        "sha256": "2683533c53bec498aa6c1bd5d687db7e83f3aa98f35fdc72eb7930f82b5efe11"
+      },
+      "law_date_in_catalog": "1996-10-08",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/248",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ248/pdf/PLAW-104publ248.pdf",
+        "sha256": "6cfdbf7d1d3efaec9c882b2305e13d724ed527a051faf6b50096f33a363590c6"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ248/mods.xml",
+        "sha256": "5c19805b00c60c6e3edd1191820358bb695b36130557f93b30e58261e5bdef2e"
+      },
+      "law_date_in_catalog": "1996-10-09",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/299",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ299/pdf/PLAW-104publ299.pdf",
+        "sha256": "1aff91bddb68c8c161fa1f54eb24e366193cd6dabdc23e39caca89af54afd5e2"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ299/mods.xml",
+        "sha256": "b74ba148f646156de792f75b2205376115d5bacb7be250cf09ef54f201ddd038"
+      },
+      "law_date_in_catalog": "1996-10-11",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/315",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ315/pdf/PLAW-104publ315.pdf",
+        "sha256": "d694bd26aae63037a133f4c05782024c912cc76420b39b9f52f15197e58257c3"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ315/mods.xml",
+        "sha256": "811dab3c9548644a16559983c17df8df2c841893d67d2f1b733b501dd625c61f"
+      },
+      "law_date_in_catalog": "1996-10-19",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/316",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ316/pdf/PLAW-104publ316.pdf",
+        "sha256": "52abdd47f1d50f0b3fef42e727c72a5f4a95f04d7afb55cd73cecfc4267de2e4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ316/mods.xml",
+        "sha256": "568fd0ded2d141e8b380d955d84e883005953e61a3838bc8cedd3f4dded1c0ff"
+      },
+      "law_date_in_catalog": "1996-10-19",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/330",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ330/pdf/PLAW-104publ330.pdf",
+        "sha256": "d9f3ab9d4682188bba2d859e4a76b5fa797ec6d4493c6f589bd3a4ab8427e626"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ330/mods.xml",
+        "sha256": "4866cc845671cdcbb0a7df964a747b12a66895d14723ee02e4c80d64d80e5aaa"
+      },
+      "law_date_in_catalog": "1996-10-26",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/104/66",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ66/pdf/PLAW-104publ66.pdf",
+        "sha256": "03d4bac683728bd3a668b737edf5e5eb19f4408e4d8d60c30b1b63bf10fb4dec"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-104publ66/mods.xml",
+        "sha256": "6f75fdfb8ff79b5317b5dffbc36eb49fdb2a434ebee3624c68400d785cbe211a"
+      },
+      "law_date_in_catalog": "1995-12-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/105/100",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ100/pdf/PLAW-105publ100.pdf",
+        "sha256": "7537ae2852105437dfc1e3ff25027df7acd0166cb9c03d8e0f8c0dc4d392d146"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-105publ100/mods.xml",
+        "sha256": "68c94e222209e71e1e6e8259e00a115167deb0310236eda4bc5d38dbe6684d0c"
+      },
+      "law_date_in_catalog": "1997-11-19",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/105/115",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ115/pdf/PLAW-105publ115.pdf",
+        "sha256": "9b8e43e75e5fa984405f66b83a48297da4cd304ecbba576332fcb3340611fbe7"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-105publ115/mods.xml",
+        "sha256": "f199bfb8725512e161777b10ee0e77ea6341bb9f917015d2f8dc17899aee626b"
+      },
+      "law_date_in_catalog": "1997-11-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/105/12",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ12/pdf/PLAW-105publ12.pdf",
+        "sha256": "24ad68cfbac314c72f80709c757a9f572695a449f1823418741d813a7e54b92e"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-105publ12/mods.xml",
+        "sha256": "e979d6c3b64593c4537a0bb3d31cd2212bcf463eceeae0f2c08e7e79eb914d7f"
+      },
+      "law_date_in_catalog": "1997-04-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/105/15",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ15/pdf/PLAW-105publ15.pdf",
+        "sha256": "4b8506e3cd91dab07aac4031d3179f2c8d4716959111e4d746fe7ceb29587d29"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-105publ15/mods.xml",
+        "sha256": "ca3ff26590d09a7f314dc3cd440fbb5012036a58ac1d1cced7718f7329c0804c"
+      },
+      "law_date_in_catalog": "1997-05-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/105/277",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ277/pdf/PLAW-105publ277.pdf",
+        "sha256": "8a3a5aa318ea5011d26798d1410e1c8448e4330cb3ad1f125f20a8aece20e9f5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-105publ277/mods.xml",
+        "sha256": "264fafc677cea5d09d58583ef91fbcfd2eea7ae73b89bda64de4a87b63ca6546"
+      },
+      "law_date_in_catalog": "1998-10-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/105/33",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ33/pdf/PLAW-105publ33.pdf",
+        "sha256": "2e2e81d4fe8cfcbdcfd70254aae3dcb4ed819fcb0135a2e5f70e016cb181a1ef"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-105publ33/mods.xml",
+        "sha256": "5dbce78b55b31358b3775b4de6063123fc4f4d8ca7b23cd317321ae85bde591e"
+      },
+      "law_date_in_catalog": "1997-08-05",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/105/362",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ362/pdf/PLAW-105publ362.pdf",
+        "sha256": "36f9eccdc0dbc36eaf281b0f21224f863782ab2f870135249950f2633e7d6bad"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-105publ362/mods.xml",
+        "sha256": "dd83614e68788820d875a7566be5e6d6916f72a200232bac019fd8faf4a4ffdf"
+      },
+      "law_date_in_catalog": "1998-11-10",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/105/78",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ78/pdf/PLAW-105publ78.pdf",
+        "sha256": "2e822998691c132417756d7decaaa59a76be1112d738a20e7eb7a8c2e0e082e3"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-105publ78/mods.xml",
+        "sha256": "3393d6dc727090a0cfa75940cdf16b6e1ded43f53d9c727a8d8b35f8bd53b924"
+      },
+      "law_date_in_catalog": "1997-11-13",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/113",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ113/pdf/PLAW-106publ113.pdf",
+        "sha256": "a3d26cd8546f77c87301c14159fc0d2fd5d608188168ba32b2f16a1f09dd29b6"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ113/mods.xml",
+        "sha256": "76201e2019c725dfc3ad0db6509383fcfa7f8c6301a05545a08e8cf901400be2"
+      },
+      "law_date_in_catalog": "1999-11-29",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/169",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ169/pdf/PLAW-106publ169.pdf",
+        "sha256": "8e97f0978d21b7c65e5ac6e460937bbc34bb6d8dee68e8a2ca1765c08aa170c2"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ169/mods.xml",
+        "sha256": "04f3bdcb20aef948634fa72d4ef32332fa76ac61b8e35d0be29f7c9f88d82f88"
+      },
+      "law_date_in_catalog": "1999-12-14",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/170",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ170/pdf/PLAW-106publ170.pdf",
+        "sha256": "ceba044fcea3f52345185873f5ad4ff49d12efa1ac19c31994b5130702d8522c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ170/mods.xml",
+        "sha256": "4b84a5d79369f4484363a9981bf0fb068f5eac45b882954b0ddeaf65d1c7f6b0"
+      },
+      "law_date_in_catalog": "1999-12-17",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/31",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ31/pdf/PLAW-106publ31.pdf",
+        "sha256": "6c97abf0937eae0572619937a61d82258b185289d4a8b3c0ef23704533469257"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ31/mods.xml",
+        "sha256": "382f5b33b96adc4911920503330802fab7e608cac51b1d8c7edcf59a209f5450"
+      },
+      "law_date_in_catalog": "1999-05-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/310",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ310/pdf/PLAW-106publ310.pdf",
+        "sha256": "5f7ed7619c8a39dfaa1f217c657e6685b3d526270c9b44f921754cc7b8ccecc3"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ310/mods.xml",
+        "sha256": "ce006a8d038d1c057c24ead3646a7bf8c3a0192fd130a719457fe13d73d9d33f"
+      },
+      "law_date_in_catalog": "2000-10-17",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/354",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ354/pdf/PLAW-106publ354.pdf",
+        "sha256": "b479e6547039c5b794337c985a06b43503983176a793739f8a94a2a13fc322e4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ354/mods.xml",
+        "sha256": "1e7eba51435bc1a358c88f1586cab1bd3cb4370aefa64ffbf2e79b1e7c139478"
+      },
+      "law_date_in_catalog": "2000-10-24",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/398",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ398/pdf/PLAW-106publ398.pdf",
+        "sha256": "931a74e24e0288af43250e5e5d32c5c456c119904c08a6da4d87cb2adc0e41f8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ398/mods.xml",
+        "sha256": "ac9801e7d2dc985323242ad172c18aa78b356d602d891245b852e8669d162636"
+      },
+      "law_date_in_catalog": "2000-10-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/4",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ4/pdf/PLAW-106publ4.pdf",
+        "sha256": "9cdaa48c023c02005338a55bcc549c0e726628064d1c419a9f450605ccbe3a21"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ4/mods.xml",
+        "sha256": "4ea7cbd35a59ab3d007fa68ef0ffb813d21d17c52c4386ea837d0803af3fb05f"
+      },
+      "law_date_in_catalog": "1999-03-25",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/400",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ400/pdf/PLAW-106publ400.pdf",
+        "sha256": "8a6926b50abf455e0e3fd34b492f31c4c44b9cdf2df24c2993102ed980f72ee0"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ400/mods.xml",
+        "sha256": "71dea3569189c943412acea826618e178bad87cff72b9245c8a00ebbc9c1f0ff"
+      },
+      "law_date_in_catalog": "2000-10-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/402",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ402/pdf/PLAW-106publ402.pdf",
+        "sha256": "43a8474e9a2436f335486ff16c72a6cf0582e6d06e81d431d8eabf92858ef950"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ402/mods.xml",
+        "sha256": "125dad9afb955025af8562705741604815b4db26159d5d4862bdf94d1cee99ce"
+      },
+      "law_date_in_catalog": "2000-10-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/417",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ417/pdf/PLAW-106publ417.pdf",
+        "sha256": "17b063752d0d2151c5372aa748caaa6bfdde20d7b311b3c5d62db91fe49eefc4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ417/mods.xml",
+        "sha256": "e352537f6c0eb2a9ff5287fe55975864e718f0b10ebcf405f8654880ff3ebd8e"
+      },
+      "law_date_in_catalog": "2000-11-01",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/501",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ501/pdf/PLAW-106publ501.pdf",
+        "sha256": "3f174acaad103975d616ffbedafc3154f9b025f6af92d729ebf6add25ebaa8d1"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ501/mods.xml",
+        "sha256": "437558f885d30f69c3e6fdbc2dc7b932fbdfec22dd91c079ca3417781a8383d2"
+      },
+      "law_date_in_catalog": "2000-11-13",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/106/554",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ554/pdf/PLAW-106publ554.pdf",
+        "sha256": "07fc5aa02373526104cd44be67b372391eab525a4301dceea8257d366e5833ce"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-106publ554/mods.xml",
+        "sha256": "525d940a967e094fe53952fd6b2fd0b491a879c63c5d78e2ff7ffa2572b3a460"
+      },
+      "law_date_in_catalog": "2000-12-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/107/105",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ105/pdf/PLAW-107publ105.pdf",
+        "sha256": "da7782237be098d88a0721ac59e3d1af43e2ecaa8229b484543b7ee7af8875ea"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-107publ105/mods.xml",
+        "sha256": "83fe580eb8ed12db460a08f0a96ef1590674e1c62dbda7c4219022895ada48d3"
+      },
+      "law_date_in_catalog": "2001-12-27",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/107/110",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ110/pdf/PLAW-107publ110.pdf",
+        "sha256": "32f50cc1dfbf9b1e0ef494bf8029b270ee93d6be3d52aa4f633293315a0d2956"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-107publ110/mods.xml",
+        "sha256": "2169b5840515060ae6551a4e7cabc8b0aa54714dedd4e07896c800aacef5b864"
+      },
+      "law_date_in_catalog": "2002-01-08",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/107/121",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ121/pdf/PLAW-107publ121.pdf",
+        "sha256": "d787bb0628faf7f65461f664f6770bf3099dd831f31bca6ddc6a410b5e746553"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-107publ121/mods.xml",
+        "sha256": "7f6c00bf43ccc5267ba2fcf767bb66e81501fde7a219871e3d7643802a3651b8"
+      },
+      "law_date_in_catalog": "2002-01-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/107/135",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ135/pdf/PLAW-107publ135.pdf",
+        "sha256": "d257ea6dae226a6784c828fb0a72b283aa25bdc7d3a7d3fab8276f406a9e3ddd"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-107publ135/mods.xml",
+        "sha256": "878fdcf7fe3a2724e1a708809ce840ca02c5488556fd4771086521e1b4464029"
+      },
+      "law_date_in_catalog": "2002-01-23",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/107/188",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ188/pdf/PLAW-107publ188.pdf",
+        "sha256": "741e26344aeeb2b861af434e858fc8d577f3c07601783c6724a875602c0149ec"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-107publ188/mods.xml",
+        "sha256": "455e080eed0f27c9b4a17129bd889c6d3db145e599ea222d351e4618b3bdf69c"
+      },
+      "law_date_in_catalog": "2002-06-12",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/107/217",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ217/pdf/PLAW-107publ217.pdf",
+        "sha256": "87e2828802f6ef45a0f2264e14b689a06e942286407f850ba5ecc241f2666b1d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-107publ217/mods.xml",
+        "sha256": "67a948a8bf6b6fc6448cf416d7fc3885c94e7343a5aac0ef630381010a2295ed"
+      },
+      "law_date_in_catalog": "2002-08-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/107/251",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ251/pdf/PLAW-107publ251.pdf",
+        "sha256": "bcc5324000e84200c7796dc2e5d1084e23f69896f3fb89cc1beab2698a35efab"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-107publ251/mods.xml",
+        "sha256": "7b560682a1f5832c930e10400879c9be1836196cf457b68b7a62e4562f1d236c"
+      },
+      "law_date_in_catalog": "2002-10-26",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/107/314",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ314/pdf/PLAW-107publ314.pdf",
+        "sha256": "637d2d73cbda69511c16f2c83f1f433c8bad190d58bf9b30b2d7587e55a08964"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-107publ314/mods.xml",
+        "sha256": "eb74ea26829593f1c490c0187feead8f2b832269740a3999fbb4e1ab8a724679"
+      },
+      "law_date_in_catalog": "2002-12-02",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/163",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ163/pdf/PLAW-108publ163.pdf",
+        "sha256": "afe705e1ee50faf46eb1c65d47a3d3fe91a277168961c1da834ef07c2b975663"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ163/mods.xml",
+        "sha256": "c7d18c8c3b773326011c4722617c4859ad14f509cdaa6f2cf73cd7f4b6fa4b27"
+      },
+      "law_date_in_catalog": "2003-12-06",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/173",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ173/pdf/PLAW-108publ173.pdf",
+        "sha256": "8ea47428f7ccb03adb3abd1c01eaab5334626beec07dd675fd84502161dafc6c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ173/mods.xml",
+        "sha256": "b7c4575b56dd186b0773b5653773b39a72cfc80c1ad39ec6e4dacfe3a3d30e09"
+      },
+      "law_date_in_catalog": "2003-12-08",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/265",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ265/pdf/PLAW-108publ265.pdf",
+        "sha256": "067610b47974c053663cd3619ac0a0009423ed7f2cce079955d5908f36cb2ac1"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ265/mods.xml",
+        "sha256": "d5f3cadb677be508f384db14256cc1124a861afb65ea60314fa8b698aea19bc5"
+      },
+      "law_date_in_catalog": "2004-06-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/27",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ27/pdf/PLAW-108publ27.pdf",
+        "sha256": "88531187778d09089d789aac40060ca27acf30933acbb3802dd393c996014e08"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ27/mods.xml",
+        "sha256": "bbda6f6dac38e99738ab972e1f8b930e467c36284e2cf72d59a2897f4add985e"
+      },
+      "law_date_in_catalog": "2003-05-28",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/271",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ271/pdf/PLAW-108publ271.pdf",
+        "sha256": "5086d39f03db92a73613c3aa4c1e25fb6e318d9c771f47f1ada90e397b33f29c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ271/mods.xml",
+        "sha256": "daf0ea64b8ca0b19d39e1639bd784dd13ff3f67d123c31854541228729e78a36"
+      },
+      "law_date_in_catalog": "2004-07-07",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/357",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ357/pdf/PLAW-108publ357.pdf",
+        "sha256": "0faa0de418312f31365a546cf8c8f17afd2b87e225d91e220dd8472be562ddd3"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ357/mods.xml",
+        "sha256": "52f463e062460ad774047b0578bdea96ce376b9a968507f82ce4401ad43206ba"
+      },
+      "law_date_in_catalog": "2004-10-22",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/40",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ40/pdf/PLAW-108publ40.pdf",
+        "sha256": "662a22b8ae45208deeb07cf9e03e48798a25cabcf02f1cefb520854f7c983dc1"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ40/mods.xml",
+        "sha256": "e01a48d8dc72496975299b7dd2ecaf7cbd7e82c418d685c2e76822745039a6d3"
+      },
+      "law_date_in_catalog": "2003-06-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/446",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ446/pdf/PLAW-108publ446.pdf",
+        "sha256": "788f25b48361f2e71d41bb07cff36410bf4c101f213333c8a3d1d3398f762635"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ446/mods.xml",
+        "sha256": "6caf46115bfa7ab27988fb1314ed2ded17247cc69d5003e9121272c3f9f50c3a"
+      },
+      "law_date_in_catalog": "2004-12-03",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/448",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ448/pdf/PLAW-108publ448.pdf",
+        "sha256": "9c34a175192c0d78cd364baeea729afe4258b5102761bd37baf17be1660462b5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ448/mods.xml",
+        "sha256": "b6136f4e57f39ccb07f7268c0cc38891bdaeaf62297217d659b896589deb731b"
+      },
+      "law_date_in_catalog": "2004-12-08",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/7",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ7/pdf/PLAW-108publ7.pdf",
+        "sha256": "d2da53b627c1bf4f23cc1c84c550cd08462402f8d52c3392c10173369f6a2083"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ7/mods.xml",
+        "sha256": "c4abfacc3f22e9fede13e1ce8667f611a061dc0398b8a07ff855163ad4c6ffbb"
+      },
+      "law_date_in_catalog": "2003-02-20",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/74",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ74/pdf/PLAW-108publ74.pdf",
+        "sha256": "d586ce33390fce7e71622c2d47dd05bbff2ff5ed3c9c62299561835ebf91be11"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ74/mods.xml",
+        "sha256": "66c1e794f044308a304b4253f190df8cbbc4bb07a0c8e97d7e94396b471aba18"
+      },
+      "law_date_in_catalog": "2003-08-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/108/89",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ89/pdf/PLAW-108publ89.pdf",
+        "sha256": "b7ed851676d93f30530fc3a9791072d1d9f95c8f076a2e91ea80db8d11a88dde"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-108publ89/mods.xml",
+        "sha256": "9f6cd56ce64541dd38df0ae9a19ca8ac314af98343c3a47f91f652e21deaf5a8"
+      },
+      "law_date_in_catalog": "2003-10-01",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/109/13",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-109publ13/pdf/PLAW-109publ13.pdf",
+        "sha256": "f6cd2b5873c5e2898a70ea4848c61c40c720cc8e278b5ef047066677dfd94f84"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-109publ13/mods.xml",
+        "sha256": "8eb5ea43feb3fb90fb122218b8b30174f288aadd949315e93fb7cafe2adf6b7c"
+      },
+      "law_date_in_catalog": "2005-05-11",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/109/171",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-109publ171/pdf/PLAW-109publ171.pdf",
+        "sha256": "cc312f5f5d09edde7c398a8b74434df03341619f63dec93de8cccd31d4476d17"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-109publ171/mods.xml",
+        "sha256": "542fc8eaf2277b8f1602b91f455847b8fb52e7dba1aad4872d1fcb143013becf"
+      },
+      "law_date_in_catalog": "2006-02-08",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/109/432",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-109publ432/pdf/PLAW-109publ432.pdf",
+        "sha256": "4a3b7e83d158cde8977780398922a8f5d54a266f2f992a86969f1bcb05fb1a1d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-109publ432/mods.xml",
+        "sha256": "1ac687626bd634550a5e87eadf570b83c8729c4280d2818189f70d37aa3f2f40"
+      },
+      "law_date_in_catalog": "2006-12-20",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/109/91",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-109publ91/pdf/PLAW-109publ91.pdf",
+        "sha256": "be877aa637e6e23277fdfa316ae938c1120719b77962ee8e169ae49a62ec8a65"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-109publ91/mods.xml",
+        "sha256": "9a125ab0ab48fea67b0bbdd3dfc5f46f2eba8ec9c99438365149a7237ac9a69c"
+      },
+      "law_date_in_catalog": "2005-10-20",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/161",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ161/pdf/PLAW-110publ161.pdf",
+        "sha256": "e99080660dfc04e78b5377cf0f744c86f72af855cbea3f8b6c419f03d9be448a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ161/mods.xml",
+        "sha256": "8c66d5244860b787e9a2648d99fc13e290f5905cd647ef5662112e39da154c0c"
+      },
+      "law_date_in_catalog": "2007-12-26",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/173",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ173/pdf/PLAW-110publ173.pdf",
+        "sha256": "e39f54ea7437f9afaea7acd3a8477100d7142d3d1cf8b0d785488a903975d310"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ173/mods.xml",
+        "sha256": "d3c7264b01c5a042166afdc34c9422c16bbe68fc5957cb0c87ab31320e5c1ff2"
+      },
+      "law_date_in_catalog": "2007-12-29",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/233",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ233/pdf/PLAW-110publ233.pdf",
+        "sha256": "9c7cf38fd79d1f6520f639e7ff6e3d6beafefef10909518b84cabff620fa6419"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ233/mods.xml",
+        "sha256": "f9aa6428383aca9ba49fad73422b81647a80ea479fa432418456df1f65aa25bd"
+      },
+      "law_date_in_catalog": "2008-05-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/234",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ234/pdf/PLAW-110publ234.pdf",
+        "sha256": "e05f21156114fe0da210b60a649dbe860fd01db5f9749783b338b200118ee47d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ234/mods.xml",
+        "sha256": "a78db1615ca9dc56100994e0a9aca30ceab81812029502ca2750eab0d3f4bf69"
+      },
+      "law_date_in_catalog": "2008-05-22",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/246",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ246/pdf/PLAW-110publ246.pdf",
+        "sha256": "f14e90c7d80da4ff7edcab18d74b5e36a03fd792504704aa573954dc88d9a7b7"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ246/mods.xml",
+        "sha256": "6cae87fb01a5ce72b331ffd8db8d0ce5b6891a6c87f560e78a3592552f88cb54"
+      },
+      "law_date_in_catalog": "2008-06-18",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/252",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ252/pdf/PLAW-110publ252.pdf",
+        "sha256": "03cde06224d7748306b1dfbba27442d305b6940ee851bc68c2b725f8d117e4ff"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ252/mods.xml",
+        "sha256": "df9d5417142776b90c26c9d454df4e4ab200870f74d9de936bd8ff00be52aabb"
+      },
+      "law_date_in_catalog": "2008-06-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/275",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ275/pdf/PLAW-110publ275.pdf",
+        "sha256": "c0416fb5cde836fd6f849949c4003e99a32db0109b926902f15916b85a7f4962"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ275/mods.xml",
+        "sha256": "103336e26f8292b6849a185b5edceb715f8cd97e6e0d49b2f36c88b4d2584103"
+      },
+      "law_date_in_catalog": "2008-07-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/28",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ28/pdf/PLAW-110publ28.pdf",
+        "sha256": "76eded7ae5b71f320cb1d39c926f51aed4e16925c130c4b15a9fe3b35a4eeb34"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ28/mods.xml",
+        "sha256": "b49725a077df7019f50bd86ed6a7c34bd6807101b1e9b948677f3a47690c243c"
+      },
+      "law_date_in_catalog": "2007-05-25",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/355",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ355/pdf/PLAW-110publ355.pdf",
+        "sha256": "3336eca517c727deaf048c67c1608f1782f51f1898791e0f673960ba04579a33"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ355/mods.xml",
+        "sha256": "4b9f83abca3ecf38aa078b1443ac4b58fb5f5b3b4f34951d9b399962a5a4af5b"
+      },
+      "law_date_in_catalog": "2008-10-08",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/379",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ379/pdf/PLAW-110publ379.pdf",
+        "sha256": "768852e3b97968bdac69cd6227b22f3f21bcc41223be5717869362fe3f76ee0b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ379/mods.xml",
+        "sha256": "c147112b2ec826a55dde60f49fbeb8a19d0875d5b7e56e4e2d10a6f03a4091ec"
+      },
+      "law_date_in_catalog": "2008-10-08",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/48",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ48/pdf/PLAW-110publ48.pdf",
+        "sha256": "1507716133a343f3c8a191bca426614fe99b71ade24f90b28f14f190f4578739"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ48/mods.xml",
+        "sha256": "fe514657bb55a2b694cd74d4c787831848f1d94d51eccef89739706ed2a1d48f"
+      },
+      "law_date_in_catalog": "2007-07-18",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/54",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ54/pdf/PLAW-110publ54.pdf",
+        "sha256": "bbe902fbfc25f6b6940aa4a35596018c79f23f0683604f171013805b631384d8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ54/mods.xml",
+        "sha256": "1593fe9cc491b647aae53b0f84aa2ea508a66608871ffbbdaf3cd7437e42949f"
+      },
+      "law_date_in_catalog": "2007-08-03",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/110/90",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ90/pdf/PLAW-110publ90.pdf",
+        "sha256": "bcd5d103a414983c927595c3f24c5e05020b8c2c5e33400af55dbb98f97dc3e7"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-110publ90/mods.xml",
+        "sha256": "572c959d49486a38c9be833ab3bda3c86d88d912a49c1a2a4860e15e8965c11b"
+      },
+      "law_date_in_catalog": "2007-09-29",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/118",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ118/pdf/PLAW-111publ118.pdf",
+        "sha256": "08862f719396e661d8f5556aa070251a9682f450155f0fd22e70457d91573bac"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ118/mods.xml",
+        "sha256": "df8fc3837db15fd28de2cc223adbe4069f599b10eaeb3f6fb18e9d10f49257e2"
+      },
+      "law_date_in_catalog": "2009-12-19",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/127",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ127/pdf/PLAW-111publ127.pdf",
+        "sha256": "787cc3d60eabb91018480df05e3bd6a61205269e8f49c9a8d3dd7235f93377a6"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ127/mods.xml",
+        "sha256": "d2b0ccd5023fa83b42d8e7a7fa406a6f81f6abfcde39e3a83bc9746395125b52"
+      },
+      "law_date_in_catalog": "2010-01-27",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/144",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ144/pdf/PLAW-111publ144.pdf",
+        "sha256": "994ac1b12d6ed4998f6be990f37c54db5b5d8b03569fa2306f797cdf95a9d397"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ144/mods.xml",
+        "sha256": "145553c4237092647a7d026dfbb473d963acb97b8bdf8c2e027be02ae21af62b"
+      },
+      "law_date_in_catalog": "2010-03-02",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/148",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ148/pdf/PLAW-111publ148.pdf",
+        "sha256": "f5112f582ef4e15808cbcf5cb37ae21b6d7b66ee0166158898a7ce6b4562ac50"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ148/mods.xml",
+        "sha256": "ad7ebe9641f7dcd0a2c67d28982e572c5118ed5500cc67a45e87fe649e990348"
+      },
+      "law_date_in_catalog": "2010-03-23",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/152",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ152/pdf/PLAW-111publ152.pdf",
+        "sha256": "9b8eac26785c7b9769419cd484fc35c791e96dc3f3951eb5eeac0b010aad2410"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ152/mods.xml",
+        "sha256": "b0e75fb65e7f3010c814ef7eed58e324be214c0e0247eaca92e58d5e6feda10d"
+      },
+      "law_date_in_catalog": "2010-03-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/157",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ157/pdf/PLAW-111publ157.pdf",
+        "sha256": "e8cf05c2e72b92313c8fea941c8da028563a7b569b037e5335e5ba3d3238c960"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ157/mods.xml",
+        "sha256": "c3c2332051fd327775fbc751b05318464395a924560f5a00ae91099f6e267818"
+      },
+      "law_date_in_catalog": "2010-04-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/192",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ192/pdf/PLAW-111publ192.pdf",
+        "sha256": "92dc3b6d200438a0264593b22c4e13795b0ca84a81bbb4d4dcf156eb1723b0dc"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ192/mods.xml",
+        "sha256": "d03636fbd5911c5c6f6ebdfa02c7c5a70f0b6f5a230d49af469b3e2471632382"
+      },
+      "law_date_in_catalog": "2010-06-25",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/226",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ226/pdf/PLAW-111publ226.pdf",
+        "sha256": "0f4f8e9651a708fc91a4cf8f5d232d2a0656df0a1030f8ceb18e4f9a6c7a54db"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ226/mods.xml",
+        "sha256": "782b57598407eab7563d1ce48e7323ef96f446dbd7ff09dff157f8697f3bfcb0"
+      },
+      "law_date_in_catalog": "2010-08-10",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/255",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ255/pdf/PLAW-111publ255.pdf",
+        "sha256": "1a498a33fe0a3f780ff915e2242491061630f44b050b96f91aa31979c7a61496"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ255/mods.xml",
+        "sha256": "ad9238a01abe38b6a11fe4d5dd82f7a688a6dc19ca13f4fbd5583f62133be22f"
+      },
+      "law_date_in_catalog": "2010-10-05",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/275",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ275/pdf/PLAW-111publ275.pdf",
+        "sha256": "c81594d3c770bc0e864a7860addfcb7969a23110ed30bb969c783293393d3e83"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ275/mods.xml",
+        "sha256": "420c047da066b42acb0868719f8b6ad12d3921bef85e5d9c1b314d8a3437bbac"
+      },
+      "law_date_in_catalog": "2010-10-13",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/286",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ286/pdf/PLAW-111publ286.pdf",
+        "sha256": "7f408e609cc8c1662e859d293939453d8808b0abe9cb37ad5bedf8b0ef3b13d9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ286/mods.xml",
+        "sha256": "f71ef849f611366b32fb83c42a9308918c27043e81add054a4fca0e9046416a9"
+      },
+      "law_date_in_catalog": "2010-11-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/296",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ296/pdf/PLAW-111publ296.pdf",
+        "sha256": "728c7307905edd908202674f4fc34f4aecd64bc5233e703ea04fc707bd2bc403"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ296/mods.xml",
+        "sha256": "5dd567875d636155bf5973adf02a80e1ccd1b3d1ae304dde1d8d78e5b328638a"
+      },
+      "law_date_in_catalog": "2010-12-13",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/3",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ3/pdf/PLAW-111publ3.pdf",
+        "sha256": "8156717a8e8e04a8c7994b57a63f7ca97024c6b3a074234b1b5378710440c0b3"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ3/mods.xml",
+        "sha256": "10009e18b183eee2ac101becb819fedaf971757c32c576893d61c4a2187ac914"
+      },
+      "law_date_in_catalog": "2009-02-04",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/309",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ309/pdf/PLAW-111publ309.pdf",
+        "sha256": "0f1842d01ef9765513b75642178b27a7c99e80f6694a69ed508a7a039a7997f4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ309/mods.xml",
+        "sha256": "8f98aa886f366d5f1a844140cb9006c9176281e16e47cf455c87d59166980fca"
+      },
+      "law_date_in_catalog": "2010-12-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/350",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ350/pdf/PLAW-111publ350.pdf",
+        "sha256": "29e49c02ce4d3a372d29bef5e7c8c7fe92e70eb8a4173021dcb2c2ebb5681ad0"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ350/mods.xml",
+        "sha256": "67c7f1615eb55bce09a90e936a5b50120aab850e793de8ef483f657e34f2fd50"
+      },
+      "law_date_in_catalog": "2011-01-04",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/5",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ5/pdf/PLAW-111publ5.pdf",
+        "sha256": "ab74a98128b6adec9cafa7d9fbc2a93745ee71f55c2f370b33af28207e2a4ac4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ5/mods.xml",
+        "sha256": "9f8283f28d6eb06f7b16e33e1307981291694481c88924dabf15a11118c08627"
+      },
+      "law_date_in_catalog": "2009-02-17",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/68",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ68/pdf/PLAW-111publ68.pdf",
+        "sha256": "47d5911816369826358aa93860b2e602e52f0906fc23e66b3628daed64027883"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ68/mods.xml",
+        "sha256": "18546cf551d0d704b38b96cef0d5222afbadd16a35a9792b59c5b4d8cd6b41f3"
+      },
+      "law_date_in_catalog": "2009-10-01",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/72",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ72/pdf/PLAW-111publ72.pdf",
+        "sha256": "2b6c7087805dddfd61371e91e38641e7da8184c6f313695631a87cc9fceb3bb0"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ72/mods.xml",
+        "sha256": "577d153ac366cc1d6a17a77dae547eb8aa8641954edf70ab2b74f05ac593f00e"
+      },
+      "law_date_in_catalog": "2009-10-13",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/111/8",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ8/pdf/PLAW-111publ8.pdf",
+        "sha256": "4a0e722129e8384da27ab8a106d8b3e1581159d65053048336ad32b8fca865c8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-111publ8/mods.xml",
+        "sha256": "a7a4497b0acf383d318127129e744c7f297d17a98814769480c10135bf3dedc0"
+      },
+      "law_date_in_catalog": "2009-03-11",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/112/141",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ141/pdf/PLAW-112publ141.pdf",
+        "sha256": "f47c56c917591ae7b4871a74476cb14f566a5d5cda945d64c04b137d0b933e35"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-112publ141/mods.xml",
+        "sha256": "015d8d43494da8f159368513df4b8f38c123caf6083a19112448431fc6d7fe22"
+      },
+      "law_date_in_catalog": "2012-07-06",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/112/240",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ240/pdf/PLAW-112publ240.pdf",
+        "sha256": "ca3309b04022661cceca1066b0f031da577d0a772bc99418fe393b7bb8a8258a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-112publ240/mods.xml",
+        "sha256": "29ffd4bff0a3ff1465284b50e82375f2819258140b1f69630a870325ba628d16"
+      },
+      "law_date_in_catalog": "2013-01-02",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/112/242",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ242/pdf/PLAW-112publ242.pdf",
+        "sha256": "1920a6c8721f88b207fdd05b177a7bd1eb3c736e4e09161d069a9e26fda38dab"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-112publ242/mods.xml",
+        "sha256": "0ebd1d9768a02e3bdfc38f041dfc1c62d7cb4cb2f91cd4b174485d498fede837"
+      },
+      "law_date_in_catalog": "2013-01-10",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/112/40",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ40/pdf/PLAW-112publ40.pdf",
+        "sha256": "b2e2f0faa79d15204cea177a5f53d56003b3cc63ccaffd20824004f8cb3ad441"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-112publ40/mods.xml",
+        "sha256": "776299b44a816b2569e6a3365bb36dfc578f59fccc5bd9d12794bca744b74943"
+      },
+      "law_date_in_catalog": "2011-10-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/112/78",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ78/pdf/PLAW-112publ78.pdf",
+        "sha256": "feaf3f161ba070a472e3a4021b9b8e2cb4cfe5ae66a786658686f63fac74dd6f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-112publ78/mods.xml",
+        "sha256": "a131399c7a854abadb156037735f3428179db279e5b56a7c66f156c9e47ab2cf"
+      },
+      "law_date_in_catalog": "2011-12-23",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/112/96",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ96/pdf/PLAW-112publ96.pdf",
+        "sha256": "139fae73ee47d5fb733600e4b7441ac36785b41158ed196337e0a1d84d79d604"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-112publ96/mods.xml",
+        "sha256": "761a8d012288a73e3d9e3e3df5540a82bf32824586d555803486663594dc4003"
+      },
+      "law_date_in_catalog": "2012-02-22",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/113/185",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ185/pdf/PLAW-113publ185.pdf",
+        "sha256": "690004de67ecd256a1e2a29c6fbe6869e4331229bffd98c014f86593a59265ed"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-113publ185/mods.xml",
+        "sha256": "ff01d6d5f3f4ab37e8a6a6c90e32710982d8ef4ec3fec30ec29d9e2ef9b01be7"
+      },
+      "law_date_in_catalog": "2014-10-06",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/113/188",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ188/pdf/PLAW-113publ188.pdf",
+        "sha256": "20214b238443aa80442aac996aa8d2febe92d400a53f9c732d4cf26b8d9c2776"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-113publ188/mods.xml",
+        "sha256": "ac0a08935a64dfe0740b972dd024d76fe5fc64a450316332353800e9dd4d54d4"
+      },
+      "law_date_in_catalog": "2014-11-26",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/113/283",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ283/pdf/PLAW-113publ283.pdf",
+        "sha256": "96ab24c78d410963ebb0bcd519dbe4b95ee800400c49ea4448e6d3f39c3eb917"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-113publ283/mods.xml",
+        "sha256": "fac4f61a4ee5214ba8d86548988fceb401d2d86712ed63fdb103e811f0744593"
+      },
+      "law_date_in_catalog": "2014-12-18",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/113/295",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ295/pdf/PLAW-113publ295.pdf",
+        "sha256": "cf768cc3128301b5513b04bded71376a2b7dccb5e08195425d68472496764eaf"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-113publ295/mods.xml",
+        "sha256": "225ba257b5829f84cdec740a3c59c7b11ef6f53f3d9f4c88be0e8191c3fa4857"
+      },
+      "law_date_in_catalog": "2014-12-19",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/113/67",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ67/pdf/PLAW-113publ67.pdf",
+        "sha256": "b237f0d10f8a40ee0a00539bd1b126b06070ebd7bc13c1f89272608f8ca1e61c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-113publ67/mods.xml",
+        "sha256": "ddb1309c83416585001e46f8756ee462b64db6b06c6ff21a84045bfb923eb976"
+      },
+      "law_date_in_catalog": "2013-12-26",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/113/82",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ82/pdf/PLAW-113publ82.pdf",
+        "sha256": "6802024750d5cecbeb4825cec570a5fa0837f5bdfde7bd0595555ce14ea80883"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-113publ82/mods.xml",
+        "sha256": "f0a14e4777c42b5cbb83abd1b6da84e3b19be3bc189bb485285e084d48a4951c"
+      },
+      "law_date_in_catalog": "2014-02-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/113/93",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ93/pdf/PLAW-113publ93.pdf",
+        "sha256": "3eec0a584beac58bd82eb132c4973d4270d5d3ecbcb800353166d07e2b3f84d6"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-113publ93/mods.xml",
+        "sha256": "00c6601f37ac366047165dfa32610516331b37cce7526e08561f0df3d32979e1"
+      },
+      "law_date_in_catalog": "2014-04-01",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/10",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ10/pdf/PLAW-114publ10.pdf",
+        "sha256": "2b0e998ed9ff59f2586c17d3ef5797f178dd17c73a9cab8523bb59aeb26cc5c9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ10/mods.xml",
+        "sha256": "3d505fdf60976a10d950e9865675030cf77734aca5d1cbba39ae9c06cf7de855"
+      },
+      "law_date_in_catalog": "2015-04-16",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/106",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ106/pdf/PLAW-114publ106.pdf",
+        "sha256": "8a993d2b8d0720f1a2a04f68bfe4ca6461e37bbfd89dc853d3139336495a5cec"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ106/mods.xml",
+        "sha256": "0335951d3c1c1bc6468873f963df8a4e1ac9eaca7695b0aa030fbc38d7d38e23"
+      },
+      "law_date_in_catalog": "2015-12-18",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/113",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ113/pdf/PLAW-114publ113.pdf",
+        "sha256": "0733ab595bd43d1d73d138885ca1eff3484e056c25e0867423c442a4c8824003"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ113/mods.xml",
+        "sha256": "4f7fe2467bf6384c2afa89ee364baf2bc7d59eeb0ec3e12a6151faaaa4b6799d"
+      },
+      "law_date_in_catalog": "2015-12-18",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/115",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ115/pdf/PLAW-114publ115.pdf",
+        "sha256": "4df0162a212be9059019d3c23bd34cfe99242b7709cd0da3b887dda4f1e4a7fd"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ115/mods.xml",
+        "sha256": "516cc872126bcc15ee8c0be96304973c9c0b5ee215911502516d315bad62279d"
+      },
+      "law_date_in_catalog": "2015-12-28",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/198",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ198/pdf/PLAW-114publ198.pdf",
+        "sha256": "f8f692465c523abf446680146a966f6161b5ab7246825bdec4e3d2793eafc84a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ198/mods.xml",
+        "sha256": "8a404523b8d2b9b0c5addda97d61c90c089e23aea8d68bcc073b48682254ffa3"
+      },
+      "law_date_in_catalog": "2016-07-22",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/255",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ255/pdf/PLAW-114publ255.pdf",
+        "sha256": "48abe031b88829c3c0786921f6806185b6e8ef033a42fe7f222713a61396276d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ255/mods.xml",
+        "sha256": "fb590a363ff6f031abcfb01d07bac781edb024382f05284610054c4d49c15bb2"
+      },
+      "law_date_in_catalog": "2016-12-13",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/27",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ27/pdf/PLAW-114publ27.pdf",
+        "sha256": "23a502ecf2c41cca033102f441f53120f7416d1c3be739bf679d0dd1adcb7f80"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ27/mods.xml",
+        "sha256": "29a1f599a01d0a006002b24635eeff7891f1a5b900795c1d2a002b3b9f72cca2"
+      },
+      "law_date_in_catalog": "2015-06-29",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/301",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ301/pdf/PLAW-114publ301.pdf",
+        "sha256": "ca2b1ccf9982de9d441aac5c1f797d6f521c6a87983d8040477286dc016f5faa"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ301/mods.xml",
+        "sha256": "e7ff95bbeca08978e08a4bd83c650c8ac4a87a0ff4cc091ef9b4e3a2fc168e76"
+      },
+      "law_date_in_catalog": "2016-12-16",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/39",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ39/pdf/PLAW-114publ39.pdf",
+        "sha256": "bc9a1ab849659fe96261d36813d332382fadd7c8309e1c7fdfad0b6c471768ee"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ39/mods.xml",
+        "sha256": "d25cc9fef3c2afad290319fe8ddf1ca4624099723503c54f487ef4c8639bdeab"
+      },
+      "law_date_in_catalog": "2015-07-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/40",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ40/pdf/PLAW-114publ40.pdf",
+        "sha256": "c94af587b051c0cd80d352719dd13f2a4900ba47c2f92dc0a34ac43f61e1d358"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ40/mods.xml",
+        "sha256": "b2c87d4e5982a0be2e994b6ebc4ac5a066800ec19e5e7fc451f037d62ff38254"
+      },
+      "law_date_in_catalog": "2015-07-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/42",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ42/pdf/PLAW-114publ42.pdf",
+        "sha256": "cf3ec5f1189138103ff0265a37d9f89ec0d5f9012e9101f633f38c0cbfcf5f20"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ42/mods.xml",
+        "sha256": "d5222c293fa5e7180c9906e976100e9d94840aa6538cd9d43bdb7f4c6bf65a26"
+      },
+      "law_date_in_catalog": "2015-08-06",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/60",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ60/pdf/PLAW-114publ60.pdf",
+        "sha256": "e464e45da20174e62cfee9eddb6512ae36c6ef24ab7f5d49bdaaf9a84f77e83f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ60/mods.xml",
+        "sha256": "df2cc2c6ca0a44519ff136b92d0b9835482887cc250cb34f96e3818bd822f08b"
+      },
+      "law_date_in_catalog": "2015-10-07",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/63",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ63/pdf/PLAW-114publ63.pdf",
+        "sha256": "c22444abe5b9de2d9616d8cb48ced37c22e0d2bf369278f2430a83dda37b1543"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ63/mods.xml",
+        "sha256": "8aaf150c98e1bbf3a3e0dcec2230ebfea68ba9ee34f7e7a657f64fded03d45ba"
+      },
+      "law_date_in_catalog": "2015-10-07",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/74",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ74/pdf/PLAW-114publ74.pdf",
+        "sha256": "af33de28e5f2b17ee0a86fca51b3c1a989dbda25acdfc95194293ea729e08544"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ74/mods.xml",
+        "sha256": "93eb9f2e37a6a980081f9c49ea97bb065bcc9e1aa3917ea33429bf8f098f386f"
+      },
+      "law_date_in_catalog": "2015-11-02",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/114/97",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ97/pdf/PLAW-114publ97.pdf",
+        "sha256": "22800232d374ee5c6dc5c0d610fb2552914f0327e1341120c13a5333f5fb06e3"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-114publ97/mods.xml",
+        "sha256": "2fb309dc8120ff61fc0b46b9e26dddbfdd22e870436aa5c3d2654cddf8d917cd"
+      },
+      "law_date_in_catalog": "2015-12-11",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/115/119",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ119/pdf/PLAW-115publ119.pdf",
+        "sha256": "9e081833679693804f0eb900402e963b2cdb6661aeb9cff890608248ecb1ae14"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-115publ119/mods.xml",
+        "sha256": "94f4b4eb36617cf807267bd1b291e2e1ade02b042fba2bbb5d9007c29a3e4789"
+      },
+      "law_date_in_catalog": "2018-01-22",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/115/120",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ120/pdf/PLAW-115publ120.pdf",
+        "sha256": "72eb0f3fdb71b6b83a9c3a84b80f460f3a8cba4012e6453b502adbc1a9db4e3f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-115publ120/mods.xml",
+        "sha256": "789b6d2856557b4e9f9c2dac5d86fcf088b076898c11473a688faf5a884bc9ee"
+      },
+      "law_date_in_catalog": "2018-01-22",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/115/123",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ123/pdf/PLAW-115publ123.pdf",
+        "sha256": "dfc475d0acb2e6d0a19740a1a0b0f5530c8b34f30909024a2185fda0b11a76f1"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-115publ123/mods.xml",
+        "sha256": "07de69dccac141ff912111767d4621d6fd9458a1f737be31e5c91b9e807800a5"
+      },
+      "law_date_in_catalog": "2018-02-09",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/115/141",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ141/pdf/PLAW-115publ141.pdf",
+        "sha256": "5be3db32c24a32e0cb2ccafa739bb7aa44cd8418961a22b47cc5366844c96ea5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-115publ141/mods.xml",
+        "sha256": "c75937591d23b16981376137a45a43079b6916d36a31e27602fd090df690f4c2"
+      },
+      "law_date_in_catalog": "2018-03-23",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/115/182",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ182/pdf/PLAW-115publ182.pdf",
+        "sha256": "c77432b94044796bc707ff68ca7cfd75a5218f0bd07af73a35b9e1607114b213"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-115publ182/mods.xml",
+        "sha256": "3f7839b6919f3f8849584d11d483722bc9183ab4740c827598ed64b24edefc27"
+      },
+      "law_date_in_catalog": "2018-06-06",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/115/222",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ222/pdf/PLAW-115publ222.pdf",
+        "sha256": "967cb88482bd178f977d886bf0359019dfbf88883b4fdaf9bfa5a4def85e81c5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-115publ222/mods.xml",
+        "sha256": "db780ef00ffa99474b5954a2be3fa38667256fcec9bc4c93204bd09e24c21ddf"
+      },
+      "law_date_in_catalog": "2018-07-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/115/262",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ262/pdf/PLAW-115publ262.pdf",
+        "sha256": "bc53ed8bc0efd203f87fc1043033538019c7acaa0a9835963e5085719a2e453b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-115publ262/mods.xml",
+        "sha256": "9c8e4f18317a276cf29bbdf3f84bff34adb98c70ea151df516ccb0425790fb21"
+      },
+      "law_date_in_catalog": "2018-10-10",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/115/271",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ271/pdf/PLAW-115publ271.pdf",
+        "sha256": "974dccee85ff1e567826b7417f32dbca55e8df4bac72e8df9700b2d56d3663ee"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-115publ271/mods.xml",
+        "sha256": "7d7ac7dec276f30c1bef0a357fe3e01c9a55fc314451243004b9dfc1cafbb600"
+      },
+      "law_date_in_catalog": "2018-10-24",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/115/63",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ63/pdf/PLAW-115publ63.pdf",
+        "sha256": "d690aeb22b32a4538fc1610285003c23f46d4f5ecb9175894ae520d0d46cea5c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-115publ63/mods.xml",
+        "sha256": "8ab59f02c47e04728146a7065d93d869608e58b65be3ff6f3b1bbe01810e64ef"
+      },
+      "law_date_in_catalog": "2017-09-29",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/127",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ127/pdf/PLAW-116publ127.pdf",
+        "sha256": "48e3c496d51f3c9a63b7da58e4469c928396b58960c36beaf188d2b41529d0f9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ127/mods.xml",
+        "sha256": "c55462c9da067c7fff06042b84bc37ecef5033d727bc8c4a5a9db216cb7deee9"
+      },
+      "law_date_in_catalog": "2020-03-18",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/136",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ136/pdf/PLAW-116publ136.pdf",
+        "sha256": "67f5deb7607b8a4d09301cbdaf6d15402f632eb1ff74f5192d17d68eba0ece5d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ136/mods.xml",
+        "sha256": "e6a147db57433a288aaf1e3cfbd991f388212506cab5c1c8e53099c51194e4de"
+      },
+      "law_date_in_catalog": "2020-03-27",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/159",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ159/pdf/PLAW-116publ159.pdf",
+        "sha256": "9f1868c0573f6a15068d7a3cee9a6765e4bfaeeaa0da89bfabf9367a69f1b9c4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ159/mods.xml",
+        "sha256": "3561229029c30fab74316dd1fd50f9aa77a317a74f37c2c0c19c1c916d71c79e"
+      },
+      "law_date_in_catalog": "2020-10-01",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/16",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ16/pdf/PLAW-116publ16.pdf",
+        "sha256": "8ea3b9dafee21c4b08f7432ace1900933ac60df5174702e0b28f020ff3b7d0bb"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ16/mods.xml",
+        "sha256": "83a3e6fcbf968cc84c8ff34a1d22f3828d68478a4c0be6c9ae3527f5168738d0"
+      },
+      "law_date_in_catalog": "2019-04-18",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/215",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ215/pdf/PLAW-116publ215.pdf",
+        "sha256": "fdcf2d6aa3ad88784d446c45b96542b654b94bf085c489a5443a6bccdfc0d104"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ215/mods.xml",
+        "sha256": "1ecbdab50ccc0b0725ba801abe952a6fee96c877dad224cd31b36e14a54906d0"
+      },
+      "law_date_in_catalog": "2020-12-11",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/260",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ260/pdf/PLAW-116publ260.pdf",
+        "sha256": "32285d91badb98bb2df445ab0e56a3b4ce60225350f694fc03a0e1678cfef1f5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ260/mods.xml",
+        "sha256": "8408cd557452e91f87872cc73c320d95d6d5e098d1744fcd111aebfcec545ba6"
+      },
+      "law_date_in_catalog": "2020-12-27",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/29",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ29/pdf/PLAW-116publ29.pdf",
+        "sha256": "f26bc7f797f83d29171e10e4cc51d448a10671436d1229725e63a69bfea9187d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ29/mods.xml",
+        "sha256": "7bf957a604998d8eddcdd2cddcce0bae1352461b4c04b8b032a47a32f5d523ec"
+      },
+      "law_date_in_catalog": "2019-07-05",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/3",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ3/pdf/PLAW-116publ3.pdf",
+        "sha256": "792585da5a0c784ef58f9b17c2029099d6069438aaa0a05ba9598756830d890c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ3/mods.xml",
+        "sha256": "6758463e8f2d645909d773aa0c7b5ae8ef366d98e67cdc7f8ca58294c2b2bb69"
+      },
+      "law_date_in_catalog": "2019-01-24",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/39",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ39/pdf/PLAW-116publ39.pdf",
+        "sha256": "1357a052719278f6a5ae341a0985b324b1ff966bb8eecb460d76598acc65858e"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ39/mods.xml",
+        "sha256": "1d3c61971ea338101ed5f6d8f2ff314215540099bffea5c8dba4223d357b16fb"
+      },
+      "law_date_in_catalog": "2019-08-06",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/59",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ59/pdf/PLAW-116publ59.pdf",
+        "sha256": "e5590207793e519251125671926975e8c20a7a7cd7880527c7a68c1749de684c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ59/mods.xml",
+        "sha256": "ab259838201af76869d287807ac3b6eb58027d8effacbd05c9c4b42409d91464"
+      },
+      "law_date_in_catalog": "2019-09-27",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/69",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ69/pdf/PLAW-116publ69.pdf",
+        "sha256": "84856a55c1ce6e97dc7099ad49961355eb858e94a4d604341d3a3d03b1af9e4c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ69/mods.xml",
+        "sha256": "7b0246cd9212cec12fde3ef849bc0cc61aabc2dc5d492e3cc140d1d5f954f09b"
+      },
+      "law_date_in_catalog": "2019-11-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/116/94",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ94/pdf/PLAW-116publ94.pdf",
+        "sha256": "d724cc183016bdd5408a523a4fbed5326399decae4e50a4315cead2475c47aa8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-116publ94/mods.xml",
+        "sha256": "7c63f381572097a97c927a8de8dce27dcd9d4ca6d04fb5eb607ae457f8f83bd9"
+      },
+      "law_date_in_catalog": "2019-12-20",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/103",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ103/pdf/PLAW-117publ103.pdf",
+        "sha256": "e2c47b8c6d20fb6529655769e9424f0552940d8ae255610a8404eea90b416ed4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ103/mods.xml",
+        "sha256": "698e832add6d38ed12e06b99d7b94f1e891d69bda71bb29bbafe9df2ed004ce1"
+      },
+      "law_date_in_catalog": "2022-03-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/108",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ108/pdf/PLAW-117publ108.pdf",
+        "sha256": "7e4283c4c1dabe2052699c5525f3f606251e84de77ea93638883332bc88bc3c0"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ108/mods.xml",
+        "sha256": "d6359301780975e318fd0817a7fee33c6b123fb16d89aa8cb7d62cd5366adda0"
+      },
+      "law_date_in_catalog": "2022-04-06",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/159",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ159/pdf/PLAW-117publ159.pdf",
+        "sha256": "eb4da0ff6b95f48bde14cc8a6be738f819029612db4830af8849984ec686517c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ159/mods.xml",
+        "sha256": "62f1a3700da3a9b17421e64671edbdc77766c69c9a217486f30df427939f1157"
+      },
+      "law_date_in_catalog": "2022-06-25",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/167",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ167/pdf/PLAW-117publ167.pdf",
+        "sha256": "d54282d575a016ea573ddffe5a40177362a3088720582ab750f15a5cd0ae3e65"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ167/mods.xml",
+        "sha256": "f4f93e4ff361f26c2d92812f9f2c05093d4b5157b374abc86226e10a38317287"
+      },
+      "law_date_in_catalog": "2022-08-09",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/169",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ169/pdf/PLAW-117publ169.pdf",
+        "sha256": "5bd9bebe719d3d1738e751fe7978ef7bf05167ed8150471f306e010185baed4f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ169/mods.xml",
+        "sha256": "06ebe0a473559a8248ca59895eec5242b914da3372e3c93f9bab8501185328a2"
+      },
+      "law_date_in_catalog": "2022-08-16",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/180",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ180/pdf/PLAW-117publ180.pdf",
+        "sha256": "f764dcd3db82cabe065b7b52fa7219ea6bfc1f09dc20405e2af030bcb55748d7"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ180/mods.xml",
+        "sha256": "0f7ca027587e2ca558703934c01008a36cf690502e1d6d439b369d620a138b42"
+      },
+      "law_date_in_catalog": "2022-09-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/2",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ2/pdf/PLAW-117publ2.pdf",
+        "sha256": "d86676ff491d31691b4d18e428e59632586704fd35c6d7752ba1019351e3671b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ2/mods.xml",
+        "sha256": "d0e71d211c584670f501cff0ce6ff204d424fc90f28fecf7b6db384e654df4ac"
+      },
+      "law_date_in_catalog": "2021-03-11",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/215",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ215/pdf/PLAW-117publ215.pdf",
+        "sha256": "5a9f0cc2eeac8f742ea8f60cdbd9a88cc3dc60aa4dd0299d7ffd344dae90aaf1"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ215/mods.xml",
+        "sha256": "fb58ab5217b770f40b0ad6deb76357de6b5d3d69388b27a72c1b978378d1759e"
+      },
+      "law_date_in_catalog": "2022-12-02",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/229",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ229/pdf/PLAW-117publ229.pdf",
+        "sha256": "1c604b48e7ee82a5e10d6d574311eab0d4e2b60ad0fc514d34baff2fef439605"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ229/mods.xml",
+        "sha256": "5b8b166681afa2ba2f8e3aeb7d3e51c7773200ab7a3adc581bea4e02c3b05093"
+      },
+      "law_date_in_catalog": "2022-12-16",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/286",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ286/pdf/PLAW-117publ286.pdf",
+        "sha256": "5f83f34db70fa9ddd380fdc8d210e4fb62f160803b65b4253cffd10317d813cf"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ286/mods.xml",
+        "sha256": "f943da5440cdc65e1e79ba4293055a0fefab2ef24c3ae0e076aba2c4a72ee77f"
+      },
+      "law_date_in_catalog": "2022-12-27",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/328",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ328/pdf/PLAW-117publ328.pdf",
+        "sha256": "6e063f9299ced82743d8b75c64fce8c63e7746add88b115ab111357ad0fb4e60"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ328/mods.xml",
+        "sha256": "7b0413816e65441452943883c7dfd6007f659025db365a2322c1289c374d503a"
+      },
+      "law_date_in_catalog": "2022-12-29",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/341",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ341/pdf/PLAW-117publ341.pdf",
+        "sha256": "5ca5b910ecf9e59d93ac1cdecdb0677b60a672ab31862576d5a9759621fd8c30"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ341/mods.xml",
+        "sha256": "270b508762f5ae140d8b8a5d9eb08579b4c4105815e64fd64a6fc5c5c2f90a02"
+      },
+      "law_date_in_catalog": "2023-01-05",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/43",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ43/pdf/PLAW-117publ43.pdf",
+        "sha256": "4827709deb2c2b5f05cd5fe97257937b48767029f76975e3e310081f2cc50201"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ43/mods.xml",
+        "sha256": "31a0ea247aa78cb236aed8167f91a8599dfbb59645b568d31cea0a856bf5e41a"
+      },
+      "law_date_in_catalog": "2021-09-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/58",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ58/pdf/PLAW-117publ58.pdf",
+        "sha256": "9f5806990c5b1a7561132fb159782891ecfb1b64bfd130b07701de7efe2aa853"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ58/mods.xml",
+        "sha256": "67890de35362764fa6efe08c743b82b64adaf0a882c459e2620ccac8056c7eeb"
+      },
+      "law_date_in_catalog": "2021-11-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/7",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ7/pdf/PLAW-117publ7.pdf",
+        "sha256": "45ae99f99825713f7f4a0e482510c4ed59abae08da046f7ca252f12128b2312d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ7/mods.xml",
+        "sha256": "ed17b86b30f805755483a1b72d306883334b89105d3c635934d7479d90510ede"
+      },
+      "law_date_in_catalog": "2021-04-14",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/70",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ70/pdf/PLAW-117publ70.pdf",
+        "sha256": "a3ac584826a19d1e4afde86349819265a8b45962b276cd9e1d231a6dd06b19a7"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ70/mods.xml",
+        "sha256": "50fe4b3c4cf90a0b19e2fd446f1fb79b63c2118bffb1a1a8a87cbc4982cde9ce"
+      },
+      "law_date_in_catalog": "2021-12-03",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/71",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ71/pdf/PLAW-117publ71.pdf",
+        "sha256": "56f9b016df779a114deb0d7382a3c9ef196f598ebbf296752a4eb4be24249855"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ71/mods.xml",
+        "sha256": "94b6d553f46d4fa3487319c1ac4cbc1d479719cea9b36c25e65b3f5056a3033d"
+      },
+      "law_date_in_catalog": "2021-12-10",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/117/86",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ86/pdf/PLAW-117publ86.pdf",
+        "sha256": "0e72c439e11c01099b8cd7415fc673f71a6d3907fb89e515d4dc32360d70fb6a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-117publ86/mods.xml",
+        "sha256": "f09d40f46dea63dbb257f16b4fd7b3602cb12d9dd9d0f59f9fcb6b481fa33652"
+      },
+      "law_date_in_catalog": "2022-02-18",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/118/15",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ15/pdf/PLAW-118publ15.pdf",
+        "sha256": "96bee2e882435f25f42181b1280eef616c5f07c3f13d0949c1e144e213062771"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-118publ15/mods.xml",
+        "sha256": "eac86205e4ce9a3651516e429c0e01392339218fd08e51ee54365575949edd3f"
+      },
+      "law_date_in_catalog": "2023-09-30",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/118/158",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ158/pdf/PLAW-118publ158.pdf",
+        "sha256": "877a8a57794a5501bbe25361241b00ecb63d838a0edeb91be9f8c5666af0b7f3"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-118publ158/mods.xml",
+        "sha256": "dafad06c266a403eea60250d5158ac388d47c9d54cb2e35d2dac41389098a348"
+      },
+      "law_date_in_catalog": "2024-12-21",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/118/22",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ22/pdf/PLAW-118publ22.pdf",
+        "sha256": "6fa60b1eea301e5606c5a1c438556259df9fb77031668f23889d161f2c6a1713"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-118publ22/mods.xml",
+        "sha256": "66c402066e45ee5e63517cd633c23ed95b09ed060ae73093f56fac04413485e8"
+      },
+      "law_date_in_catalog": "2023-11-17",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/118/225",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ225/pdf/PLAW-118publ225.pdf",
+        "sha256": "76bda1ec74b4a2e16582069d7db49cdf79feac529375743862f541d6bde0cb34"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-118publ225/mods.xml",
+        "sha256": "2af261661abf26855c1012ac24fd5d137fedc170df819a2e58313441b4e9ffd4"
+      },
+      "law_date_in_catalog": "2025-01-04",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/118/31",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/pdf/PLAW-118publ31.pdf",
+        "sha256": "a8354786883aaa0934336186cb7a0949267cdde9ddecad695ac80369e0564fa9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-118publ31/mods.xml",
+        "sha256": "71148b607ddd219932c3c7e0602c8bf22c891afbb16e469de456cf740c0f4e82"
+      },
+      "law_date_in_catalog": "2023-12-22",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/118/35",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ35/pdf/PLAW-118publ35.pdf",
+        "sha256": "454859f34e5cd75e7678823ec966be23028244b04c531ba0db4297ca93e76ee2"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-118publ35/mods.xml",
+        "sha256": "d390ba8061f2292fd18e21da620b20e79dfc722d17e7defb97478d6e02d20641"
+      },
+      "law_date_in_catalog": "2024-01-19",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/118/42",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ42/pdf/PLAW-118publ42.pdf",
+        "sha256": "eddb25e8906bcd98fe5e33b81f1cdf1981139283e2b6fb7182b5841df3a8dc50"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-118publ42/mods.xml",
+        "sha256": "22551b3a9c8d0d0ddb36f7c29594a7fbb2d660e9061f4006192ab295bdfe3e17"
+      },
+      "law_date_in_catalog": "2024-03-09",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/118/83",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ83/pdf/PLAW-118publ83.pdf",
+        "sha256": "c1230e576b99480e9bf1dc80991cfce792229dc807044cf0b4e1a971b5425596"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-118publ83/mods.xml",
+        "sha256": "51c7fafcbbc4300cbc8965731a200b61aaaab1783fb3654deb3d756c0c0326d0"
+      },
+      "law_date_in_catalog": "2024-09-26",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/119/103",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf",
+        "sha256": "eea262811e91d7e34affa574074043ac6d87104347b2e414b7bb636b11696df2"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-119publ103/mods.xml",
+        "sha256": "0cd71254c3ead168d6af05dbcf92da2fc43203a5f562668bb759196d9d892894"
+      },
+      "law_date_in_catalog": "2026-09-02",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/119/140",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ140/pdf/PLAW-119publ140.pdf",
+        "sha256": "93808f1479174fd1ec1f1b04d3e41c215db2e0ba89c36954c343b5faffe6febd"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-119publ140/mods.xml",
+        "sha256": "a3f7b64f5443206a37d7016b4f9af1d4b06a70781fe31e1ca83b173ad4a0b268"
+      },
+      "law_date_in_catalog": "2026-11-10",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/119/21",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+        "sha256": "42f86c3d408bccb1a663c11a51a90d207b3dbc25e689240da51726154be51c8b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-119publ21/mods.xml",
+        "sha256": "945bd0b168a2ce17705d83a48977e3e40687ab9a14534fe02ddb078421b5700f"
+      },
+      "law_date_in_catalog": "2025-07-04",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/119/26",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ26/pdf/PLAW-119publ26.pdf",
+        "sha256": "0b5cac8756836886212dd9e3f80f360a7b3e3131f4a8206db14a1130867e9a6f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-119publ26/mods.xml",
+        "sha256": "2deab9b5d51b59d59c95cf92b0ff13c825c2428ffdbfa7575e904e97cbdebb4a"
+      },
+      "law_date_in_catalog": "2025-07-16",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/119/37",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ37/pdf/PLAW-119publ37.pdf",
+        "sha256": "e927893fc34a6fb410d8f674fbd68bacb7f74c00c181f5d5b5947950bc41ec4a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-119publ37/mods.xml",
+        "sha256": "7f58012440da5a0912bf07d7e3a1cc27193b6489cdfd561a4cd2934473d4e6ba"
+      },
+      "law_date_in_catalog": "2025-11-12",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/119/4",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ4/pdf/PLAW-119publ4.pdf",
+        "sha256": "441462a094dff550bab6185cf8ff4024550540bcb490b3715b265a9d182c94e4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-119publ4/mods.xml",
+        "sha256": "33babb713eec2c69c55e17c0d727b19c3f66e6e65d2d3c4ec894029a7a20cd1d"
+      },
+      "law_date_in_catalog": "2025-03-15",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/119/75",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf",
+        "sha256": "9b88b6b6c18916adb4efea89642e96d00a0071109b47c2213d9154f87873267d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/pkg/PLAW-119publ75/mods.xml",
+        "sha256": "1bda5085487c7ad673a9943f876c3c1eb3d377aa08e5289f240f4ea008832722"
+      },
+      "law_date_in_catalog": "2026-02-03",
+      "catalog_date_field": "dateIssued",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/87/21",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg43-2.pdf",
+        "sha256": "5a034f6ba42ec4dc85f40dfa33a63053e74bbf2b01f3eac9962a4e20741b2e34"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-75/STATUTE-75-Pg43-2/mods.xml",
+        "sha256": "35c394e9bfdf57727a53002a5e1d1692c0d1494644cab4d10e7d389cc483bb1f"
+      },
+      "law_date_in_catalog": "1961-04-24",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/87/781",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg780.pdf",
+        "sha256": "6c91250d39a8bac71edefb40689eaf4027f87a38d98611a98faf86ae071c299d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-76/STATUTE-76-Pg780/mods.xml",
+        "sha256": "4848375ec7bb06855d804d61fbaa6bb645d8a97794e60647119ac6de04a96fce"
+      },
+      "law_date_in_catalog": "1962-10-10",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/88/525",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-78/pdf/STATUTE-78-Pg703.pdf",
+        "sha256": "423596f0431f8d7f0428c5aa10d12fefd105f3a316bb8bf48f2b04ea8800bb23"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-78/STATUTE-78-Pg703/mods.xml",
+        "sha256": "af7b50b1742d2fcb1ae20adfc330e55394da23298602bc2e2c122014fb358d13"
+      },
+      "law_date_in_catalog": "1964-08-31",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/89/329",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg1219.pdf",
+        "sha256": "61dbbb4ccefcc1a432925e17e6754fe9ccfa68048a8d022717ee178cee4209a2"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-79/STATUTE-79-Pg1219/mods.xml",
+        "sha256": "dae07b899c06cf6a8ba9a2fa7302a92b7d0bfa24a75878b02216f14ee58abf44"
+      },
+      "law_date_in_catalog": "1965-11-08",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/89/384",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg99.pdf",
+        "sha256": "cfa1f62cd12a290aec8e590031cc8004eaec2f79300799fb931dc0e9553d03d5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-80/STATUTE-80-Pg99/mods.xml",
+        "sha256": "d24ac7668c68e4522b4dd56052997e480eaa208a4e1feb68110ca51400a39237"
+      },
+      "law_date_in_catalog": "1966-04-08",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/89/4",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg5-2.pdf",
+        "sha256": "ccb7e650eb92c193a54c83a651d6c8b6b632504855b70fc7ddef5bde3f23678b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-79/STATUTE-79-Pg5-2/mods.xml",
+        "sha256": "bd9ffc3c75b2f98ed9516496ce84264d9c6d70e3391c4d12850d279026ced8c4"
+      },
+      "law_date_in_catalog": "1965-03-09",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/89/508",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg308-2.pdf",
+        "sha256": "bbb952646414413e78cd85d6158d9dda8030eda4f5a1877e2a513df1602ffac7"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-80/STATUTE-80-Pg308-2/mods.xml",
+        "sha256": "42da8ea85ad8ea4727b80ad1cc190c8df82b84188102a56db15131c8a39af3d5"
+      },
+      "law_date_in_catalog": "1966-07-19",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/89/642",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg885.pdf",
+        "sha256": "1110a26625130d9381e9f92da185387c8c0720fc80693456544e793f264e0d95"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-80/STATUTE-80-Pg885/mods.xml",
+        "sha256": "37de0d3a983236c2b4581689926bd2f92c70beb97fce62dc53191f612d522304"
+      },
+      "law_date_in_catalog": "1966-10-11",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/89/713",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg1107.pdf",
+        "sha256": "81e7e258c1a5da0bbb416fbba3b4fb03f9da1345d8261809336ee22f1022e651"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-80/STATUTE-80-Pg1107/mods.xml",
+        "sha256": "24a0a8adc2037dc8c573b2bd40428131679ce82e6602240a5bde0bddfac045ca"
+      },
+      "law_date_in_catalog": "1966-11-02",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/89/73",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg218.pdf",
+        "sha256": "d48cab5f65786d070400e9507a8e23c88a269bb22b8c9bee0969dc499a158f34"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-79/STATUTE-79-Pg218/mods.xml",
+        "sha256": "7e37026c15d986b3c1084a7971ae42820779f2e6c2917cb70b160f29d072d429"
+      },
+      "law_date_in_catalog": "1965-07-14",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/89/87",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg264.pdf",
+        "sha256": "fbdceecaa8f52f4ca9aecfaea30580cfadff8f814eebf70f38ba423b9e004b74"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-79/STATUTE-79-Pg264/mods.xml",
+        "sha256": "0a4f22c5532712ab3af967603b9667bf9dffe3f397a428802c69b874319ca8b3"
+      },
+      "law_date_in_catalog": "1965-07-24",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/89/97",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg286.pdf",
+        "sha256": "37c1d0e2e136a53ceab72db8df7560187555972ca9071bd2fd67ce1c30274f14"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-79/STATUTE-79-Pg286/mods.xml",
+        "sha256": "6437f99551319788b06fa491dcaf4df38f151c843584bddcec359f8f1a5ef1a2"
+      },
+      "law_date_in_catalog": "1965-07-30",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/90/227",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg744.pdf",
+        "sha256": "0b9996f1ed253d373865e4d3278f5fb1810f29e5361312359125c7a2dc4d0954"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-81/STATUTE-81-Pg744/mods.xml",
+        "sha256": "4fb89630e2042722b4ecda1bcd59d06acf56ff972392acc80bdbe711f974e9e0"
+      },
+      "law_date_in_catalog": "1967-12-27",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/90/248",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg821.pdf",
+        "sha256": "cf9e4671ce31f72d02b306a1a0c76341423f564ebad9905556cc4396372b56a7"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-81/STATUTE-81-Pg821/mods.xml",
+        "sha256": "ca1ef8fe7fa63bb76a5f104d8116e224ee3a18dd24a1d48a1a58eaa49749a04a"
+      },
+      "law_date_in_catalog": "1968-01-02",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/90/364",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg251.pdf",
+        "sha256": "b8e4a396f7e700126583da4bdd99f3caf2c45f5d8f82b449b870642640672a31"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-82/STATUTE-82-Pg251/mods.xml",
+        "sha256": "e5f1b29a642324e22736c283d703aa6c867efba610bba3907b1a81774d7dacb6"
+      },
+      "law_date_in_catalog": "1968-06-28",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/90/97",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg249.pdf",
+        "sha256": "1b861ef15dab0728ac8651cddf4d5bafb1d08dbf1540cf62c57241913bfae218"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-81/STATUTE-81-Pg249/mods.xml",
+        "sha256": "5ec0347433be2d1341d2c173236c9a52fa281d89b149c8052242dbbda43ebff9"
+      },
+      "law_date_in_catalog": "1967-09-30",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/91/230",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-84/pdf/STATUTE-84-Pg121.pdf",
+        "sha256": "119fddd85156cb36574885014c1d3f71002375ae02164686edc439bb825002d9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-84/STATUTE-84-Pg121/mods.xml",
+        "sha256": "e98dd2cdf2b4e552f1f9212adca99f2fd344cf7283393fdb220aaef273a95312"
+      },
+      "law_date_in_catalog": "1970-04-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/91/56",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-83/pdf/STATUTE-83-Pg99.pdf",
+        "sha256": "12db0aaef23cf15693777bbbb23de0008a7e357be6265771adfd3df25948cd2e"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-83/STATUTE-83-Pg99/mods.xml",
+        "sha256": "1d70248687a0871175e01a162ede3635241f4629da700931c808ce2e0da3243b"
+      },
+      "law_date_in_catalog": "1969-08-09",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/91/596",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-84/pdf/STATUTE-84-Pg1590.pdf",
+        "sha256": "7104dfa9ad69e21a899a4a81b606e3076273e811141ff192fec54f3e40dd14f5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-84/STATUTE-84-Pg1590/mods.xml",
+        "sha256": "e48072d0a9bbcd2ec6cfbdbdd89b2d5fd35b60bde535a75e444e9e3b33a6c643"
+      },
+      "law_date_in_catalog": "1970-12-29",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/91/690",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-84/pdf/STATUTE-84-Pg2074.pdf",
+        "sha256": "758346883a37ab5ceccb123f0440fbd75d13f1812499ca8fd9c58b202cb7192b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-84/STATUTE-84-Pg2074/mods.xml",
+        "sha256": "07dd62a691b648238ff04ba848be287ec0652cbe2d849c4f4fe4300ac0189bf0"
+      },
+      "law_date_in_catalog": "1971-01-12",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/92/203",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-85/pdf/STATUTE-85-Pg688.pdf",
+        "sha256": "a7d44b2610dcac0e547bd4aa9c0d3e8d55ada5b3e3832cc9ed83e256f87095cb"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-85/STATUTE-85-Pg688/mods.xml",
+        "sha256": "ab75a8ec9bb70e60a3534220bb986273eb1c1a5be5692919b973641efce5caf7"
+      },
+      "law_date_in_catalog": "1971-12-18",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/92/223",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-85/pdf/STATUTE-85-Pg802.pdf",
+        "sha256": "731a8b7ccda03447edc4b55ead34d8998035c43bc53cc42acca24d17cbb1bc17"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-85/STATUTE-85-Pg802/mods.xml",
+        "sha256": "710dcd9bbd7f9ae721d4f23c15ff3b37df67e5c3c08e35b1309e7fbbb9fcc20e"
+      },
+      "law_date_in_catalog": "1971-12-28",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/92/336",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-86/pdf/STATUTE-86-Pg406.pdf",
+        "sha256": "9c755937a8b0eb00fe16f4d3b7f7049fcd34aea8bfc085aa1fa153fcdd22b676"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-86/STATUTE-86-Pg406/mods.xml",
+        "sha256": "94be9f384a1b3b5db9b19283173fbe5e82a22b1edb9f9954f10c92f2137a71c7"
+      },
+      "law_date_in_catalog": "1972-07-01",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/92/603",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-86/pdf/STATUTE-86-Pg1329.pdf",
+        "sha256": "dc7b68bf5b573afb2623f7337021f3c44bd15acc9c44ad626ac5675da0a87126"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-86/STATUTE-86-Pg1329/mods.xml",
+        "sha256": "bea834c7cdc0fcb9217c032a84cd4899b69396bf900e0377ef84ac71e772c706"
+      },
+      "law_date_in_catalog": "1972-10-30",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/112",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg355.pdf",
+        "sha256": "07315d5343dbba77bd7e21225f4f749fd0eb31db9807371ec2a2db0aebba5e3a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-87/STATUTE-87-Pg355/mods.xml",
+        "sha256": "005d7345a202bd06ca7963c2789860bdc15337dd15db23901d2340af408c5509"
+      },
+      "law_date_in_catalog": "1973-09-26",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/233",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg947.pdf",
+        "sha256": "ab974abf642cf2c82272607ec8ed732eb3240fc891b99141f9838eed3ca4c1d6"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-87/STATUTE-87-Pg947/mods.xml",
+        "sha256": "866412e6eb0cb41af0a624cfb64ba3eba65759cbd8a42b15dfceddf28cbb6beb"
+      },
+      "law_date_in_catalog": "1973-12-31",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/288",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg143-2.pdf",
+        "sha256": "9603c0ff976614557b77b976ef4d739075163fa079e58b9e2746ffe25281c802"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-88/STATUTE-88-Pg143-2/mods.xml",
+        "sha256": "8139b7772b137d45b63551ab38c058526f297d7845c362cce082d353c2ef1497"
+      },
+      "law_date_in_catalog": "1974-05-22",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/344",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg297.pdf",
+        "sha256": "7379da5b2eed7f6da32e97500b1a901cb022a31d411e5160282eb13e36f6d3f4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-88/STATUTE-88-Pg297/mods.xml",
+        "sha256": "07d76b50af8697067c486060df6a28cb0bd3c3dfcab99c3544c3a0c0ed5e07fe"
+      },
+      "law_date_in_catalog": "1974-07-12",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/368",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg420.pdf",
+        "sha256": "57ff96fd32a3860873d19dbcbb4f910cd059cdddd645d419d482baa39fb61e6c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-88/STATUTE-88-Pg420/mods.xml",
+        "sha256": "061b02fc4882bfdae2fca07b397f999627b3f198638b98ec79283eece2c70b99"
+      },
+      "law_date_in_catalog": "1974-08-07",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/383",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg633-2.pdf",
+        "sha256": "b46cd71bd16b6c26696e34eea17d9ab890865a29d80ccde3973b26f03c4c20f5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-88/STATUTE-88-Pg633-2/mods.xml",
+        "sha256": "13373f82e629d65d31a9c1fd5397543cc9c32a2e9814cf0d07ed3f73e4c5a7c5"
+      },
+      "law_date_in_catalog": "1974-08-22",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/406",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg829.pdf",
+        "sha256": "24e8e01d105b1911592c1fa94c926943f5765749540f2ac3fabdefe23897227a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-88/STATUTE-88-Pg829/mods.xml",
+        "sha256": "27b3732e2c10116437fc1c18c03d20e09bea2b77a9168cab35078c27457341a0"
+      },
+      "law_date_in_catalog": "1974-09-02",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/445",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1305.pdf",
+        "sha256": "110983d3dfa6f89d6c53da701c4e23a7ca70a4e850662d10022189ea50e96c61"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-88/STATUTE-88-Pg1305/mods.xml",
+        "sha256": "0a2ac896efd29af819555bfc1ca74a7493b6894be02326b35b2d3bdcb7aa60e0"
+      },
+      "law_date_in_catalog": "1974-10-16",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/480",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1454.pdf",
+        "sha256": "3f784ff922b95ad19a0088c8e966eeacee8dc6efb88d0c540498ac5b93e38512"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-88/STATUTE-88-Pg1454/mods.xml",
+        "sha256": "ed7090f6b1e088a681c5bd8e94ce9440eaed6c93d60962e83a91d6211593b4af"
+      },
+      "law_date_in_catalog": "1974-10-26",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/484",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1459.pdf",
+        "sha256": "3e817030d5a85099cc585c1c6dc89cfb821842d41b5d3b8debe54541574755c5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-88/STATUTE-88-Pg1459/mods.xml",
+        "sha256": "6a7e035b576ad35afaa8b8885e966fce524851f6d0f898c278fcea724000787b"
+      },
+      "law_date_in_catalog": "1974-10-26",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/638",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg2203.pdf",
+        "sha256": "d57f32cc009bedfeac85867f930e4f953b7c7435151c40d9df5abc02343efa60"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-88/STATUTE-88-Pg2203/mods.xml",
+        "sha256": "58059273c3799fb4e55197d3f11db094a1805e29beca88bb84ff8d228251a0c8"
+      },
+      "law_date_in_catalog": "1975-01-04",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/66",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg152.pdf",
+        "sha256": "bccfcff3acd390a14c7093c7cab97ee5166977c4582c4ab2283bb51d7c5e8f87"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-87/STATUTE-87-Pg152/mods.xml",
+        "sha256": "ab1415d7e86c50e64b7a268299d161c1b228b73b059cd8969211771945263405"
+      },
+      "law_date_in_catalog": "1973-07-09",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/93/86",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg221.pdf",
+        "sha256": "2360052991c71f098a8064a4ce1ffb4bb96c66fa157c0991e3aed2f10844071b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-87/STATUTE-87-Pg221/mods.xml",
+        "sha256": "0b987006031c676206194d9c0879ab5e06297c22239149a96463369ac8320de2"
+      },
+      "law_date_in_catalog": "1973-08-10",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/103",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-89/pdf/STATUTE-89-Pg486.pdf",
+        "sha256": "cfcab7077c9b1280eb5d8a969a89a628b1f5990080174a02c2b5f2ab9ac365e9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-89/STATUTE-89-Pg486/mods.xml",
+        "sha256": "1cc144502536ebf55f35cf9cf524fefe64d79f8b3e1bb32f3dcedbbcf2dcf8cb"
+      },
+      "law_date_in_catalog": "1975-10-04",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/182",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-89/pdf/STATUTE-89-Pg1051.pdf",
+        "sha256": "45d0d6b270d55c70e5246b5fd605af927a3987cf9c77f66347afd5fe677ae7bb"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-89/STATUTE-89-Pg1051/mods.xml",
+        "sha256": "2d86156edc2674dce42f8d268be668de235954bc615856ea43518545f7c6fcbd"
+      },
+      "law_date_in_catalog": "1975-12-31",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/368",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg997.pdf",
+        "sha256": "bee7c6dfe9634d6c05567bddaeb827f19735c24ae1aa235c348dbd2482975b31"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-90/STATUTE-90-Pg997/mods.xml",
+        "sha256": "01c3e973cb8da724d2a2c2e9f5e9da9ce31d85891c3bc24f74adb2131f3e0985"
+      },
+      "law_date_in_catalog": "1976-07-16",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/412",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1255.pdf",
+        "sha256": "60f0072164760a85efd4a08a0805325c16d3cb074e24edd9ef3b859af0cfa3a9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-90/STATUTE-90-Pg1255/mods.xml",
+        "sha256": "d8b179dc549f1a8795144c449937abea74d4f9c70c94741a6827f68b79bdeb41"
+      },
+      "law_date_in_catalog": "1976-09-14",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/437",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1400.pdf",
+        "sha256": "e4e3d45be06e99aa7cc9fd4665b0f3b62e55cf3390818e27a60e763ede309e60"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-90/STATUTE-90-Pg1400/mods.xml",
+        "sha256": "85c96aa6c61a170ca43e8bf73b3289d24bbe1713c49ab13c18218d4104a208e2"
+      },
+      "law_date_in_catalog": "1976-09-30",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/460",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1945.pdf",
+        "sha256": "4efeeec32abf510a9dd42f6ba6ac62a7fbb6cd2174824fcd4f746e08d052ce1d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-90/STATUTE-90-Pg1945/mods.xml",
+        "sha256": "0efae14783a00a9efc9db03f20ed34c79ae61d7b21465498bf8faadd3522a665"
+      },
+      "law_date_in_catalog": "1976-10-08",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/48",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-89/pdf/STATUTE-89-Pg247.pdf",
+        "sha256": "416811bd1dbe9eead04bbdbb269593f7eb29cf5291df2652045c30e051840eb9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-89/STATUTE-89-Pg247/mods.xml",
+        "sha256": "f95ebca3dff9221382126aa21442f8acd5408d4c7fe219b0684b3312dcf93733"
+      },
+      "law_date_in_catalog": "1975-07-01",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/484",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg2243.pdf",
+        "sha256": "e28bde5e8632aa25b03bf76b072b6aa1df848fadf03dd66f40840997fb21a446"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-90/STATUTE-90-Pg2243/mods.xml",
+        "sha256": "43d663d4992261d1319d3bb665f3d8458c9922cd7547bf76145bd974ee04d1e5"
+      },
+      "law_date_in_catalog": "1976-10-12",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/552",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg2540.pdf",
+        "sha256": "a5af8d9425d814e4f6e74ac7b892b3361e3cd4242c21de0f825a7b102c35d493"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-90/STATUTE-90-Pg2540/mods.xml",
+        "sha256": "e36a062f5857b16d6434f1632b192dca675719ecb6df7c6c842ed49dc0a8dcb3"
+      },
+      "law_date_in_catalog": "1976-10-18",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/566",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg2667.pdf",
+        "sha256": "41ce0f50d44f370cfbecee817e7798b28da9a3f3eca53af9a0a511f9e51949bd"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-90/STATUTE-90-Pg2667/mods.xml",
+        "sha256": "a90fb23eb7568ee0f94e857a154adaab0ed88c00d9b8b932b9488b0511f0b15a"
+      },
+      "law_date_in_catalog": "1976-10-20",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/94/63",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-89/pdf/STATUTE-89-Pg304.pdf",
+        "sha256": "1e07782376ce2fd56f4b5a4bedd39bcf044dd00e396749fba77b3c3314584ddd"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-89/STATUTE-89-Pg304/mods.xml",
+        "sha256": "5e0551524b9efb6c7805cea6b4b0814c0a5f7001b8194f4cdcbeba02db8bc659"
+      },
+      "law_date_in_catalog": "1975-07-29",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/142",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-91/pdf/STATUTE-91-Pg1175.pdf",
+        "sha256": "bea9b752e67f639d1bad7f7c2b1ac7bcd091ae6d2561c95db28b8c83f612c9e2"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-91/STATUTE-91-Pg1175/mods.xml",
+        "sha256": "34036582b732b38cdfe9b3f680221d562fd647a2cd51c1d5287842cbe50bfb03"
+      },
+      "law_date_in_catalog": "1977-10-25",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/210",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-91/pdf/STATUTE-91-Pg1485.pdf",
+        "sha256": "b9a1d215b99e4af151171f9a3cc15a68832c55b4d6fbc32e869566851803f8d9"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-91/STATUTE-91-Pg1485/mods.xml",
+        "sha256": "56fae11bf4ab2bff64077252504b6764deaa4a48cc5c4569a49fe9cc2fdebe8c"
+      },
+      "law_date_in_catalog": "1977-12-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/216",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-91/pdf/STATUTE-91-Pg1509.pdf",
+        "sha256": "38bdd0798ba2c49dc1583b4586d0ed1d35ea9110ca83eb6d33c80ee7aa89a17d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-91/STATUTE-91-Pg1509/mods.xml",
+        "sha256": "60c3f7ef2e43c4c926b30907cf8a0fe9ffaf0897ba6e50278182ba8f597f2a0c"
+      },
+      "law_date_in_catalog": "1977-12-20",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/292",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg307.pdf",
+        "sha256": "6fef7470811e64f94adf461e9207ba8d1990f3b0fa73fc23e2eceb4c2f63b18a"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-92/STATUTE-92-Pg307/mods.xml",
+        "sha256": "bedf511879ec4bd2fe798e76569a0f97a5e89bb6a0ace944a06782ff8037afda"
+      },
+      "law_date_in_catalog": "1978-06-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/452",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg1101.pdf",
+        "sha256": "53ff173c62e9131ce551120bd3257c57f447c67318bea853ffa232a592f4790b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-92/STATUTE-92-Pg1101/mods.xml",
+        "sha256": "0f15e66b49bfb463407056607cac58151bd8e21a028a888989380c10f135b863"
+      },
+      "law_date_in_catalog": "1978-10-12",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/521",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg1824.pdf",
+        "sha256": "d4b52ad5480295022e54d99f4198346f420daa0396b1371857c60400c78f550c"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-92/STATUTE-92-Pg1824/mods.xml",
+        "sha256": "d29a23d1381ac7fbb7f42df96d11315bf1ac4257181e06ce549c8daa84210e5e"
+      },
+      "law_date_in_catalog": "1978-10-26",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/559",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg2131.pdf",
+        "sha256": "31bfe068f4f36e87d66bda8f301ad54f0ad5e33a73fead7632b6d4f8ef63a73b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-92/STATUTE-92-Pg2131/mods.xml",
+        "sha256": "86dd02d73daef8a2591d3dcd94ca3844c1eedbf3f37685124bfd413ff7fb26a4"
+      },
+      "law_date_in_catalog": "1978-11-01",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/588",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg2497.pdf",
+        "sha256": "e85ae602c37eda072fa05a7ac420c48ac1f6c7db7216965e5cabc7b626a57dfc"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-92/STATUTE-92-Pg2497/mods.xml",
+        "sha256": "b1864437e1ab3ca5da765d3da1788bf88ce33f63d848a824f9fcd7fe6a5c49ca"
+      },
+      "law_date_in_catalog": "1978-11-04",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/59",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-91/pdf/STATUTE-91-Pg255.pdf",
+        "sha256": "c574aff76a44cdcb57fc8a62f77e5bd1e84bca9f0918c62ff7830f2e78aee6d8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-91/STATUTE-91-Pg255/mods.xml",
+        "sha256": "3468b8200627c17b962f2ac36fbe6b0466037d9cf357139c90540a389f986c0a"
+      },
+      "law_date_in_catalog": "1977-06-30",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/626",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg3551.pdf",
+        "sha256": "e2ddb6963cd443fc4799c343bd3dff40298e9bedeb469319ab1d480ea2a9c04e"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-92/STATUTE-92-Pg3551/mods.xml",
+        "sha256": "b3a5a1c043f0c74cf48fde7c6fdb50d84353d60560755c56e5838bb642c3bbd4"
+      },
+      "law_date_in_catalog": "1978-11-10",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/630",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg3641.pdf",
+        "sha256": "9c2d373d15aa566700bbb093bf7091ec701c26ba79f7ac8cea7fb15d00ff0f53"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-92/STATUTE-92-Pg3641/mods.xml",
+        "sha256": "323dff5cdae5b1d92fb81bb2deec8d0275a6cf556fdf3af1882a07aa7782c976"
+      },
+      "law_date_in_catalog": "1978-11-10",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/95/83",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-91/pdf/STATUTE-91-Pg383.pdf",
+        "sha256": "8175d9fcb1e9ccd45be00aecd14a82900a4295e989ceccf075fcc0f8c471a8e5"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-91/STATUTE-91-Pg383/mods.xml",
+        "sha256": "5ef356e675bcdb9094535b5ff059a419308e68be4a30a36f68fa817c8c1a4e07"
+      },
+      "law_date_in_catalog": "1977-08-01",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/265",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg441.pdf",
+        "sha256": "eebd71ee7a7b2a8cf5868d23dd8a0cc4bc345a060ba2231b73510b0cdf8fdb34"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-94/STATUTE-94-Pg441/mods.xml",
+        "sha256": "3f7f60ada8f452d04763941649bfb566752119cc9022ec91ccd5fef10ad23a95"
+      },
+      "law_date_in_catalog": "1980-06-09",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/272",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg500.pdf",
+        "sha256": "b6e3ef30f595382df4175f9434f2f5d6b9e8c0c422cb4887ffe144e27cdf389f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-94/STATUTE-94-Pg500/mods.xml",
+        "sha256": "740436ce536b69599e663ede80f621cea58e4e3c1e82549049a4e953d005fd1e"
+      },
+      "law_date_in_catalog": "1980-06-17",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/398",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg1564.pdf",
+        "sha256": "7024c6f158971747d24ab2bd1c37dd9ae218325bb2ab5cbb6e1b8be31c4586c1"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-94/STATUTE-94-Pg1564/mods.xml",
+        "sha256": "5c64407970b14bdf8746480baf493f04945f525837a4557eac58537569af3813"
+      },
+      "law_date_in_catalog": "1980-10-07",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/422",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg1799.pdf",
+        "sha256": "4fc5c9ac69ca1e0ea0ece01d8aca9c4ba6e63dabca0d49d6cc68044368306467"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-94/STATUTE-94-Pg1799/mods.xml",
+        "sha256": "bffac25fed520b3dc2f31dac7d024b1dee0ba2d4ba481efd0f12ba0eff7467e4"
+      },
+      "law_date_in_catalog": "1980-10-10",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/449",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg1967.pdf",
+        "sha256": "a0d5f3668832ff8a03c6739b1b3d3f28d7326a4fe9f4e09c31e115d1d08327cb"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-94/STATUTE-94-Pg1967/mods.xml",
+        "sha256": "77fd30559872c7f3360a86acccdc4b06dd8a5e22c25c760e7abc8dc4a29174cb"
+      },
+      "law_date_in_catalog": "1980-10-14",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/473",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg2263.pdf",
+        "sha256": "06b4876899c90768ba2fc5e82fa07b6ed5c8d39335f59fb9716e4d27ccb4c1f4"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-94/STATUTE-94-Pg2263/mods.xml",
+        "sha256": "19f7b84c89522b8bd4d8ab0a3340fddfbb888b26e6f4b8fb5704a28a4161fe50"
+      },
+      "law_date_in_catalog": "1980-10-19",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/499",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg2599.pdf",
+        "sha256": "fc447ccd3f2e0fffc6d5883b0a538b5b9ed82811a5558e27940e58905612b152"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-94/STATUTE-94-Pg2599/mods.xml",
+        "sha256": "74824d632b9868ae53685ff41d3ca79f4d8ac30ba65237c52edae9ef0ead3846"
+      },
+      "law_date_in_catalog": "1980-12-05",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/611",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg3566.pdf",
+        "sha256": "3978d102ad0a008c599f3b9a3c441b163a7d5045ecaca4d61d5acedf7a5b159b"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-94/STATUTE-94-Pg3566/mods.xml",
+        "sha256": "062eb58c3330dc44b1f3dd92ff911ba7b4ce34cd794dc7dafa608fb1dc14c996"
+      },
+      "law_date_in_catalog": "1980-12-28",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/79",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-93/pdf/STATUTE-93-Pg592.pdf",
+        "sha256": "0e8df6a00139aea5ac8e7c5591913eb70f7986bd7d6c7f8f236c56598cd40bd8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-93/STATUTE-93-Pg592/mods.xml",
+        "sha256": "190918173c983a9188a33f591a5952c917c2cb4674c4f51536ea03080f640f8e"
+      },
+      "law_date_in_catalog": "1979-10-04",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/96/88",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-93/pdf/STATUTE-93-Pg668.pdf",
+        "sha256": "cea5509545c9944ce10a384a19d76e78abf6bbec0c66c2eff53880e09d06732d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-93/STATUTE-93-Pg668/mods.xml",
+        "sha256": "00c651da6471428804954cf9d685c5b72dd3b13d87e15c15575cd18eab7a8fc2"
+      },
+      "law_date_in_catalog": "1979-10-17",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/97/123",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg1659.pdf",
+        "sha256": "13284247de01085485ab057889253516769664d19021534277005a8ea8a2da56"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-95/STATUTE-95-Pg1659/mods.xml",
+        "sha256": "84c1b7d40765946d75c0ddd2ec168d9c377d4326b64f48a154dabead8f4d17fa"
+      },
+      "law_date_in_catalog": "1981-12-29",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/97/161",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-96/pdf/STATUTE-96-Pg22.pdf",
+        "sha256": "24e76080f74df24e60f8fc986596c56397f0aacce808081f1cb47e71b94d04df"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-96/STATUTE-96-Pg22/mods.xml",
+        "sha256": "92634c8080c71b4c450ba9dc00efc1123375793aa0baa9d16ab2b3151e5c79df"
+      },
+      "law_date_in_catalog": "1982-03-31",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/97/248",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-96/pdf/STATUTE-96-Pg324.pdf",
+        "sha256": "639bead9a84a9f902e1b88f0d9de136c3e1937a4aefb6974fc864832dbd1ab99"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-96/STATUTE-96-Pg324/mods.xml",
+        "sha256": "59dde8d85f86dff902b03fa9feaa196e30497bb944cb30e71f3c9aab0b328dfa"
+      },
+      "law_date_in_catalog": "1982-09-03",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/97/258",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-96/pdf/STATUTE-96-Pg877.pdf",
+        "sha256": "2e01243547b0929b59379ad7ce5c6a91a76fb6401ff06aa550d8cd3f65680308"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-96/STATUTE-96-Pg877/mods.xml",
+        "sha256": "c0f96e17665147ee141faa180b53888fb8a37204e135e02f0af579eee4eb0bf6"
+      },
+      "law_date_in_catalog": "1982-09-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/97/35",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg357.pdf",
+        "sha256": "aacf815d01c9c3d797d7c516d9ccddd1f723dc1a44e47f8899ba742d988e2127"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-95/STATUTE-95-Pg357/mods.xml",
+        "sha256": "f98ed25de3740592e09d750d0e4d4005c0ca603d54bcf25614f08657828a7fa2"
+      },
+      "law_date_in_catalog": "1981-08-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/97/448",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-96/pdf/STATUTE-96-Pg2365.pdf",
+        "sha256": "ac32e0a8dde4a07c3ef02ea6e80946797da2e7b322a4cb72ac4d3b21c13a3fcf"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-96/STATUTE-96-Pg2365/mods.xml",
+        "sha256": "bd56c2b4ad4fdcba0aea4e3a2e2aa49b0c19013f98a57d0212d09b9bf7137587"
+      },
+      "law_date_in_catalog": "1983-01-12",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/97/92",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg1183.pdf",
+        "sha256": "db642efcbc47694a1c7ac02a49712686c64128ddd336b2e724f1bf76684892b8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-95/STATUTE-95-Pg1183/mods.xml",
+        "sha256": "ff44148961748ae94069bc727f6e1c19a8d8b92578968d64cacc14514c17e2ba"
+      },
+      "law_date_in_catalog": "1981-12-15",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/98/21",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-97/pdf/STATUTE-97-Pg65.pdf",
+        "sha256": "eebc09899a9a4f0a02e46ea9175253586f2b4f8e4e8602a97d2f963f0a8b08fb"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-97/STATUTE-97-Pg65/mods.xml",
+        "sha256": "0767dcd91ca4a18f0d4f704be58b295c8efdccd72896769b8bd8fbba7ae9cd37"
+      },
+      "law_date_in_catalog": "1983-04-20",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/98/369",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-98/pdf/STATUTE-98-Pg494.pdf",
+        "sha256": "89d5dbe5f931fca7802f6b4f92c8bd946a6675824e2f871848cb97fd6bf60fa1"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-98/STATUTE-98-Pg494/mods.xml",
+        "sha256": "6f1031aed226aae259e44d7d0a06f5b6305f883f23b2f89c722d7a8b3add545f"
+      },
+      "law_date_in_catalog": "1984-07-18",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/98/378",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-98/pdf/STATUTE-98-Pg1305.pdf",
+        "sha256": "02c2f99534db490bc49209f0dae9448b3cec00db19c27e9b1ce094235dc492c3"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-98/STATUTE-98-Pg1305/mods.xml",
+        "sha256": "419d6a1485e81e31111fe5135224eaaacd303cafde88eb0feca99880be317fcc"
+      },
+      "law_date_in_catalog": "1984-08-16",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/98/617",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-98/pdf/STATUTE-98-Pg3294.pdf",
+        "sha256": "6f1ca1b016d469f2319caeb047fcb79d3cc11ebaf13347c0de926e833d53bf08"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-98/STATUTE-98-Pg3294/mods.xml",
+        "sha256": "6047d8e191a9f68c76e1b70d5cd4af358d67031969e68525d81398093ad7f059"
+      },
+      "law_date_in_catalog": "1984-11-08",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/98/90",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-97/pdf/STATUTE-97-Pg606.pdf",
+        "sha256": "71a0c7e22694d05fdc93c81961e893b24a3949d6ce8e843d84efc374b7b2aa81"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-97/STATUTE-97-Pg606/mods.xml",
+        "sha256": "8db151ebc5eb0b7fe35986194583f0c79bea236ed6de6fb70a24f863d96917df"
+      },
+      "law_date_in_catalog": "1983-08-29",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/107",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-99/pdf/STATUTE-99-Pg479.pdf",
+        "sha256": "33aae7406655d349ab75c39fea76f5c5846dd1e1703c90b648b6307bb80a8c7e"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-99/STATUTE-99-Pg479/mods.xml",
+        "sha256": "06e4fa0818f2d785c45ebf09c08fa2dc8ec3908058fcd397471b725d52f3479a"
+      },
+      "law_date_in_catalog": "1985-09-30",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/155",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-99/pdf/STATUTE-99-Pg814.pdf",
+        "sha256": "7bb3714069f1fad5a290e0bfb7bd2242dc35c733b0a05faaea6f82c26c2d183d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-99/STATUTE-99-Pg814/mods.xml",
+        "sha256": "e0f8cef12d380dcbfc8c6539813e623ac577abf2346e69468d578d580df01020"
+      },
+      "law_date_in_catalog": "1985-11-14",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/177",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-99/pdf/STATUTE-99-Pg1037.pdf",
+        "sha256": "9d47d5b6958f56f754fabc22e69fac27238989c7073a63159099f1d538132bfa"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-99/STATUTE-99-Pg1037/mods.xml",
+        "sha256": "36d1021eec8eb925298a4e071d4d8a07bf8e14f9e79fa5fe9e86395d7b4ea52d"
+      },
+      "law_date_in_catalog": "1985-12-12",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/181",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-99/pdf/STATUTE-99-Pg1172.pdf",
+        "sha256": "8657dd5c04dc31a63c33ac9b3b842bd7f09ad49b16e634280f1d715daf271031"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-99/STATUTE-99-Pg1172/mods.xml",
+        "sha256": "9fae7c09d85cc538abb62e16ebcd6184fe8c8ea56cb40799154839e3abb27147"
+      },
+      "law_date_in_catalog": "1985-12-13",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/189",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-99/pdf/STATUTE-99-Pg1184.pdf",
+        "sha256": "8c3548aa35509f466e7184d605dad995c2b1f8203c36218f4b46985e6a5afb4f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-99/STATUTE-99-Pg1184/mods.xml",
+        "sha256": "e0b1a054ca91b90455ff25b720dc4199ed9716b4b3d96f89512c6987818f0a55"
+      },
+      "law_date_in_catalog": "1985-12-18",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/201",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-99/pdf/STATUTE-99-Pg1665.pdf",
+        "sha256": "e2a7d1b9d1f4c90b1838285a31ded59b0ad52e0b2e1327309cecd7c293fd71cf"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-99/STATUTE-99-Pg1665/mods.xml",
+        "sha256": "b95a61db3042e16fcd824a27116ee0146eef82680062d6bdec8345bb47bb8aa8"
+      },
+      "law_date_in_catalog": "1985-12-23",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/272",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg82.pdf",
+        "sha256": "5f22693be907106f02a2361fac70a5791be0e82020b2286e37ea1b313d4d69c8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg82/mods.xml",
+        "sha256": "d0227d87ab8963db2f7c50f1024e90b8f50471d04795cff3c5be393b28e768ff"
+      },
+      "law_date_in_catalog": "1986-04-07",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/319",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg478.pdf",
+        "sha256": "ccb6ea4285a4224eee1e4420ad8194f2f12685af6dc5e094a43d1b8f0ec4ab42"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg478/mods.xml",
+        "sha256": "355787ee155ee472d2ef7609fa8c8cf118c435c93ae80171eda947d47d2b85c8"
+      },
+      "law_date_in_catalog": "1986-05-23",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/349",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg710.pdf",
+        "sha256": "09d680e51c1fe79d899f5d6eb9feaee8e5ef31d61991f4999a2cd17d1410fb1d"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg710/mods.xml",
+        "sha256": "62375d0c0790d5cdb89858b4cb2246ad18224a5f0c293bd85ec1612c03d8fff5"
+      },
+      "law_date_in_catalog": "1986-07-02",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/509",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg1874.pdf",
+        "sha256": "bbd0df9448f13f4b032ab9607fe03c12d4af03f394a4e3c0086271a50f22dfcd"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg1874/mods.xml",
+        "sha256": "5c52a2c34efea1820e690fbf401f09a21e60e6af2e1873143f616638ede92030"
+      },
+      "law_date_in_catalog": "1986-10-21",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/514",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg2085.pdf",
+        "sha256": "68159dcfde1670b78ee9f08ab97dee8caa345a1163eab1ea9a5a04e6ab9ab303"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg2085/mods.xml",
+        "sha256": "c05878bce244692d37d474ce9e882eda7d88cb7c78fc603352ed683159c40dd0"
+      },
+      "law_date_in_catalog": "1986-10-22",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/53",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-99/pdf/STATUTE-99-Pg93.pdf",
+        "sha256": "2f1d8108f3f2fb6cd18ad7ec3f4b92b9b667af6235e934ca4e8a8d021a20ea0f"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-99/STATUTE-99-Pg93/mods.xml",
+        "sha256": "ab61b67391e2d044b35b1f4b33fb14f02ac4a4166ce8600c3377dc3605ce784a"
+      },
+      "law_date_in_catalog": "1985-06-17",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/570",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3207.pdf",
+        "sha256": "36e3965982e8d7a8c2cdb5d01a524e3ea97bdc59b25e3ab30a83dd10ee6520a3"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg3207/mods.xml",
+        "sha256": "4fabfd7fb27dd8935e0eca59a5ee14590f9687c43f3424632f1081469fa232d7"
+      },
+      "law_date_in_catalog": "1986-10-27",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/576",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3248.pdf",
+        "sha256": "6844980569bb846191b08b721255ba114a8bb021ed4198fc05f6a6a6ed5b9c67"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg3248/mods.xml",
+        "sha256": "accfac421fe7d72d3c2caeefa1e8c19e40345f8e21e7293f4f5e77bb1c591091"
+      },
+      "law_date_in_catalog": "1986-10-28",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/603",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3445.pdf",
+        "sha256": "4faf7e824021b34bf53ece3ae97ef47a7fc7352722b71e5b3e57d56c532a02b8"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg3445/mods.xml",
+        "sha256": "e5e1f501de4dee78c5810008b8a8da2d17311fc1556429730b59d5f811159246"
+      },
+      "law_date_in_catalog": "1986-11-06",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/643",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3574.pdf",
+        "sha256": "24de7899d0d23918b601615625812a3d538a3ddc12676e9bb4e6e6771426ba32"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg3574/mods.xml",
+        "sha256": "76e978d2960d4975c2bb8026827d06dc762906350f62f4d9ca688e9114bd6377"
+      },
+      "law_date_in_catalog": "1986-11-10",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    },
+    {
+      "reference": "/us/pl/99/660",
+      "pdf": {
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3743.pdf",
+        "sha256": "129feb4a26f86f48919af8d91cb433fb8eb123b5422d40b8f3615cbe2365fc23"
+      },
+      "metadata": {
+        "url": "https://www.govinfo.gov/metadata/granule/STATUTE-100/STATUTE-100-Pg3743/mods.xml",
+        "sha256": "055fa6325f47fa5a20e3efe50c86bb6f750bbd86e88e9b85e1634d1abe32485f"
+      },
+      "law_date_in_catalog": "1986-11-14",
+      "catalog_date_field": "granuleDate",
+      "public_by": "2026-12-09",
+      "reviewer_by": "2026-12-09"
+    }
+  ]
+}

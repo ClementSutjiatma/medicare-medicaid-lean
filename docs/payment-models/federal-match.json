@@ -1,0 +1,344 @@
+{
+  "sources": [
+    {
+      "id": "hhs-fmap-table-fy2025",
+      "edition": "HHS FY 2025 FMAP notice, 88 FR 81090–81093",
+      "issuer": "Department of Health and Human Services",
+      "role": "annual rate table",
+      "pinpoint": "Table 1, Regular FMAP column, 50 states, DC and 5 territories. DC and territorial footnotes. Use the regular column for the selected Title XIX expenditures.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-11-21/pdf/2023-25636.pdf",
+      "sha256": "c674f8bdefd4adae9aae5665f0218b1e4b2be4eaae2fdd1d0b20f60c9c66e815",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The notice was published November 21, 2023 and specifies October 1, 2024 through September 30, 2025 for the listed rates.",
+      "public_by": {
+        "date": "2023-11-21",
+        "evidence": "Published in the Federal Register issue dated 2023-11-21."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "hhs-fmap-az-disaster-fy2025",
+      "edition": "FY 2024 and FY 2025 disaster-recovery adjustment, 89 FR 94746–94748",
+      "issuer": "Department of Health and Human Services",
+      "role": "retroactive fiscal-year rate adjustment",
+      "pinpoint": "Table 2, Arizona. Unadjusted FY 2025 FMAP 64.89%, adjustment 0.76 percentage points, resulting FMAP 65.65%.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-29/pdf/2024-27938.pdf",
+      "sha256": "4db22cc97e60d00fc28ccb3add049db48c969124d401936a295e63efc96e21f0",
+      "effective_from": "2024-10-01",
+      "effective_until": "2025-10-01",
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The November 29, 2024 notice explicitly applies the adjusted rate to October 1, 2024 through September 30, 2025 expenditures. Its publication follows the start of the expenditure period.",
+      "public_by": {
+        "date": "2024-11-29",
+        "evidence": "Published in the Federal Register issue dated 2024-11-29."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "usc-2024-1396b-match",
+      "edition": "42 U.S.C. § 1396b, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "§ 1396b(a)(1) and (5). Federal payments for allowable medical assistance during the quarter and the 90% rate for family-planning expenditures.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXIX-sec1396b.pdf",
+      "sha256": "164b7fa6c4fb4894e2d49a11dc91786ea7637b240349a08ddf4aa2a9b7afe9cf",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "This historical compilation supports the cited clauses over the reviewed fiscal year. Compilation date alone is insufficient to date enactment or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This edition was publicly retrievable at the official endpoint during the review. No earlier public-access observation was established for the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "usc-2024-1396d-match",
+      "edition": "42 U.S.C. § 1396d, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "§ 1396d(a)(4)(C), (b), (y), (aa), (ff) and (ii). Family-planning benefit, regular and special FMAP, disaster-recovery and territory rules, eight-quarter expansion incentive.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXIX-sec1396d.pdf",
+      "sha256": "827ef2024e3230d3aae3c49229a82522525fe8ef93933dcbe39c3a1e9df5f085",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "This historical compilation supports the cited clauses over the reviewed fiscal year. Compilation date alone is insufficient to date enactment or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This edition was publicly retrievable at the official endpoint during the review. No earlier public-access observation was established for the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "usc-2024-1308-territories",
+      "edition": "42 U.S.C. § 1308, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "§ 1308(f) and (g). Limits and adjustments for territorial federal payments including Puerto Rico. Use remaining applicable room after § 1308 adjustments for the tested category.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXI-partA-sec1308.pdf",
+      "sha256": "ff42984900d9c720e7e3d327e1939e87609d4dfd8f3de050f5ae3a02dc6889cf",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "This historical compilation supports the cited clauses over the reviewed fiscal year. Compilation date alone is insufficient to date enactment or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This edition was publicly retrievable at the official endpoint during the review. No earlier public-access observation was established for the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "cms-9814-fy2025",
+      "edition": "CMS state Medicaid director letter on phased-down state contributions, September 13, 2024",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "operational evidence of states qualifying for ARP § 9814",
+      "pinpoint": "January–September 2025 letter, p. 2. CMS names South Dakota and North Carolina, and dates the end of the 5-percentage-point increases (June and September 2025 respectively). No drug-clawback rates are used.",
+      "url": "https://www.medicaid.gov/state-resource-center/downloads/covid-state-medicaid-director-letter-jan-sep-2025-phased-down-state-contributions.pdf",
+      "sha256": "549cec7027ef1a398c3a02157b186327ce6b0b0f9d0e0b506c325b2349cf513a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The letter records which states qualified at issue and the end quarters, corroborated for October–December in the companion CMS letter. The § 1905(ii) increase depends on the applicable quarter.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This edition was publicly retrievable at the official endpoint during the review. No earlier public-access observation was established for the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "cms-9814-octdec2024",
+      "edition": "CMS state Medicaid director letter on October–December 2024 phased-down state contributions, September 13, 2024",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "operational evidence of qualifying states",
+      "pinpoint": "October–December 2024 letter, pp. 1–2. CMS confirms South Dakota and North Carolina qualified for ARP § 9814. Its Part D per-capita dollar amounts are not used.",
+      "url": "https://www.medicaid.gov/state-resource-center/downloads/covid-state-medicaid-director-letter-oct-dec-2024-phased-down-state-contributions.pdf",
+      "sha256": "0fe40129ec4aad27c0c4e3dfcbd5b58ef2571e40f5c09058006562f9d326b684",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "The letter corroborates the initial FY 2025 quarter in a fiscal-year reconstruction. The second CMS letter confirms the succeeding quarters and exit dates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This edition was publicly retrievable at the official endpoint during the review. No earlier public-access observation was established for the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "cfr-2024-95-13-medicaid-paid",
+      "edition": "45 CFR § 95.13, October 1, 2024 edition",
+      "issuer": "Department of Health and Human Services",
+      "role": "expenditure timing regulation",
+      "pinpoint": "§ 95.13(b), Title XIX expenditures for services fall in the quarter a state agency pays the service provider.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title45-vol1/pdf/CFR-2024-title45-vol1-sec95-13.pdf",
+      "sha256": "ead2026ab39dfe42b1ec35ef5fa41f78446a6f8a23d7156a3280748886e2f685",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "This historical compilation supports the cited clauses over the reviewed fiscal year. Compilation date alone is insufficient to date enactment or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This edition was publicly retrievable at the official endpoint during the review. No earlier public-access observation was established for the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "cfr-2024-433-10-familyplan",
+      "edition": "42 CFR § 433.10, October 1, 2024 edition",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "family-planning match regulation",
+      "pinpoint": "§ 433.10(c)(1), federal share for family-planning services is 90%. Only paragraph (c)(1) is used.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/pdf/CFR-2024-title42-vol4-sec433-10.pdf",
+      "sha256": "74e62ccd7c6b103fcabd83f899d846fa2cdb7d7f271ad54e0fab741eacf28e7a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "This historical compilation supports the cited clauses over the reviewed fiscal year. Compilation date alone is insufficient to date enactment or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This edition was publicly retrievable at the official endpoint during the review. No earlier public-access observation was established for the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "cfr-2024-447-56-familyplan",
+      "edition": "42 CFR § 447.56, October 1, 2024 edition",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "cost-sharing regulation",
+      "pinpoint": "§ 447.56(a)(2)(ii), exempt family-planning services and supplies, including qualifying contraceptives and pharmaceuticals.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/pdf/CFR-2024-title42-vol4-sec447-56.pdf",
+      "sha256": "1430014f59493f4c255807da90b0a1f733ab02646bedfbff21b30b0a3ff78b93",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "This historical compilation supports the cited clauses over the reviewed fiscal year. Compilation date alone is insufficient to date enactment or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This edition was publicly retrievable at the official endpoint during the review. No earlier public-access observation was established for the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    },
+    {
+      "id": "usc-2024-1396o-familyplan",
+      "edition": "42 U.S.C. § 1396o, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "§ 1396o(a)(2)(D), family-planning services and supplies referenced in § 1396d(a)(4)(C).",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXIX-sec1396o.pdf",
+      "sha256": "acb94ff6d460f67743ff7a410c7a0ea24355e9451f121dd650cfc18d6aa5fce5",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "This historical compilation supports the cited clauses over the reviewed fiscal year. Compilation date alone is insufficient to date enactment or repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This edition was publicly retrievable at the official endpoint during the review. No earlier public-access observation was established for the exact file."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer retrieved the identified official edition, checked the cited passage or table and verified the SHA-256 against the evidence-cache bytes."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-fmap-fy2025",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "FY 2025 federal and nonfederal shares of ordinary Title XIX expenditures",
+      "lean": "Rules.FederalMatch.regular",
+      "requirements": [
+        {
+          "source": "hhs-fmap-table-fy2025",
+          "event": "expenditure"
+        },
+        {
+          "source": "hhs-fmap-az-disaster-fy2025",
+          "event": "expenditure"
+        },
+        {
+          "source": "usc-2024-1396b-match",
+          "event": "expenditure"
+        },
+        {
+          "source": "usc-2024-1396d-match",
+          "event": "expenditure"
+        },
+        {
+          "source": "usc-2024-1308-territories",
+          "event": "expenditure"
+        },
+        {
+          "source": "cms-9814-fy2025",
+          "event": "expenditure"
+        },
+        {
+          "source": "cms-9814-octdec2024",
+          "event": "expenditure"
+        },
+        {
+          "source": "cfr-2024-95-13-medicaid-paid",
+          "event": "expenditure"
+        }
+      ],
+      "scope": "56 HHS jurisdictions. Apply regular fiscal-year rates to allowable, net, state-plan FFS medical assistance paid to the provider. Includes Arizona disaster and NC/SD expansion-incentive adjustments. Separate territorial allotment room is required. Excludes special populations, funding categories and additional rates.",
+      "inputs": [
+        "jurisdiction",
+        "category",
+        "expenditure_cents",
+        "territory_remaining"
+      ],
+      "lean_date_arguments": [
+        "expenditure"
+      ]
+    },
+    {
+      "id": "medicaid-ffs-family-planning-fy2025",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "Fee-for-service family-planning cost sharing and federal share",
+      "lean": "Rules.FederalMatch.familyPlanning",
+      "requirements": [
+        {
+          "source": "usc-2024-1396b-match",
+          "event": "expenditure"
+        },
+        {
+          "source": "cfr-2024-95-13-medicaid-paid",
+          "event": "expenditure"
+        },
+        {
+          "source": "cfr-2024-433-10-familyplan",
+          "event": "expenditure"
+        },
+        {
+          "source": "usc-2024-1396d-match",
+          "event": "service"
+        },
+        {
+          "source": "cfr-2024-447-56-familyplan",
+          "event": "service"
+        },
+        {
+          "source": "usc-2024-1396o-familyplan",
+          "event": "service"
+        }
+      ],
+      "scope": "FY 2025, 50 states and DC. Covered Title XIX FFS family-planning service or supply approved under the plan, qualifying for the ordinary family-planning federal rate. Uses actual verified, net state provider payment. Excludes IHS or other special financing, waivers, managed care, related nonqualifying services and territories.",
+      "inputs": [
+        "jurisdiction",
+        "service_class",
+        "expenditure_cents"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "expenditure"
+      ]
+    }
+  ]
+}

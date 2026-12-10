@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "id": "wheelchair-pl119-140",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ140/pdf/PLAW-119publ140.pdf",
+      "sha256": "93808f1479174fd1ec1f1b04d3e41c215db2e0ba89c36954c343b5faffe6febd",
+      "issuer": "Congress",
+      "edition": "Choices for Increased Mobility Act of 2026, Public Law 119-140",
+      "role": "statute",
+      "pinpoint": "Section 2, new §1834(a)(24)(A)–(B), manual wheelchair base material coding and payment.",
+      "enacted_on": "2026-11-10",
+      "effective_from": "2028-01-01",
+      "effective_until": null,
+      "reviewed_from": "2028-01-01",
+      "reviewed_until": "2029-01-01",
+      "window_note": "Applies to furnishing, purchase and rental from January 1, 2028. Reviewed for CY2028.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-wheelchair-material-cy2028",
+      "title": "CY2028 ultralight manual wheelchair base and supplier charge difference",
+      "lean": "Rules.WheelchairPayment.permittedDifference",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "coverage",
+        "acquisition",
+        "base_material",
+        "supplier_charge_cents",
+        "ordinary_payment_cents",
+        "prior_notice",
+        "record",
+        "facts_effective_from",
+        "facts_effective_through"
+      ],
+      "requirements": [
+        {
+          "source": "wheelchair-pl119-140",
+          "event": "furnishing"
+        }
+      ],
+      "lean_date_arguments": [
+        "furnishing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Conditional statutory material groups and optional charge differential for a payable ultralight manual wheelchair with documented eligibility, ordinary payment for the same purchase or rental period, applicable notices and no other payer or collection protection. No final new HCPCS code, fee or individual debt is imputed."
+    }
+  ]
+}

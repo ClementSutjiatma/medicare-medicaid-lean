@@ -1,0 +1,221 @@
+{
+  "sources": [
+    {
+      "id": "ma1854-rebate",
+      "edition": "2024 US Code, 42 USC 1395w-24",
+      "issuer": "Congress / OLRC",
+      "role": "federal statute",
+      "pinpoint": "SSA 1854(b)(1)(C), final rebate percentages and new-plan rule",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partC-sec1395w-24.pdf",
+      "sha256": "40f3b0ec1adcab22bc042d6126d4f4b8f119865ebee6eae347075f44cff81005",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2025-10-02",
+      "window_note": "The 2024 statutory compilation supplies the rebate provision; the annual 2025 regulatory edition supplies the application in this plan-month slice.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public official PDF retrieved and SHA-256 checked during this review. Earlier availability of this digital edition unassessed."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the cited passage of the downloaded and hashed official edition."
+      }
+    },
+    {
+      "id": "ma264-2025",
+      "edition": "2025 annual Title 42, volume 3",
+      "issuer": "CMS",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 422.264(a)\u2013(c), local plan savings",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-264.pdf",
+      "sha256": "501c8fe94de334f22cd7a6af939ad45dc3cdb6c038ace20e9bd2b9d6dd51fa8a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2025-10-02",
+      "window_note": "The annual regulations as compiled October 1, 2025 and the Title XVIII rebate provisions support this reviewed plan-month date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public official PDF retrieved and SHA-256 checked during this review. Earlier availability of this digital edition unassessed."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the cited passage of the downloaded and hashed official edition."
+      }
+    },
+    {
+      "id": "ma266-2025",
+      "edition": "2025 annual Title 42, volume 3",
+      "issuer": "CMS",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 422.266(a)(2), (b), pp. 632\u2013633",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-266.pdf",
+      "sha256": "be86e2cdc25a665ab6fe410abc73d269c1c805815954101b5fe029f00829bba7",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2025-10-02",
+      "window_note": "The annual regulations as compiled October 1, 2025 and the Title XVIII rebate provisions support this reviewed plan-month date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public official PDF retrieved and SHA-256 checked during this review. Earlier availability of this digital edition unassessed."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the cited passage of the downloaded and hashed official edition."
+      }
+    },
+    {
+      "id": "ira11201",
+      "edition": "Public Law 117-169, enacted August 16, 2022",
+      "issuer": "Congress",
+      "role": "federal statute",
+      "pinpoint": "Sec. 11201(a)\u2013(b), 2025 benefit redesign and reinsurance",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ169/pdf/PLAW-117publ169.pdf",
+      "sha256": "5bd9bebe719d3d1738e751fe7978ef7bf05167ed8150471f306e010185baed4f",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The selected IRA provisions and final CY2025 payment instructions govern the defined-standard 2025 benefit or its coverage-year reconciliation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public official PDF retrieved and SHA-256 checked during this review. Earlier availability of this digital edition unassessed."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the cited passage of the downloaded and hashed official edition."
+      }
+    },
+    {
+      "id": "partd-final-redesign",
+      "edition": "CMS Final CY2025 Part D Redesign Program Instructions",
+      "issuer": "CMS",
+      "role": "program instructions",
+      "pinpoint": "Sections 20 and 60; pp. 13\u201315 give the worked annual reconciliation",
+      "url": "https://www.cms.gov/files/document/finalcy2025partdredesignprograminstructionsg.pdf",
+      "sha256": "3c2b407419a91e14200fea951119f88fa6eb281eb9199cbb727e4ea3d33a678d",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The selected IRA provisions and final CY2025 payment instructions govern the defined-standard 2025 benefit or its coverage-year reconciliation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public official PDF retrieved and SHA-256 checked during this review. Earlier availability of this digital edition unassessed."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the cited passage of the downloaded and hashed official edition."
+      }
+    },
+    {
+      "id": "partd-final-parameters",
+      "edition": "Final CY2025 Part D Redesign Program Instructions fact sheet",
+      "issuer": "CMS",
+      "role": "agency guidance",
+      "pinpoint": "Pages 4\u20135 summarize $590, $2,000 and the defined-standard allocation",
+      "url": "https://www.cms.gov/files/document/fact-sheet-final-cy-2025-part-d-redesign-program-instructions.pdf",
+      "sha256": "b575b41bda465ec664e57ae03a00ec20ef51a9cecc1cad1d5b4f4b1a66673927",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The selected IRA provisions and final CY2025 payment instructions govern the defined-standard 2025 benefit or its coverage-year reconciliation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public official PDF retrieved and SHA-256 checked during this review. Earlier availability of this digital edition unassessed."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed the cited passage of the downloaded and hashed official edition."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ma-local-rebate",
+      "title": "Local Medicare Advantage monthly beneficiary rebate",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.PlanPayments.localMARebate",
+      "requirements": [
+        {
+          "source": "ma1854-rebate",
+          "event": "plan_month"
+        },
+        {
+          "source": "ma264-2025",
+          "event": "plan_month"
+        },
+        {
+          "source": "ma266-2025",
+          "event": "plan_month"
+        }
+      ],
+      "inputs": [
+        "risk_adjusted_bid",
+        "risk_adjusted_benchmark",
+        "rating_half_stars",
+        "qualifying_new"
+      ],
+      "scope": "Local, non-MSA MA plan. Approved risk-adjusted monthly non-drug bid and benchmark are inputs in cents. Rating is in half-star units (or unknown), qualifying_new applies the new-plan designation. Output is a rebate credit for the enrollee in hundredths of a cent, before allocation among permitted uses."
+    },
+    {
+      "id": "part-d-standard-nonapplicable",
+      "title": "2025 Part D standard non-applicable drug benefit allocation",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.PlanPayments.standardDrugClaim2025",
+      "requirements": [
+        {
+          "source": "ira11201",
+          "event": "fill"
+        },
+        {
+          "source": "partd-final-redesign",
+          "event": "fill"
+        },
+        {
+          "source": "partd-final-parameters",
+          "event": "fill"
+        }
+      ],
+      "inputs": [
+        "prior_gross_cents",
+        "fill_cents"
+      ],
+      "scope": "Non-LIS enrollee, standard defined benefit, only covered non-applicable drugs subject to deductible throughout this benefit year. No alternative cost sharing, manufacturer discounts, supplementary or third-party payments, or prior rounding discrepancies. Exact phase amounts and gross economic shares before annual DIR reconciliation."
+    },
+    {
+      "id": "part-d-reinsurance",
+      "title": "2025 Part D annual reinsurance reconciliation",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.PlanPayments.reconcile2025",
+      "requirements": [
+        {
+          "source": "ira11201",
+          "event": "benefit_year_day"
+        },
+        {
+          "source": "partd-final-redesign",
+          "event": "benefit_year_day"
+        }
+      ],
+      "inputs": [
+        "allowed_applicable",
+        "allowed_other",
+        "catastrophic_applicable",
+        "catastrophic_other",
+        "total_dir",
+        "prospective_paid"
+      ],
+      "scope": "Ordinary CY2025 plan, one reconciled annual cohort with established PDE drug classifications and cost totals. Net payment compares the final reinsurance subsidy with prospective payments. Nonnegative DIR at most total allowed cost; zero denominator or invalid cohorts require review."
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "sources": [
+    {
+      "id": "dialysis-fr-1805f",
+      "edition": "CMS-1805-F, 89 FR 89084, November 12, 2024",
+      "issuer": "CMS",
+      "role": "final annual payment methodology",
+      "pinpoint": "CY 2025 final rule §§II.B.2–4, II.B.6–7 and II.B.9, including 89 FR 89131 and 89135–36: base, wage and facility adjustments; original Korsuva $0.4601 and authority to update a new drug amount later.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-12/pdf/2024-25486.pdf",
+      "sha256": "4ce660be990df1da58d3bf2b1760bc651728d2059cb637e64804f0cdf6e703ed",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Supports review of CY 2025 full outpatient ESRD PPS treatments. End is the exclusive review boundary. The published or compilation date does not establish an original statutory effective date.",
+      "public_by": {
+        "date": "2024-11-12",
+        "evidence": "Printed Federal Register volume 89, issue 218 was published on November 12, 2024. CMS issued the final rule November 1; the Federal Register date establishes this public-by bound."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified this official edition; checked the cited passages, data fields or payment-year program branches during this review."
+      }
+    },
+    {
+      "id": "dialysis-cr13865-corrected",
+      "edition": "CMS Pub. 100-02, CR 13865, Transmittal 13245, May 29, 2025",
+      "issuer": "CMS",
+      "role": "corrected annual implementation instruction",
+      "pinpoint": "pp. 1, 4–7 and requirements, replaces transmittal 13121; corrects Q1–Q3 to $0.4684 and Q4 to $0.4873 per treatment before patient case mix.",
+      "url": "https://www.cms.gov/files/document/r13245bp.pdf",
+      "sha256": "62f2af44ccb7688b0dae8a95ca6495cece38821bf8ab426642c1ff14bdaa0a52",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Supports review of CY 2025 full outpatient ESRD PPS treatments. End is the exclusive review boundary. The published or compilation date does not establish an original statutory effective date.",
+      "public_by": {
+        "date": "2025-07-02",
+        "evidence": "CMS publicly confirmed prior publication of the corrected figures in CR 13865, Transmittal 13245, in 90 FR 29353 on July 2, 2025. May 29 is the issue date; July 2 is the evidenced public-by bound. https://www.govinfo.gov/content/pkg/FR-2025-07-02/pdf/2025-12368.pdf#page=12"
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified this official edition; checked the cited passages, data fields or payment-year program branches during this review."
+      }
+    },
+    {
+      "id": "dialysis-cr13865-march",
+      "edition": "CMS Pub. 100-02, CR 13865, Transmittal 13121, March 28, 2025",
+      "issuer": "CMS",
+      "role": "superseded implementation instruction for corroboration",
+      "pinpoint": "pp. 6–7, earlier operational instruction contains $0.4601 for Korsuva; replacement transmittal 13245 supersedes those figures.",
+      "url": "https://www.cms.gov/files/document/r13121bp.pdf",
+      "sha256": "dec7aa18f48f94805934888d664cc82488f9e77f604ec132e03be64078e12795",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Superseded in the corrected calculation. Retained here to document the original CY2025 displayed values for the retrospective record.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition retrieved on the review date. An earlier public access date for these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified this official edition; checked the cited passages, data fields or payment-year program branches during this review."
+      }
+    },
+    {
+      "id": "dialysis-fr-29353-error-report",
+      "edition": "CMS-1830-P, 90 FR 29353, July 2, 2025",
+      "issuer": "CMS",
+      "role": "CMS retrospective explanation in a proposed rule",
+      "pinpoint": "90 FR 29353, description of prior-year Korsuva rate-calculation error and correction published in Transmittal 13245; Jesduvroq calculation subsequently finalized using utilization data.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-07-02/pdf/2025-12368.pdf",
+      "sha256": "e58b7906efa2d96d43365d128466b0211dc3751d7731de7c57b538b865ae805a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Used as retrospective evidence about the CY2025 calculation only. The proposal does not set the 2025 payment.",
+      "public_by": {
+        "date": "2025-07-02",
+        "evidence": "July 2, 2025 Federal Register issue, publication of 90 FR 29353."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified this official edition; checked the cited passages, data fields or payment-year program branches during this review."
+      },
+      "reported_history": {
+        "artifact_date": "2025-07-02",
+        "artifact": "CMS retrospective account of its CY2025 Korsuva post-TDAPA computation",
+        "issue": "CMS acknowledged a calculation error in the $0.4601 published figure and its correction to $0.4684. The final rule records the original figure. The May 29 replacement instruction specifies corrected CY2025 service values.",
+        "rate_calculation_error_acknowledged": true,
+        "operational_error_established": false,
+        "individual_claim_identified": false,
+        "formation_date": null
+      }
+    },
+    {
+      "id": "dialysis-1881-2024",
+      "edition": "42 USC 1395rr, 2024 U.S. Code",
+      "issuer": "Congress / OLRC",
+      "role": "federal statute",
+      "pinpoint": "SSA §1881(b)(2), (7), (14): payment to facilities, patient coinsurance, network allocation and bundled dialysis treatment authority.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partE-sec1395rr.pdf",
+      "sha256": "cad59738655010e8d7d3ed54ea471ca574ae00642d5a902819dd9dbc9aa832e7",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Supports review of CY 2025 full outpatient ESRD PPS treatments. End is the exclusive review boundary. The published or compilation date does not establish an original statutory effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition retrieved on the review date. An earlier public access date for these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified this official edition; checked the cited passages, data fields or payment-year program branches during this review."
+      }
+    },
+    {
+      "id": "dialysis-413230-2025",
+      "edition": "42 CFR 413.230, 2025 annual edition",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "federal regulation",
+      "pinpoint": "Per-treatment payment composition with patient-level and facility-level adjusters, outlier and applicable add-on payments.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol2/pdf/CFR-2025-title42-vol2-sec413-230.pdf",
+      "sha256": "f9c187b690933afa4e8f2d8fea93c57ed63c072b655d2a573e8d2847a413b1e3",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Supports review of CY 2025 full outpatient ESRD PPS treatments. End is the exclusive review boundary. The published or compilation date does not establish an original statutory effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition retrieved on the review date. An earlier public access date for these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified this official edition; checked the cited passages, data fields or payment-year program branches during this review."
+      }
+    },
+    {
+      "id": "dialysis-iom8",
+      "edition": "CMS Pub. 100-04 chapter 8, retrieved December 9, 2026",
+      "issuer": "CMS",
+      "role": "claims processing manual",
+      "pinpoint": "§§10.4, 20.1 and 110: treatment pricing, Part B deductible and coinsurance, post-coinsurance $0.50 network allocation for a full treatment.",
+      "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/clm104c08.pdf",
+      "sha256": "022a1be1c16d9a2ac8002f18f628288ffea382786601b1a19b6d293b3fdd984d",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The particular sections document administration of these pre-existing policies; the January 2025 statute, final rule and payment-year implementation determine the reviewed claim class. Later changes on other subjects are outside this packet.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition retrieved on the review date. An earlier public access date for these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified this official edition; checked the cited passages, data fields or payment-year program branches during this review."
+      }
+    },
+    {
+      "id": "dialysis-facility-addendum-b-2025",
+      "edition": "CY 2025 final ESRD PPS Addendum B, CMS-1805-F",
+      "issuer": "CMS",
+      "role": "official facility-level wage data",
+      "pinpoint": "Addendum B - ESRD Impacts.txt, Provider ID and “Final 2025 Wage Index, Capped” column AD. Use this projected facility-specific field only with independently verified applicability; other impact columns are not claim facts.",
+      "url": "https://www.cms.gov/files/zip/addendum-b-cms-1805-f-cy-2025-esrd-pps-aki-final-rule-facility-level-impact-file.zip",
+      "sha256": "21c662bdcb57862692eda64cee90767380057ff69d89e79a876a539e2358e480",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Supports review of CY 2025 full outpatient ESRD PPS treatments. End is the exclusive review boundary. The published or compilation date does not establish an original statutory effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition retrieved on the review date. An earlier public access date for these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified this official edition; checked the cited passages, data fields or payment-year program branches during this review."
+      }
+    },
+    {
+      "id": "dialysis-pricer-py2025",
+      "edition": "CMS ESRD Pricer 2026.1 v2.11.1 Java source, retained PY2025 classes",
+      "issuer": "CMS",
+      "role": "official payment software",
+      "pinpoint": "Application source, EsrdPricerContext2025, treatment and low-volume calculations, BMI/BSA and age routines, 2025 wage and post-TDAPA handling and network deduction; only payment-year 2025 code paths.",
+      "url": "https://www.cms.gov/files/zip/esrd-pricer-2026-1-v2-11-1-java-source-code.zip",
+      "sha256": "176f7c9fb5b0b49c8c37b9f001cfb5a56d00db43c7121bff5604e4d9a543f304",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Reviewed the archived 2025 logic distributed in this later CMS source bundle. The software edition is a technical source for intermediate precision, not evidence that this bundle was known to a reviewer in 2025.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact official edition retrieved on the review date. An earlier public access date for these bytes was not established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and SHA-256 verified this official edition; checked the cited passages, data fields or payment-year program branches during this review."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-esrd-pps-2025",
+      "title": "Adult in-center hemodialysis ESRD PPS treatment, CY 2025",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.Dialysis.treatment",
+      "requirements": [
+        {
+          "source": "dialysis-1881-2024",
+          "event": "service"
+        },
+        {
+          "source": "dialysis-413230-2025",
+          "event": "service"
+        },
+        {
+          "source": "dialysis-fr-1805f",
+          "event": "service"
+        },
+        {
+          "source": "dialysis-cr13865-corrected",
+          "event": "service"
+        },
+        {
+          "source": "dialysis-pricer-py2025",
+          "event": "service"
+        },
+        {
+          "source": "dialysis-iom8",
+          "event": "service"
+        },
+        {
+          "source": "dialysis-facility-addendum-b-2025",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "dialysis-cr13865-march",
+        "dialysis-fr-29353-error-report"
+      ],
+      "edition_history": [
+        {
+          "name": "post_tdapa",
+          "event": "service",
+          "entries": [
+            {
+              "source": "dialysis-fr-1805f",
+              "applicable_from": "2025-01-01",
+              "applicable_until": "2025-10-01",
+              "publication_status": "initial",
+              "value": "0.4601",
+              "unit": "USD per base treatment"
+            },
+            {
+              "source": "dialysis-cr13865-corrected",
+              "applicable_from": "2025-01-01",
+              "applicable_until": "2025-10-01",
+              "publication_status": "correction",
+              "supersedes": "dialysis-fr-1805f",
+              "value": "0.4684",
+              "unit": "USD per base treatment"
+            }
+          ]
+        }
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "inputs": [
+        "eligibility",
+        "wage_10000",
+        "age",
+        "bsa_factor_10000",
+        "bmi_tenths",
+        "onset",
+        "comorbidity",
+        "volume",
+        "area"
+      ],
+      "scope": "One full outpatient facility hemodialysis treatment for a covered adult with Medicare primary and deductible met. Use correct facility final wage, patient-level and MAC-approved volume/rural factors. Includes corrected universal post-TDAPA and $0.50 network allocation. Other add-ons, outliers, QIP, ETC, partial or inpatient services, AKI, nonstandard reductions, other payer and actual cash remittance require separate review. Provider share is before sequestration."
+    },
+    {
+      "id": "medicare-esrd-post-tdapa-comparison",
+      "title": "Compare initial and corrected published CY 2025 post-TDAPA components",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.Dialysis.comparePostTdapa",
+      "requirements": [
+        {
+          "source": "dialysis-fr-1805f",
+          "event": "service"
+        },
+        {
+          "source": "dialysis-cr13865-corrected",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "dialysis-cr13865-march",
+        "dialysis-fr-29353-error-report"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "inputs": [
+        "patient_case_mix_10000"
+      ],
+      "scope": "Retrospective difference between the published initial final-rule and corrected base post-TDAPA rates for the SAME full adult Q1–Q3 2025 treatment. Input the independently established 4-place patient-level post-TDAPA case-mix adjuster. Gives exact dollar difference before and after case mix prior to cash rounding. Does not establish an actual claim payment or when the computational mistake first arose."
+    }
+  ]
+}

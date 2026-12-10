@@ -1,0 +1,647 @@
+{
+  "sources": [
+    {
+      "id": "ma-qmb-1396an-2023",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/pdf/USCODE-2023-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "49904af7de6b34d787f9d41788cfdcd44393095b86f126271af16cba3d4dc3bb",
+      "edition": "2023 U.S. Code, 42 USC §1396a(n)",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "(n)(1)–(3), state rate limits and acceptance as payment in full for QMB cost sharing.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2024-02-01",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      }
+    },
+    {
+      "id": "ma-all-provider-bulletin-114",
+      "url": "https://www.mass.gov/doc/all-provider-bulletin-114-payment-for-the-medicare-part-b-crossover-claims-repricing/download",
+      "sha256": "7b3c0519ee16cc03bea8b1956cfdc1a794597288efe60c33793953c1507f15b7",
+      "edition": "All Provider Bulletin 114, January 2002",
+      "issuer": "Commonwealth of Massachusetts / MassHealth",
+      "role": "state_provider_instruction",
+      "pinpoint": "Pp. 1–2. Ordinary lesser-of crossover repricing applies to claims received on or after January 1, 2002. Ground ambulance paragraph subsequently superseded. Publication month does not date individual provider access.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      }
+    },
+    {
+      "id": "ma-acts-2023-ch54",
+      "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2023/Chapter54",
+      "sha256": "298a708ab15a4f490150764377b7bb0c5a58937fb9930157b083f284f25205ed",
+      "edition": "2023 Mass. Acts ch. 54",
+      "issuer": "Massachusetts General Court",
+      "role": "state_statute",
+      "pinpoint": "Emergency law approved October 17, 2023, requiring the Medicare rate for ground ambulance services subject to federal approval. The statutory approval date alone does not establish the Medicaid service-effective date.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      },
+      "approved_on": "2023-10-17"
+    },
+    {
+      "id": "ma-bulletin-387-ground-ambulance",
+      "url": "https://www.mass.gov/doc/all-provider-bulletin-387-ground-ambulance-medicare-crossover-claims-0/download",
+      "sha256": "26890af63c9855cdbd23a0571fe7cb3e1a7311ae851b42b3ff5a988b5dcb1d79",
+      "edition": "All Provider Bulletin 387, January 2024",
+      "issuer": "Commonwealth of Massachusetts / MassHealth",
+      "role": "state_provider_instruction",
+      "pinpoint": "P. 1. Changes ground vehicle claims to applicable Medicare rate effective January 1, 2024, subject to federal approval and other insurance. Describes ordinary lesser-of policy. Only covered Original Medicare FFS services are modeled.",
+      "effective_from": "2024-01-01",
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      }
+    },
+    {
+      "id": "ma-spa-24-0010-ground",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/MA-24-0010.pdf",
+      "sha256": "c609f842ecaecaad533fab764180cb3a1672048c480dabd53018464c1c8faeaa",
+      "edition": "Approved Massachusetts SPA 24-0010",
+      "issuer": "MassHealth / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF p. 3 CMS-179 boxes 16–18; approved supplement pages 1–3, item 1 (PDF p. 6). Effective Jan 1, 2024, received March 29 and approved May 31. The later MA-24-0042 replaced these pages effective October 1, 2024.",
+      "effective_from": "2024-01-01",
+      "effective_until": "2024-10-01",
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2024-02-01",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      },
+      "submitted_on": "2024-03-29",
+      "approved_on": "2024-05-31",
+      "reported_history": {
+        "service_effective": "2024-01-01",
+        "cms_received": "2024-03-29",
+        "cms_approved": "2024-05-31",
+        "first_claim_paid": null
+      }
+    },
+    {
+      "id": "ma-130-cmr-450-318",
+      "url": "https://www.mass.gov/doc/all-250-amendments-to-the-administrative-and-billing-regulations-0/download",
+      "sha256": "f295bc78d289df45a386ae566f81aeaeebd35e82303fca10fcf49e54afc614ce",
+      "edition": "All Provider Manuals, administrative and billing regulations",
+      "issuer": "Commonwealth of Massachusetts / MassHealth",
+      "role": "state_regulation",
+      "pinpoint": "130 CMR 450.318(A)–(D), PDF p. 107 (transmittal ALL-220, June 16, 2017, in subsequent compiled transmittal). Definition includes an approved amount applied to the deductible; payment subject to other coverage and remittance, state rate or established crossover rate.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      }
+    },
+    {
+      "id": "ma-spa-24-0042-ground",
+      "url": "https://www.medicaid.gov/medicaid/spa/downloads/MA-24-0042.pdf",
+      "sha256": "48947ac7ec0f447afb2190b2dbaf2e587ccda4113f5c19de981c0b282dcf8673",
+      "edition": "Approved Massachusetts SPA 24-0042",
+      "issuer": "MassHealth / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Supplement 1 to Attachment 4.19-B pp. 1–3, PDF pp. 4–6, item 1. Successor preserves full Medicare cost sharing for ground ambulance services. Item 2 aggregate supplemental pool is outside the per-claim calculation.",
+      "effective_from": "2024-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      },
+      "approved_on": "2025-03-21"
+    },
+    {
+      "id": "il-spa-15-0011-qmb",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/IL/IL-15-0011.pdf",
+      "sha256": "711b24fec252c30ac3640a41edf9303d95eb4ca225bf21db19e97964a299f7cb",
+      "edition": "Illinois SPA 15-0011, Supplement 1 to Attachment 4.19-B",
+      "issuer": "Illinois HFS / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF p. 4, items I and III. Effective July 1, 2015 page sets the 80% comparison rate for Medicare-only services and full Part B cost sharing for specified items from pharmacy/DME providers. The SPA change itself concerns Medicare Advantage.",
+      "effective_from": "2015-07-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      },
+      "approved_on": "2015-10-29"
+    },
+    {
+      "id": "il-ch100-medicare-crossover",
+      "url": "https://www.illinois.gov/content/dam/soi/en/web/hfs/medicalproviders/handbooks/Chapter100GeneralHandbook.pdf",
+      "sha256": "35d8f43dfc9b3759129ac1c667933b06bc662cd9fc53748e29b5b939530625d1",
+      "edition": "Chapter 100, Handbook for Providers of Medical Services, revised October 2023",
+      "issuer": "Illinois HFS",
+      "role": "state_provider_instruction",
+      "pinpoint": "§120.2.1, PDF pp. 75–76, QMB coverage, ordinary state cap, Medicare-only service rule and pharmacy/DME exception; §120.2.2 assignment. Verify item list and provider type for the exception.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      }
+    },
+    {
+      "id": "il-medi-crossover-field-error",
+      "url": "https://hfs.illinois.gov/medicalproviders/systemissues/medicarecrossovers.html",
+      "sha256": "07d1f93e0824712f060e6548901012a98c8cadab91e9921f4ac9d9ddd6147594",
+      "edition": "MEDI Affecting Medicare Crossovers",
+      "issuer": "Illinois HFS",
+      "role": "state_system_issue",
+      "pinpoint": "Problem, dates, resolution. HFS reports the June 3, 2014 MEDI form defect treated Medicare allowed as paid, causing zeros or R36 rejections. Fix affected submissions after June 26, 2014, 4:07 PM. Describes void/replacement process. Historical validation only.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      },
+      "reported_history": {
+        "issue_began": "2014-06-03",
+        "fix_day": "2014-06-26",
+        "fix_time_as_published": "4:07 PM",
+        "time_zone": null,
+        "scope": "Non-institutional providers and pharmacy providers using MEDI Medicare Crossover form. HFS describes zero payments or R36 rejections; no claim-level count or amounts.",
+        "first_affected_service": null,
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "pa-spa-97-08-cost-sharing",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/2023-medicaid-state-plan/0025-attachment-4-19b.pdf",
+      "sha256": "f226f6978faf36a309102d23ac53aa03290530cfa87c6288e244c77c6b6b3a0d",
+      "edition": "Pennsylvania Attachment 4.19-B, Supplement 1, stamped TN 97-08",
+      "issuer": "Pennsylvania DHS / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 42–44; p. 44 items 1–3. Ordinary covered services use state maximum; Medicare-only services use 80% of Medicare approved as ceiling; separate non-enrolled SNF formula is outside this route.",
+      "effective_from": "1998-01-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      },
+      "approved_on": "1998-07-24"
+    },
+    {
+      "id": "pa-code-1101-64-tpr",
+      "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/055/chapter1101/s1101.64.html",
+      "sha256": "b86ba5ba3f9f4b4d577bac20f65ea82ca21f6c1f93b0b49167530b6d323f4886",
+      "edition": "55 Pa. Code §1101.64, Third-party medical resources",
+      "issuer": "Pennsylvania Code and Bulletin",
+      "role": "state_regulation",
+      "pinpoint": "Subsection (b). Medicare first; amounts applied to deductible or coinsurance billed subject to established MA rates and fees.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      }
+    },
+    {
+      "id": "pa-mab-99-99-06-qmb",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-omap/d_004331.pdf",
+      "sha256": "5f3c86593bd5c6ee9353e723491c11794b2a14e7979262801f9e250414dd48d9",
+      "edition": "Medical Assistance Bulletin 99-99-06",
+      "issuer": "Pennsylvania Department of Public Welfare",
+      "role": "state_provider_instruction",
+      "pinpoint": "Example 2. An enrolled provider with a Medicare payment at least equal to the MA fee has been paid in full and cannot seek the remaining deductible or coinsurance from the beneficiary.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      }
+    },
+    {
+      "id": "nj-supp1-419b-crossover",
+      "url": "https://www.nj.gov/humanservices/dmahs/documents/providers-stakeholders/state-plan/Attachment4_Payments_and_Rates.pdf",
+      "sha256": "e7d36a22e486b358ee99bbda692a6bdaa22c727fb9b74ab3253559307d63637b",
+      "edition": "New Jersey State Plan, Attachment 4, Supplement 1 to Attachment 4.19-B",
+      "issuer": "New Jersey Division of Medical Assistance and Health Services / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 305–307; printed p. 3 items 1–2. Full deductible and coinsurance for dual-eligible ambulance services. Other services use lesser of remaining patient liability and state allowance minus Medicare and other payments. Footer p. 307 has a printed title 05-02-MA (NJ) and “Supersedes 03-06-MA (NJ)”; handwriting in the TN stamp appears as 03-06.MA. Approval and effective stamps can be read independently.",
+      "effective_from": "2005-01-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      },
+      "approved_on": "2005-06-15",
+      "reported_history": {
+        "printed_identifier": "05-02-MA (NJ)",
+        "printed_predecessor": "03-06-MA (NJ)",
+        "handwritten_tn_appears": "03-06.MA",
+        "first_publication_with_discrepancy": null
+      }
+    },
+    {
+      "id": "njac-10-54-4-1",
+      "url": "https://www.nj.gov/humanservices/notices/documents/rules-and-regulations/NJAC%2010_54%20%20PHYSICIAN%20SERVICES.PDF",
+      "sha256": "fc8d88d261744adc5eb1b0dc2430fb46a1633a3153fa30ba9d9db43ee0b9b4f4",
+      "edition": "NJAC 10:54, physician services, through June 16, 2025 register",
+      "issuer": "New Jersey Department of Human Services",
+      "role": "state_regulation",
+      "pinpoint": "PDF p. 40, 10:54-4.1(a)(2). Effective July 20, 1998, Part B QMB physician/practitioner sharing is limited by state maximum less all prior payer amounts. The history cites R.1998 d.382, 30 NJR 2646(b), and identifies the substitution of less for greater. The supplied physician service has no denied/noncovered charges.",
+      "effective_from": "1998-07-20",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      },
+      "reported_history": {
+        "amending_rule": "R.1998 d.382",
+        "adoption_citation": "30 N.J.R. 2646(b)",
+        "changed_on": "1998-07-20",
+        "previous_comparison": "greater",
+        "amended_comparison": "less"
+      }
+    },
+    {
+      "id": "nj-readoption-10-54-2026",
+      "url": "https://www.nj.gov/humanservices/notices/documents/rule-adoptions/10_54NoR%2858N.J.R.1194%28a%29%29.pdf",
+      "sha256": "7a12c7266716b6a4923cd767332d9263efdf7c5edad32554a3f8f5f54b9d5d0a",
+      "edition": "58 NJR 1194(a), readoption of NJAC 10:54",
+      "issuer": "New Jersey Department of Human Services / New Jersey Register",
+      "role": "state_rulemaking",
+      "pinpoint": "Notice of readoption, published March 16, 2026; original scope and continued physician-service standards, effective February 17, 2026, with new expiration February 17, 2033.",
+      "effective_from": "2026-02-17",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Project review interval for this edition. A review endpoint does not establish repeal; issue, transmittal, approval and PDF retrieval dates are distinct.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The public official source supplied these exact bytes by the review date. The signed approval or bulletin issue date by itself does not establish historical access to this copy."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and inspected this official version on the review date."
+      },
+      "issued_on": "2026-03-16"
+    }
+  ],
+  "methods": [
+    {
+      "id": "il-qmb-part-b-crossover",
+      "title": "Illinois QMB Part B state ceiling and Medicare-only services",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.EasternCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "il-spa-15-0011-qmb",
+          "event": "service"
+        },
+        {
+          "source": "il-ch100-medicare-crossover",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "December 1–9, 2026 inclusive. Directly billed and assigned Original Medicare Part B, full-benefit QMB enrolled in state Medicaid FFS, verified billed limits, provider classification, eligibility, service coverage, timely adjudicated claim and dated eligible service. No spenddown, nominal copay, separate adjustment, encounter wrap or payer other than one expressly allowed below. Medicare cash may differ from credited amount. Ordinary professional, verified Medicare-only service with no state established rate, or an independently verified eligible listed Medicare Part B drug/supply dispensed by the specified pharmacy or DME provider. List membership and provider type are dated source facts; no classification by code alone.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "il-medi-crossover-field-error"
+      ]
+    },
+    {
+      "id": "ma-qmb-part-b-crossover",
+      "title": "MassHealth QMB Part B ordinary and ground ambulance claims",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.EasternCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "ma-spa-24-0042-ground",
+          "event": "service"
+        },
+        {
+          "source": "ma-130-cmr-450-318",
+          "event": "service"
+        },
+        {
+          "source": "ma-acts-2023-ch54",
+          "event": "service"
+        },
+        {
+          "source": "ma-bulletin-387-ground-ambulance",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "December 1–9, 2026 inclusive. Directly billed and assigned Original Medicare Part B, full-benefit QMB enrolled in state Medicaid FFS, verified billed limits, provider classification, eligibility, service coverage, timely adjudicated claim and dated eligible service. No spenddown, nominal copay, separate adjustment, encounter wrap or payer other than one expressly allowed below. Medicare cash may differ from credited amount. Ordinary professional and independently confirmed ground ambulance transportation. Ground ambulance paid at Medicare rate; excludes the aggregate supplemental payment. No other insurer.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "ma-all-provider-bulletin-114",
+        "ma-spa-24-0010-ground"
+      ]
+    },
+    {
+      "id": "ma-qmb-ground-ambulance-2024",
+      "title": "MassHealth January 2024 ground ambulance crossover",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.EasternCrossover.settle",
+      "requirements": [
+        {
+          "source": "ma-qmb-1396an-2023",
+          "event": "service"
+        },
+        {
+          "source": "ma-acts-2023-ch54",
+          "event": "service"
+        },
+        {
+          "source": "ma-bulletin-387-ground-ambulance",
+          "event": "service"
+        },
+        {
+          "source": "ma-spa-24-0010-ground",
+          "event": "service"
+        },
+        {
+          "source": "ma-130-cmr-450-318",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "January 2024. Directly billed and assigned Original Medicare Part B, full-benefit QMB enrolled in state Medicaid FFS, verified billed limits, provider classification, eligibility, service coverage, timely adjudicated claim and dated eligible service. No spenddown, nominal copay, separate adjustment, encounter wrap or payer other than one expressly allowed below. Medicare cash may differ from credited amount. Ground ambulance only, using the retroactive approved plan. The submission and approval postdate the represented January service date.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "ma-all-provider-bulletin-114"
+      ]
+    },
+    {
+      "id": "nj-qmb-part-b-crossover",
+      "title": "New Jersey QMB Part B physician and ground ambulance",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.EasternCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "nj-supp1-419b-crossover",
+          "event": "service"
+        },
+        {
+          "source": "njac-10-54-4-1",
+          "event": "service"
+        },
+        {
+          "source": "nj-readoption-10-54-2026",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "December 1–9, 2026 inclusive. Directly billed and assigned Original Medicare Part B, full-benefit QMB enrolled in state Medicaid FFS, verified billed limits, provider classification, eligibility, service coverage, timely adjudicated claim and dated eligible service. No spenddown, nominal copay, separate adjustment, encounter wrap or payer other than one expressly allowed below. Medicare cash may differ from credited amount. Ordinary professional may have an additional confirmed third-party payment reducing both state rate room and outstanding sharing. Ground ambulance with no other insurer. No denied amounts or charges outside Medicare cost sharing.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "validation_sources": [
+        "nj-supp1-419b-crossover",
+        "njac-10-54-4-1"
+      ]
+    },
+    {
+      "id": "pa-qmb-part-b-crossover",
+      "title": "Pennsylvania QMB Part B covered and Medicare-only professional claims",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.EasternCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "pa-spa-97-08-cost-sharing",
+          "event": "service"
+        },
+        {
+          "source": "pa-code-1101-64-tpr",
+          "event": "service"
+        },
+        {
+          "source": "pa-mab-99-99-06-qmb",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "other_insurer_cash",
+        "medicaid_fee"
+      ],
+      "scope": "December 1–9, 2026 inclusive. Directly billed and assigned Original Medicare Part B, full-benefit QMB enrolled in state Medicaid FFS, verified billed limits, provider classification, eligibility, service coverage, timely adjudicated claim and dated eligible service. No spenddown, nominal copay, separate adjustment, encounter wrap or payer other than one expressly allowed below. Medicare cash may differ from credited amount. Ordinary professional, or verified Medicare-only service with no state established rate or different special rule. Excludes nonenrolled skilled nursing facilities and all managed care.",
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true
+    }
+  ]
+}

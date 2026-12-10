@@ -1,0 +1,97 @@
+{
+  "sources": [
+    {
+      "id": "us-42cfr-447-272-2024",
+      "edition": "42 CFR, Title 42 Volume 4, October 1, 2024 annual edition, §447.272",
+      "issuer": "Centers for Medicare & Medicaid Services (official annual compilation from GovInfo)",
+      "role": "federal_regulation",
+      "pinpoint": "42 CFR §447.272(a)(1)–(3), (b)(1)–(2), (c)(1)–(2), printed p. 545.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/pdf/CFR-2024-title42-vol4-sec447-272.pdf",
+      "sha256": "c328ba7b6e30b3dd4e47928a91515444c93ee7608fa8d245b656f42970dafdc4",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2024-10-02",
+      "window_note": "Single-day review on the annual edition date. No inference about the original effective date, repeal or earlier availability of this compiled PDF.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved exact official PDF from the public GovInfo URL and verified the recorded SHA-256."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This project review opened, downloaded and hashed the GovInfo annual edition."
+      }
+    },
+    {
+      "id": "us-42cfr-438-4-2024",
+      "edition": "42 CFR, Title 42 Volume 4, October 1, 2024 annual edition, §438.4",
+      "issuer": "Centers for Medicare & Medicaid Services (official annual compilation from GovInfo)",
+      "role": "federal_regulation",
+      "pinpoint": "42 CFR §438.4(b)(4)–(6), (c)(1)(i)–(v), (c)(2)(i) and (iv), pp. 291–292. Initial rate-range selection only.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/pdf/CFR-2024-title42-vol4-sec438-4.pdf",
+      "sha256": "5af3a7e0a3a91e75cbec5df8d13377a124143b348fdefc52470eb969aac9bd68",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-10-01",
+      "reviewed_until": "2024-10-02",
+      "window_note": "Single-day review on the annual edition date. No inference about the original effective date, repeal or earlier availability of this compiled PDF.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved exact official PDF from the public GovInfo URL and verified the recorded SHA-256."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This project review opened, downloaded and hashed the GovInfo annual edition."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-inpatient-hospital-upl",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "Ownership-group inpatient hospital upper payment limit",
+      "lean": "Rules.MedicaidRateReview.inpatientUpl",
+      "scope": "One state, one demonstration period, inpatient hospitals only. Supply all subject payments and the reasonable group Medicare-principles estimate for the same covered services. Exclude verified facility exceptions and separately classified qualifying DSH adjustments. Reviewer establishes cohort completeness, ownership, exceptions, accounting and comparability.",
+      "requirements": [
+        {
+          "source": "us-42cfr-447-272-2024",
+          "event": "demonstration_as_of"
+        }
+      ],
+      "inputs": [
+        "ownership",
+        "cohort_complete",
+        "medicare_principles_limit",
+        "providers"
+      ]
+    },
+    {
+      "id": "medicaid-capitation-rate-range",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "Initial Medicaid managed-care rate range for one rate cell",
+      "lean": "Rules.MedicaidRateReview.capitationRange",
+      "scope": "One initial rate range for an MCO, PIHP or PAHP contract. Exact 105% width and selected-rate checks with supplied findings on certification, documentation, prohibited criteria, timing and public posting. Separate actuarial review, rate development, CMS approval, aggregate program checks and contract amendments remain outside this component.",
+      "requirements": [
+        {
+          "source": "us-42cfr-438-4-2024",
+          "event": "rating_period_start"
+        }
+      ],
+      "inputs": [
+        "lower",
+        "upper",
+        "selected",
+        "bound_methods_justified",
+        "both_bounds_certified",
+        "criteria_documented",
+        "permitted_criteria",
+        "selection_documented_before_start",
+        "disclosures_posted_before_contract"
+      ]
+    }
+  ]
+}

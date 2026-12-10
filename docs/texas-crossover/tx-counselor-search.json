@@ -1,0 +1,139 @@
+{
+  "as_of": "2026-12-09",
+  "reviewer_access_observed": "2026-12-09",
+  "public_access_upper_bound_for_captured_bytes": "2026-12-09",
+  "scope": "Search for an approved Texas amendment or public notice explicitly adding directly billed LPC/LMFT Original Medicare Part B full crossover cost sharing. The dates below are directory metadata. They do not determine legal effect.",
+  "file_manifest": "tx-counselor-search-files.csv",
+  "file_manifest_sha256": "c84592ed7b7f68f10f594f9a85659fda6b909d6f4163d6baadb23fc8fea3b732",
+  "cms_directory": {
+    "source": "Texas-filtered CMS State Plan Amendments directory, all seven pages",
+    "pages": [
+      {
+        "url": "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?filter%5Bfield_state%5D%5Bin%5D%5B%5D=791&limit=100&page=0",
+        "sha256": "50c79531d4fd8f947f85d8d7c283908b70f0311a2ae21dde433b7584b2c37b37",
+        "records": 100
+      },
+      {
+        "url": "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?filter%5Bfield_state%5D%5Bin%5D%5B%5D=791&limit=100&page=1",
+        "sha256": "22f997a7c2d1609042f89bae9fd49228906d244f676eb72279187432b370df7e",
+        "records": 100
+      },
+      {
+        "url": "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?filter%5Bfield_state%5D%5Bin%5D%5B%5D=791&limit=100&page=2",
+        "sha256": "79b5dcf59e0a7120d42515e7e882f7d145f2a76a81f0c7456ac878d7c5e0f356",
+        "records": 100
+      },
+      {
+        "url": "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?filter%5Bfield_state%5D%5Bin%5D%5B%5D=791&limit=100&page=3",
+        "sha256": "2013035e8aadbbbb5eaaea10ff58f203897a8e2ab5dd08892397e599884b6c09",
+        "records": 100
+      },
+      {
+        "url": "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?filter%5Bfield_state%5D%5Bin%5D%5B%5D=791&limit=100&page=4",
+        "sha256": "f4c1e89d094656d7420e4d5148659fdd41bee62995e15843a87ddd10a9612fbe",
+        "records": 100
+      },
+      {
+        "url": "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?filter%5Bfield_state%5D%5Bin%5D%5B%5D=791&limit=100&page=5",
+        "sha256": "c734918e24071539144338f6ecb97670a515cb7cb445e0c1a750580708200b1d",
+        "records": 100
+      },
+      {
+        "url": "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?filter%5Bfield_state%5D%5Bin%5D%5B%5D=791&limit=100&page=6",
+        "sha256": "b65a6fa921bee6f8ad11132bd21280c6abe2eb19501a6b6e398d795298f5d9cb",
+        "records": 50
+      }
+    ],
+    "unique_listing_nodes": 650,
+    "oldest_directory_approval_date": "2009-06-01",
+    "latest_directory_approval_date": "2026-12-03",
+    "nonempty_directory_summaries": 650,
+    "directory_summary_matches": 14,
+    "directory_summary_regex": "crossover|cross[ -]over|dual[ -](?:eligible|eligib)|medicare.{0,80}(?:coinsur|cost[ -]?sharing|deductib)|(?:coinsur|cost[ -]?sharing|deductib).{0,80}medicare|licensed.{0,20}(?:professional counsel|marriage.{0,12}family)|supplement\\s+1\\s+to\\s+att(?:achment|ch\\.)\\s*4\\.19[ -]?b|psycholog|behavioral health",
+    "repository_amendments_csv_sha256": "a30a894b11f6e591d04c941cc906d4989245d86a64abcdb8d461c25e0ebc7fdd",
+    "texas_rows_in_original_unfiltered_inventory": 647,
+    "additional_filtered_listing_nodes": [
+      {
+        "node": "142731",
+        "tn": "Transmittal Number: TX-22-0019"
+      },
+      {
+        "node": "33711",
+        "tn": "Transmittal Number: TX-12-041"
+      },
+      {
+        "node": "51366",
+        "tn": "Transmittal Number: TX-11-37"
+      }
+    ]
+  },
+  "cms_attachments": {
+    "selected_on_or_after_directory_approval_date": "2013-09-01",
+    "date_basis": "Uses the effective date of TX-13-25 as an intentionally early start for screening approval dates, including that approval itself.",
+    "listing_count": 404,
+    "linked_distinct_documents": 402,
+    "downloaded_and_hash_observed": 402,
+    "pages": 3235,
+    "ocr_pages": 1316,
+    "low_text_pages_after_ocr": 2,
+    "low_text_page_disposition": "Page 3 of TX-25-0013 and TX-25-0014 each consists of the single word Enclosures.",
+    "regex": {
+      "crossover": "\\bcross[\\s-]*over\\b|supplement\\s+(?:1|i|l)\\s+(?:to\\s+)?attachment\\s+4\\.\\s*19[\\s-]*b|(?:medicare.{0,90}(?:co[ -]?insurance|deductible|cost[ -]?shar|co[ -]?pay)|(?:co[ -]?insurance|deductible|cost[ -]?sharing|co[ -]?payment).{0,90}medicare)",
+      "provider": "marriage\\s+(?:and|&)\\s+family\\s+therap|professional\\s+counse(?:l|ll)or|\\b(?:LPC|LMFT)\\b"
+    },
+    "regex_notes": "Per-page, case-insensitive search on collapsed whitespace, first in pdftotext -layout text and then also in Apple Vision accurate English OCR text for each page containing fewer than 650 normalized native-text characters. The file manifest lists every matching page and every page sent to OCR. A text match does not establish applicability.",
+    "files_with_crossover_terms": 8,
+    "files_with_provider_terms": 14,
+    "files_with_both": 0,
+    "missing_file_links": [
+      {
+        "node": "109456",
+        "tn": "Transmittal Number: TX-21-0010",
+        "directory_detail_url": "https://www.medicaid.gov/node/109456",
+        "disposition": "TX-21-0010 is described as clinical diagnostic lab fees. The approved TX-21-0042 CMS-179 identifies the predecessor page as Attachment 4.19-B page 1c. The attachment for 21-0010 itself was not located."
+      },
+      {
+        "node": "99676",
+        "tn": "Transmittal Number: TX-20-0001",
+        "directory_detail_url": "https://www.medicaid.gov/node/99676",
+        "disposition": "The same TX-20-0001 has a separately linked record, node 99811, included in this screen."
+      }
+    ],
+    "crossover_matches": {
+      "TX-13-25": "Part B existing listed exceptions and the ambulance change, Supplement 1 page 4.",
+      "TX-14-046": "Managed-care Part C nursing-facility obligations; Supplement 1 pages 5–7.",
+      "TX-16-0006": "PACE reimbursement methodology.",
+      "TX-26-0003": "Protection of Medicare cost sharing from estate recovery.",
+      "TX-13-36; TX-15-025; TX-19-0026; TX-21-0032": "Inpatient base-year language uses the expression cross over."
+    },
+    "positive_provider_control": {
+      "tn": "TX-13-39",
+      "pages": [
+        10,
+        11
+      ],
+      "subject": "Medicaid-only practitioner fees, lesser of charges and 70% of comparable psychiatrist/psychologist fees. Supplements to Medicare cost sharing are distinct."
+    }
+  },
+  "hhsc_notices": {
+    "index_url": "https://www.hhs.texas.gov/services/health/medicaid-chip/about-medicaid-chip/state-plan",
+    "index_sha256": "541d7498d14ddcc89b0247c96c7518bd78ef2d1b931d3494c8019a5c0b22927d",
+    "heading": "Public Notice of Intent for State Plan Amendments",
+    "entries": 70,
+    "distinct_downloaded_pdf_urls": 69,
+    "pages": 116,
+    "ocr_pages": 15,
+    "ocr_notes": "pdftotext -layout text, plus Apple Vision OCR on pages with fewer than 70 normalized native-text characters. Same whitespace collapse and case-insensitive matching.",
+    "regex": {
+      "crossover": "cross[ -]?over|[Mm]edicare.{0,80}(?:coinsur|deductib|cost[ -]?shar|[Cc]o[ -]?pay)",
+      "provider": "marriage\\s+(?:and|&)\\s+family\\s+therap|professional\\s+counse(?:l|ll)or|\\b(?:LPC|LMFT)\\b"
+    },
+    "crossover_matched_notices": 0,
+    "provider_matched_notices": 1,
+    "provider_match_disposition": "Notice for TX-26-0015 updates ordinary physician/other licensed practitioner fee schedules. A listed intent is neither an approval nor a comprehensive list of pending applications."
+  },
+  "limitations": [
+    "This bounded screen can miss unlisted approvals, submitted or withdrawn materials, unpublished CMS correspondence, indirect authority, image text in other pages, synonyms and OCR errors.",
+    "The only known legal dates for the provider exception are those expressly established in source-specific histories. Failure to find a successor does not date the counselor exception or decide legality."
+  ]
+}

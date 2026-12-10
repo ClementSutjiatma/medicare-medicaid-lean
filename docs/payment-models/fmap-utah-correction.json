@@ -1,0 +1,196 @@
+{
+  "sources": [
+    {
+      "id": "fmap-utah-fy2018-initial-inspection",
+      "issuer": "HHS Office of the Secretary / Office of the Federal Register",
+      "role": "filed HHS rate notice",
+      "edition": "Original FY2018 annual HHS table, public-inspection filing",
+      "url": "https://public-inspection.federalregister.gov/2016-27424.pdf",
+      "sha256": "072cf66cec1e043a51d86f5514c6bc6771c83094dace5cfc40cc397a38a6ee13",
+      "issued_on": "2016-11-15",
+      "effective_from": "2017-10-01",
+      "effective_until": "2018-10-01",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2018-10-01",
+      "window_note": "Amounts apply to expenditures during federal FY2018. The date a signed notice was filed or issued is independent of the expenditure year and the reviewer capture.",
+      "pinpoint": "Table 1, Utah row, 70.26 / 78.18 / 100.00; filing imprint on final page.",
+      "public_by": {
+        "date": "2016-11-14",
+        "evidence": "The OFR filing imprint in the PDF and https://www.federalregister.gov/api/v1/public-inspection-documents/2016-27424.json record the public inspection filing at 08:45 ET."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the public PDF on December 9, 2026 America/New_York; the receipt records UTC."
+      },
+      "filed_at": "2016-11-14T08:45:00.000-05:00"
+    },
+    {
+      "id": "fmap-utah-fy2018-correction-inspection",
+      "issuer": "HHS Office of the Secretary / Office of the Federal Register",
+      "role": "filed HHS rate notice",
+      "edition": "FY2018 Utah enhanced FMAP correction, public-inspection filing",
+      "url": "https://public-inspection.federalregister.gov/2016-29184.pdf",
+      "sha256": "ab30c69609640e4069dda52b148d1d876e2a4511d7cadcaa3973c39d9af303ed",
+      "issued_on": "2016-12-06",
+      "effective_from": "2017-10-01",
+      "effective_until": "2018-10-01",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2018-10-01",
+      "window_note": "Amounts apply to expenditures during federal FY2018. The date a signed notice was filed or issued is independent of the expenditure year and the reviewer capture.",
+      "pinpoint": "II. Correction of Errors, third column for Utah on printed page 80080 of the original notice. HHS identifies the 78.18 to 79.18 replacement and signs November 30, 2016.",
+      "public_by": {
+        "date": "2016-12-05",
+        "evidence": "The OFR filing imprint in the PDF and https://www.federalregister.gov/api/v1/public-inspection-documents/2016-29184.json record the public inspection filing at 08:45 ET."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the public PDF on December 9, 2026 America/New_York; the receipt records UTC."
+      },
+      "filed_at": "2016-12-05T08:45:00.000-05:00",
+      "signed_on": "2016-11-30"
+    },
+    {
+      "id": "fmap-utah-fy2018-correction",
+      "issuer": "HHS Office of the Secretary / Office of the Federal Register",
+      "role": "published HHS technical correction",
+      "edition": "FY2018 Utah enhanced FMAP correction, 81 FR 87941",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2016-12-06/pdf/2016-29184.pdf",
+      "sha256": "8dedfc07537c887a46b44f6e96da2a0b87381aa447ae2aa87f1e0b5539fab4f8",
+      "issued_on": "2016-12-06",
+      "effective_from": "2017-10-01",
+      "effective_until": "2018-10-01",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2018-10-01",
+      "window_note": "Amounts apply to expenditures during federal FY2018. The date a signed notice was filed or issued is independent of the expenditure year and the reviewer capture.",
+      "pinpoint": "II. Correction of Errors, third column for Utah on printed page 80080 of the original notice. HHS identifies the 78.18 to 79.18 replacement and signs November 30, 2016.",
+      "public_by": {
+        "date": "2016-12-06",
+        "evidence": "The December 6 Federal Register issue published the correction at 81 FR 87941."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified the public PDF on December 9, 2026 America/New_York; the receipt records UTC."
+      },
+      "signed_on": "2016-11-30"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-fmap-utah-fy2018-original-filing",
+      "title": "Utah FY2018 enhanced FMAP, original filing",
+      "families": [
+        "Medicaid",
+        "CHIP"
+      ],
+      "lean": "Rules.FMAPUtah.rate",
+      "requirements": [
+        {
+          "source": "fmap-utah-fy2018-initial-inspection",
+          "event": "expenditure_date"
+        }
+      ],
+      "lean_date_arguments": [
+        "expenditure_date"
+      ],
+      "inputs": [
+        "jurisdiction"
+      ],
+      "scope": "FY2018 Utah ordinary enhanced FMAP in the original filing. Preserve the distinct regular percentage and increased CHIP percentage. Direct calls require this edition’s original evidence; utah_fmap.py reconstructs the latest publicly or reviewer-accessible edition for the requested cutoff."
+    },
+    {
+      "id": "medicaid-fmap-utah-fy2018-correction-filing",
+      "title": "Utah FY2018 enhanced FMAP, corrected filing",
+      "families": [
+        "Medicaid",
+        "CHIP"
+      ],
+      "lean": "Rules.FMAPUtah.rate",
+      "requirements": [
+        {
+          "source": "fmap-annual-fy2018",
+          "event": "expenditure_date"
+        },
+        {
+          "source": "fmap-utah-fy2018-correction-inspection",
+          "event": "expenditure_date"
+        }
+      ],
+      "lean_date_arguments": [
+        "expenditure_date"
+      ],
+      "inputs": [
+        "jurisdiction"
+      ],
+      "scope": "FY2018 Utah ordinary enhanced FMAP in the corrected filing. Preserve the distinct regular percentage and increased CHIP percentage. Direct calls require this edition’s original evidence; utah_fmap.py reconstructs the latest publicly or reviewer-accessible edition for the requested cutoff."
+    },
+    {
+      "id": "medicaid-fmap-utah-fy2018-correction",
+      "title": "Utah FY2018 enhanced FMAP, published correction",
+      "families": [
+        "Medicaid",
+        "CHIP"
+      ],
+      "lean": "Rules.FMAPUtah.rate",
+      "requirements": [
+        {
+          "source": "fmap-annual-fy2018",
+          "event": "expenditure_date"
+        },
+        {
+          "source": "fmap-utah-fy2018-correction",
+          "event": "expenditure_date"
+        }
+      ],
+      "lean_date_arguments": [
+        "expenditure_date"
+      ],
+      "inputs": [
+        "jurisdiction"
+      ],
+      "scope": "FY2018 Utah ordinary enhanced FMAP in the published correction. Preserve the distinct regular percentage and increased CHIP percentage. Direct calls require this edition’s original evidence; utah_fmap.py reconstructs the latest publicly or reviewer-accessible edition for the requested cutoff.",
+      "edition_history": [
+        {
+          "name": "Utah_FY2018_enhanced_percentage",
+          "event": "expenditure_date",
+          "entries": [
+            {
+              "source": "fmap-utah-fy2018-initial-inspection",
+              "applicable_from": "2017-10-01",
+              "applicable_until": "2018-10-01",
+              "publication_status": "original public-inspection filing",
+              "value": "78.18",
+              "unit": "percent, ordinary enhanced FMAP; separate increased CHIP rate is 100%"
+            },
+            {
+              "source": "fmap-annual-fy2018",
+              "applicable_from": "2017-10-01",
+              "applicable_until": "2018-10-01",
+              "publication_status": "original published issue",
+              "value": "78.18",
+              "unit": "percent, ordinary enhanced FMAP; separate increased CHIP rate is 100%",
+              "supersedes": "fmap-utah-fy2018-initial-inspection"
+            },
+            {
+              "source": "fmap-utah-fy2018-correction-inspection",
+              "applicable_from": "2017-10-01",
+              "applicable_until": "2018-10-01",
+              "publication_status": "correction filed for public inspection",
+              "value": "79.18",
+              "unit": "percent, ordinary enhanced FMAP; separate increased CHIP rate is 100%",
+              "supersedes": "fmap-annual-fy2018"
+            },
+            {
+              "source": "fmap-utah-fy2018-correction",
+              "applicable_from": "2017-10-01",
+              "applicable_until": "2018-10-01",
+              "publication_status": "published correction",
+              "value": "79.18",
+              "unit": "percent, ordinary enhanced FMAP; separate increased CHIP rate is 100%",
+              "supersedes": "fmap-utah-fy2018-correction-inspection"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

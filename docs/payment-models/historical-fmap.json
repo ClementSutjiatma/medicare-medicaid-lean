@@ -1,0 +1,562 @@
+{
+  "sources": [
+    {
+      "id": "fmap-history-aspe",
+      "edition": "Federal percentages and federal medical assistance percentages, FY1961–FY2011",
+      "role": "federal_rate_compilation",
+      "issuer": "HHS Office of the Assistant Secretary for Planning and Evaluation",
+      "url": "https://aspe.hhs.gov/federal-percentages-federal-medical-assistance-percentages-fy-1961-fy-2011",
+      "sha256": "d4069c4e03b425c28f6b2dc7fcb65ec5c605900cde2efd87eb9ff6ab092f721d",
+      "pinpoint": "All 50 state rows. Medicaid series begins in the fmfy6667 column, separate older non-Medicaid percentages, FY1987 explicit starred cells and two wholly blank FY2012 columns.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1965-07-01",
+      "reviewed_until": "2011-10-01",
+      "window_note": "The event denotes a date within the named funding period. The review interval identifies the periods traced by this method. Compilation, publication and project acquisition are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact source served by publisher by this date. No earlier public posting date is established for these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired these exact bytes at 2026-12-10T00:49:29.462568+00:00 (America/New_York 2026-12-09) and checked their SHA-256."
+      }
+    },
+    {
+      "id": "fmap-history-fiscal",
+      "edition": "Congressional Budget Act of 1974, P.L. 93-344, 88 Stat. 321–322",
+      "role": "session_law",
+      "issuer": "Congress",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg297.pdf",
+      "sha256": "7379da5b2eed7f6da32e97500b1a901cb022a31d411e5160282eb13e36f6d3f4",
+      "pinpoint": "§§501–502. July to June up to FY1976; separate July–September 1976 transition and October fiscal year start. Used as historical date authority, including its description of the earlier calendar.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1965-07-01",
+      "reviewed_until": "2011-10-01",
+      "window_note": "The event denotes a date within the named funding period. The review interval identifies the periods traced by this method. Compilation, publication and project acquisition are independent.",
+      "public_by": {
+        "date": "1974-07-12",
+        "evidence": "Official printed issue or original enacted law publicly issued on the stated date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired these exact bytes at 2026-12-10T00:51:20.702269+00:00 (America/New_York 2026-12-09) and checked their SHA-256."
+      }
+    },
+    {
+      "id": "fmap-history-49fr46957",
+      "edition": "49 FR 46957 (November 29, 1984), printed two-year matching table",
+      "role": "annual_rate_notice",
+      "issuer": "HHS Secretary",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1984-11-29/pdf/FR-1984-11-29.pdf",
+      "sha256": "14ddb3d0697def2e742d488e41373e3c481004db6e2d95a833eb9d687cae9836",
+      "pinpoint": "Physical PDF page 95, third numeric column (medical assistance); all 56 locations. Originally covers eight quarters beginning October 1985.",
+      "effective_from": "1985-10-01",
+      "effective_until": "1987-10-01",
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "The event denotes a date within the named funding period. The review interval identifies the periods traced by this method. Compilation, publication and project acquisition are independent.",
+      "public_by": {
+        "date": "1984-11-29",
+        "evidence": "Official printed issue or original enacted law publicly issued on the stated date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired these exact bytes at 2026-12-10T00:52:59.298760+00:00 (America/New_York 2026-12-09) and checked their SHA-256."
+      }
+    },
+    {
+      "id": "fmap-history-51fr39916",
+      "edition": "51 FR 39915–16 (November 3, 1986), annual recalculation",
+      "role": "annual_rate_notice",
+      "issuer": "HHS Secretary",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1986-11-03/pdf/FR-1986-11-03.pdf",
+      "sha256": "d36136f858ebd3df3a0be7a9c432fab5622c7db8e8a19f63aa001f37d1ea6337",
+      "pinpoint": "Physical PDF pages 75–76; complete revised regular medical assistance percentage column, four fiscal 1987 quarters. Printed annual rates precede application of the enacted §1903 protection.",
+      "effective_from": "1986-10-01",
+      "effective_until": "1987-10-01",
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "The event denotes a date within the named funding period. The review interval identifies the periods traced by this method. Compilation, publication and project acquisition are independent.",
+      "public_by": {
+        "date": "1986-11-03",
+        "evidence": "Official printed issue or original enacted law publicly issued on the stated date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired these exact bytes at 2026-12-10T00:51:45.814229+00:00 (America/New_York 2026-12-09) and checked their SHA-256."
+      }
+    },
+    {
+      "id": "fmap-history-obra",
+      "edition": "P.L. 99-509 §9421, October 21, 1986, 100 Stat. 2065",
+      "role": "session_law",
+      "issuer": "Congress",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg1874.pdf",
+      "sha256": "bbd0df9448f13f4b032ab9607fe03c12d4af03f394a4e3c0086271a50f22dfcd",
+      "pinpoint": "Protects a state against reduced §1903 payment in FY1987 solely from the annual calculation; effective as if included in COBRA. Period field is the first affected fiscal quarter, separate from the retroactive enactment clause.",
+      "effective_from": "1986-10-01",
+      "effective_until": "1987-10-01",
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "The event denotes a date within the named funding period. The review interval identifies the periods traced by this method. Compilation, publication and project acquisition are independent.",
+      "public_by": {
+        "date": "1986-10-21",
+        "evidence": "Official printed issue or original enacted law publicly issued on the stated date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired these exact bytes at 2026-12-10T00:51:23.450552+00:00 (America/New_York 2026-12-09) and checked their SHA-256."
+      }
+    },
+    {
+      "id": "fmap-history-hcfa1992",
+      "edition": "Health Care Financing Review 1992 Annual Supplement, chapter 14, table 14.11",
+      "role": "historical_financing_report",
+      "issuer": "Health Care Financing Administration",
+      "url": "https://www.cms.gov/research-statistics-data-and-systems/research/healthcarefinancingreview/downloads/cms1191230dl.pdf",
+      "sha256": "89763c7b803c584812a7c03dc4618ecde7b32ccf04f71923b3a297d714e7fe38",
+      "pinpoint": "Printed p. 300. Publishes state funding percentages labeled by fiscal year; FL 1986 56.16, 1987 55.54. The table is not a quarterly expenditure voucher.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "The event denotes a date within the named funding period. The review interval identifies the periods traced by this method. Compilation, publication and project acquisition are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact source served by publisher by this date. No earlier public posting date is established for these bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired these exact bytes at 2026-12-10T00:53:56.054983+00:00 (America/New_York 2026-12-09) and checked their SHA-256."
+      }
+    },
+    {
+      "id": "fmap-history-mi-correction",
+      "edition": "49 FR 48386, December 12, 1984, Michigan correction",
+      "role": "annual_rate_correction",
+      "issuer": "HHS Secretary",
+      "url": "https://archives.federalregister.gov/issue_slice/1984/12/12/48386-48388.pdf",
+      "sha256": "d4c695bc64d5584eb0fe5979cd8f702f538babfd582db721a8c46b09bf8ead84",
+      "pinpoint": "Page 48386 corrects the Michigan last-column rate in the November 29 table from 56.76 to 56.79 percent. Applies to the same FY1986–87 biennial table.",
+      "effective_from": "1985-10-01",
+      "effective_until": "1987-10-01",
+      "reviewed_from": "1985-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "The event denotes a date within the named funding period. The review interval identifies the periods traced by this method. Compilation, publication and project acquisition are independent.",
+      "public_by": {
+        "date": "1984-12-12",
+        "evidence": "Printed Federal Register correction dated December 12, 1984."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the printed correction at 2026-12-10T00:59:56.221515+00:00, December 9 America/New_York."
+      }
+    },
+    {
+      "id": "fmap-history-fl-mitson-preliminary",
+      "edition": "670 F. Supp. 1568, 1569 (S.D. Fla. Oct. 5, 1987); Harvard Caselaw Access Project reporter JSON",
+      "role": "judicial_corroboration",
+      "issuer": "U.S. District Court for the Southern District of Florida; Harvard Caselaw Access Project reproduction",
+      "url": "https://static.case.law/f-supp/670/cases/1568-01.json",
+      "sha256": "313f404de935c10382e2ee9c2f0b121d4180b01340f30226257a0d46b2d0aaf3",
+      "pinpoint": "Preliminary-injunction order shortly after FY1987. Court describes Florida Medicaid Institutional Care Payments for nursing-home residents as 56.16% federally funded. The litigation concerns eligibility; no quarterly Medicaid settlement or statewide federal disallowance is adjudicated.",
+      "issued_on": "1987-10-05",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "Retrospective corroboration only for the FY1987 comparison. The orders were signed after the fiscal year and describe the ICP financing generally, without identifying a particular quarter, ledger payment, or the rate applied to all expenditures. Their issuance is not a change to FMAP.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CAP JSON was retrieved on this date. The decision signature, 2019 ingestion and mirror update are separately recorded and do not verify early access to these exact bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded original Harvard reporter JSON and verified court, date, pinpoint, source body, byte count and SHA-256."
+      }
+    },
+    {
+      "id": "fmap-history-fl-mitson-final",
+      "edition": "674 F. Supp. 851, 853 (S.D. Fla. Dec. 1, 1987); Harvard Caselaw Access Project reporter JSON",
+      "role": "judicial_corroboration",
+      "issuer": "U.S. District Court for the Southern District of Florida; Harvard Caselaw Access Project reproduction",
+      "url": "https://static.case.law/f-supp/674/cases/0851-01.json",
+      "sha256": "366c0ce9343701336ad4bd13a5f028a7e3b6d92e86c38cb734d8f4f3a44ff590",
+      "pinpoint": "Final order following the Nov. 16 evidentiary hearing. Repeats the October 5 order’s description of the same program at 56.16%. Same case, carried-forward background, not a second independent accounting observation. The court declined to enjoin prospective federal sanctions without evidence of a penalty.",
+      "issued_on": "1987-12-01",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "Retrospective corroboration only for the FY1987 comparison. The orders were signed after the fiscal year and describe the ICP financing generally, without identifying a particular quarter, ledger payment, or the rate applied to all expenditures. Their issuance is not a change to FMAP.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public CAP JSON was retrieved on this date. The decision signature, 2019 ingestion and mirror update are separately recorded and do not verify early access to these exact bytes."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded original Harvard reporter JSON and verified court, date, pinpoint, source body, byte count and SHA-256."
+      }
+    },
+    {
+      "id": "fmap-history-reference-correction",
+      "edition": "Tax Reform Act of 1986, Public Law 99-514",
+      "issuer": "Congress / U.S. Government Publishing Office",
+      "role": "statutory_cross-reference",
+      "pinpoint": "Section 1895(c)(6), 100 Stat. 2936, corrects the reference in COBRA section 9528(a) to section 1101(a)(8)(B). Section 1895(e), 100 Stat. 2940, governs timing. No numerical rate or repeal of the FY1987 no-loss protection appears in this technical amendment.",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg2085.pdf",
+      "sha256": "68159dcfde1670b78ee9f08ab97dee8caa345a1163eab1ea9a5a04e6ab9ab303",
+      "issued_on": "1986-10-22",
+      "effective_from": "1986-04-07",
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "Section 1895(e) treated the technical correction as if included when COBRA was enacted April 7, 1986. The FY1987 comparison and quarterly payment rule have separate operative dates. OLRC's section 1301 notes describe this correction as a change of directory language only.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The project verified this exact GovInfo reproduction by this date. Historical enactment of the printed Act is separately recorded."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Statutes at Large PDF and pinpoint were verified from the local hash-addressed cache. The initial project receipt was dated 2026-12-09 22:42:26 UTC."
+      }
+    },
+    {
+      "id": "fmap-history-hcfa1992-expenditures",
+      "edition": "Health Care Financing Review, 1992 Annual Supplement, chapter 13",
+      "issuer": "Health Care Financing Administration",
+      "role": "historical_expenditure_report",
+      "url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Research/HealthCareFinancingReview/Downloads/CMS1191228dl.pdf",
+      "sha256": "d0810ba8fa12d6b6e97eacb2a2ce4c6432fde07aa3476e178ff933b826016d53",
+      "pinpoint": "Table 13.6, printed p. 277 (PDF p. 7), Florida FY1987. Chapter introduction, printed p. 271, identifies the source as Form HCFA-64. Table 13.6 reports Medicaid payments in millions of dollars.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "The observation describes the federal fiscal year. The later report supplies no new legally effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "CMS served this exact PDF by the observed date. The print edition carries the year 1992."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved the CMS PDF, verified its hash and read the printed table."
+      },
+      "reported_history": {
+        "jurisdiction": "Florida",
+        "observation": "Published aggregate of reported Medicaid payments",
+        "federal_fiscal_year": 1987,
+        "amount_in_millions_of_dollars": 1246,
+        "source_table": "13.6",
+        "specific_ordinary_expenditure_base": null,
+        "actual_application_of_hold_harmless": null,
+        "relationship": "The published state aggregate combines funding. It cannot identify the rate used to settle the particular ordinary expenditures protected by section 9421."
+      }
+    },
+    {
+      "id": "fmap-history-hcfa-fy1989",
+      "edition": "HCFA Data Compendium, Fiscal Year 1989, table dated 1988-02",
+      "issuer": "U.S. Department of Health and Human Services, Health Care Financing Administration, Bureau of Data Management and Strategy, Office of Statistics and Data Management",
+      "role": "historical_expenditure_corroboration",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/HCFA_data_compendium_-_fiscal_year_..._%28IA_hcfadatacompendi1989unit%29.pdf",
+      "sha256": "e06e7a4d3731334df7b81c9a67ec77f58630e3e3b98117e493e0e64262e9b32c",
+      "pinpoint": "State Data, \"Medical Assistance Payments Expenditures,\" printed pp. 127–128 (PDF pp. 187–188). Fiscal-year Florida row, total payments computable for federal funding and net adjusted federal share. Footnote (B) on p. 128 attributes the FY1987 columns to Form HCFA-25, Medicaid Program Budget Report, state estimates submitted November 1987. Florida reports 1,211,310 and 680,864 in thousands of dollars. The FY1985 and FY1986 columns use HCFA-64. Prepared for HCFA leadership as a briefing reference (PDF p. 3).",
+      "table_dated_month": "1988-02",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "FY1987 is the observation period. The later staff compendium provides a state-year aggregate; it does not identify the quarterly ordinary expenditure base, contemporaneous grant ledger, a hold-harmless adjustment, or an underpayment.",
+      "public_by": {
+        "date": "2020-07-05",
+        "evidence": "The Wikimedia Commons original file-version record reports upload 2020-07-05T18:55:11Z; its SHA-1 49e96fdb8b55a877cfd37dd2b486558c74d05bfb and byte count match this PDF. See fmap-history-hcfa-fy1989-upload. The month printed on the paper table does not establish online access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired this exact binary on 2026-12-09 (America/New_York) and verified both the file digest and the printed pages."
+      },
+      "reported_history": {
+        "edition_fy": 1989,
+        "table_dated_month": "1988-02",
+        "fiscal_year": 1987,
+        "jurisdiction": "FL",
+        "computed_total_thousands_usd": 1211310,
+        "net_adjusted_federal_share_thousands_usd": 680864,
+        "basis": "budget estimate",
+        "printed_pages": [
+          127,
+          128
+        ],
+        "pdf_pages": [
+          187,
+          188
+        ],
+        "public_pdf_by": "2020-07-05T18:55:11Z",
+        "expenditure_form": "HCFA-25",
+        "ordinary_matching_percentage_applied": null
+      }
+    },
+    {
+      "id": "fmap-history-hcfa-fy1989-upload",
+      "edition": "Wikimedia Commons upload record for the FY1989 HCFA compendium",
+      "issuer": "Wikimedia Commons",
+      "role": "public_access_witness",
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=timestamp%7Csha1%7Curl%7Csize%7Cextmetadata&titles=File%3AHCFA+data+compendium+-+fiscal+year+...+%28IA+hcfadatacompendi1989unit%29.pdf",
+      "sha256": "cf5852a416f943a5ec60aa82558496c8081f47a225ca43a5ee1f9c3fb5c88759",
+      "pinpoint": "Imageinfo timestamp, SHA-1, size and archived source URL identify the byte-identical July 2020 public PDF. The metadata response is a separately observed record.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "The FY1987 window identifies the report row being corroborated. The metadata has no rule-effective interval.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact API response first verified by the project on the stated date. Its upload timestamp identifies earlier access to the linked PDF."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the exact publisher response, checked its SHA-256 and matched upload timestamp, size and SHA-1 against the PDF."
+      }
+    },
+    {
+      "id": "fmap-history-hcfa-fy1990",
+      "edition": "HCFA Data Compendium, Fiscal Year 1990, table dated 1989-05",
+      "issuer": "U.S. Department of Health and Human Services, Health Care Financing Administration, Bureau of Data Management and Strategy, Office of Statistics and Data Management",
+      "role": "historical_expenditure_corroboration",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/HCFA_data_compendium_-_fiscal_year_..._%28IA_hcfadatacompendi1990unit%29.pdf",
+      "sha256": "99a68ef3f93e1ede4369d4657b31e9c608758dc612c2c2ee3513e7fa9570e999",
+      "pinpoint": "State Data, \"Medical Assistance Payments Expenditures,\" printed pp. 142–143 (PDF pp. 209–210). Fiscal-year Florida row, total payments computable for federal funding and net adjusted federal share. Footnote (A) on p. 143 attributes the FY1986 and FY1987 columns to Form HCFA-64 line 11, net reported expenditures. The net federal share includes HCFA adjustments. Florida reports 1,211,310 and 684,430 in thousands of dollars for FY1987. The FY1988 columns instead use November 1988 Form HCFA-25 estimates. The cover verso describes this as an uncleared internal staff report.",
+      "table_dated_month": "1989-05",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "FY1987 is the observation period. The later staff compendium provides a state-year aggregate; it does not identify the quarterly ordinary expenditure base, contemporaneous grant ledger, a hold-harmless adjustment, or an underpayment.",
+      "public_by": {
+        "date": "2020-07-05",
+        "evidence": "The Wikimedia Commons original file-version record reports upload 2020-07-05T18:55:52Z; its SHA-1 7e12e8bbafcf668d04eb6b8530401140ab0b80ef and byte count match this PDF. See fmap-history-hcfa-fy1990-upload. The month printed on the paper table does not establish online access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired this exact binary on 2026-12-09 (America/New_York) and verified both the file digest and the printed pages."
+      },
+      "reported_history": {
+        "edition_fy": 1990,
+        "table_dated_month": "1989-05",
+        "fiscal_year": 1987,
+        "jurisdiction": "FL",
+        "computed_total_thousands_usd": 1211310,
+        "net_adjusted_federal_share_thousands_usd": 684430,
+        "basis": "HCFA-64 annual net expenditure aggregate",
+        "printed_pages": [
+          142,
+          143
+        ],
+        "pdf_pages": [
+          209,
+          210
+        ],
+        "public_pdf_by": "2020-07-05T18:55:52Z",
+        "expenditure_form": "HCFA-64 line 11",
+        "ordinary_matching_percentage_applied": null
+      }
+    },
+    {
+      "id": "fmap-history-hcfa-fy1990-upload",
+      "edition": "Wikimedia Commons upload record for the FY1990 HCFA compendium",
+      "issuer": "Wikimedia Commons",
+      "role": "public_access_witness",
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=timestamp%7Csha1%7Curl%7Csize%7Cextmetadata&titles=File%3AHCFA+data+compendium+-+fiscal+year+...+%28IA+hcfadatacompendi1990unit%29.pdf",
+      "sha256": "6f7dddbbb7c93cbfb5e82be8ffc6054384bbe196c53fc84172a1a48b3df01e89",
+      "pinpoint": "Imageinfo timestamp, SHA-1, size and archived source URL identify the byte-identical July 2020 public PDF. The metadata response is a separately observed record.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "The FY1987 window identifies the report row being corroborated. The metadata has no rule-effective interval.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact API response first verified by the project on the stated date. Its upload timestamp identifies earlier access to the linked PDF."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the exact publisher response, checked its SHA-256 and matched upload timestamp, size and SHA-1 against the PDF."
+      }
+    },
+    {
+      "id": "fmap-history-hcfa-fy1991",
+      "edition": "HCFA Data Compendium, Fiscal Year 1991, table dated 1990-03",
+      "issuer": "U.S. Department of Health and Human Services, Health Care Financing Administration, Bureau of Data Management and Strategy, Office of Statistics and Data Management",
+      "role": "historical_expenditure_corroboration",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/HCFA_data_compendium_-_fiscal_year_..._%28IA_hcfadatacompendi1991unit%29.pdf",
+      "sha256": "194d7dad45149c935b237aa72a914079fe13a543ccb91e2a3799d6f98270018b",
+      "pinpoint": "State Data, \"Medical Assistance Payments/Expenditures,\" printed pp. 138–139 (PDF pp. 200–201). Fiscal-year Florida row, total payments computable for federal funding and net adjusted federal share. Notes on p. 139 attribute FY1987 and FY1988 to Form HCFA-64 line 11, net reported expenditures. The net federal share includes HCFA adjustments. Florida reports 1,211,310 and 684,430 in thousands of dollars for FY1987. The FY1989 columns instead use November 1989 Form HCFA-25 estimates. The cover verso describes this as an uncleared internal staff report. The FY1990 edition prints the same FY1987 line-11 figures.",
+      "table_dated_month": "1990-03",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "FY1987 is the observation period. The later staff compendium provides a state-year aggregate; it does not identify the quarterly ordinary expenditure base, contemporaneous grant ledger, a hold-harmless adjustment, or an underpayment.",
+      "public_by": {
+        "date": "2020-07-05",
+        "evidence": "The Wikimedia Commons original file-version record reports upload 2020-07-05T18:56:37Z; its SHA-1 76d9309f21ab8bacdc5cc8f06d9c9f67b54ef99f and byte count match this PDF. See fmap-history-hcfa-fy1991-upload. The month printed on the paper table does not establish online access."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project acquired this exact binary on 2026-12-09 (America/New_York) and verified both the file digest and the printed pages."
+      },
+      "reported_history": {
+        "edition_fy": 1991,
+        "table_dated_month": "1990-03",
+        "fiscal_year": 1987,
+        "jurisdiction": "FL",
+        "computed_total_thousands_usd": 1211310,
+        "net_adjusted_federal_share_thousands_usd": 684430,
+        "basis": "HCFA-64 annual net expenditure aggregate",
+        "printed_pages": [
+          138,
+          139
+        ],
+        "pdf_pages": [
+          200,
+          201
+        ],
+        "public_pdf_by": "2020-07-05T18:56:37Z",
+        "expenditure_form": "HCFA-64 line 11",
+        "ordinary_matching_percentage_applied": null
+      }
+    },
+    {
+      "id": "fmap-history-hcfa-fy1991-upload",
+      "edition": "Wikimedia Commons upload record for the FY1991 HCFA compendium",
+      "issuer": "Wikimedia Commons",
+      "role": "public_access_witness",
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=timestamp%7Csha1%7Curl%7Csize%7Cextmetadata&titles=File%3AHCFA+data+compendium+-+fiscal+year+...+%28IA+hcfadatacompendi1991unit%29.pdf",
+      "sha256": "83da919a1b4a3bea7ee44af05a0deb33ce6276cdb1c71e73492905b56500b7e7",
+      "pinpoint": "Imageinfo timestamp, SHA-1, size and archived source URL identify the byte-identical July 2020 public PDF. The metadata response is a separately observed record.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "1986-10-01",
+      "reviewed_until": "1987-10-01",
+      "window_note": "The FY1987 window identifies the report row being corroborated. The metadata has no rule-effective interval.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Exact API response first verified by the project on the stated date. Its upload timestamp identifies earlier access to the linked PDF."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the exact publisher response, checked its SHA-256 and matched upload timestamp, size and SHA-1 against the PDF."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-historical-fmap-aspe",
+      "title": "Historical HHS state Medicaid base matching rates, FY1966–2011",
+      "lean": "Rules.HistoricalFMAP.tableRate",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "fmap-history-aspe",
+          "event": "expenditure"
+        },
+        {
+          "source": "fmap-history-fiscal",
+          "event": "expenditure"
+        }
+      ],
+      "validation_sources": [
+        "fmap-history-hcfa1992"
+      ],
+      "inputs": [
+        "state"
+      ],
+      "lean_date_arguments": [
+        "expenditure"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Lookup of HHS’s printed regular FMAP series for each of the 50 states. Separates FY1987 starred exceptions; excludes the 1976 transition quarter, territories/DC outside the compilation, and wholly blank FY2012 cells. A table rate establishes neither Medicaid participation nor the final percentage for a particular expenditure."
+    },
+    {
+      "id": "medicaid-fmap-fy1987-hold-harmless",
+      "title": "FY1987 Medicaid §1903 same-base hold-harmless payment comparison",
+      "lean": "Rules.HistoricalFMAP.protectedRate",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "fmap-history-49fr46957",
+          "event": "expenditure"
+        },
+        {
+          "source": "fmap-history-51fr39916",
+          "event": "expenditure"
+        },
+        {
+          "source": "fmap-history-obra",
+          "event": "expenditure"
+        },
+        {
+          "source": "fmap-history-mi-correction",
+          "event": "expenditure"
+        }
+      ],
+      "validation_sources": [
+        "fmap-history-aspe",
+        "fmap-history-hcfa1992",
+        "fmap-history-fl-mitson-preliminary",
+        "fmap-history-fl-mitson-final",
+        "fmap-history-reference-correction",
+        "fmap-history-hcfa1992-expenditures",
+        "fmap-history-hcfa-fy1989",
+        "fmap-history-hcfa-fy1989-upload",
+        "fmap-history-hcfa-fy1990",
+        "fmap-history-hcfa-fy1990-upload",
+        "fmap-history-hcfa-fy1991",
+        "fmap-history-hcfa-fy1991-upload"
+      ],
+      "inputs": [
+        "state",
+        "expenditure_class",
+        "evidence_mode",
+        "record_by",
+        "eligible_cents"
+      ],
+      "lean_date_arguments": [
+        "expenditure"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Compares the two as-printed regular FMAPs for the same eligible ordinary §1903 expenditure. Retains the earlier computation when the recalculation would reduce the state payment. Exact fractional-cent federal share before settlement. Eligibility, territorial headroom, special rates, unrelated offsets, participation and actual federal transfers require separate evidence. For a territory, the supplied positive base must already be within applicable allotment headroom.",
+      "edition_history": [
+        {
+          "name": "Michigan biennial medical assistance rate before applying the annual FY1987 comparison",
+          "event": "expenditure",
+          "entries": [
+            {
+              "source": "fmap-history-49fr46957",
+              "applicable_from": "1985-10-01",
+              "applicable_until": "1987-10-01",
+              "value": "56.76",
+              "unit": "percent",
+              "publication_status": "original printed table"
+            },
+            {
+              "source": "fmap-history-mi-correction",
+              "supersedes": "fmap-history-49fr46957",
+              "applicable_from": "1985-10-01",
+              "applicable_until": "1987-10-01",
+              "value": "56.79",
+              "unit": "percent",
+              "publication_status": "published correction to the printed table"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

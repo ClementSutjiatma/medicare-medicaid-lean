@@ -1,5 +1,6 @@
 """Download additional publisher documents from the bundled state inventories."""
 import argparse, csv, hashlib, json, shutil, time
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, quote, unquote
 from urllib.request import Request, urlopen
@@ -34,6 +35,7 @@ def archive(row, directory):
     tmp=dest.with_suffix(dest.suffix+".part")
     for attempt in range(3):
         try:
+            acquired_at = None
             if not dest.exists():
                 with urlopen(Request(url,headers={"User-Agent":"Public-policy-research/1.0"}),timeout=45) as r, tmp.open("wb") as f:
                     shutil.copyfileobj(r,f)
@@ -44,8 +46,10 @@ def archive(row, directory):
                 if dest.suffix.lower() in {".zip",".docx",".xlsx"} and not header.startswith(b"PK"):
                     raise ValueError("expected ZIP-format container")
                 tmp.replace(dest)
+                acquired_at = datetime.now(timezone.utc).isoformat()
             with dest.open("rb") as f: digest=hashlib.file_digest(f,"sha256").hexdigest()
-            return dict(state=state,url=url,path=str(dest),sha256=digest)
+            return dict(state=state,url=url,path=str(dest),sha256=digest,
+                        acquired_at_utc=acquired_at,observed_at_utc=datetime.now(timezone.utc).isoformat())
         except (OSError, ValueError) as e:
             tmp.unlink(missing_ok=True)
             if attempt==2:return dict(state=state,url=url,error=str(e))

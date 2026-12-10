@@ -1,0 +1,27 @@
+{
+  "claim": {
+    "id": "illustrative-2025-claim", "known": "2025-07-20", "patient": "illustrative-beneficiary",
+    "service": "2025-07-15", "processing": "2025-07-20", "setting": "private-therapy-837p",
+    "carrier": "05102", "locality": "00", "payer": "primary", "beneficiary": "qmb",
+    "remaining_deductible_cents": 0, "same_beneficiary_provider_and_day": true,
+    "complete_MPPR_day": true, "single_claim_processing_order": true, "eligible_plan_of_care": true, "nonfacility_PFS_basis_verified": true,
+    "units_and_coding_verified": true, "assistant_roles_verified": true, "assistant_payment_applies": true,
+    "dated_ABN_elections_verified": true, "other_payment_adjustments_resolved": true
+  },
+  "cwf": {
+    "id": "illustrative-preclaim-CWF", "known": "2025-07-20", "patient": "illustrative-beneficiary",
+    "before_claim": "illustrative-2025-claim", "year": 2025, "processing": "2025-07-20",
+    "complete": true, "reported_cents": {"PT_SLP": 239000, "OT": 299000},
+    "reconciled_lines": [
+      {"id":"a","service":"2025-02-01","posted":"2025-02-12","payer":"FFS-primary","discipline":"GP","allowed_after_MPPR_cents":200000},
+      {"id":"b","service":"2025-02-02","posted":"2025-02-13","payer":"FFS-secondary","discipline":"GN","MSPPAY_applied_cents":39000},
+      {"id":"c","service":"2025-02-03","posted":"2025-02-14","payer":"FFS-primary","discipline":"GO","allowed_after_MPPR_cents":299000},
+      {"id":"d","service":"2025-03-01","posted":"2025-03-08","payer":"MA","discipline":"GO"}
+    ]
+  },
+  "lines": [
+    {"id":"one","hcpcs":"97110","discipline":"GP","units":2,"charge_cents":10000,"kx":"yes","assistant":"CQ","necessity":"covered","notice":"none"},
+    {"id":"two","hcpcs":"92507","discipline":"GN","units":1,"charge_cents":12000,"kx":"yes","necessity":"covered","notice":"none"},
+    {"id":"three","hcpcs":"97530","discipline":"GO","units":1,"charge_cents":8000,"kx":"yes","assistant":"CO","necessity":"covered","notice":"none"}
+  ]
+}

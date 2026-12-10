@@ -1,0 +1,112 @@
+{
+  "sources": [
+    {
+      "id": "lis-pl119-75-sec6219",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf",
+      "sha256": "9b88b6b6c18916adb4efea89642e96d00a0071109b47c2213d9154f87873267d",
+      "issuer": "Congress",
+      "edition": "Consolidated Appropriations Act, 2026, Public Law 119-75",
+      "role": "statute",
+      "pinpoint": "Section 6219, 140 Stat. 655–656, amending §1860D-14(a)(1)(D)(ii) and (a)(4)(A)(ii).",
+      "enacted_on": "2026-02-03",
+      "effective_from": "2028-01-01",
+      "effective_until": null,
+      "reviewed_from": "2028-01-01",
+      "reviewed_until": "2029-01-01",
+      "window_note": "The covered clause applies beginning plan year 2028. This method reviews the first such plan year.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+      }
+    },
+    {
+      "id": "lis-proposed-fr2026-21420",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-20/pdf/2026-21420.pdf",
+      "sha256": "107c702c326710b692e2ddbb2ca4f805321c5f70b751177b397991bc3c847342",
+      "issuer": "CMS",
+      "edition": "91 FR 66408, CMS-4214-P, October 20, 2026",
+      "role": "proposed rule, contextual validation",
+      "pinpoint": "Discussion of §6219 and proposed §423.782(a)(2)(iii).",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2028-01-01",
+      "reviewed_until": "2029-01-01",
+      "window_note": "The 2028 interval is the plan year discussed in the proposal. It has no operative effective date.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-10-20",
+        "evidence": "Official Federal Register publication of the proposed text."
+      },
+      "issued_on": "2026-10-20"
+    },
+    {
+      "id": "lis-olrc119154-1395w114",
+      "url": "https://uscode.house.gov/us/usc/119-154/t42/s1395w-114/",
+      "sha256": "fb0d00c82d6ee819038ece8b1bc1a640a77ab0e5bbdb5eaa11c90f489a75f801",
+      "issuer": "Office of the Law Revision Counsel, U.S. House of Representatives",
+      "edition": "42 USC 1395w-114, through Public Law 119-154",
+      "role": "codified statute",
+      "pinpoint": "Subsections (a)(1)(D)(i)–(iii) and (a)(3)(F), including tier order, geographic restriction and non-generic classes.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2028-01-01",
+      "reviewed_until": "2029-01-01",
+      "window_note": "Verifies the statutory residence and tier prerequisites for the CY2028 clause checked separately against Public Law 119-75.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project retrieved and verified these specific publisher bytes on this date."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact publisher release was publicly retrievable at capture. Its descriptive or enactment date does not establish an earlier byte-level availability date."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-partd-lis-lower-copay-cy2028",
+      "title": "CY2028 statutory Part D cost-sharing ceiling for the qualifying lower full-dual tier",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.LowIncomeDrugChange.ceiling2028",
+      "inputs": [
+        "residence",
+        "established_tier",
+        "drug_class",
+        "preceding_year_class_cap_cents",
+        "september_cpi_multiplier_numerator",
+        "september_cpi_multiplier_denominator",
+        "clause_iii_cap_cents",
+        "record",
+        "facts_effective_from",
+        "facts_effective_through"
+      ],
+      "lean_date_arguments": [
+        "plan_date"
+      ],
+      "lean_access_cutoff_argument": true,
+      "requirements": [
+        {
+          "source": "lis-pl119-75-sec6219",
+          "event": "plan_date"
+        },
+        {
+          "source": "lis-olrc119154-1395w114",
+          "event": "plan_date"
+        }
+      ],
+      "validation_sources": [
+        "lis-proposed-fr2026-21420"
+      ],
+      "scope": "Covered generic and verified nongeneric classes in the ordinary community full-benefit dual tier at or below 100% FPL. Computes the statutory ceiling. Conditional nongeneric amounts use dated prior-year amounts, a verified nonnegative CPI increase and clause (iii) ceiling. A material exact rounding tie and biological products need further evidence."
+    }
+  ]
+}

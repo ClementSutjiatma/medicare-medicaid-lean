@@ -1,0 +1,191 @@
+{
+  "sources": [
+    {
+      "id": "tricare-199-8-cfr2025",
+      "edition": "2025 annual CFR, revised 2025-07-01",
+      "issuer": "Department of Defense",
+      "role": "federal regulation",
+      "pinpoint": "32 CFR 199.8(d)(1)(i)–(iii)(A), (vi); pp. 213–215",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol2/pdf/CFR-2025-title32-vol2-sec199-8.pdf",
+      "sha256": "4a4bf01e3d8a8b8f1f3651b48acfc8d2b72e2103d10400f962309db5b519da4a",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The GovInfo annual edition establishes the compiled text on 2025-07-01. The eCFR section history shows no subsequent change through the title currency date of 2026-12-07. The first and last dates of this review window return byte-identical section XML. The window ends after the last checked service date. These bounds do not date original enactment or repeal.",
+      "window_evidence": {
+        "first_xml": "https://www.ecfr.gov/api/versioner/v1/full/2025-07-01/title-32.xml?part=199&section=199.8",
+        "last_xml": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-32.xml?part=199&section=199.8",
+        "uncompressed_xml_sha256": "e774d281524a0912b721514d612714efa676c7e5dfbe25480cddb17b1645acc5",
+        "section_history": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=199&section=199.8",
+        "title_currency": "https://www.ecfr.gov/api/versioner/v1/titles.json"
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact edition PDF was publicly retrievable from the linked GovInfo endpoint during this review. Earlier public access is unestablished here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This project review retrieved the listed GovInfo PDF, checked the cited text and computed the recorded SHA-256. Earlier access by this reviewer is unknown."
+      },
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2026-12-08"
+    },
+    {
+      "id": "va-17-4035-cfr2025",
+      "edition": "2025 annual CFR, revised 2025-07-01",
+      "issuer": "Department of Veterans Affairs",
+      "role": "federal regulation",
+      "pinpoint": "38 CFR 17.4035, introductory text and paragraphs (a)–(e)",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol1/pdf/CFR-2025-title38-vol1-sec17-4035.pdf",
+      "sha256": "96fd2037f069877027c44214685745949308b956e557d5cb0e8fd1187bb098c4",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The GovInfo annual edition establishes the compiled text on 2025-07-01. The eCFR section history shows no subsequent change through the title currency date of 2026-12-07. The first and last dates of this review window return byte-identical section XML. The window ends after the last checked service date. These bounds do not date original enactment or repeal.",
+      "window_evidence": {
+        "first_xml": "https://www.ecfr.gov/api/versioner/v1/full/2025-07-01/title-38.xml?part=17&section=17.4035",
+        "last_xml": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-38.xml?part=17&section=17.4035",
+        "uncompressed_xml_sha256": "ee4b852426a9b9db7047babfc8eccb2d9b6267b100144c82bf161aa67dbf9f88",
+        "section_history": "https://www.ecfr.gov/api/versioner/v1/versions/title-38.json?part=17&section=17.4035",
+        "title_currency": "https://www.ecfr.gov/api/versioner/v1/titles.json"
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact edition PDF was publicly retrievable from the linked GovInfo endpoint during this review. Earlier public access is unestablished here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This project review retrieved the listed GovInfo PDF, checked the cited text and computed the recorded SHA-256. Earlier access by this reviewer is unknown."
+      },
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2026-12-08"
+    },
+    {
+      "id": "ihs-136-201-cfr2025",
+      "edition": "2025 annual CFR, revised 2025-10-01",
+      "issuer": "Indian Health Service, HHS",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 136.201(a)–(c), p. 887",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol1/pdf/CFR-2025-title42-vol1-sec136-201.pdf",
+      "sha256": "3cf57107881f2c5a6f281e8eb9fcd1d668de03b64733dc4a5ce38017fd391c30",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The GovInfo annual edition establishes the compiled text on 2025-10-01. The eCFR section history shows no subsequent change through the title currency date of 2026-12-07. The first and last dates of this review window return byte-identical section XML. The window ends after the last checked service date. These bounds do not date original enactment or repeal.",
+      "window_evidence": {
+        "first_xml": "https://www.ecfr.gov/api/versioner/v1/full/2025-10-01/title-42.xml?part=136&section=136.201",
+        "last_xml": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=136&section=136.201",
+        "uncompressed_xml_sha256": "685dc6b6584ca2fc96afc22fff9a46c4f49186bee017500c65e2b57daea3cfb8",
+        "section_history": "https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=136&section=136.201",
+        "title_currency": "https://www.ecfr.gov/api/versioner/v1/titles.json"
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact edition PDF was publicly retrievable from the linked GovInfo endpoint during this review. Earlier public access is unestablished here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This project review retrieved the listed GovInfo PDF, checked the cited text and computed the recorded SHA-256. Earlier access by this reviewer is unknown."
+      },
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-12-08"
+    },
+    {
+      "id": "ihs-136-203-cfr2025",
+      "edition": "2025 annual CFR, revised 2025-10-01",
+      "issuer": "Indian Health Service, HHS",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 136.203(a), (b)(1), (b)(5), (c), pp. 888–889",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol1/pdf/CFR-2025-title42-vol1-sec136-203.pdf",
+      "sha256": "214af2bf0477e09d004d7c5e73dbb5754c95b82ba913345b72d3a8fb9cf0ad92",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The GovInfo annual edition establishes the compiled text on 2025-10-01. The eCFR section history shows no subsequent change through the title currency date of 2026-12-07. The first and last dates of this review window return byte-identical section XML. The window ends after the last checked service date. These bounds do not date original enactment or repeal.",
+      "window_evidence": {
+        "first_xml": "https://www.ecfr.gov/api/versioner/v1/full/2025-10-01/title-42.xml?part=136&section=136.203",
+        "last_xml": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=136&section=136.203",
+        "uncompressed_xml_sha256": "56790b74dbcbda0a752b3a5d64af111b5c23ab4634eef3f03d4d88c32fddbe63",
+        "section_history": "https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=136&section=136.203",
+        "title_currency": "https://www.ecfr.gov/api/versioner/v1/titles.json"
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact edition PDF was publicly retrievable from the linked GovInfo endpoint during this review. Earlier public access is unestablished here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This project review retrieved the listed GovInfo PDF, checked the cited text and computed the recorded SHA-256. Earlier access by this reviewer is unknown."
+      },
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-12-08"
+    }
+  ],
+  "methods": [
+    {
+      "id": "tricare-medicare-secondary",
+      "families": [
+        "TRICARE"
+      ],
+      "title": "TRICARE benefit after Medicare and other payer credits",
+      "lean": "Rules.FederalCare.tricareSecondary",
+      "requirements": [
+        {
+          "source": "tricare-199-8-cfr2025",
+          "event": "service"
+        }
+      ],
+      "scope": "Otherwise eligible retiree with an ordinary jointly covered purchased medical service. Coordinates the benefit in cents after primary adjudication, subject to the sole-payer limit. Excludes direct care, active-duty dependents, retroactive determinations, MA-PD, and pharmacy.",
+      "inputs": [
+        "gross_liability",
+        "medicare",
+        "other_payers",
+        "tricare_alone"
+      ]
+    },
+    {
+      "id": "va-community-rate",
+      "families": [
+        "VA"
+      ],
+      "title": "VA community contract rate and Alaska schedule fallback",
+      "lean": "Rules.FederalCare.vaCommunityRate",
+      "requirements": [
+        {
+          "source": "va-17-4035-cfr2025",
+          "event": "service"
+        }
+      ],
+      "scope": "Authorized community service unit under a procurement contract or Veterans Care Agreement. Selects the Alaska rate, or evaluates the ordinary contractual rate against a service-period Medicare ceiling after all-payer adjustments and exceptions are resolved.",
+      "inputs": [
+        "service_type",
+        "contract_rate",
+        "medicare_rate",
+        "alaska_rate"
+      ]
+    },
+    {
+      "id": "ihs-purchased-outpatient",
+      "families": [
+        "IHS/Tribal"
+      ],
+      "title": "Authorized Indian health outpatient purchase and Medicaid final payment",
+      "lean": "Rules.FederalCare.indianPurchasedPayment",
+      "requirements": [
+        {
+          "source": "ihs-136-201-cfr2025",
+          "event": "service"
+        },
+        {
+          "source": "ihs-136-203-cfr2025",
+          "event": "service"
+        }
+      ],
+      "scope": "Eligible IHS, covered urban, or participating tribal purchase outside subpart D. Covers no alternate payer and same-item Medicaid payment. Other payer coordination, authorization and priority decisions, and cash rounding require additional inputs or rules.",
+      "inputs": [
+        "resources",
+        "charges",
+        "negotiated",
+        "medicare",
+        "repriced",
+        "mfc"
+      ]
+    }
+  ]
+}

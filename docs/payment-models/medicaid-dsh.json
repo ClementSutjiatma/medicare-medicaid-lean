@@ -1,0 +1,760 @@
+{
+  "sources": [
+    {
+      "id": "medicaid-dsh-pl116-260-203",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ260/pdf/PLAW-116publ260.pdf",
+      "sha256": "32285d91badb98bb2df445ab0e56a3b4ce60225350f694fc03a0e1678cfef1f5",
+      "issuer": "Congress / GovInfo",
+      "edition": "Public Law 116-260, Division CC, Title II, §203",
+      "role": "federal_statute",
+      "pinpoint": "Enacted December 27, 2020. Section 203(a) changes the primary-payer rule and adds the higher-of exception. Section 203(b) gives October 1, 2021 as the effective date.",
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2026-02-03",
+      "effective_from": "2021-10-01",
+      "effective_until": "2026-02-03",
+      "window_note": "This interval covers the former national exception provision of §1923(g). Public Law 119-75 §6106 replaces it for state plan rate years beginning on or after February 3, 2026. A separate optional prior-year distribution can require further review.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      },
+      "enacted_on": "2020-12-27"
+    },
+    {
+      "id": "medicaid-dsh-usc-1923-2024",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396r-4.htm",
+      "sha256": "1dedac43bfd06a9ea1c8adef87125b7e6a00fccdfe5f75d0f5ed51a4f852d650",
+      "issuer": "Congress / GovInfo",
+      "edition": "2024 U.S. Code, 42 USC §1396r-4(g) and (j)",
+      "role": "federal_statute",
+      "pinpoint": "Hospital-specific limit, financing conditions, hospital exception and annual audit/report duties. Includes subsection (g)(1)(A) special treatment of certain indigent-care state or local government payments to a hospital and subsection (g)(2) federal higher-of calculation.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-2017-final",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2017-04-03/pdf/2017-06538.pdf",
+      "sha256": "af03cf35dc5a52af6b76789fe49d4a7d8ff465b3af5c8e72cc65d636db04ddb8",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "82 FR 16114, April 3, 2017",
+      "role": "federal_final_rule",
+      "pinpoint": "Treatment of third-party payments in Medicaid shortfall and hospital-specific DSH limits, effective June 2, 2017. The 2024 final rule discusses court decisions and the temporal reach of this version. This method starts with full rate years beginning October 2017.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2022-10-01",
+      "effective_from": "2017-06-02",
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      },
+      "published_on": "2017-04-03"
+    },
+    {
+      "id": "medicaid-dsh-2024-final",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-02-23/pdf/2024-03542.pdf",
+      "sha256": "2eeffc9a1245cc7c5d1e1afb520ba938a0949db916c6a50c064676f00655dfa4",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "89 FR 13916, Medicaid DSH third-party payer final rule",
+      "role": "federal_final_rule",
+      "pinpoint": "DATES and applicability statement, preamble, and amendatory text. The final rule was effective April 23, 2024. Only specified §§447.295, 447.299(c), and 455.304(d) provisions apply from October 1, 2021. Section 433.316(f) and §447.299(g) use the later effective date.",
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      },
+      "published_on": "2024-02-23",
+      "regulation_effective_on": "2024-04-23",
+      "reported_history": {
+        "specified_provisions_apply_from": "2021-10-01",
+        "ordinary_discovery_and_redistribution_rule_from": "2024-04-23"
+      }
+    },
+    {
+      "id": "medicaid-dsh-smd21006",
+      "url": "https://www.medicaid.gov/federal-policy-guidance/downloads/smd21006.pdf",
+      "sha256": "bc3545c1d4ecdf063a3dd5b68f4d0a91c2d19d95fe69f3854ebc628210eac099",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "State Medicaid Director letter 21-006, December 10, 2021",
+      "role": "federal_guidance",
+      "pinpoint": "CAA 2021 Medicaid DSH limits and new supplemental payment reporting, with different reporting obligations.",
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      },
+      "issued_on": "2021-12-10"
+    },
+    {
+      "id": "medicaid-dsh-national-technical-spec",
+      "url": "https://www.medicaid.gov/medicaid/downloads/dsh-tech-specf.pdf",
+      "sha256": "917baf2a31b6c3a9ec885e4976f36035cd536319ac27522b5fada9516c6467d3",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Medicaid DSH Third-Party Payer 97th Percentile Exception List, September 2024 technical specification",
+      "role": "federal_technical_specification",
+      "pinpoint": "Pages 1–8. Nationwide universe and separate 97th percentile of SSI days and percent of all inpatient days. Page 1 dates the initial FY2022–24 publications to April 5, 2024. A July rate-year state starts the changed method July 1, 2022.",
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      },
+      "reported_history": {
+        "first_three_national_lists_published": "2024-04-05",
+        "retrospective_hcris_extract": "2023-09-12",
+        "retrospective_medpar_extract": "2023-10-04"
+      }
+    },
+    {
+      "id": "medicaid-dsh-cms-program-index",
+      "url": "https://www.medicaid.gov/medicaid/financial-management/medicaid-disproportionate-share-hospital-dsh-payments",
+      "sha256": "a578c1217a695f6041c45644d6769e21e713f677250675767f2ac55142329238",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Medicaid DSH program, national exception-list and audit collections",
+      "role": "federal_program_index",
+      "pinpoint": "Links federal program instructions, hospital-specific limit resources, exception-list technical documentation and public annual audits.",
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-cfr-447295",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec447-295.pdf",
+      "sha256": "2e1c9183b534c915f73a7ccf2686b5fe963ff3984de886e726863cc0685e160a",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "edition": "42 CFR §447.295, 2025 annual edition",
+      "role": "federal_regulation",
+      "pinpoint": "Paragraphs (b)–(d). Service-specific uninsured status, nationally determined exception eligibility, comparison of applicable prospective and legacy hospital limits.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-cfr-447299",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec447-299.pdf",
+      "sha256": "74c3dd3132a8d9f7abab68b23e5f7b235b8f6e30876fdf5e3b630e84d31a0fde",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "edition": "42 CFR §447.299, 2025 annual edition",
+      "role": "federal_regulation",
+      "pinpoint": "Paragraphs (c), (f) and (g). Required payment/cost and uninsured sections, contemporaneous report, federal refund or approved redistribution and original-allotment/year CMS-64 adjustments.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-cfr-455304",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec455-304.pdf",
+      "sha256": "ba03abf38cdd9a34e6e8342aed67a683c0dd9c2c077ae07d27eb1a6c2cacca42",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "edition": "42 CFR §455.304, 2025 annual edition",
+      "role": "federal_regulation",
+      "pinpoint": "Paragraphs (a)–(d). Audit completion, 90-day CMS reporting, required source records and six verification categories. Post-audit claim adjustments are submitted in the quarter the claim was paid.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-cfr-433316",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec433-316.pdf",
+      "sha256": "b794624d7cd95386befc7d2edd101ddaa229eba9f3e97ec7949b4b8289549f72",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "edition": "42 CFR §433.316, 2025 annual edition",
+      "role": "federal_regulation",
+      "pinpoint": "Paragraphs (a), (c) and (f). Ordinary one-year recovery clock and earliest of state CMS audit submission or three specific documented state/provider recovery events. Federal review and fraud have separate rules.",
+      "reviewed_from": "2024-04-23",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-tx-exception-fy2022",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/hospital-svcs/2022/2022-ffy-dsh-97th-percentile-list.pdf",
+      "sha256": "64be4b1126e9e6ce8fd317c59da6af81ce247f104d1ab8154c633123fa86fd13",
+      "issuer": "Texas Health and Human Services Commission / CMS",
+      "edition": "Texas hospital rows, FY2022 national 97th percentile exception list",
+      "role": "state_hosted_federal_exception_list",
+      "pinpoint": "All 587 six-digit CCN rows, including explicit nonqualifiers. 45 qualify by at least one of 7041 Part A–SSI days or 11.85% of all inpatient days. This release selects by the starting date of the state plan rate year.",
+      "reviewed_from": "2021-10-01",
+      "reviewed_until": "2022-10-01",
+      "effective_from": "2021-10-01",
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      },
+      "reported_history": {
+        "national_first_publication": "2024-04-05",
+        "texas_host_first_publication": null
+      }
+    },
+    {
+      "id": "medicaid-dsh-tx-exception-fy2023",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/hospital-svcs/2023/2023-dsh-97th-percentile-listing.pdf",
+      "sha256": "51bffe1991558575835c45aa880f239768368d7f561d92eed2445cacb254986c",
+      "issuer": "Texas Health and Human Services Commission / CMS",
+      "edition": "Texas hospital rows, FY2023 national 97th percentile exception list",
+      "role": "state_hosted_federal_exception_list",
+      "pinpoint": "All 582 six-digit CCN rows, including explicit nonqualifiers. 35 qualify by at least one of 6806 Part A–SSI days or 10.89% of all inpatient days. This release selects by the starting date of the state plan rate year.",
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2023-10-01",
+      "effective_from": "2022-10-01",
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      },
+      "reported_history": {
+        "national_first_publication": "2024-04-05",
+        "texas_host_first_publication": null
+      }
+    },
+    {
+      "id": "medicaid-dsh-tx-2022-reissued-audit",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/hospital-svcs/2022/2022-dsh-audit-report.pdf",
+      "sha256": "ab5ade53ce8a4835696a882cb10ffb38e966ed938762f10802ae9b520000a6f9",
+      "issuer": "Texas Health and Human Services Commission / Myers and Stauffer LC",
+      "edition": "Texas independent DSH examination, FFY 2022, reissued December 5, 2025",
+      "role": "retrospective_independent_audit",
+      "pinpoint": "Independent Accountant’s Report and Schedule of DSH Verifications, Verification 2. Original November 14 report was superseded on December 5 after a disclosure concluded without program impact. Signed rows publish whole dollars and indicate compliance.",
+      "reviewed_from": "2022-09-30",
+      "reviewed_until": "2022-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      },
+      "issued_on": "2025-12-05",
+      "reported_history": {
+        "original_report_issued": "2025-11-14",
+        "reissue_signed": "2025-12-05",
+        "audited_rate_year_start": "2021-10-01",
+        "audited_rate_year_end": "2022-09-30",
+        "state_submitted_to_cms": null
+      }
+    },
+    {
+      "id": "medicaid-dsh-tx-2022-provider-workbook",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/hospital-svcs/2022/2022-dsh-provider-data-summary.xlsx",
+      "sha256": "7415e5d821a1bfd15415763e2e82f71337c16d54d9635cf6184ad22fa2a017da",
+      "issuer": "Texas Health and Human Services Commission",
+      "edition": "Texas FFY 2022 DSH provider data summary, public spreadsheet",
+      "role": "state_audit_companion_workbook",
+      "pinpoint": "162 CCNs. Excel columns X, AB, AC, AD and I/J/T, with endnote. Medicaid and uninsured subtotals, signed combined UCC, DSH paid and dual FFS amounts are extracted from cached numeric cells, rounded once to cents. Signed audit whole-dollar figures are kept separately.",
+      "reviewed_from": "2022-09-30",
+      "reviewed_until": "2022-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-tx-audit-index",
+      "url": "https://pfd.hhs.texas.gov/hospitals-clinic/hospital-services/disproportionate-share-hospitals-dsh-audit",
+      "sha256": "12b18c89ab79bd65d7661df443cf5ae28d3da1ea56c05e41edc5a923bc211ae8",
+      "issuer": "Texas Health and Human Services Commission",
+      "edition": "Texas hospital DSH examination source collection",
+      "role": "state_audit_index",
+      "pinpoint": "Identifies the FY2022 certified examination, companion provider results, surveys and annual exception documentation. FY2023 has a separate exception-list file.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-tx-2022-project-schedule",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/hospital-svcs/2022/2022-ffy-dsh-exam-uc-dy11-recon-timeline.pdf",
+      "sha256": "eba49071ee27637c0078485bce54577f72ee7c12d983fed4e074277c227a8ba1",
+      "issuer": "Texas Health and Human Services Commission",
+      "edition": "Texas 2025 contracted examination schedule, DSH 2022",
+      "role": "state_audit_schedule",
+      "pinpoint": "Provider survey requested March 4 and due April 4, 2025. Draft due to HHSC September 15, and final to HHSC November 14. These are planned state milestones.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      }
+    },
+    {
+      "id": "medicaid-dsh-tx-2022-march-notice",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/hospital-svcs/2022/2022-ffy-dsh-notif-letter.pdf",
+      "sha256": "6da85f9fd738145964e8b4e79bc1ee35882327c6c77f02456f7f7a19357e7c0d",
+      "issuer": "Texas Health and Human Services Commission",
+      "edition": "Texas DSH FY2022 examination survey notice, March 4, 2025",
+      "role": "state_audit_notice",
+      "pinpoint": "Page 1 states that the DSH year follows the federal FY and gives December 31, 2025 for CMS submission. This is an announced schedule. The document does not establish actual audit completion or filing.",
+      "reviewed_from": "2017-10-01",
+      "reviewed_until": "2026-12-10",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The interval bounds this implementation. Calendar enactment, regulatory effective date, retroactive application to rate years and documented observations are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact edition in the issuing agency’s public archive by this date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The project obtained and identified these original bytes by this date."
+      },
+      "issued_on": "2025-03-04"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-dsh-pre-caa-limit",
+      "title": "Medicaid DSH hospital-specific limit for pre-transition rate years",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.MedicaidDSH.assess",
+      "requirements": [
+        {
+          "source": "medicaid-dsh-2017-final",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447295",
+          "event": "rate_year_end"
+        }
+      ],
+      "inputs": [
+        "ccn",
+        "exception_status",
+        "exception_source",
+        "ledger_source",
+        "reconciled",
+        "primary_cost_cents",
+        "primary_revenue_cents",
+        "secondary_cost_cents",
+        "secondary_medicaid_revenue_cents",
+        "secondary_other_revenue_cents",
+        "uninsured_cost_cents",
+        "uninsured_receipts_cents",
+        "section1011_cents",
+        "dsh_paid_cents"
+      ],
+      "lean_date_arguments": [
+        "rate_year_start",
+        "rate_year_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Requires a complete, reconciled, hospital-specific ledger of Medicaid inpatient/outpatient hospital services and uninsured hospital services, net of applicable regular, managed-care, supplemental, out-of-state and third-party revenues. Include Medicaid-eligible secondary populations once only, including Medicare/other coverage and attributable patient receipts. Exclude DSH from operating revenue and verify applicable statutory treatment of indigent-care payments and other offsets. Amounts are nonnegative cents; signed shortfalls are pooled. Eligibility, award, allotment, FFP, amounts collected and redistribution remain separate. Normal statutory cap only; special/waiver hospitals and contested classification require further review.",
+      "validation_sources": [
+        "medicaid-dsh-2024-final"
+      ]
+    },
+    {
+      "id": "medicaid-dsh-post-caa-limit",
+      "title": "Medicaid DSH primary-payer limit and annual higher-of exception",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.MedicaidDSH.assess",
+      "requirements": [
+        {
+          "source": "medicaid-dsh-pl116-260-203",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-2024-final",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447295",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447299",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-national-technical-spec",
+          "event": "rate_year_start"
+        }
+      ],
+      "inputs": [
+        "ccn",
+        "exception_status",
+        "exception_source",
+        "ledger_source",
+        "reconciled",
+        "primary_cost_cents",
+        "primary_revenue_cents",
+        "secondary_cost_cents",
+        "secondary_medicaid_revenue_cents",
+        "secondary_other_revenue_cents",
+        "uninsured_cost_cents",
+        "uninsured_receipts_cents",
+        "section1011_cents",
+        "dsh_paid_cents"
+      ],
+      "lean_date_arguments": [
+        "rate_year_start",
+        "rate_year_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Requires a complete, reconciled, hospital-specific ledger of Medicaid inpatient/outpatient hospital services and uninsured hospital services, net of applicable regular, managed-care, supplemental, out-of-state and third-party revenues. Include Medicaid-eligible secondary populations once only, including Medicare/other coverage and attributable patient receipts. Exclude DSH from operating revenue and verify applicable statutory treatment of indigent-care payments and other offsets. Amounts are nonnegative cents; signed shortfalls are pooled. Eligibility, award, allotment, FFP, amounts collected and redistribution remain separate. Normal statutory cap only; special/waiver hospitals and contested classification require further review. Externally verified annual status and record must identify the same hospital CCN and the nationally determined list applicable to the state rate year. Computes the baseline for the original rate year. For a later optional increase using unspent allotment under Public Law 119-75 §6106(b)(2), assess the state election and hospital separately.",
+      "validation_sources": [
+        "medicaid-dsh-usc-1923-2024",
+        "medicaid-dsh-smd21006",
+        "medicaid-dsh-cms-program-index"
+      ]
+    },
+    {
+      "id": "tx-medicaid-dsh-fy2022-limit",
+      "title": "Texas Medicaid DSH hospital limit using the FY2022 national exception roster",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.MedicaidDSH.assess",
+      "requirements": [
+        {
+          "source": "medicaid-dsh-pl116-260-203",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-2024-final",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447295",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447299",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-tx-exception-fy2022",
+          "event": "rate_year_start"
+        }
+      ],
+      "inputs": [
+        "ccn",
+        "exception_status",
+        "exception_source",
+        "ledger_source",
+        "reconciled",
+        "primary_cost_cents",
+        "primary_revenue_cents",
+        "secondary_cost_cents",
+        "secondary_medicaid_revenue_cents",
+        "secondary_other_revenue_cents",
+        "uninsured_cost_cents",
+        "uninsured_receipts_cents",
+        "section1011_cents",
+        "dsh_paid_cents"
+      ],
+      "lean_date_arguments": [
+        "rate_year_start",
+        "rate_year_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Requires a complete, reconciled, hospital-specific ledger of Medicaid inpatient/outpatient hospital services and uninsured hospital services, net of applicable regular, managed-care, supplemental, out-of-state and third-party revenues. Include Medicaid-eligible secondary populations once only, including Medicare/other coverage and attributable patient receipts. Exclude DSH from operating revenue and verify applicable statutory treatment of indigent-care payments and other offsets. Amounts are nonnegative cents; signed shortfalls are pooled. Eligibility, award, allotment, FFP, amounts collected and redistribution remain separate. Normal statutory cap only; special/waiver hospitals and contested classification require further review. Full Texas release by CCN and exact state fiscal period. A CCN absent from the release stays unresolved. Published-ledger examples use the state workbook’s selected components; unreported secondary components in an ordinary hospital workbook do not estimate its alternative legacy counterfactual.",
+      "validation_sources": [
+        "medicaid-dsh-national-technical-spec",
+        "medicaid-dsh-usc-1923-2024",
+        "medicaid-dsh-cms-program-index",
+        "medicaid-dsh-tx-audit-index",
+        "medicaid-dsh-tx-2022-provider-workbook",
+        "medicaid-dsh-tx-2022-reissued-audit"
+      ]
+    },
+    {
+      "id": "tx-medicaid-dsh-fy2023-limit",
+      "title": "Texas Medicaid DSH hospital limit using the FY2023 national exception roster",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.MedicaidDSH.assess",
+      "requirements": [
+        {
+          "source": "medicaid-dsh-pl116-260-203",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-2024-final",
+          "event": "rate_year_start"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447295",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447299",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-tx-exception-fy2023",
+          "event": "rate_year_start"
+        }
+      ],
+      "inputs": [
+        "ccn",
+        "exception_status",
+        "exception_source",
+        "ledger_source",
+        "reconciled",
+        "primary_cost_cents",
+        "primary_revenue_cents",
+        "secondary_cost_cents",
+        "secondary_medicaid_revenue_cents",
+        "secondary_other_revenue_cents",
+        "uninsured_cost_cents",
+        "uninsured_receipts_cents",
+        "section1011_cents",
+        "dsh_paid_cents"
+      ],
+      "lean_date_arguments": [
+        "rate_year_start",
+        "rate_year_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Requires a complete, reconciled, hospital-specific ledger of Medicaid inpatient/outpatient hospital services and uninsured hospital services, net of applicable regular, managed-care, supplemental, out-of-state and third-party revenues. Include Medicaid-eligible secondary populations once only, including Medicare/other coverage and attributable patient receipts. Exclude DSH from operating revenue and verify applicable statutory treatment of indigent-care payments and other offsets. Amounts are nonnegative cents; signed shortfalls are pooled. Eligibility, award, allotment, FFP, amounts collected and redistribution remain separate. Normal statutory cap only; special/waiver hospitals and contested classification require further review. Full Texas release by CCN and exact state fiscal period. A CCN absent from the release stays unresolved. Published-ledger examples use the state workbook’s selected components; unreported secondary components in an ordinary hospital workbook do not estimate its alternative legacy counterfactual. Computes the baseline for the original rate year. For a later optional increase using unspent allotment under Public Law 119-75 §6106(b)(2), assess the state election and hospital separately.",
+      "validation_sources": [
+        "medicaid-dsh-national-technical-spec",
+        "medicaid-dsh-usc-1923-2024",
+        "medicaid-dsh-cms-program-index",
+        "medicaid-dsh-tx-audit-index"
+      ]
+    },
+    {
+      "id": "tx-medicaid-dsh-fy2022-published-audit",
+      "title": "Texas FY2022 Medicaid DSH signed hospital audit and companion amounts",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.MedicaidDSH.comparePublished",
+      "requirements": [
+        {
+          "source": "medicaid-dsh-tx-2022-reissued-audit",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-tx-2022-provider-workbook",
+          "event": "rate_year_end"
+        }
+      ],
+      "inputs": [
+        "ccn"
+      ],
+      "lean_date_arguments": [
+        "rate_year_end"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "162 published provider-level audit records, matched by exact normalized name to workbook CCN. The independent report’s published signed variance and calculation from rounded displayed fields are separate. The state workbook’s assessed amounts are reported to cents. No downstream recovery, claim or discovery date is asserted.",
+      "validation_sources": [
+        "medicaid-dsh-tx-audit-index",
+        "medicaid-dsh-tx-exception-fy2022",
+        "medicaid-dsh-tx-2022-march-notice",
+        "medicaid-dsh-tx-2022-project-schedule"
+      ]
+    },
+    {
+      "id": "medicaid-dsh-audit-clocks",
+      "title": "Medicaid DSH independent-audit due dates and documented discovery",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.MedicaidDSH.clocks",
+      "requirements": [
+        {
+          "source": "medicaid-dsh-cfr-455304",
+          "event": "rate_year_end"
+        },
+        {
+          "source": "medicaid-dsh-cfr-433316",
+          "event": "observation"
+        },
+        {
+          "source": "medicaid-dsh-2024-final",
+          "event": "observation"
+        },
+        {
+          "source": "medicaid-dsh-cfr-447299",
+          "event": "observation"
+        }
+      ],
+      "inputs": [
+        "source",
+        "ordinary",
+        "audit_completed",
+        "audit_submitted_to_cms",
+        "specified_state_written_notice",
+        "initial_provider_written_ack",
+        "formal_state_recoupment_without_notice",
+        "all_triggers_reviewed",
+        "approved_plan_redistribution"
+      ],
+      "lean_date_arguments": [
+        "rate_year_end",
+        "observation"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Ordinary, nonfraud, independently audited September-ending full federal fiscal period. Qualifying notices/actions identify the specific overpaid dollar amount. Federal review, bankruptcy, appeals, fraud and special extensions outside scope. Absence of discovery cannot establish timeliness. For Feb 29 discovery, anniversary is unresolved if the target date is invalid. One-year result is a recovery-period reference; actual federal-share refund and Form CMS-64 posting require further records.",
+      "validation_sources": [
+        "medicaid-dsh-tx-2022-project-schedule",
+        "medicaid-dsh-tx-2022-march-notice",
+        "medicaid-dsh-tx-2022-reissued-audit"
+      ]
+    },
+    {
+      "id": "medicaid-dsh-uninsured-hospital-service",
+      "title": "Service-specific uninsured status for Medicaid DSH hospital costs",
+      "families": [
+        "Medicaid"
+      ],
+      "lean": "Rules.MedicaidDSH.uninsured",
+      "requirements": [
+        {
+          "source": "medicaid-dsh-cfr-447295",
+          "event": "service"
+        }
+      ],
+      "inputs": [
+        "classification",
+        "all_liability_and_service_verified",
+        "source"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "A single, entire inpatient or outpatient hospital service with exhaustive service-specific third-party liability and actual coverage determination. Affirmative classes require no other coverage, liable payer, Medicaid duplication or secure custody. IHS or tribal direct or authorized contract services, administrative denials, covered copayments and incarceration are distinguished.",
+      "validation_sources": [
+        "medicaid-dsh-2024-final",
+        "medicaid-dsh-usc-1923-2024"
+      ]
+    }
+  ],
+  "derived_tables_sha256": "4edfef136da6e5581d07d39ce1f1dee7ac62fe70e20df4ebc4a828765938c326"
+}

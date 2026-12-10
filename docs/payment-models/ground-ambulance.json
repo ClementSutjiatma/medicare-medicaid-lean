@@ -1,0 +1,687 @@
+{
+  "sources": [
+    {
+      "id": "ambulance-ssa1834l",
+      "edition": "SSA §1834(l), 2024 US Code",
+      "issuer": "Congress / GovInfo",
+      "role": "statutes",
+      "pinpoint": "§1834(l)(3), (12), (13), (15) and (17), as later amended for temporary add-ons.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395m.pdf",
+      "sha256": "c938787ce4cec72a7a847a4a3a19d1c36ccee35f24b620cde1ed65790080fafc",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ambulance-pl118-158",
+      "edition": "Public Law 118-158 §3203",
+      "issuer": "Congress / GovInfo",
+      "role": "statutes",
+      "pinpoint": "Enacted December 21, 2024. Extends the add-ons to services before April 1, 2025.",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ158/pdf/PLAW-118publ158.pdf",
+      "sha256": "877a8a57794a5501bbe25361241b00ecb63d838a0edeb91be9f8c5666af0b7f3",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-04-01",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2024-12-21",
+        "evidence": "The dated official enactment or CMS publication identifies public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2024-12-21"
+    },
+    {
+      "id": "ambulance-pl119-4",
+      "edition": "Public Law 119-4 §2203",
+      "issuer": "Congress / GovInfo",
+      "role": "statutes",
+      "pinpoint": "Enacted March 15, 2025. Replaces the end boundary with October 1, 2025.",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ4/pdf/PLAW-119publ4.pdf",
+      "sha256": "441462a094dff550bab6185cf8ff4024550540bcb490b3715b265a9d182c94e4",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": "2025-04-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-03-15",
+        "evidence": "The dated official enactment or CMS publication identifies public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2025-03-15"
+    },
+    {
+      "id": "ambulance-pl119-37",
+      "edition": "Public Law 119-37 §6206",
+      "issuer": "Congress / GovInfo",
+      "role": "statutes",
+      "pinpoint": "Enacted November 12, 2025. Changes the October 1 cutoff to before January 31, 2026, restoring the temporary add-ons for the October service dates.",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ37/pdf/PLAW-119publ37.pdf",
+      "sha256": "e927893fc34a6fb410d8f674fbd68bacb7f74c00c181f5d5b5947950bc41ec4a",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-10-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-11-12",
+        "evidence": "The dated official enactment or CMS publication identifies public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2025-11-12"
+    },
+    {
+      "id": "ambulance-cfr414610",
+      "edition": "42 CFR §414.610, October 2025 annual edition",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "role": "regulations",
+      "pinpoint": "Ground payment formula, mandatory assignment, mileage, rural and multiple-patient adjustments, ESRD and reporting reductions. Subsequent enactments determine temporary add-on duration.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec414-610.pdf",
+      "sha256": "b98be5f5c017fe230c88958b6be8a696e76b22d9e169f18b8f55cee054f0f341",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ambulance-cfr41040",
+      "edition": "42 CFR §410.40, October 2025 annual edition",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "role": "regulations",
+      "pinpoint": "Covered ambulance service, equipment, vehicle, medical necessity, prior authorization and destinations.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol2/pdf/CFR-2025-title42-vol2-sec410-40.pdf",
+      "sha256": "f47f8ede037c650b7c5654127836075f975e2577c294f23a1ea9026feee7ff29",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ambulance-benefit-ch10",
+      "edition": "Medicare Benefit Policy Manual, chapter 10",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "§§10.2–10.3.10 transport, acceptable destinations, medical necessity and allocation among beneficiaries transported to the same destination.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/bp102c10.pdf",
+      "sha256": "60e7b343053dc5a976535c621afba3c60cc4a82e0b08d614161a3b5c6c939ab1",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ambulance-claims-ch15",
+      "edition": "Medicare Claims Processing Manual, chapter 15",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "§§10, 20.1–20.2, 20.6, 30–30.2.1. Loaded departure/pickup, ZIP5, billed mileage and special adjustments.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c15.pdf",
+      "sha256": "a83623859c3ed1dc43657f1c60ed85e9ce7ad62356398d2f67c741da44b7672d",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ambulance-cr13837",
+      "edition": "CMS R12896CP, CY2025 ambulance inflation factor",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "CY2025 AIF 2.4%, effective January 1, 2025. The annual public fee table incorporates the update.",
+      "url": "https://www.cms.gov/files/document/r12896cp.pdf",
+      "sha256": "cd3f8d86fe021a516c9d4cd8576688cff56a57a01e39bfe22e1b488086b5e151",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2024-10-17",
+        "evidence": "The dated official enactment or CMS publication identifies public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2024-10-17"
+    },
+    {
+      "id": "ambulance-afs-2025",
+      "edition": "CY2025 national Ambulance Fee Schedule public use file",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "508-compliant-version-AFS2025_PUF_ext.csv. Read the published locality-specific urban, rural and lowest-quartile base plus mileage columns; six ground transport service codes and A0425.",
+      "url": "https://www.cms.gov/files/zip/cy-2025-file.zip",
+      "sha256": "8b464623c478441b115f48a16225448f9eed48a96d9bcbc602b3cadd582e7eb2",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ambulance-afs-documentation",
+      "edition": "CMS ambulance public use file documentation",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "Data elements, published amounts, geographic adjustment, temporary urban/rural and lowest-quartile additions, and MACs as keepers of the official claims files.",
+      "url": "https://www.cms.gov/medicare/payment/fee-schedules/ambulance/ambulance-fee-schedule-public-use-files",
+      "sha256": "795dccd59372e1d337d91474e696e46fb3156eae6eccdc653f8ac7a6b76f09c6",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ambulance-zip5-q1-2025",
+      "edition": "CMS ZIP5 January 2025 release, preserved December 19, 2024",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "ZIP5_JAN2025.txt. Fixed width, field 15, edition 20251. Historical CMS URL now redirects to a later edition.",
+      "url": "https://web.archive.org/web/20241219040851id_/https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-11/15/2024.zip",
+      "sha256": "62ed55c8a9416a550546113d009ac7e8a63f2f4b3edecdb47d0994ce865d2395",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-04-01",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2024-12-19",
+        "evidence": "An archived capture witnessed this exact CMS file by the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "publisher_url": "https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-11/15/2024.zip"
+    },
+    {
+      "id": "ambulance-zip5-q2-2025",
+      "edition": "CMS ZIP5 April 2025 release, preserved March 23, 2025",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "ZIP5_APR2025.txt, edition 20252. Archive contains dated CMS bytes.",
+      "url": "https://web.archive.org/web/20250323092148id_/https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-02/28/2025.zip",
+      "sha256": "9e4cfe72d46e4372ce15811fc25d4403827ce55fb0cac43353b15205cdec4e1a",
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-07-01",
+      "effective_from": "2025-04-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-03-23",
+        "evidence": "An archived capture witnessed this exact CMS file by the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "publisher_url": "https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-02/28/2025.zip"
+    },
+    {
+      "id": "ambulance-zip5-q3-may",
+      "edition": "CMS original July ZIP5 release, preserved June 24",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "ZIP5_JUL2025.txt with 20253 records. Historical comparison only.",
+      "url": "https://web.archive.org/web/20250624210525id_/https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-05/15/2025.zip",
+      "sha256": "3305014e5c96c09c2eeb8eceacd069a7f8cce0021fd05556d9f73ce857e4977d",
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": "2025-07-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-06-24",
+        "evidence": "An archived capture witnessed this exact CMS file by the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "publisher_url": "https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-05/15/2025.zip"
+    },
+    {
+      "id": "ambulance-zip5-q3-june",
+      "edition": "CMS revised June 25 July ZIP5 release, preserved June 27",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "ZIP5_JUL2025_06252025.txt with 20253 records. This release predates the documented July 29 correction.",
+      "url": "https://web.archive.org/web/20250627124131id_/https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-06/25/2025.zip",
+      "sha256": "0b4d10ab928c2c3e93b474f5452a5349aeb7bb25f5eb18d94d2f93f5a110c65b",
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": "2025-07-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-06-27",
+        "evidence": "An archived capture witnessed this exact CMS file by the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2025-06-25",
+      "publisher_url": "https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-06/25/2025.zip"
+    },
+    {
+      "id": "ambulance-zip5-q4-2025",
+      "edition": "CMS ZIP5 October 2025 release, preserved October 24",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "ZIP5_OCT2025.txt, 20254 records. Independent agreement with the CMS end-of-year FY2025 ZIP5 fields checked in regression.",
+      "url": "https://web.archive.org/web/20251024172949id_/https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-08/14/2025.zip",
+      "sha256": "b14c414de73256ac9594d7cb0a58a75214ba04f4fe043468ffda507c3dd75c2e",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-10-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-10-24",
+        "evidence": "An archived capture witnessed this exact CMS file by the recorded date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "publisher_url": "https://www.cms.gov/files/zip/zip-code-carrier-locality-file-revised-08/14/2025.zip"
+    },
+    {
+      "id": "ambulance-zip5-year-end",
+      "edition": "CMS 2025 year-end ZIP5 file",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "ZIP5_DEC2025_FINAL.txt, edition 20254. Row-by-row comparison with preserved October ZIP5 fields. File is a fourth-quarter snapshot.",
+      "url": "https://www.cms.gov/files/zip/2025-end-year-zip-code-file.zip",
+      "sha256": "4569ffa09a3d8815860e689ee1bf35f63370dc423da357d92afa3781bd58fc3a",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": "2025-10-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      }
+    },
+    {
+      "id": "ambulance-cr14037",
+      "edition": "CMS R13194CP, July ZIP file",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "ZIP5 for ambulance, 20253 service quarter, implementation July 7. Identifies contractor distribution and quarterly version fields.",
+      "url": "https://www.cms.gov/files/document/r13194cp.pdf",
+      "sha256": "766d28610e7f7322b6782930c76412272e1f23d4d50426ceb45b398ea04805bf",
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": "2025-07-01",
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-04-25",
+        "evidence": "The dated official enactment or CMS publication identifies public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2025-04-25",
+      "implementation_date": "2025-07-07"
+    },
+    {
+      "id": "ambulance-mln-aug7",
+      "edition": "CMS MLN Connects, August 7, 2025",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "Ambulance Claims: Revised July ZIP Code Files. CMS identified an issue affecting ambulance claims, revised the files July 29 and directed automatic reprocessing.",
+      "url": "https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-august-7-2025",
+      "sha256": "bc6bcbc3477f8b3139dfd0bc4e3ad576f3bd5253a55833a3e10eca758d4c9641",
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-08-07",
+        "evidence": "The dated official enactment or CMS publication identifies public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2025-08-07",
+      "reported_history": {
+        "artifact_date": "2025-08-07",
+        "artifact": "CMS ambulance claims processing notice",
+        "revision_date": "2025-07-29",
+        "operational_error_established": true,
+        "affected_ZIPs_identified": false,
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "ambulance-mln-oct15",
+      "edition": "CMS MLN Connects, October 15, 2025",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "CMS named ground ambulance transport in its continuation of a temporary hold on October 1 and later service claims.",
+      "url": "https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-october-15-2025",
+      "sha256": "1acd05924f1e510514a512d5b67027d7e4a1003526afaef1f3bd3a5e15d25aa0",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-10-15",
+        "evidence": "The dated official enactment or CMS publication identifies public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2025-10-15"
+    },
+    {
+      "id": "ambulance-mln-oct21",
+      "edition": "CMS MLN Connects, October 21, 2025",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "CMS lifted the specific claims hold for ground ambulance. The contemporaneous law had not yet extended the September sunset.",
+      "url": "https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-october-21-2025",
+      "sha256": "802503d252f6b14f89d6a7b3409be0dc628fe06ef0cfe9511a2d252cc115446c",
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2025-10-21",
+        "evidence": "The dated official enactment or CMS publication identifies public availability."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2025-10-21"
+    },
+    {
+      "id": "ambulance-fcso2025",
+      "edition": "First Coast Service Options, 2025 ambulance fee schedule",
+      "issuer": "First Coast Service Options, Medicare Administrative Contractor",
+      "role": "operational",
+      "pinpoint": "70 displayed urban/rural cells across six ground codes plus A0425 in Florida 99/03/04, Puerto Rico 20 and USVI 50. Page bears October 15 date. Exact retrieved HTML conservatively dated by capture.",
+      "url": "https://medicare.fcso.com/fee-schedules/2025-ambulance-fee-schedule",
+      "sha256": "7de15b61b04be768c0eb3a5fbd45c3240f50938610c2a331e5448aed0ca823ec",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      },
+      "issued_on": "2025-10-15"
+    },
+    {
+      "id": "ambulance-cert-ambulance",
+      "edition": "CMS ambulance provider compliance, FY2025 CERT findings",
+      "issuer": "CMS",
+      "role": "operational",
+      "pinpoint": "10.4% improper payment rate and $452.6m projected nationally. Reporting period and claim categories differ from any specific fee mismatch.",
+      "url": "https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/ambulance-services",
+      "sha256": "591a38d1d4cb0fdfdf8ee4af4fb810406e89caa2895af3c3b46f85cb518b2a60",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "Reviewed service window and access evidence are separate. Preservation of publisher bytes can occur after the start of the reviewed service period.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Verified the exact public file on the reviewer acquisition date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and verified these exact bytes on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-ground-ambulance-2025",
+      "title": "CY2025 Medicare ground ambulance pickup geography and fee schedule",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.GroundAmbulance.calculate",
+      "requirements": [
+        {
+          "source": "ambulance-ssa1834l",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-cfr414610",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-cfr41040",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-benefit-ch10",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-claims-ch15",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-cr13837",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-afs-2025",
+          "event": "service"
+        },
+        {
+          "source": "ambulance-afs-documentation",
+          "event": "service"
+        },
+        {
+          "source": "therapy-qmb-cr10433",
+          "event": "service"
+        }
+      ],
+      "source_series": [
+        {
+          "name": "add-on authority",
+          "event": "service",
+          "editions": [
+            "ambulance-pl118-158",
+            "ambulance-pl119-4",
+            "ambulance-pl119-37"
+          ]
+        },
+        {
+          "name": "pickup ZIP5 edition or correction notice",
+          "event": "service",
+          "editions": [
+            "ambulance-zip5-q1-2025",
+            "ambulance-zip5-q2-2025",
+            "ambulance-mln-aug7",
+            "ambulance-zip5-q4-2025"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "ambulance-zip5-q3-may",
+        "ambulance-zip5-q3-june",
+        "ambulance-zip5-year-end",
+        "ambulance-cr14037",
+        "ambulance-mln-oct15",
+        "ambulance-mln-oct21",
+        "ambulance-fcso2025",
+        "ambulance-cert-ambulance"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "claim_record",
+        "pickup_record",
+        "quarter",
+        "geography",
+        "hcpcs",
+        "origin_destination",
+        "region",
+        "coverage",
+        "common_destination",
+        "passengers",
+        "ESRD",
+        "beneficiary",
+        "loaded_thousandths",
+        "base_fee_cents",
+        "first_mile_cents",
+        "other_mile_cents",
+        "base_charge_cents",
+        "mileage_charge_cents",
+        "remaining_deductible_cents"
+      ],
+      "edition_history": [
+        {
+          "name": "October service temporary add-ons",
+          "event": "service",
+          "entries": [
+            {
+              "source": "ambulance-pl119-4",
+              "applicable_from": "2025-10-01",
+              "applicable_until": "2026-01-01",
+              "publication_status": "initial",
+              "value": "statutory extension ended September 30",
+              "unit": "documented policy status"
+            },
+            {
+              "source": "ambulance-pl119-37",
+              "applicable_from": "2025-10-01",
+              "applicable_until": "2026-01-01",
+              "publication_status": "revised",
+              "value": "add-ons restored for this service date",
+              "unit": "documented policy status",
+              "supersedes": "ambulance-pl119-4"
+            }
+          ]
+        },
+        {
+          "name": "October claims processing instructions",
+          "event": "service",
+          "entries": [
+            {
+              "source": "ambulance-mln-oct15",
+              "applicable_from": "2025-10-01",
+              "applicable_until": "2026-01-01",
+              "publication_status": "initial",
+              "value": "ground claims held",
+              "unit": "documented policy status"
+            },
+            {
+              "source": "ambulance-mln-oct21",
+              "applicable_from": "2025-10-01",
+              "applicable_until": "2026-01-01",
+              "publication_status": "revised",
+              "value": "ground claims released for processing",
+              "unit": "documented policy status",
+              "supersedes": "ambulance-mln-oct15"
+            }
+          ]
+        }
+      ],
+      "scope": "Assigned primary, covered electronic ground transport; six ground codes and A0425, 109 MAC/locality combinations, day of loaded departure and pickup ZIP5, 17-mile bracket, ESRD and multiple-patient adjustments, QMB, pre-sequestration exact rational shares. Holds July without a dated corrected MAC pickup record, conflicting national/MAC fees, and special low-charge ordering."
+    }
+  ]
+}

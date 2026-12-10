@@ -1,0 +1,205 @@
+{
+  "sources": [
+    {
+      "id": "part-a-benefits-409",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS; Office of the Federal Register, GPO",
+      "edition": "42 CFR Part 409, October 1, 2024 annual edition",
+      "role": "federal_regulation",
+      "pinpoint": "\u00a7\u00a7409.60\u2013.65, .82, .83, .85. Benefit-period and reserve day counts, deductible once, charge caps, year of each coinsurance day.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol2/pdf/CFR-2024-title42-vol2-part409.pdf",
+      "sha256": "80b5a624893ff695971c171855d3ee9f2daa2c959af1a492e29e93ff9f4305a1",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "The October 2024 annual CFR and eCFR Part 409 section version history report no intervening revision to these selected rules in this reviewed interval. The interval ends after the observation day. It does not assign the annual edition date as an original effective date.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact GPO Part 409 PDF was publicly retrievable on the project observation date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer downloaded this specific edition, read the cited sections or table and computed the SHA-256 on December 9, 2026."
+      }
+    },
+    {
+      "id": "part-a-cost-notice-2024",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS; Office of the Federal Register, GPO",
+      "edition": "CY 2024 inpatient hospital deductible and hospital/extended care coinsurance, 88 FR 71551, Table 1 at 71553",
+      "role": "federal_annual_rate_notice",
+      "pinpoint": "Summary, dates, section III and Table 1. Rows report that calendar year and the preceding calendar year for cross-year stays.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-10-17/pdf/2023-22850.pdf",
+      "sha256": "193c96efea9d90e5c2b86910d71f48656290373826c34cc5cf786305514d7b85",
+      "effective_from": "2024-01-01",
+      "effective_until": "2025-01-01",
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "Rates apply to services in CY 2024; Table 1 also prints prior-year rates. Governing edition is selected by the last countable day. The Part 409 review window independently bounds both service endpoints.",
+      "public_by": {
+        "date": "2023-10-17",
+        "evidence": "The Federal Register issue for this date published the notice and rate table."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer downloaded this specific edition, read the cited sections or table and computed the SHA-256 on December 9, 2026."
+      }
+    },
+    {
+      "id": "part-a-cost-notice-2025",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS; Office of the Federal Register, GPO",
+      "edition": "CY 2025 inpatient hospital deductible and hospital/extended care coinsurance, 89 FR 89998, Table 1 at 89999",
+      "role": "federal_annual_rate_notice",
+      "pinpoint": "Summary, dates, section III and Table 1. Rows report that calendar year and the preceding calendar year for cross-year stays.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-14/pdf/2024-26472.pdf",
+      "sha256": "1e0e80ff3bb59ba80fbabb1a6cfcce505d6bd6639e17456b83151f259fb4b822",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Rates apply to services in CY 2025; Table 1 also prints prior-year rates. Governing edition is selected by the last countable day. The Part 409 review window independently bounds both service endpoints.",
+      "public_by": {
+        "date": "2024-11-14",
+        "evidence": "The Federal Register issue for this date published the notice and rate table."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer downloaded this specific edition, read the cited sections or table and computed the SHA-256 on December 9, 2026."
+      }
+    },
+    {
+      "id": "part-a-cost-notice-2026",
+      "issuer": "Centers for Medicare & Medicaid Services, HHS; Office of the Federal Register, GPO",
+      "edition": "CY 2026 inpatient hospital deductible and hospital/extended care coinsurance, 90 FR 52075, Table 1",
+      "role": "federal_annual_rate_notice",
+      "pinpoint": "Summary, dates, section III and Table 1. Rows report that calendar year and the preceding calendar year for cross-year stays.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-19/pdf/2025-20249.pdf",
+      "sha256": "2e00ea370a7db43d814774e81492cee01aa9be7ba71b3daefff5f78280352ae5",
+      "effective_from": "2026-01-01",
+      "effective_until": "2027-01-01",
+      "reviewed_from": "2026-01-01",
+      "reviewed_until": "2027-01-01",
+      "window_note": "Rates apply to services in CY 2026; Table 1 also prints prior-year rates. Governing edition is selected by the last countable day. The Part 409 review window independently bounds both service endpoints.",
+      "public_by": {
+        "date": "2025-11-19",
+        "evidence": "The Federal Register issue for this date published the notice and rate table."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "The reviewer downloaded this specific edition, read the cited sections or table and computed the SHA-256 on December 9, 2026."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-part-a-cost-2024",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Original Medicare inpatient and SNF covered-day cost sharing ending in 2024",
+      "lean": "Rules.PartACost.calculate",
+      "lean_date_arguments": [
+        "first_service_day",
+        "last_service_day"
+      ],
+      "requirements": [
+        {
+          "source": "part-a-benefits-409",
+          "event": "first_service_day"
+        },
+        {
+          "source": "part-a-benefits-409",
+          "event": "last_service_day"
+        },
+        {
+          "source": "part-a-cost-notice-2024",
+          "event": "last_service_day"
+        }
+      ],
+      "inputs": [
+        "setting",
+        "regular_used",
+        "reserve_used",
+        "snf_used",
+        "deductible_assessed",
+        "reserve_election",
+        "daily_charge_cents",
+        "ordinary_facts"
+      ],
+      "scope": "Continuous, same-setting, otherwise covered inpatient hospital or posthospital SNF services for one beneficiary in one established benefit period. Inclusive first and last countable care days, uniform actual daily charge, opening day history, effective reserve election and prior deductible assessment. Returns gross Original Medicare covered-day cost sharing in cents and days requiring separate billing. Excludes QMB protections, other payers, noncountable days, psychiatric limits, blood deductible, unusual reserve or deductible assessments, settlements and final collections."
+    },
+    {
+      "id": "medicare-part-a-cost-2025",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Original Medicare inpatient and SNF covered-day cost sharing ending in 2025",
+      "lean": "Rules.PartACost.calculate",
+      "lean_date_arguments": [
+        "first_service_day",
+        "last_service_day"
+      ],
+      "requirements": [
+        {
+          "source": "part-a-benefits-409",
+          "event": "first_service_day"
+        },
+        {
+          "source": "part-a-benefits-409",
+          "event": "last_service_day"
+        },
+        {
+          "source": "part-a-cost-notice-2025",
+          "event": "last_service_day"
+        }
+      ],
+      "inputs": [
+        "setting",
+        "regular_used",
+        "reserve_used",
+        "snf_used",
+        "deductible_assessed",
+        "reserve_election",
+        "daily_charge_cents",
+        "ordinary_facts"
+      ],
+      "scope": "Continuous, same-setting, otherwise covered inpatient hospital or posthospital SNF services for one beneficiary in one established benefit period. Inclusive first and last countable care days, uniform actual daily charge, opening day history, effective reserve election and prior deductible assessment. Returns gross Original Medicare covered-day cost sharing in cents and days requiring separate billing. Excludes QMB protections, other payers, noncountable days, psychiatric limits, blood deductible, unusual reserve or deductible assessments, settlements and final collections."
+    },
+    {
+      "id": "medicare-part-a-cost-2026",
+      "families": [
+        "Medicare"
+      ],
+      "title": "Original Medicare inpatient and SNF covered-day cost sharing ending in 2026",
+      "lean": "Rules.PartACost.calculate",
+      "lean_date_arguments": [
+        "first_service_day",
+        "last_service_day"
+      ],
+      "requirements": [
+        {
+          "source": "part-a-benefits-409",
+          "event": "first_service_day"
+        },
+        {
+          "source": "part-a-benefits-409",
+          "event": "last_service_day"
+        },
+        {
+          "source": "part-a-cost-notice-2026",
+          "event": "last_service_day"
+        }
+      ],
+      "inputs": [
+        "setting",
+        "regular_used",
+        "reserve_used",
+        "snf_used",
+        "deductible_assessed",
+        "reserve_election",
+        "daily_charge_cents",
+        "ordinary_facts"
+      ],
+      "scope": "Continuous, same-setting, otherwise covered inpatient hospital or posthospital SNF services for one beneficiary in one established benefit period. Inclusive first and last countable care days, uniform actual daily charge, opening day history, effective reserve election and prior deductible assessment. Returns gross Original Medicare covered-day cost sharing in cents and days requiring separate billing. Excludes QMB protections, other payers, noncountable days, psychiatric limits, blood deductible, unusual reserve or deductible assessments, settlements and final collections."
+    }
+  ]
+}

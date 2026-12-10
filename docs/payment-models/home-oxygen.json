@@ -1,0 +1,599 @@
+{
+  "sources": [
+    {
+      "id": "oxygen-ssa1834",
+      "edition": "SSA §1834(a)(5)(E), (a)(9), 2024 U.S. Code",
+      "issuer": "Congress / GovInfo",
+      "role": "statutory authority",
+      "pinpoint": "42 USC 1395m(a) governs oxygen payments, the 90-day initial period and monthly rental cap.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395m.pdf",
+      "sha256": "c938787ce4cec72a7a847a4a3a19d1c36ccee35f24b620cde1ed65790080fafc",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-cfr414226",
+      "edition": "42 CFR 414.226, 2025 edition",
+      "issuer": "CMS / GovInfo",
+      "role": "payment regulation",
+      "pinpoint": "Monthly oxygen and equipment classes, flow adjustments, supplier responsibilities and payments after 36 months.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec414-226.pdf",
+      "sha256": "b3450bd2d95d51c675871cbdd4136f1cfc6d2dc2fd43347f3eabf0030613694a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-cfr41038",
+      "edition": "42 CFR 410.38, 2025 edition",
+      "issuer": "CMS / GovInfo",
+      "role": "benefit regulation",
+      "pinpoint": "DME benefit and order, face-to-face and document requirements.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol2/pdf/CFR-2025-title42-vol2-sec410-38.pdf",
+      "sha256": "2c03e4f0a4fc5a581516459165bbd40e814911526781f83f0052db7b536e86fb",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-iom-ch20",
+      "edition": "Claims Processing Manual, Pub 100-04 chapter 20",
+      "issuer": "CMS",
+      "role": "operational guidance",
+      "pinpoint": "DMEPOS fee limits and payment, oxygen equipment, bundling, monthly rental and anniversary billing.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c20.pdf",
+      "sha256": "2c63e4136e442711a8f3e778408c2e6184ab42365204b2d63b56c65f71dd87ac",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-cr12877",
+      "edition": "R11587NCD, CR 12877",
+      "issuer": "CMS",
+      "role": "operational correction",
+      "pinpoint": "§240.2B–D. Resting test thresholds, national exclusions, MAC consideration of other conditions; §D corrected from 120 to 90 days, effective September 27, 2021. Issued September 8, 2022 and implemented January 3, 2023.",
+      "url": "https://www.cms.gov/files/document/r11587ncd.pdf",
+      "sha256": "7a540d233b369030c9a631644aa3228f75d1bd54cd476fdd00c1f7e61da1b11b",
+      "effective_from": "2021-09-27",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2022-09-08",
+        "evidence": "CMS dated the substantive instruction or decision on its release."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      },
+      "issued_on": "2022-09-08",
+      "implementation_date": "2023-01-03"
+    },
+    {
+      "id": "oxygen-cr12607",
+      "edition": "R11429NCD, CR 12607",
+      "issuer": "CMS",
+      "role": "historical operational edition",
+      "pinpoint": "Transmittal containing the original 120-day §D text, later corrected. Its implementation was deferred to January 3, 2023.",
+      "url": "https://www.cms.gov/files/document/r11429ncd.pdf",
+      "sha256": "bb53983791ddc55368484f47311b75b773469ccff3677cda64fd923fbf2c610c",
+      "effective_from": "2021-09-27",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2022-05-23",
+        "evidence": "CMS dated the substantive instruction or decision on its release."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      },
+      "issued_on": "2022-05-23",
+      "implementation_date": "2023-01-03"
+    },
+    {
+      "id": "oxygen-memo-20210927",
+      "edition": "CAG-00296R2, September 27, 2021 decision",
+      "issuer": "CMS",
+      "role": "historical national coverage determination",
+      "pinpoint": "Original national decision, §D local initial limit previously expressed as up to 120 days.",
+      "url": "https://www.cms.gov/medicare-coverage-database/view/ncacal-decision-memo.aspx?ncaid=301&proposed=N",
+      "sha256": "e746211388541d6dccb9031c7621aafdc0aa424d44dd2c6cb8bca00f1e099367",
+      "effective_from": "2021-09-27",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2021-09-27",
+        "evidence": "CMS dated the substantive instruction or decision on its release."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      },
+      "issued_on": "2021-09-27"
+    },
+    {
+      "id": "oxygen-memo-20220708",
+      "edition": "CAG-00296R3, July 8, 2022 reconsideration",
+      "issuer": "CMS",
+      "role": "national coverage decision correction",
+      "pinpoint": "Amends the original September 27, 2021 NCD to conform to the statutory 90-day period.",
+      "url": "https://www.cms.gov/medicare-coverage-database/view/ncacal-decision-memo.aspx?ncaid=307&proposed=N",
+      "sha256": "24597efa51e20b26144ca34afaf9525e2cedf0bdd1e56351314f10bbb3b575b2",
+      "effective_from": "2021-09-27",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2022-07-08",
+        "evidence": "CMS dated the substantive instruction or decision on its release."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      },
+      "issued_on": "2022-07-08",
+      "reported_history": {
+        "artifact_date": "2022-07-08",
+        "artifact": "CMS reconsideration correcting the initial section D window",
+        "issue": "The 2021 decision allowed up to 120 days. CMS reduced the maximum to 90 days to match the statute.",
+        "limit": "The reconsideration addresses a published policy discrepancy. It does not enumerate claims paid on days 91–120."
+      }
+    },
+    {
+      "id": "oxygen-lcd-l33797",
+      "edition": "Oxygen and Oxygen Equipment, LCD L33797",
+      "issuer": "DME MACs / CMS",
+      "role": "local coverage determination",
+      "pinpoint": "All four DME MAC jurisdictions. Same-day ABG priority in same conditions, Group I/II/III/IV, test performance, mobility and high-flow criteria. Published version lists April 14, 2023 update.",
+      "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33797",
+      "sha256": "44004273146f04b0b57445a03c021a95e75ae926f4b43bb679a80bc14a817832",
+      "effective_from": "2023-04-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-article-a52514",
+      "edition": "Oxygen and Oxygen Equipment, policy article A52514",
+      "issuer": "DME MACs / CMS",
+      "role": "local payment and documentation article",
+      "pinpoint": "Initial and continued coverage, modifiers N1–N3, grandfathered KX, two separate component rental counters, uninterrupted supplier responsibilities and resumption. Public version lists a May 9, 2024 update with April 1, 2023 revision effective date.",
+      "url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52514",
+      "sha256": "68720a0a1dce46173bb1bc2da81ac96bea620e0907b64a29bc31813afe40111a",
+      "effective_from": "2023-04-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-mln13888",
+      "edition": "MM13888, CY 2025 DMEPOS update",
+      "issuer": "CMS",
+      "role": "annual payment guidance",
+      "pinpoint": "Former CBA payment during competitive-bidding gap, DME-specific rural ZIPs, and separate maintenance/service rules for certain oxygen equipment.",
+      "url": "https://www.cms.gov/files/document/mm13888-cy-2025-update-dmepos-fee-schedule.pdf",
+      "sha256": "023f9c2a8a07373eb300148139d53e0b282f573a090eea93ef56d20e95dc7cfc",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      },
+      "implementation_date": "2025-01-06"
+    },
+    {
+      "id": "oxygen-zip-state-2025",
+      "edition": "Medicare end of CY2025 ZIP-code file",
+      "issuer": "CMS",
+      "role": "address validation data",
+      "pinpoint": "ZIP5_DEC2025_FINAL.txt, positions 1–2 state and 3–7 ZIP. This corroborates the dated claim address. DMEPOS pricing areas use the DME quarterly files.",
+      "url": "https://www.cms.gov/files/zip/2025-end-year-zip-code-file.zip",
+      "sha256": "4569ffa09a3d8815860e689ee1bf35f63370dc423da357d92afa3781bd58fc3a",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-cgs-faq",
+      "edition": "Oxygen FAQs, continued coverage and resumption",
+      "issuer": "CGS Administrators, DME MAC",
+      "role": "contractor guidance",
+      "pinpoint": "A late Group II or III follow-up can resume on completion with appropriate documentation. Payments pick up at the rental month where they stopped.",
+      "url": "https://www.cgsmedicare.com/jb/help/faqs/current/oxygen.html",
+      "sha256": "1cdd98fa1da4dbc6fe0c3a116271e079bc0fd327f46f466d189de5daaea2f648",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-cgs-q325",
+      "edition": "Q3 2025 DMEPOS/PEN fee schedule, jurisdiction C",
+      "issuer": "CGS Administrators, DME MAC",
+      "role": "contractor fee cross-check",
+      "pinpoint": "Page 108 non-CBA Texas E1390 RR, $95.58 nonrural and $173.32 rural.",
+      "url": "https://www.cgsmedicare.com/jc/coverage/fees/2025/jc_fees_q325.pdf",
+      "sha256": "257ad2aa2b2085d134736a0af9c3055c278fb20939d07d98f30c6c10ce18e5fb",
+      "effective_from": "2025-07-01",
+      "effective_until": null,
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-cert-2025",
+      "edition": "2025 Medicare FFS Supplemental Improper Payment Data",
+      "issuer": "CMS",
+      "role": "published error estimate",
+      "pinpoint": "Tables of DMEPOS improper payment by policy group and by HCPCS code, E1390 n=247; estimate $61,647,459, 12.3% (95% interval 7.7%–17.0%). All oxygen supplies/equipment n=383, $80,293,195, 12.9%. Estimates concern the report sample, not an adjudication of any modeled claim.",
+      "url": "https://www.cms.gov/files/document/2025-medicare-fee-service-supplemental-improper-payment-data-report.pdf",
+      "sha256": "166524c35f0423175064e85e95d4421ab30e2740facde04590d89160be131d96",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-doj-lincare-2023",
+      "edition": "United States ex rel. Faldalen et al. v. Lincare, executed settlement, August 2023",
+      "issuer": "U.S. Department of Justice",
+      "role": "government settlement",
+      "pinpoint": "Paragraphs C–J. Medicare Part B included E0434, E0439, E1392 and K0738 billed after 36 paid months in 2011–2022. The agreement separately addresses Medicare Advantage plan payments and patient copays.",
+      "url": "https://www.justice.gov/d9/2023-08/5._lincare_final_fully_executed_settlement_agreement.pdf",
+      "sha256": "3c962c68bdafe9a86bd44e6574fc86eb39cb63219539104b90d7c75c1c23d382",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      },
+      "reported_history": {
+        "artifact_date": "2023-08-10",
+        "artifact": "Executed federal Lincare settlement",
+        "issue": "The government identified oxygen equipment rental billed after 36 monthly payments and inappropriate copay collection.",
+        "limit": "Part B covered conduct named four HCPCS codes. The separate Medicare Advantage conduct depends on each plan; the agreement is not evidence of another beneficiary or supplier claim."
+      }
+    },
+    {
+      "id": "oxygen-fees-2025q1",
+      "edition": "2025 DMEPOS quarter 1",
+      "issuer": "CMS",
+      "role": "quarterly national fee schedule",
+      "pinpoint": "DMEPOS fee CSV, former CBA ZIP and fee CSVs and rural ZIP CSV. Select category OX, RR standard-flow row. Q3 download identified by CMS as the July 10 corrected package.",
+      "url": "https://www.cms.gov/files/zip/dme25.zip",
+      "sha256": "e76c295967d01ad8dd13f657bc5bc74856e478e814a3b1d92cb1b629a20e3712",
+      "effective_from": "2025-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2025-04-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-fees-2025q2",
+      "edition": "2025 DMEPOS quarter 2",
+      "issuer": "CMS",
+      "role": "quarterly national fee schedule",
+      "pinpoint": "DMEPOS fee CSV, former CBA ZIP and fee CSVs and rural ZIP CSV. Select category OX, RR standard-flow row. Q3 download identified by CMS as the July 10 corrected package.",
+      "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+      "sha256": "012139d8d6be3df3a8c4ea045a1801bc5638d3d0e1f194f3a2a9abfb04aa1054",
+      "effective_from": "2025-04-01",
+      "effective_until": null,
+      "reviewed_from": "2025-04-01",
+      "reviewed_until": "2025-07-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-fees-2025q3",
+      "edition": "2025 DMEPOS quarter 3",
+      "issuer": "CMS",
+      "role": "quarterly national fee schedule",
+      "pinpoint": "DMEPOS fee CSV, former CBA ZIP and fee CSVs and rural ZIP CSV. Select category OX, RR standard-flow row. Q3 download identified by CMS as the July 10 corrected package.",
+      "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+      "sha256": "a7e1bb0efa0889950ff274fab8916d391d6e43f3f8709f56701f3fe568c526c9",
+      "effective_from": "2025-07-01",
+      "effective_until": null,
+      "reviewed_from": "2025-07-01",
+      "reviewed_until": "2025-10-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    },
+    {
+      "id": "oxygen-fees-2025q4",
+      "edition": "2025 DMEPOS quarter 4",
+      "issuer": "CMS",
+      "role": "quarterly national fee schedule",
+      "pinpoint": "DMEPOS fee CSV, former CBA ZIP and fee CSVs and rural ZIP CSV. Select category OX, RR standard-flow row. Q3 download identified by CMS as the July 10 corrected package.",
+      "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+      "sha256": "51e94b5b6c55becd2ff9c074223a9227de6cefe1852cf78f2f9e179445d91bf2",
+      "effective_from": "2025-10-01",
+      "effective_until": null,
+      "reviewed_from": "2025-10-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Review of CY2025 primary FFS rental service dates. The historical NCD publication series separately tracks what was disclosed about the same 2021 service window. The date of issue, implementation, and the reviewer’s observation are independent.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "These exact source bytes were publicly observed and hash-verified by the reviewer on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewer retrieved and inspected the official source and verified its SHA-256."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-home-oxygen-rental-2025",
+      "title": "CY 2025 Original Medicare home oxygen equipment rental",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HomeOxygen.price",
+      "requirements": [
+        {
+          "source": "oxygen-ssa1834",
+          "event": "service"
+        },
+        {
+          "source": "oxygen-cfr414226",
+          "event": "service"
+        },
+        {
+          "source": "oxygen-cfr41038",
+          "event": "service"
+        },
+        {
+          "source": "oxygen-iom-ch20",
+          "event": "service"
+        },
+        {
+          "source": "oxygen-cr12877",
+          "event": "service"
+        },
+        {
+          "source": "oxygen-lcd-l33797",
+          "event": "service"
+        },
+        {
+          "source": "oxygen-article-a52514",
+          "event": "service"
+        },
+        {
+          "source": "oxygen-mln13888",
+          "event": "service"
+        },
+        {
+          "source": "oxygen-zip-state-2025",
+          "event": "service"
+        },
+        {
+          "source": "oxygen-cgs-faq",
+          "event": "service"
+        }
+      ],
+      "source_series": [
+        {
+          "name": "DMEPOS quarter",
+          "event": "service",
+          "editions": [
+            "oxygen-fees-2025q1",
+            "oxygen-fees-2025q2",
+            "oxygen-fees-2025q3",
+            "oxygen-fees-2025q4"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "oxygen-cr12607",
+        "oxygen-memo-20210927",
+        "oxygen-memo-20220708",
+        "oxygen-cert-2025",
+        "oxygen-doj-lincare-2023",
+        "oxygen-cgs-q325"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "inputs": [
+        "cycle_start",
+        "therapy_initiation",
+        "billing_anchor",
+        "claim_record",
+        "history_record",
+        "prior_months",
+        "hcpcs",
+        "modifiers",
+        "cycle_status",
+        "prerequisites",
+        "initial_route",
+        "abg_tenths",
+        "saturation_tenths",
+        "association",
+        "hematocrit_tenths",
+        "test_date",
+        "initial_evaluation",
+        "study_record",
+        "test_site",
+        "discharge",
+        "continued_route",
+        "repeat_test",
+        "repeat_evaluation",
+        "new_order",
+        "continued_record",
+        "mobility",
+        "day_flow_tenths",
+        "night_flow_tenths",
+        "fee_cents",
+        "rate_known",
+        "charge_cents",
+        "remaining_deductible_cents"
+      ],
+      "edition_history": [
+        {
+          "name": "section_D_initial_limit",
+          "event": "service",
+          "entries": [
+            {
+              "source": "oxygen-memo-20210927",
+              "applicable_from": "2021-09-27",
+              "applicable_until": "2026-01-01",
+              "publication_status": "initial",
+              "value": "120",
+              "unit": "days, shorter prescription and MAC discretion"
+            },
+            {
+              "source": "oxygen-memo-20220708",
+              "supersedes": "oxygen-memo-20210927",
+              "applicable_from": "2021-09-27",
+              "applicable_until": "2026-01-01",
+              "publication_status": "correction",
+              "value": "90",
+              "unit": "days, shorter prescription and MAC discretion"
+            }
+          ]
+        }
+      ],
+      "scope": "Original Medicare primary assigned single monthly oxygen rental line at ordinary uniform 1–4 L/min, nine stationary and portable equipment codes. Separately evidence clinical Group I/II awake resting qualification, same-day ABG preference, continued records, billing modifiers, complete component payment history, state/ZIP and quarterly facility-free fee. Report allowed amount, deductible, coinsurance and Medicare before sequestration. Exclude contents/maintenance, replacement and unusual-flow adjudication."
+    }
+  ]
+}

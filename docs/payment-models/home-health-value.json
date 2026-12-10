@@ -1,0 +1,287 @@
+{
+  "sources": [
+    {
+      "id": "hh-value-ssa1115a",
+      "edition": "2024 U.S. Code, 42 U.S.C. §1315a",
+      "issuer": "Congress / GovInfo",
+      "role": "statutory authority",
+      "pinpoint": "Subsections (a), (b) and (c) authorize testing and expansion of qualifying payment models.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXI-partA-sec1315a.pdf",
+      "sha256": "ae757ab2ddb133300f1f88fdd0afffc907aee2b01f1d2e51ad9b22403550c333",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 final claims with a 2025 Through date. The annual payment window and the individual PSF effective date are independent of the publication and the reviewer observation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved and verified these exact public bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer inspected the official source and verified its SHA-256 on the observation date."
+      }
+    },
+    {
+      "id": "hh-value-fr1747f",
+      "edition": "CMS-1747-F and CMS-5531-F, 86 FR 62240 (November 9, 2021)",
+      "issuer": "CMS / Federal Register",
+      "role": "final regulation",
+      "pinpoint": "Section III.A and 86 FR 62422–23, new nationwide model, 2023 performance and 2025 payment.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2021-11-09/pdf/2021-23993.pdf",
+      "sha256": "eb3d48059e7f7b2f0c601a3ecf96339ce38f64a9cbdf55bd3ebd93ed86af7cb8",
+      "effective_from": "2022-01-01",
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 final claims with a 2025 Through date. The annual payment window and the individual PSF effective date are independent of the publication and the reviewer observation.",
+      "public_by": {
+        "date": "2021-11-09",
+        "evidence": "GovInfo Federal Register publication date printed on the rule."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer inspected the official source and verified its SHA-256 on the observation date."
+      }
+    },
+    {
+      "id": "hh-value-pdc-apr-20250423",
+      "edition": "Home Health Services, April 23, 2025 dataset archive",
+      "issuer": "CMS",
+      "role": "published performance and payment percentages",
+      "pinpoint": "HHVBP_Provider_PerformanceYear_2023.csv, columns CMS Certification Number (CCN), Payment Year, Adjusted Payment Percentage (APP), and both corresponding footnotes.",
+      "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/home-health-services/home-health-services_2025-04-23.zip",
+      "sha256": "806e6d2958454654bcb4d6b4fc680026733a08bb2cdb99c6f2e8165fb6dd8650",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 final claims with a 2025 Through date. The annual payment window and the individual PSF effective date are independent of the publication and the reviewer observation.",
+      "public_by": {
+        "date": "2025-04-23",
+        "evidence": "CMS Provider Data Catalog archive index lists this public Home Health Services snapshot on April 23, 2025."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer inspected the official source and verified its SHA-256 on the observation date."
+      }
+    },
+    {
+      "id": "hh-value-historical-psf-20261209",
+      "edition": "Historical HHA provider-specific file, December 9, 2026 export",
+      "issuer": "CMS",
+      "role": "operational provider file",
+      "pinpoint": "Inpatient export restricted to facilityType=HHA; oscarNumber, providerType 36, intermediaryNumber, effectiveDate, terminationDate, specialProviderUpdateFactor, lastUpdated.",
+      "url": "https://pds.mps.cms.gov/fiss/inpatient/export?format=csv&facilityType=HHA",
+      "sha256": "7ff9ad67a2de76ba4b9357e5b29bd0bd5dee8bc86446d92f994d97aaf08cccb1",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 final claims with a 2025 Through date. The annual payment window and the individual PSF effective date are independent of the publication and the reviewer observation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved and verified these exact public bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer inspected the official source and verified its SHA-256 on the observation date."
+      }
+    },
+    {
+      "id": "hh-value-psf-field30",
+      "edition": "Medicare Claims Processing Manual, Pub. 100-04, chapter 3, December 9, 2026 retrieval",
+      "issuer": "CMS",
+      "role": "operational field definitions",
+      "pinpoint": "Addendum A, Provider Specific File, fields 3, 6, 8, 9, 30. Since January 1, 2018 field 30 is the HHA factor with five fractional digits; field 6 is the final service day of the outgoing MAC.",
+      "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c03.pdf",
+      "sha256": "a51690ecef27496e7a3df48b46f154429cef7c7e0328fc8c36b3edd35148c3f4",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 final claims with a 2025 Through date. The annual payment window and the individual PSF effective date are independent of the publication and the reviewer observation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved and verified these exact public bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer inspected the official source and verified its SHA-256 on the observation date."
+      }
+    },
+    {
+      "id": "hh-value-2024-apr-guide",
+      "edition": "The HHVBP CY 2024 Annual Performance Report, CMS webinar slides",
+      "issuer": "CMS",
+      "role": "agency reporting and claim applicability",
+      "pinpoint": "Slides 12–16, 2023 performance, cohort and measure eligibility, 2025 fee-for-service payment based on period Through date; slides 43–45, APP.",
+      "url": "https://www.cms.gov/files/document/hhvbp-exp-cy24-ann-prf-rpt-slides.pdf",
+      "sha256": "672bbc9088ec4b7cf180f504cb0818bf3cb5fb068bbdcd00aa156441b19b1cc5",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 final claims with a 2025 Through date. The annual payment window and the individual PSF effective date are independent of the publication and the reviewer observation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved and verified these exact public bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer inspected the official source and verified its SHA-256 on the observation date."
+      }
+    },
+    {
+      "id": "hh-value-psf-october2025",
+      "edition": "October 2025 HHA Provider Specific File, text edition",
+      "issuer": "CMS",
+      "role": "historical corroboration",
+      "pinpoint": "IPSF_HHA_2025-10-01.csv: compare providerCcn, effectiveDate, intermediaryNumber, specialProviderUpdateFactor and lastUpdated.",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/prospmedicarefeesvcpmtgen/downloads/hha-psf.zip",
+      "sha256": "56d9205e1ebe3e53bdd552ea04958629ae68c1d18b7aa29f86350de87e638660",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 final claims with a 2025 Through date. The annual payment window and the individual PSF effective date are independent of the publication and the reviewer observation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved and verified these exact public bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer inspected the official source and verified its SHA-256 on the observation date."
+      }
+    },
+    {
+      "id": "hh-value-faq-202612",
+      "edition": "Expanded HHVBP Model FAQs, December 2026",
+      "issuer": "CMS",
+      "role": "claim and corroboration guidance",
+      "pinpoint": "Q5008 and Q5009: final claim processing, signed QV in MAC claim history, treatment of secondary claims. Section VI explains final APR and review access.",
+      "url": "https://www.cms.gov/priorities/innovation/media/document/hhvbp-exp-faqs",
+      "sha256": "2bbd1b3d9f3cbd2d9b73fa9b80385d2ec6c983f410438d308fe8fd69188866d9",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "CY2025 final claims with a 2025 Through date. The annual payment window and the individual PSF effective date are independent of the publication and the reviewer observation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved and verified these exact public bytes on December 9, 2026."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This reviewer inspected the official source and verified its SHA-256 on the observation date."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicare-home-health-value-2025",
+      "title": "CY 2025 expanded Medicare home health value-based purchasing",
+      "families": [
+        "Medicare"
+      ],
+      "lean": "Rules.HomeHealthValue.price",
+      "requirements": [
+        {
+          "source": "hh-ssa1895-2024",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-cfr484-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-fr1803f-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-cr13838",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-pdgm-weights-2025",
+          "event": "period_start"
+        },
+        {
+          "source": "hh-wage-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-pricer-260-2025",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-iom104ch10",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-iom102ch7",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-ssa1115a",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-fr1747f",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-pdc-apr-20250423",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-historical-psf-20261209",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-psf-field30",
+          "event": "period_end"
+        },
+        {
+          "source": "hh-value-2024-apr-guide",
+          "event": "period_end"
+        }
+      ],
+      "validation_sources": [
+        "hh-pricer-executable-260",
+        "hh-value-psf-october2025",
+        "hh-value-faq-202612"
+      ],
+      "lean_date_arguments": [
+        "period_start",
+        "period_end"
+      ],
+      "inputs": [
+        "claim_ccn",
+        "public_ccn",
+        "psf_ccn",
+        "adjustment_status",
+        "public_factor_100000",
+        "psf_factor_100000",
+        "performance_year",
+        "payment_year",
+        "factor_known",
+        "eligibility",
+        "quality",
+        "weight_10000",
+        "lupa_threshold",
+        "wage_10000",
+        "visit_lines",
+        "first_visit",
+        "period_class",
+        "span_days",
+        "claim_record",
+        "agency_record",
+        "prior_payments",
+        "prior_outliers"
+      ],
+      "scope": "Calculate covered 2025 Original Medicare primary HH PPS final claims using assigned HIPPS, county, quality and dated claims/agency inputs. Resolve the published 2023 agency result and effective 2025 HHA PSF field 30 for the billing CCN, withhold when evidence disagrees or is missing, apply the factor to full, partial, LUPA and capped outlier components, and report signed QV before sequestration.",
+      "lean_access_cutoff_argument": true
+    }
+  ]
+}

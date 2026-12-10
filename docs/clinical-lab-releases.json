@@ -1,0 +1,90 @@
+[
+  {
+    "from_day": "2024-01-01",
+    "until_day": "2024-04-01",
+    "source": "clfs-2024-q1-82306",
+    "sha256": "8ef3052312389309a26d24d78387fe6d5d81f3f50d0dd34fe72b07c5cb891c6f",
+    "csv": "CLFS 2024 Q1V1.csv",
+    "publisher_rows": 1991,
+    "national_positive": 1940,
+    "local_or_other": 51,
+    "no_positive_rate": 0
+  },
+  {
+    "from_day": "2024-04-01",
+    "until_day": "2024-07-01",
+    "source": "clfs-2024-q2-national",
+    "sha256": "8a80c9449dfaa3ff27b0721f8ff411828b35877e4f6c6bb76b30c264fdd77171",
+    "csv": "CLFS 2024 Q2V1.csv",
+    "publisher_rows": 2000,
+    "national_positive": 1941,
+    "local_or_other": 59,
+    "no_positive_rate": 0
+  },
+  {
+    "from_day": "2024-07-01",
+    "until_day": "2024-10-01",
+    "source": "clfs-2024-q3-national",
+    "sha256": "babc0d2aa31aa4677fc81691fd87f65fd4c7b01853b9f580c7a9dd99543a9e93",
+    "csv": "CLFS 2024 Q3V1.csv",
+    "publisher_rows": 2024,
+    "national_positive": 1939,
+    "local_or_other": 85,
+    "no_positive_rate": 0
+  },
+  {
+    "from_day": "2024-10-01",
+    "until_day": "2025-01-01",
+    "source": "cms-clfs-2024q4-g0328",
+    "sha256": "5c3b1afa1a7b4d1a49beda1da7d13a4f01b4ea74c02e579189033ec8e9116a0b",
+    "csv": "CLFS 2024 Q4V1.csv",
+    "publisher_rows": 2068,
+    "national_positive": 1939,
+    "local_or_other": 129,
+    "no_positive_rate": 0
+  },
+  {
+    "from_day": "2025-01-01",
+    "until_day": "2025-04-01",
+    "source": "clfs-2025-q1-national",
+    "sha256": "03002de131d1cf0dce7334ef017335e6b47b1bdb550ee76e6eb6097af98b36b3",
+    "csv": "CLFS 2025 Q1V1.csv",
+    "publisher_rows": 2087,
+    "national_positive": 2042,
+    "local_or_other": 45,
+    "no_positive_rate": 0
+  },
+  {
+    "from_day": "2025-04-01",
+    "until_day": "2025-07-01",
+    "source": "clfs-2025-q2-national",
+    "sha256": "d64b505154aa9bdf2aec015cf8cd3f9c56f9ae3bdfdd631dd445ce26dff8a5e5",
+    "csv": "CLFS 2025 Q2V1.csv",
+    "publisher_rows": 2105,
+    "national_positive": 2039,
+    "local_or_other": 66,
+    "no_positive_rate": 0
+  },
+  {
+    "from_day": "2025-07-01",
+    "until_day": "2025-10-01",
+    "source": "clfs-2025-q3-national",
+    "sha256": "5a3a4dfbdc37aa29d47396f36b0da46eb20f4063ce2efed925b73dfe55625799",
+    "csv": "CLFS 2025 Q3V2.csv",
+    "publisher_rows": 2126,
+    "national_positive": 2034,
+    "local_or_other": 92,
+    "no_positive_rate": 0
+  },
+  {
+    "from_day": "2025-10-01",
+    "until_day": "2026-01-01",
+    "source": "clfs-2025-q4-national",
+    "sha256": "5a17e6a714f303a97f9b7bd705d73d28bda17e2bc0b5e5ec3fb1bf73eeaf53e9",
+    "csv": "CLFS 2025 Q4V1.csv",
+    "publisher_rows": 2149,
+    "national_positive": 2032,
+    "local_or_other": 117,
+    "no_positive_rate": 0
+  }
+]

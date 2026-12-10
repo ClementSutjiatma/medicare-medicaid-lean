@@ -1,0 +1,2632 @@
+{
+  "sections": {
+    "SSA § 1902": [
+      {
+        "method": "qmb-crossover",
+        "scope": "§1902(n) QMB payment and balance protection under the selected Iowa instrument"
+      },
+      {
+        "method": "ia-medicaid-qmb-99213",
+        "scope": "§1902(n) protection applied to the January 2025 Iowa professional line"
+      },
+      {
+        "method": "ia-md-schedule-qmb",
+        "scope": "Approved Iowa Medicaid coordination for an eligible full-benefit QMB."
+      },
+      {
+        "method": "medicaid-spa-access-review",
+        "scope": "§447.203(c) proposed rate reduction analysis and public input. Comparative rates and cumulative spending are checked per affected category."
+      },
+      {
+        "method": "ca-medi-cal-retail-rx-20250723",
+        "scope": "California Medi-Cal FFS ingredient cost, dispensing fee and total charge limits."
+      },
+      {
+        "method": "medicaid-prenatal-tpl-transition",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "medicaid-ffs-third-party",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "ms-medicaid-tpl-override",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "ms-medicaid-tpl-recovery",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "ms-medicaid-tpl-patient-limit",
+        "scope": "SSA §1902(a)(25), represented Medicaid third-party claim sequence, recovery or patient-collection limit."
+      },
+      {
+        "method": "ny-qmb-part-b-coinsurance",
+        "scope": "New York Part B crossover and federal QMB collection protections, historical editions."
+      },
+      {
+        "method": "ny-qmb-physician-drug-correction",
+        "scope": "New York Part B crossover and federal QMB collection protections, historical editions."
+      },
+      {
+        "method": "ma-medicaid-epsdt-screen",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "medicaid-epsdt-followup",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "tx-qmb-inpatient-crossover",
+        "scope": "Texas hospital inpatient Part A crossover"
+      },
+      {
+        "method": "tx-qmb-part-b-crossover",
+        "scope": "Texas Part B deductible floor, coinsurance and exceptions"
+      },
+      {
+        "method": "fl-qmb-part-b-crossover",
+        "scope": "Florida Part B covered and noncovered services and exceptions"
+      },
+      {
+        "method": "ca-qmb-part-b-crossover",
+        "scope": "QMB protection and the state-specific Part B liability for a supported service."
+      },
+      {
+        "method": "wa-qmb-part-b-crossover",
+        "scope": "QMB protection and the state-specific Part B liability for a supported service."
+      },
+      {
+        "method": "al-qmb-part-b-crossover",
+        "scope": "§1902(n) payment-in-full protection for the represented full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "mn-qmb-part-b-crossover",
+        "scope": "§1902(n) payment-in-full protection for the represented full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "oh-qmb-part-b-hospital-crossover",
+        "scope": "§1902(n) payment-in-full protection for the represented full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "il-qmb-part-b-crossover",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "ma-qmb-part-b-crossover",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "ma-qmb-ground-ambulance-2024",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "nj-qmb-part-b-crossover",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "pa-qmb-part-b-crossover",
+        "scope": "§1902(n), scoped full-benefit QMB Part B crossover."
+      },
+      {
+        "method": "ar-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ar-qmb-hospital-outpatient-2013",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ar-qmb-hospital-outpatient-2014",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "md-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "mt-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ut-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ut-qmb-anesthesia-units",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "va-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ky-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "nc-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ok-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "ok-qmb-dialysis-2016",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "or-qmb-part-b-crossover",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "tn-qmb-professional-2015",
+        "scope": "§1902(n), selected state Part B crossover."
+      },
+      {
+        "method": "wy-fqhc-before-march-2020",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "wy-fqhc-processing-march-2020",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "hi-qmb-part-b-provider",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "dc-qmb-part-b-crossover",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "dc-qmb-part-a-coinsurance",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "mo-qmb-outpatient-hospital",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "la-qmb-pharmacy-may-2009",
+        "scope": "§1902(n), selected Part A or Part B crossover."
+      },
+      {
+        "method": "hi-health-center-qi2603-medical",
+        "scope": "§1902(bb) Medicaid PPS for FQHCs/RHCs, including (bb)(5) managed-care supplements."
+      },
+      {
+        "method": "hi-health-center-quarterly-wrap",
+        "scope": "§1902(bb) Medicaid PPS for FQHCs/RHCs, including (bb)(5) managed-care supplements."
+      },
+      {
+        "method": "hi-health-center-annual-wrap",
+        "scope": "§1902(bb) Medicaid PPS for FQHCs/RHCs, including (bb)(5) managed-care supplements."
+      },
+      {
+        "method": "ct-qmb-physician-crossover",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "in-qmb-icn-before-july-2024",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "in-qmb-icn-from-july-2024",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "in-qmb-only-4095-correction",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "mi-qmb-professional-crossover",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "wi-qmb-part-b-crossover",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "wi-qmb-part-a-crossover",
+        "scope": "Section 1902(n), dated state QMB cost-sharing method and beneficiary protection."
+      },
+      {
+        "method": "az-qmb-state-ffs",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "az-qmb-contractor",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "ne-qmb-june-2017",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "ne-qmb-july-2017",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "co-qmb-crossover-exceptions",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "co-nf-february-2000-adjustment",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "ri-qmb-inpatient-cost-ratio",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "vt-qmb-inpatient-crossover",
+        "scope": "Section 1902(n) QMB protection and a dated payer-specific claim rule."
+      },
+      {
+        "method": "co-oig-part-b-2011-2012",
+        "scope": "State Medicare crossover fee limit in the OIG findings. The audit does not identify QMB subtype for a sampled individual."
+      },
+      {
+        "method": "medicaid-military-hcbs-relocation-2030",
+        "scope": "Subsections (a)(90) and (yy) govern the CY2030 active-duty interstate relocation provision."
+      },
+      {
+        "method": "ak-qmb-hospital-exception",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "de-qmb-plan-crossover",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "de-qmb-outpatient-upl",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "id-qmb-december-2015",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nv-qmb-fee-limits",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nv-qmb-inpatient-psychiatric",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sd-qmb-office",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sd-qmb-snf-daily",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sd-qmb-drg-reconciliation",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nv-hospital-crossover-reprocessing-2864",
+        "scope": "State-reported original Medicare crossover issue; the notice does not identify individual QMB eligibility."
+      },
+      {
+        "method": "medicaid-interstate-provider-enrollment-2029",
+        "scope": "§1902(kk)(10) interstate provider enrollment for a qualifying child, independent screening routes, exclusions and five-year participation."
+      },
+      {
+        "method": "ks-qmb-spa17-012",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "ms-qmb-part-a-b-sharing",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nh-qmb-form-and-facility",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sc-qmb-comparison-base",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "sc-qmb-august-2011-processing",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "ga-qmb-facility-ledger",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "me-qmb-listed-providers",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nm-qmb-office-hospital",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "nd-qmb-professional-filing",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "wv-qmb-third-party-payment",
+        "scope": "QMB cost-sharing limit and protection, applied to the documented state and claim class."
+      },
+      {
+        "method": "me-crossover-failed-remittances-2001-2003",
+        "scope": "Court-reported crossover processing failure; individual QMB eligibility is undisclosed."
+      },
+      {
+        "method": "tx-historical-part-b-crossover",
+        "scope": "Texas full-benefit QMB, assigned Original Medicare Part B, Medicaid FFS and verified matched service classification and no third payer. January 2012–December 2013. Excludes standalone consultant nephrology, other mental-health credentials, managed care and incident-to billing. Exact renal fractional cents require separate adjudication evidence."
+      },
+      {
+        "method": "tx-portable-xray-crossover",
+        "scope": "June 2025. Two exact equipment transport codes for a verified Texas full-benefit QMB and a covered, assigned, separately adjudicated Original Medicare Part B line. A physician renderer satisfies the manual and plan descriptions. For an independent supplier compare code-only and physician-only readings. No final state amount is assigned in that case."
+      }
+    ],
+    "SSA § 1848": [
+      {
+        "method": "medicare-ia-99213",
+        "scope": "Assigned professional fee and standard shares for one Iowa code and historical release"
+      },
+      {
+        "method": "medicare-pfs-published-2025-jan",
+        "scope": "January 2025 published participating physician price for an unmodified line."
+      },
+      {
+        "method": "medicare-ldct-global-price-2025-jan",
+        "scope": "Participating physician global line subject to the January 2025 office fee limit."
+      },
+      {
+        "method": "medicare-outpatient-therapy-2025",
+        "scope": "Published locality fees and manual PE payment reduction for therapy services."
+      },
+      {
+        "method": "medicare-portable-xray-transport-allocation",
+        "scope": "June 2025 post-implementation. Ordinary single-unit, one-trip transport allocation using an actual reported complete all-payer patient census and Novitas JH’s state fee. The line-sum comparison uses exact rational cents. Other coverage, actual paid remittances and adjustments require separate review."
+      },
+      {
+        "method": "medicare-jh-portable-xray-annual-rate",
+        "scope": "Published annual Novitas JH per-trip transport schedule for AR, CO, LA, MS, NM, OK and TX, 2024–27. A reviewed future-year rate is available only to a reviewer with access to this edition. A schedule value is prior to patient-specific allocation, deductible, coinsurance and sequestration."
+      }
+    ],
+    "42 CFR 410.152": [
+      {
+        "method": "medicare-ia-99213",
+        "scope": "Assigned professional fee and standard shares for one Iowa code and historical release"
+      },
+      {
+        "method": "medicare-pfs-published-2025-jan",
+        "scope": "Ordinary assigned professional line after the deductible is met."
+      },
+      {
+        "method": "medicare-ldct-global-price-2025-jan",
+        "scope": "100% preventive-service payment under the cost-sharing waiver in NCD 210.14."
+      }
+    ],
+    "SSA § 1886": [
+      {
+        "method": "medicare-ipps-operating-fy2025",
+        "scope": "DRG-weighted national operating base for three selected groups"
+      },
+      {
+        "method": "medicare-ipps-table-pricing-fy2025",
+        "scope": "FY2025 IPPS operating base, transfer fraction and capped exception comparison for the represented hospital and MS-DRG."
+      },
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      },
+      {
+        "method": "medicare-irf-outlier-fy2025",
+        "scope": "FY 2025 high-cost IRF PPS outlier including documented CCR and facility threshold adjustments."
+      },
+      {
+        "method": "medicare-irf-outlier-reconciliation-fy2025",
+        "scope": "FY 2025 approved IRF outlier principal repricing at settlement under the historical CCR rules."
+      },
+      {
+        "method": "medicare-ipf-pps-fy2025",
+        "scope": "FY 2025 final IPF PPS claim including clinical and facility adjustments and high-cost outlier."
+      },
+      {
+        "method": "medicare-ltch-pps-fy2025",
+        "scope": "FY 2025 qualified LTCH discharge, site-neutral and standard pricing including short stays and high-cost outliers."
+      },
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
+      }
+    ],
+    "42 CFR 412.64": [
+      {
+        "method": "medicare-ipps-operating-fy2025",
+        "scope": "DRG-weighted national operating base for three selected groups"
+      },
+      {
+        "method": "medicare-ipps-table-pricing-fy2025",
+        "scope": "FY2025 IPPS operating base, transfer fraction and capped exception comparison for the represented hospital and MS-DRG."
+      }
+    ],
+    "SSA § 1854": [
+      {
+        "method": "ma-local-rebate",
+        "scope": "Ordinary local-plan rebate; qualifying new-plan exception"
+      },
+      {
+        "method": "ma-local-basic-payment-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
+      }
+    ],
+    "42 CFR 422.264": [
+      {
+        "method": "ma-local-rebate",
+        "scope": "Ordinary local-plan rebate; qualifying new-plan exception"
+      }
+    ],
+    "42 CFR 422.266": [
+      {
+        "method": "ma-local-rebate",
+        "scope": "Ordinary local-plan rebate; qualifying new-plan exception"
+      }
+    ],
+    "SSA § 1860D-02": [
+      {
+        "method": "part-d-standard-nonapplicable",
+        "scope": "CY2025 non-LIS defined-standard claim, deductible-through-catastrophic allocation"
+      },
+      {
+        "method": "part-d-four-party-allocation",
+        "scope": "Standard Part D phases across applicable and non-applicable drugs (CY2025 scope)."
+      },
+      {
+        "method": "part-d-manufacturer-discount",
+        "scope": "Part D manufacturer discount including LIS and small-manufacturer phase-ins (CY2025 scope)."
+      }
+    ],
+    "SSA § 1860D-15": [
+      {
+        "method": "part-d-reinsurance",
+        "scope": "CY2025 reinsurance DIR allocation and net settlement"
+      },
+      {
+        "method": "part-d-four-party-allocation",
+        "scope": "Standard Part D phases across applicable and non-applicable drugs (CY2025 scope)."
+      },
+      {
+        "method": "part-d-risk-corridor",
+        "scope": "Federal risk corridor settlement for the ordinary and participating individual PDP groups (CY2025 scope)."
+      }
+    ],
+    "SSA § 1833": [
+      {
+        "method": "medicare-g0328-2024q4",
+        "scope": "Assigned independent-lab G0328 screening, permitted test, frequency and gross payment"
+      },
+      {
+        "method": "medicare-palmetto-vitamin-d",
+        "scope": "Alabama local coverage/assigned lab test slice; national determination precedence"
+      },
+      {
+        "method": "medicare-national-clfs",
+        "scope": "Assigned lab gross payment and beneficiary cost sharing."
+      },
+      {
+        "method": "medicare-opps-apc-q1-2025",
+        "scope": "Selected separately payable facility APC, geographic adjustment and standard coinsurance."
+      },
+      {
+        "method": "medicare-clfs-pap-minimum",
+        "scope": "Selected Pap payment under §1833(h)(7), annual national minimum, independently established local fee and national limitation, and actual-charge ceiling."
+      },
+      {
+        "method": "medicare-clfs-specimen-collection",
+        "scope": "Separately payable specimen collection and eligible prorated travel in CY2024 and CY2025."
+      },
+      {
+        "method": "medicare-clfs-specimen-travel",
+        "scope": "Separately payable specimen collection and eligible prorated travel in CY2024 and CY2025."
+      },
+      {
+        "method": "medicare-ab-historical-cost-parameters",
+        "scope": "Historical nominal hospital, reserve, SNF daily amounts and annual Part B deductible. Distinguishes nonexistent tiers and the special 1989 rule. No premiums, benefit determination, spell reconstruction or charge allocation."
+      },
+      {
+        "method": "medicare-outpatient-therapy-2025",
+        "scope": "§1833(g)(7)–(8), PT/SLP and OT expenses, retroactive KX rules and targeted review."
+      },
+      {
+        "method": "medicare-therapy-reprocessing-2018",
+        "scope": "§1833(g), retrospective 2018 repeal and identified reprocessing obligation."
+      }
+    ],
+    "SSA § 1834": [
+      {
+        "method": "medicare-g0328-2024q4",
+        "scope": "Assigned independent-lab G0328 screening, permitted test, frequency and gross payment"
+      },
+      {
+        "method": "medicare-home-oxygen-rental-2025",
+        "scope": "Home oxygen fee, continued medical need and 36-month equipment rental cap."
+      },
+      {
+        "method": "medicare-wheelchair-material-cy2028",
+        "scope": "§1834(a)(24) CY2028 material groups and conditional supplier charge differential."
+      },
+      {
+        "method": "medicare-ground-ambulance-2025",
+        "scope": "§1834(l) AFS ground base, mileage, rural add-ons, ESRD reduction, sunset and retroactive extension."
+      },
+      {
+        "method": "medicare-air-ambulance-2025",
+        "scope": "§1834(l) air transport geography, medical necessity, wing-specific base and mileage, and special QL rule."
+      }
+    ],
+    "42 CFR 410.37": [
+      {
+        "method": "medicare-g0328-2024q4",
+        "scope": "Assigned independent-lab G0328 screening, permitted test, frequency and gross payment"
+      }
+    ],
+    "42 CFR 405.1060": [
+      {
+        "method": "medicare-palmetto-vitamin-d",
+        "scope": "Alabama local coverage/assigned lab test slice; national determination precedence"
+      }
+    ],
+    "42 CFR 447.272": [
+      {
+        "method": "medicaid-inpatient-hospital-upl",
+        "scope": "Ownership-group aggregate, exclusion of DSH and exempt facilities"
+      }
+    ],
+    "42 CFR 438.4": [
+      {
+        "method": "medicaid-capitation-rate-range",
+        "scope": "Selected initial capitation range width, endpoint and documentation conditions"
+      }
+    ],
+    "SSA § 1861": [
+      {
+        "method": "medicare-snf-ordinary-transfer",
+        "scope": "Subsection (i), ordinary post-hospital extended-care timing."
+      },
+      {
+        "method": "medicare-ldct-screening",
+        "scope": "Subsection (ddd) additional preventive services through the two editions of NCD 210.14."
+      }
+    ],
+    "42 CFR 409.30": [
+      {
+        "method": "medicare-snf-ordinary-transfer",
+        "scope": "Ordinary three inpatient days and skilled care initiated on transfer within 30 days."
+      }
+    ],
+    "42 CFR 447.56": [
+      {
+        "method": "sc-medicaid-short-term-psychiatric",
+        "scope": "Selected cost-sharing exemption for a child enrolled under §435.118."
+      },
+      {
+        "method": "medicaid-ffs-family-planning-fy2025",
+        "scope": "Eligible family planning expenditures and beneficiary cost-sharing exemption."
+      },
+      {
+        "method": "wi-medicaid-2020-copay-limit",
+        "scope": "Paragraph (f) family aggregate, applied through 2020 Wisconsin monthly tiers."
+      }
+    ],
+    "42 CFR 412.4": [
+      {
+        "method": "medicare-ipps-table-pricing-fy2025",
+        "scope": "FY2025 IPPS operating base, transfer fraction and capped exception comparison for the represented hospital and MS-DRG."
+      },
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
+      }
+    ],
+    "SSA § 1903": [
+      {
+        "method": "medicaid-fmap-fy2025",
+        "scope": "FY2025 federal share on classified expenditures."
+      },
+      {
+        "method": "medicaid-ffs-family-planning-fy2025",
+        "scope": "Eligible family planning expenditures and beneficiary cost-sharing exemption."
+      },
+      {
+        "method": "territorial-eap-ffp-fy2026",
+        "scope": "§1903(a)(1) or (a)(7), federal share of allowable EAP expenditures."
+      },
+      {
+        "method": "territorial-eap-ffp-fy2027",
+        "scope": "§1903(a)(1) or (a)(7), federal share of allowable EAP expenditures."
+      },
+      {
+        "method": "medicaid-fmap-fy1987-hold-harmless",
+        "scope": "Historical §1903 ordinary federal payment comparison under P.L. 99-509 §9421, limited to FY1987."
+      }
+    ],
+    "SSA § 1905": [
+      {
+        "method": "medicaid-fmap-fy2025",
+        "scope": "FY2025 federal share on classified expenditures."
+      },
+      {
+        "method": "ma-medicaid-epsdt-screen",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "medicaid-epsdt-followup",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "medicaid-published-annual-fmap",
+        "scope": "Section 1905(b) annual FMAP publication, state and territorial rows within the reviewed fiscal years."
+      },
+      {
+        "method": "medicaid-published-disaster-fmap",
+        "scope": "Section 1905(aa) published disaster-adjusted rates for specified states and years."
+      },
+      {
+        "method": "medicaid-fmap-louisiana-fy2013-revision",
+        "scope": "Section 1905(aa), Louisiana’s revised FY2013 disaster-recovery FMAP."
+      },
+      {
+        "method": "medicaid-fmap-territory-fy2012-comparison",
+        "scope": "Section 1905(b) regular territorial rate compared to the FY2012 notice."
+      }
+    ],
+    "42 CFR 433.10": [
+      {
+        "method": "medicaid-fmap-fy2025",
+        "scope": "FY2025 federal share on classified expenditures."
+      },
+      {
+        "method": "medicaid-ffs-family-planning-fy2025",
+        "scope": "Eligible family planning expenditures and beneficiary cost-sharing exemption."
+      }
+    ],
+    "SSA § 1927": [
+      {
+        "method": "medicaid-drug-quarterly-rebate",
+        "scope": "Class-specific per-unit rebates, inflation, line extensions and removal of the AMP ceiling."
+      }
+    ],
+    "42 CFR 423.336": [
+      {
+        "method": "part-d-risk-corridor",
+        "scope": "Federal risk corridor settlement for the ordinary and participating individual PDP groups (CY2025 scope)."
+      }
+    ],
+    "42 CFR 414.507": [
+      {
+        "method": "medicare-national-clfs",
+        "scope": "National CLFS pricing for in-scope ordinary assigned tests using exact release rows."
+      }
+    ],
+    "42 CFR 409.61": [
+      {
+        "method": "medicare-part-a-cost-2024",
+        "scope": "2024 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2025",
+        "scope": "2025 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2026",
+        "scope": "2026 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      }
+    ],
+    "42 CFR 409.83": [
+      {
+        "method": "medicare-part-a-cost-2024",
+        "scope": "2024 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2025",
+        "scope": "2025 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2026",
+        "scope": "2026 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      }
+    ],
+    "42 CFR 409.85": [
+      {
+        "method": "medicare-part-a-cost-2024",
+        "scope": "2024 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2025",
+        "scope": "2025 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2026",
+        "scope": "2026 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      }
+    ],
+    "SSA § 1813": [
+      {
+        "method": "medicare-part-a-cost-2024",
+        "scope": "2024 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2025",
+        "scope": "2025 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-part-a-cost-2026",
+        "scope": "2026 ordinary inpatient/SNF cost sharing and cross-calendar-year service day allocation."
+      },
+      {
+        "method": "medicare-acute-cost-sharing-1989",
+        "scope": "Ordinary nonpsychiatric inpatient hospitalization beginning in 1989. Complete transfer chain and verified annual deductible disposition; excludes January carryover, statutory hold harmless, HMO-contract termination and incomplete charge records."
+      },
+      {
+        "method": "medicare-snf-cost-sharing-1989",
+        "scope": "Ordinary new 1989 admission without carry-in/hold-harmless exceptions; an otherwise covered contiguous block with complete prior calendar-year covered days. Returns days beyond 150 separately from coinsurance; no price for uncovered services."
+      },
+      {
+        "method": "medicare-1990-opening-benefits",
+        "scope": "Reports the January 1 opening counters, regardless of a later service in 1990, and the continued posthospitalization exception for a confirmed continuous covered SNF period. Other current-day coverage and deductible exceptions require separate review."
+      },
+      {
+        "method": "medicare-1990-transition-deductible",
+        "scope": "1990 acute inpatient services, with the spell start and prior deductible independently evidenced. §101(b)(1)(D) specifies three transitional exemptions. If none applies, the ordinary deductible still requires separate assessment."
+      }
+    ],
+    "42 CFR 447.203": [
+      {
+        "method": "medicaid-spa-access-review",
+        "scope": "§447.203(c) proposed rate reduction analysis and public input. Comparative rates and cumulative spending are checked per affected category."
+      }
+    ],
+    "42 CFR 447.204": [
+      {
+        "method": "medicaid-spa-access-review",
+        "scope": "§447.203(c) proposed rate reduction analysis and public input. Comparative rates and cumulative spending are checked per affected category."
+      }
+    ],
+    "42 CFR 438.8": [
+      {
+        "method": "medicaid-managed-care-mlr",
+        "scope": "Annual Medicaid managed-care MLR, credibility and conditional remittance."
+      }
+    ],
+    "42 CFR 447.512": [
+      {
+        "method": "ca-medi-cal-retail-rx-20250723",
+        "scope": "California Medi-Cal FFS ingredient cost, dispensing fee and total charge limits."
+      }
+    ],
+    "42 CFR 419.43": [
+      {
+        "method": "medicare-opps-apc-q1-2025",
+        "scope": "Selected separately payable facility APC, geographic adjustment and standard coinsurance."
+      }
+    ],
+    "SSA § 1853": [
+      {
+        "method": "ma-partc-risk-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
+      },
+      {
+        "method": "ma-local-basic-payment-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
+      }
+    ],
+    "42 CFR 422.308": [
+      {
+        "method": "ma-partc-risk-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
+      }
+    ],
+    "42 CFR 422.304": [
+      {
+        "method": "ma-local-basic-payment-2025",
+        "scope": "CY2025 community continuing-enrollee Part C risk adjustment or standard local bid payment component."
+      }
+    ],
+    "SSA § 1860D-14C": [
+      {
+        "method": "part-d-manufacturer-discount",
+        "scope": "CY2025 manufacturer discount and qualifying phase-in classifications under the represented Part D benefit."
+      },
+      {
+        "method": "part-d-four-party-allocation",
+        "scope": "CY2025 manufacturer discount and qualifying phase-in classifications under the represented Part D benefit."
+      }
+    ],
+    "42 CFR 433.139": [
+      {
+        "method": "medicaid-prenatal-tpl-transition",
+        "scope": "Selected fee-for-service claim routing and state recovery provisions."
+      },
+      {
+        "method": "medicaid-ffs-third-party",
+        "scope": "Selected fee-for-service claim routing and state recovery provisions."
+      },
+      {
+        "method": "ms-medicaid-tpl-override",
+        "scope": "Selected fee-for-service claim routing and state recovery provisions."
+      },
+      {
+        "method": "ms-medicaid-tpl-recovery",
+        "scope": "Selected fee-for-service claim routing and state recovery provisions."
+      }
+    ],
+    "42 CFR 414.523": [
+      {
+        "method": "medicare-clfs-specimen-collection",
+        "scope": "Separately payable specimen collection and eligible prorated travel in CY2024 and CY2025."
+      },
+      {
+        "method": "medicare-clfs-specimen-travel",
+        "scope": "Separately payable specimen collection and eligible prorated travel in CY2024 and CY2025."
+      }
+    ],
+    "SSA § 1834A": [
+      {
+        "method": "medicare-clfs-specimen-collection",
+        "scope": "Supplement to the qualifying collection fee."
+      }
+    ],
+    "SSA § 1814": [
+      {
+        "method": "medicare-hospice-day-fy2025",
+        "scope": "FY2025 hospice per-diem, level of care, wage adjustment and service intensity supplement under verified benefit and patient facts."
+      },
+      {
+        "method": "medicare-hospice-inpatient-cap-fy2025",
+        "scope": "FY 2025 hospice annual inpatient cap."
+      },
+      {
+        "method": "medicare-hospice-cgs-self-cap-fy2025",
+        "scope": "CGS FY 2025 hospice self-determined aggregate cap."
+      },
+      {
+        "method": "medicare-hospice-beneficiary-share-fy2025",
+        "scope": "FY 2025 hospice beneficiary fraction for aggregate cap."
+      },
+      {
+        "method": "medicare-hospice-cap-example-2018",
+        "scope": "FY 2018 hospice cap worked-example comparison."
+      }
+    ],
+    "42 CFR 418.302": [
+      {
+        "method": "medicare-hospice-day-fy2025",
+        "scope": "FY2025 hospice per-diem, level of care, wage adjustment and service intensity supplement under verified benefit and patient facts."
+      },
+      {
+        "method": "medicare-hospice-inpatient-cap-fy2025",
+        "scope": "FY 2025 hospice annual inpatient cap."
+      },
+      {
+        "method": "medicare-hospice-cap-example-2018",
+        "scope": "FY 2018 hospice cap worked-example comparison."
+      }
+    ],
+    "SSA § 1881": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 413.230": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 413.231": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 413.232": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 413.234": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      },
+      {
+        "method": "medicare-esrd-post-tdapa-comparison",
+        "scope": "Same-service comparison of CMS-reported initial and corrected post-TDAPA figures."
+      }
+    ],
+    "42 CFR 413.235": [
+      {
+        "method": "medicare-esrd-pps-2025",
+        "scope": "CY2025 adult maintenance dialysis treatment and selected adjustments, with dated post-TDAPA component."
+      }
+    ],
+    "42 CFR 441.56": [
+      {
+        "method": "ma-medicaid-epsdt-screen",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "medicaid-epsdt-followup",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      }
+    ],
+    "42 CFR 441.58": [
+      {
+        "method": "ma-medicaid-epsdt-screen",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      }
+    ],
+    "42 CFR 441.61": [
+      {
+        "method": "medicaid-epsdt-followup",
+        "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      }
+    ],
+    "SSA § 1895": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      },
+      {
+        "method": "medicare-home-health-outlier-2025",
+        "scope": "§1895(b)(5) high-cost outliers, agency cap and CY2025 review."
+      },
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "§1895 payment forms the base of the expanded HHVBP adjustment."
+      },
+      {
+        "method": "medicare-home-health-group-2025",
+        "scope": "Case-mix classification for home health 30-day periods."
+      },
+      {
+        "method": "medicare-home-health-history-2025",
+        "scope": "Case-mix payment based on sequence of covered periods and eligible preceding inpatient discharges."
+      },
+      {
+        "method": "medicare-home-health-notice-2025",
+        "scope": "HH PPS reductions associated with notice of admission, conditional on existing eligibility and coverage."
+      }
+    ],
+    "42 CFR 484.205": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      },
+      {
+        "method": "medicare-home-health-group-2025",
+        "scope": "PDGM classification of the covered home health 30-day claim."
+      },
+      {
+        "method": "medicare-home-health-history-2025",
+        "scope": "Home health PDGM timing and admission source for a covered period."
+      },
+      {
+        "method": "medicare-home-health-notice-2025",
+        "scope": "One admission filing deadline, the late-notice payment reduction, eligibility for exception and liability under paragraph (j)."
+      }
+    ],
+    "42 CFR 484.215": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      }
+    ],
+    "42 CFR 484.230": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      },
+      {
+        "method": "medicare-home-health-notice-2025",
+        "scope": "Post-Pricer LUPA line treatment for covered visits preceding a late home health admission notice."
+      }
+    ],
+    "42 CFR 484.235": [
+      {
+        "method": "medicare-home-health-pdgm-2025",
+        "scope": "2025 home health 30-day prospective payment, low-utilization threshold and qualifying partial periods."
+      }
+    ],
+    "42 CFR 412.602": [
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      }
+    ],
+    "42 CFR 412.620": [
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      }
+    ],
+    "42 CFR 412.622": [
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      }
+    ],
+    "42 CFR 412.624": [
+      {
+        "method": "medicare-irf-pps-fy2025",
+        "scope": "FY2025 IRF prospective component on supplied classification, facility and stay facts."
+      },
+      {
+        "method": "medicare-irf-outlier-fy2025",
+        "scope": "FY 2025 high-cost IRF PPS outlier including documented CCR and facility threshold adjustments."
+      },
+      {
+        "method": "medicare-irf-outlier-reconciliation-fy2025",
+        "scope": "FY 2025 approved IRF outlier principal repricing at settlement under the historical CCR rules."
+      }
+    ],
+    "42 CFR 484.240": [
+      {
+        "method": "medicare-home-health-outlier-2025",
+        "scope": "§484.240(b)–(d), non-LUPA imputed costs above the case-mix or partial-period threshold."
+      },
+      {
+        "method": "medicare-home-health-notice-2025",
+        "scope": "Apply the verified late-notice reduction to the payable outlier before HHVBP."
+      }
+    ],
+    "42 CFR 447.26": [
+      {
+        "method": "medicaid-ppc-federal",
+        "scope": "Federal PPC definitions, preexisting condition rule and FFP."
+      },
+      {
+        "method": "fl-medicaid-outpatient-ppc-201207",
+        "scope": "Florida approved outpatient PPC payment provision and selection indicator."
+      }
+    ],
+    "SSA § 1862": [
+      {
+        "method": "medicare-surgical-error-lines",
+        "scope": "NCDs 140.6 through 140.8 as applications of §1862(a)(1)(A), and related services."
+      }
+    ],
+    "SSA § 1888": [
+      {
+        "method": "medicare-snf-pdpm-fy2025",
+        "scope": "FY 2025 SNF PDPM gross covered-segment pricing, case mix, facility factors and separate access gate."
+      }
+    ],
+    "42 CFR 413.337": [
+      {
+        "method": "medicare-snf-pdpm-fy2025",
+        "scope": "FY 2025 SNF PDPM gross covered-segment pricing, case mix, facility factors and separate access gate."
+      }
+    ],
+    "42 CFR 413.338": [
+      {
+        "method": "medicare-snf-pdpm-fy2025",
+        "scope": "FY 2025 SNF PDPM gross covered-segment pricing, case mix, facility factors and separate access gate."
+      }
+    ],
+    "42 CFR 484.345": [
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "Definitions, applicable percentage, performance and payment years."
+      }
+    ],
+    "42 CFR 484.350": [
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "Participation of Medicare-certified agencies and the new-agency rule."
+      }
+    ],
+    "42 CFR 484.365": [
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "CMS-issued adjustment within the applicable percentage, from the agency performance cohort."
+      }
+    ],
+    "42 CFR 484.370": [
+      {
+        "method": "medicare-home-health-value-2025",
+        "scope": "Multiply the otherwise payable final claim by the annual percentage. Report the signed difference."
+      }
+    ],
+    "42 CFR 418.308": [
+      {
+        "method": "medicare-hospice-cgs-self-cap-fy2025",
+        "scope": "CGS FY 2025 hospice self-determined aggregate cap."
+      }
+    ],
+    "42 CFR 418.309": [
+      {
+        "method": "medicare-hospice-cgs-self-cap-fy2025",
+        "scope": "CGS FY 2025 hospice self-determined aggregate cap."
+      },
+      {
+        "method": "medicare-hospice-beneficiary-share-fy2025",
+        "scope": "FY 2025 hospice beneficiary fraction for aggregate cap."
+      }
+    ],
+    "SSA § 1860D-14": [
+      {
+        "method": "medicare-partd-lis-financial-tests",
+        "scope": "Application route on legally determined countable income, household FPL and countable resources after exclusions. Satisfaction of both tests does not determine enrollment or final eligibility."
+      },
+      {
+        "method": "medicare-partd-lis-copayment",
+        "scope": "Covered single-phase dispensing event in an evidenced LIS month. Computes member and low-income subsidy portions after verified plan benefits. Straddle claims, retroactive reconciliation and individual drug coverage remain outside."
+      },
+      {
+        "method": "medicare-partd-lis-2027-table-comparison",
+        "scope": "Textual, prospective comparison of the two published Table 2 resource rows for single/married applicants with the indicated burial expense allowance. No actual beneficiary facts or eligibility determination."
+      },
+      {
+        "method": "medicare-partd-lis-lower-copay-cy2028",
+        "scope": "§1860D-14(a)(1)(D)(ii) prospective 2028 statutory ceiling for the lower full-dual tier."
+      }
+    ],
+    "42 CFR 423.773": [
+      {
+        "method": "medicare-partd-lis-financial-tests",
+        "scope": "Application route on legally determined countable income, household FPL and countable resources after exclusions. Satisfaction of both tests does not determine enrollment or final eligibility."
+      }
+    ],
+    "42 CFR 423.782": [
+      {
+        "method": "medicare-partd-lis-copayment",
+        "scope": "Covered single-phase dispensing event in an evidenced LIS month. Computes member and low-income subsidy portions after verified plan benefits. Straddle claims, retroactive reconciliation and individual drug coverage remain outside."
+      }
+    ],
+    "42 CFR 423.772": [
+      {
+        "method": "medicare-partd-lis-copayment",
+        "scope": "Covered single-phase dispensing event in an evidenced LIS month. Computes member and low-income subsidy portions after verified plan benefits. Straddle claims, retroactive reconciliation and individual drug coverage remain outside."
+      }
+    ],
+    "42 CFR 484.220": [
+      {
+        "method": "medicare-home-health-group-2025",
+        "scope": "Calculation of the case-mix adjusted payment for the covered home health period."
+      },
+      {
+        "method": "medicare-home-health-history-2025",
+        "scope": "The dated claim history supplies the first HIPPS character used in case-mix classification."
+      }
+    ],
+    "42 CFR 412.424": [
+      {
+        "method": "medicare-ipf-pps-fy2025",
+        "scope": "FY 2025 final IPF PPS claim including clinical and facility adjustments and high-cost outlier."
+      }
+    ],
+    "SSA § 1812": [
+      {
+        "method": "medicare-snf-cost-sharing-1989",
+        "scope": "Ordinary new 1989 admission without carry-in/hold-harmless exceptions; an otherwise covered contiguous block with complete prior calendar-year covered days. Returns days beyond 150 separately from coinsurance; no price for uncovered services."
+      },
+      {
+        "method": "medicare-1990-opening-benefits",
+        "scope": "Reports the January 1 opening counters, regardless of a later service in 1990, and the continued posthospitalization exception for a confirmed continuous covered SNF period. Other current-day coverage and deductible exceptions require separate review."
+      }
+    ],
+    "42 CFR 412.522": [
+      {
+        "method": "medicare-ltch-pps-fy2025",
+        "scope": "FY 2025 qualified LTCH discharge, site-neutral and standard pricing including short stays and high-cost outliers."
+      }
+    ],
+    "42 CFR 412.525": [
+      {
+        "method": "medicare-ltch-pps-fy2025",
+        "scope": "FY 2025 qualified LTCH discharge, site-neutral and standard pricing including short stays and high-cost outliers."
+      }
+    ],
+    "42 CFR 412.529": [
+      {
+        "method": "medicare-ltch-pps-fy2025",
+        "scope": "FY 2025 qualified LTCH discharge, site-neutral and standard pricing including short stays and high-cost outliers."
+      }
+    ],
+    "42 CFR 422.514": [
+      {
+        "method": "medicare-dsnp-territory-one-plan-2027",
+        "scope": "CY2027 territorial exception §422.514(h)(3)(iv) for the audited final edition."
+      }
+    ],
+    "42 CFR 412.84": [
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
+      }
+    ],
+    "42 CFR 412.86": [
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
+      }
+    ],
+    "42 CFR 412.312": [
+      {
+        "method": "medicare-ipps-claim-fy2025",
+        "scope": "FY2025 fully covered type-00 federal operating and capital IPPS case, transfer, outliers and established performance factors."
+      }
+    ],
+    "42 CFR 414.226": [
+      {
+        "method": "medicare-home-oxygen-rental-2025",
+        "scope": "National oxygen equipment fee and rental payment, including conditional stationary and portable payments."
+      }
+    ],
+    "42 CFR 410.38": [
+      {
+        "method": "medicare-home-oxygen-rental-2025",
+        "scope": "Original Medicare DME benefit, order, and eligible home equipment requirements."
+      }
+    ],
+    "SSA § 1935": [
+      {
+        "method": "territorial-eap-allocation-fy2006",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2007",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2008",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2009",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2010",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2011",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2012",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2013",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2014",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2015",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2016",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2017",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2018",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2019",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2020",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2021",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2022",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2023",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2024",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2025",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2026",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-allocation-fy2027",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-ffp-fy2026",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      },
+      {
+        "method": "territorial-eap-ffp-fy2027",
+        "scope": "§1935(e) approved territorial enhanced allotment and claimable federal funding."
+      }
+    ],
+    "SSA § 1923": [
+      {
+        "method": "medicaid-dsh-pre-caa-limit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "medicaid-dsh-post-caa-limit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "tx-medicaid-dsh-fy2022-limit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "tx-medicaid-dsh-fy2023-limit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "tx-medicaid-dsh-fy2022-published-audit",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "medicaid-dsh-audit-clocks",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "medicaid-dsh-uninsured-hospital-service",
+        "scope": "§1923(g) hospital-specific Medicaid DSH limits and (j) audited reporting."
+      },
+      {
+        "method": "medicaid-dsh-national-exception",
+        "scope": "§1923(g)(2) annual nationwide hospital exception and conditional DSH limit."
+      },
+      {
+        "method": "medicaid-dsh-national-roster-limit",
+        "scope": "§1923(g)(2) annual nationwide hospital exception and conditional DSH limit."
+      },
+      {
+        "method": "medicaid-dsh-2026-modified-hospital-limit",
+        "scope": "CAA 2026 §6106 revised DSH hospital cap and qualifying retroactive rules."
+      },
+      {
+        "method": "medicaid-dsh-2026-prior-year-increase",
+        "scope": "CAA 2026 §6106 revised DSH hospital cap and qualifying retroactive rules."
+      },
+      {
+        "method": "medicaid-dsh-2026-prior-state-recovery",
+        "scope": "CAA 2026 §6106 revised DSH hospital cap and qualifying retroactive rules."
+      },
+      {
+        "method": "medicaid-dsh-federal-published-allotment",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-earlier-preliminary-allotment",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-quarterly-match-and-allotment",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-national-reduction-schedule",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-tennessee-statutory-allotment",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-assigned-quarterly-reduction",
+        "scope": "Federal state DSH allotments, matching and reduction schedules under section 1923(f)."
+      },
+      {
+        "method": "medicaid-dsh-reported-net-expenditure",
+        "scope": "Actual reported state Medicaid DSH expenditures and financial reconciliation for source-identified years."
+      },
+      {
+        "method": "medicaid-dsh-allotment-report-screen",
+        "scope": "Actual reported state Medicaid DSH expenditures and financial reconciliation for source-identified years."
+      },
+      {
+        "method": "mn-dsh-minnesotacare-priority",
+        "scope": "Historical Minnesota additional disproportionate population adjustment and statewide pool limitations."
+      },
+      {
+        "method": "mn-dsh-coordinated-care-pool",
+        "scope": "Historical Minnesota additional disproportionate population adjustment and statewide pool limitations."
+      },
+      {
+        "method": "mn-dsh-temporary-uncompensated-settlement",
+        "scope": "Historical Minnesota additional disproportionate population adjustment and statewide pool limitations."
+      },
+      {
+        "method": "mn-dsh-temporary-enacted-calendar",
+        "scope": "Historical Minnesota additional disproportionate population adjustment and statewide pool limitations."
+      },
+      {
+        "method": "medicaid-dsh-imd-published-limit",
+        "scope": "Retrieve the two printed CMS ceilings in whole dollars for the 50 states and DC, FY2020–23. The post-FY2002 33% cap, 1995 base, full assumed enhanced FMAP and edition status remain visible. No hospital-specific or quarterly FFP adjudication."
+      },
+      {
+        "method": "medicaid-dsh-imd-reported-spending",
+        "scope": "Compare signed annual regular Title XIX Mental Health Facility DSH spending with the total and federal ceilings, including zeroes. Ledger attribution to original allotment years, quarter FMAP eligibility, and state audit records are needed for a charge or disallowance."
+      }
+    ],
+    "42 CFR 423.572": [
+      {
+        "method": "medicare-partd-expedited-determination-2009",
+        "scope": "§423.572(a),(d), request, notice and separate IRE forwarding clocks."
+      },
+      {
+        "method": "medicare-partd-expedited-determination-2026",
+        "scope": "§423.572(a),(d), request, notice and separate IRE forwarding clocks."
+      },
+      {
+        "method": "medicare-partd-expedited-notice-2009",
+        "scope": "Expedited initial Part D coverage decision, distinct enrollee first notice, required mailing and favorable or adverse notice contents under §423.572(a)–(c)."
+      },
+      {
+        "method": "medicare-partd-expedited-notice-2026",
+        "scope": "Expedited initial Part D coverage decision, distinct enrollee first notice, required mailing and favorable or adverse notice contents under §423.572(a)–(c)."
+      }
+    ],
+    "42 CFR 447.54": [
+      {
+        "method": "wi-badgercare-2020-ed-copay",
+        "scope": "Paragraph (d) conditions before a Wisconsin non-emergency department special copay."
+      }
+    ],
+    "SSA § 1916A": [
+      {
+        "method": "wi-badgercare-2020-ed-copay",
+        "scope": "Subsection (e)(1), Wisconsin single facility charge."
+      },
+      {
+        "method": "wi-medicaid-2020-copay-limit",
+        "scope": "Aggregate limits implemented through the WI 20-0018 state-plan method."
+      }
+    ],
+    "42 CFR 424.22": [
+      {
+        "method": "medicare-home-health-initial-encounter-2025",
+        "scope": "Initial certification and face-to-face timing, encounter provider and documentation (§424.22(a)(1)(v), (a)(2))."
+      },
+      {
+        "method": "medicare-home-health-initial-encounter-2026",
+        "scope": "Initial certification and face-to-face timing, encounter provider and documentation (§424.22(a)(1)(v), (a)(2))."
+      }
+    ],
+    "42 CFR 412.614": [
+      {
+        "method": "medicare-irf-pai-before-repeal",
+        "scope": "Historical 28-day reduction and waiver."
+      },
+      {
+        "method": "medicare-irf-pai-after-repeal",
+        "scope": "Accepted PAI and repeal of monetary penalty."
+      }
+    ],
+    "SSA § 2105": [
+      {
+        "method": "medicaid-published-annual-fmap",
+        "scope": "Section 2105(b) enhanced rate and when printed the increased CHIP percentage; period and program exceptions remain external."
+      },
+      {
+        "method": "medicaid-fmap-utah-fy2018-original-filing",
+        "scope": "§2105(b), published FY2018 Utah enhanced FMAP in the original filing."
+      },
+      {
+        "method": "medicaid-fmap-utah-fy2018-correction-filing",
+        "scope": "§2105(b), published FY2018 Utah enhanced FMAP in the corrected filing."
+      },
+      {
+        "method": "medicaid-fmap-utah-fy2018-correction",
+        "scope": "§2105(b), published FY2018 Utah enhanced FMAP in the published correction."
+      }
+    ],
+    "SSA § 1839": [
+      {
+        "method": "medicare-part-b-standard-monthly-premium",
+        "scope": "738 civil months from July 1966 through December 2027. Ordinary published monthly premium. Separates the basic and catastrophic components in 1989. Individual IRMAA, hold-harmless, enrollment, buy-in and actual withholding require additional evidence."
+      },
+      {
+        "method": "medicare-part-b-published-surcharge",
+        "scope": "Printed numeric cells through 2026, with six delayed July starts and two single-year-only cells. Standard and three special 1989 categories. The percentage is supplied as a table index. Blank or unavailable cells remain unresolved. Individual penalty assessment, collection and adjustments are outside this lookup."
+      },
+      {
+        "method": "medicare-part-b-premium-letter-comparison",
+        "scope": "132 calendar months covered by the fixed text of SSA NL 00711.200 paragraph 10138, checked against the SMI Trustees. An issued notice, receipt and payment impact require separate evidence."
+      },
+      {
+        "method": "medicare-part-b-immunosuppressive-only-base",
+        "scope": "Calendar years 2023–27. Published standard monthly premium for an enrollee in Part B-ID, before any applicable individual adjustment. Enrollment, other insurance, dispensing and actual withholding remain unresolved."
+      }
+    ]
+  },
+  "jurisdictions": {
+    "ia-medicaid-ffs-99213": "Iowa",
+    "ia-medicaid-qmb-99213": "Iowa",
+    "qmb-crossover": "Iowa",
+    "medicare-ia-99213": "Iowa",
+    "medicare-palmetto-vitamin-d": "Alabama",
+    "sc-medicaid-short-term-psychiatric": "South Carolina",
+    "ca-calaim-prerelease-90d": "California",
+    "ia-md-schedule-ffs": "Iowa",
+    "ia-md-schedule-qmb": "Iowa",
+    "ca-medi-cal-retail-rx-20250723": "California",
+    "ms-medicaid-tpl-override": "Mississippi",
+    "ms-medicaid-tpl-recovery": "Mississippi",
+    "ms-medicaid-tpl-patient-limit": "Mississippi",
+    "ny-qmb-part-b-coinsurance": "New York",
+    "ny-qmb-physician-drug-correction": "New York",
+    "ma-medicaid-epsdt-screen": "Massachusetts",
+    "tx-qmb-inpatient-crossover": "Texas",
+    "tx-qmb-part-b-crossover": "Texas",
+    "fl-qmb-part-b-crossover": "Florida",
+    "ca-qmb-part-b-crossover": "California",
+    "wa-qmb-part-b-crossover": "Washington",
+    "al-qmb-part-b-crossover": "Alabama",
+    "mn-qmb-part-b-crossover": "Minnesota",
+    "oh-qmb-part-b-hospital-crossover": "Ohio",
+    "fl-medicaid-outpatient-ppc-201207": "Florida",
+    "il-qmb-part-b-crossover": "Illinois",
+    "ma-qmb-part-b-crossover": "Massachusetts",
+    "ma-qmb-ground-ambulance-2024": "Massachusetts",
+    "nj-qmb-part-b-crossover": "New Jersey",
+    "pa-qmb-part-b-crossover": "Pennsylvania",
+    "ar-qmb-part-b-crossover": "Arkansas",
+    "ar-qmb-hospital-outpatient-2013": "Arkansas",
+    "ar-qmb-hospital-outpatient-2014": "Arkansas",
+    "md-qmb-part-b-crossover": "Maryland",
+    "mt-qmb-part-b-crossover": "Montana",
+    "ut-qmb-part-b-crossover": "Utah",
+    "ut-qmb-anesthesia-units": "Utah",
+    "va-qmb-part-b-crossover": "Virginia",
+    "ky-qmb-part-b-crossover": "Kentucky",
+    "nc-qmb-part-b-crossover": "North Carolina",
+    "ok-qmb-part-b-crossover": "Oklahoma",
+    "ok-qmb-dialysis-2016": "Oklahoma",
+    "or-qmb-part-b-crossover": "Oregon",
+    "tn-qmb-professional-2015": "Tennessee",
+    "wy-fqhc-before-march-2020": "Wyoming",
+    "wy-fqhc-processing-march-2020": "Wyoming",
+    "hi-qmb-part-b-provider": "Hawaii",
+    "dc-qmb-part-b-crossover": "District of Columbia",
+    "dc-qmb-part-a-coinsurance": "District of Columbia",
+    "mo-qmb-outpatient-hospital": "Missouri",
+    "la-qmb-pharmacy-may-2009": "Louisiana",
+    "hi-health-center-qi2603-medical": "Hawaii",
+    "hi-health-center-quarterly-wrap": "Hawaii",
+    "hi-health-center-annual-wrap": "Hawaii",
+    "ct-qmb-physician-crossover": "Connecticut",
+    "in-qmb-icn-before-july-2024": "Indiana",
+    "in-qmb-icn-from-july-2024": "Indiana",
+    "in-qmb-only-4095-correction": "Indiana",
+    "mi-qmb-professional-crossover": "Michigan",
+    "wi-qmb-part-b-crossover": "Wisconsin",
+    "wi-qmb-part-a-crossover": "Wisconsin",
+    "tx-medicaid-dsh-fy2022-limit": "Texas",
+    "tx-medicaid-dsh-fy2023-limit": "Texas",
+    "tx-medicaid-dsh-fy2022-published-audit": "Texas",
+    "az-qmb-state-ffs": "Arizona",
+    "az-qmb-contractor": "Arizona",
+    "ne-qmb-june-2017": "Nebraska",
+    "ne-qmb-july-2017": "Nebraska",
+    "co-qmb-crossover-exceptions": "Colorado",
+    "co-nf-february-2000-adjustment": "Colorado",
+    "ri-qmb-inpatient-cost-ratio": "Rhode Island",
+    "vt-qmb-inpatient-crossover": "Vermont",
+    "co-oig-part-b-2011-2012": "Colorado",
+    "ak-qmb-hospital-exception": "Alaska",
+    "de-qmb-plan-crossover": "Delaware",
+    "de-qmb-outpatient-upl": "Delaware",
+    "id-qmb-december-2015": "Idaho",
+    "nv-qmb-fee-limits": "Nevada",
+    "nv-qmb-inpatient-psychiatric": "Nevada",
+    "sd-qmb-office": "South Dakota",
+    "sd-qmb-snf-daily": "South Dakota",
+    "sd-qmb-drg-reconciliation": "South Dakota",
+    "nv-hospital-crossover-reprocessing-2864": "Nevada",
+    "ks-qmb-spa17-012": "Kansas",
+    "ms-qmb-part-a-b-sharing": "Mississippi",
+    "nh-qmb-form-and-facility": "New Hampshire",
+    "sc-qmb-comparison-base": "South Carolina",
+    "sc-qmb-august-2011-processing": "South Carolina",
+    "medicaid-dsh-tennessee-statutory-allotment": "Tennessee",
+    "ga-qmb-facility-ledger": "Georgia",
+    "me-qmb-listed-providers": "Maine",
+    "nm-qmb-office-hospital": "New Mexico",
+    "nd-qmb-professional-filing": "North Dakota",
+    "wv-qmb-third-party-payment": "West Virginia",
+    "me-crossover-failed-remittances-2001-2003": "Maine",
+    "mn-dsh-minnesotacare-priority": "Minnesota",
+    "mn-dsh-coordinated-care-pool": "Minnesota",
+    "mn-dsh-temporary-uncompensated-settlement": "Minnesota",
+    "mn-dsh-temporary-enacted-calendar": "Minnesota",
+    "wi-medicaid-2020-copay-refund": "Wisconsin",
+    "wi-medicaid-2020-copay-limit": "Wisconsin",
+    "wi-badgercare-2020-ed-copay": "Wisconsin",
+    "tx-historical-part-b-crossover": "Texas",
+    "tx-portable-xray-crossover": "Texas"
+  },
+  "source_layers": {
+    "sc-24-0015-short-term-psych": "state-materials",
+    "sc-june-2024-psych-admission": "state-materials",
+    "sc-202410-psychiatric-manual": "state-materials",
+    "sc-202410-hospital-covered-days": "state-materials",
+    "us-2024-costsharing-child-435118": "federal-rules",
+    "ma1854-rebate": "statutes",
+    "ma264-2025": "federal-rules",
+    "ma266-2025": "federal-rules",
+    "ira11201": "statutes",
+    "partd-final-redesign": "operational",
+    "partd-final-parameters": "operational",
+    "ia-physician-plan-5a": "state-materials",
+    "ia-20250108-physician-coverage": "state-materials",
+    "ia-20250108-physician-payment": "state-materials",
+    "ia-202501-physician-fees": "state-materials",
+    "ia-20240705-all-provider-manual": "state-materials",
+    "ia-office-site-factor": "state-materials",
+    "ia-qmb-plan-supplement": "state-materials",
+    "us-1396a-n-2024": "statutes",
+    "ia-2024-em-rate-error": "state-materials",
+    "cms-children-esrd-2024": "operational",
+    "us-1396a-n-2017": "statutes",
+    "ia-spa-17-004-qmb": "state-materials",
+    "usc-2024-1395l-labs": "statutes",
+    "usc-2024-1395m-fobt": "statutes",
+    "cfr-2024-41037-fobt": "federal-rules",
+    "cms-ncd2103-r12299": "operational",
+    "cms-fobt-order-r176": "operational",
+    "cms-cpm18-r12299": "operational",
+    "cms-clfs-2024q4-g0328": "federal-rules",
+    "usc-2024-906-assignment": "statutes",
+    "omb-fy24-medicare-sequester": "federal-rules",
+    "presidential-fy24-sequester": "federal-rules",
+    "crs-r48880-20260501": "operational",
+    "cms-ipps-fy25-ifc-1ab": "federal-rules",
+    "cms-ipps-fy25-corrected-weights": "federal-rules",
+    "cms-ipps-fy25-ifc-wages": "federal-rules",
+    "us-42cfr-447-272-2024": "federal-rules",
+    "us-42cfr-438-4-2024": "federal-rules",
+    "palmetto-l39391-v6": "operational",
+    "palmetto-a59170-v5": "operational",
+    "clfs-2024-q1-82306": "federal-rules",
+    "us-1395l-lab-2024": "statutes",
+    "cfr-405-1060-national-coverage": "federal-rules",
+    "snf-bp-10002-ch8": "operational",
+    "snf-40930-2024": "federal-rules",
+    "snf-1395x-2024": "statutes",
+    "usc-2024-1315-exp": "statutes",
+    "ca-calaim-2021-extension": "state-materials",
+    "ca-calaim-reentry-20230126": "state-materials",
+    "ca-calaim-reentry-20240306": "state-materials",
+    "ca-calaim-reentry-20241002": "state-materials",
+    "ca-calaim-2024-inyo": "state-materials",
+    "ca-calaim-accept-20230224": "state-materials",
+    "mpfs-2025-final": "federal-rules",
+    "mpfs-2025-jan-rvu": "federal-rules",
+    "mpfs-2025-jan-prices": "federal-rules",
+    "mpfs-basis-usc-2024": "statutes",
+    "mpfs-partb-410152-2024": "federal-rules",
+    "mcd-20261129-ncd": "operational",
+    "mcd-20261129-lcd": "operational",
+    "mcd-20261129-article": "operational",
+    "acupuncture-r10128ncd": "operational",
+    "ipps-transfer-4124-2024": "federal-rules",
+    "access-203": "federal-rules",
+    "access-204": "federal-rules",
+    "access-final": "federal-rules",
+    "access-slides": "operational",
+    "partd-dec24-manufacturer": "operational",
+    "partd-2025-pdp-demo": "operational",
+    "partd-risk-423336": "federal-rules",
+    "mdrp-invoice-r144": "operational",
+    "mdrp-release119": "operational",
+    "mdrp-ura-example": "operational",
+    "mdrp-ura-low-amp": "operational",
+    "mdrp-usc-2024": "statutes",
+    "cfr-2024-95-13-medicaid-paid": "federal-rules",
+    "cms-9814-fy2025": "operational",
+    "cms-9814-octdec2024": "operational",
+    "hhs-fmap-az-disaster-fy2025": "federal-rules",
+    "hhs-fmap-table-fy2025": "federal-rules",
+    "usc-2024-1308-territories": "statutes",
+    "usc-2024-1396b-match": "statutes",
+    "usc-2024-1396d-match": "statutes",
+    "cfr-2024-433-10-familyplan": "federal-rules",
+    "cfr-2024-447-56-familyplan": "federal-rules",
+    "usc-2024-1396o-familyplan": "statutes",
+    "clfs-2024-q3-national": "federal-rules",
+    "clfs-2025-q2-national": "federal-rules",
+    "clfs-2025-q4-national": "federal-rules",
+    "clfs-414507": "federal-rules",
+    "clfs-414507-2024": "federal-rules",
+    "clfs-assigned-1395l-2024-25": "statutes",
+    "cms-2017-mlr-credibility": "operational",
+    "us-43874-fy2023": "federal-rules",
+    "us-4388-fy2023": "federal-rules",
+    "part-a-benefits-409": "federal-rules",
+    "part-a-cost-notice-2024": "federal-rules",
+    "part-a-cost-notice-2025": "federal-rules",
+    "part-a-cost-notice-2026": "federal-rules",
+    "ca-dwc-pharmfile-20261203": "state-materials",
+    "ca-maic-list-20250701": "state-materials",
+    "ca-medi-calrx-faq-20250718": "state-materials",
+    "ca-medi-calrx-reminder-20250731": "state-materials",
+    "ca-medi-calrx-tier-2025": "state-materials",
+    "ca-medi-calrx-uc-20250718": "state-materials",
+    "ca-spa-17-002-retail": "state-materials",
+    "cfr-2024-447512-rx": "federal-rules",
+    "cms-nadac-cy2025-jul23": "federal-rules",
+    "ia-md-schedule-2025-jan": "state-materials",
+    "opps-25q1-add-a": "federal-rules",
+    "opps-25q1-add-b": "federal-rules",
+    "opps-cr13933": "operational",
+    "opps-fr-2025": "federal-rules",
+    "clfs-2024-q2-national": "federal-rules",
+    "clfs-2025-q1-national": "federal-rules",
+    "clfs-2025-q3-national": "federal-rules",
+    "ma-risk-1853-2023": "statutes",
+    "ma-risk-1853-2024": "statutes",
+    "ma-risk-cfr-308-2024": "federal-rules",
+    "ma-risk-cfr-308-2025": "federal-rules",
+    "ma-risk-cms-coefficients-2025": "operational",
+    "ma-risk-final-cy2025": "federal-rules",
+    "ma-risk-hpms-bids-2025": "operational",
+    "ma-risk-normalization-explanation": "operational",
+    "ma-risk-cfr-304-2024": "federal-rules",
+    "ma-risk-cfr-304-2025": "federal-rules",
+    "clfs-special-cr13467-2024": "operational",
+    "clfs-special-cr13889-2025": "operational",
+    "clfs-special-iom16-2025": "operational",
+    "hospice-1814i-2024": "statutes",
+    "hospice-418302-2024": "federal-rules",
+    "hospice-bp-188": "operational",
+    "hospice-cp-13089-pricer": "operational",
+    "hospice-cp-3326": "operational",
+    "hospice-cp-4393-pricer": "operational",
+    "hospice-fy25-correction": "federal-rules",
+    "hospice-fy25-county-wages": "federal-rules",
+    "hospice-fy25-final": "federal-rules",
+    "hospice-fy25-rate-tables": "federal-rules",
+    "hospice-java-fy25-v271": "operational",
+    "hospice-oig-gip-2012": "operational",
+    "clfs-collection-1395l-h3": "statutes",
+    "clfs-collection-1395m1-b5": "statutes",
+    "clfs-collection-414523-2024": "federal-rules",
+    "clfs-collection-414523-2025": "federal-rules",
+    "clfs-special-iom16-2024": "operational",
+    "ny-apr16-crossover-correction": "state-materials",
+    "ny-osc-17s36-crossover": "state-materials",
+    "ny-provider-jun15-crossover": "state-materials",
+    "ny-qmb-1396an-2014": "statutes",
+    "ny-spa-11-32-coinsurance": "state-materials",
+    "ny-spa-15-38-coinsurance": "state-materials",
+    "tpl-cfr17": "federal-rules",
+    "tpl-gao19": "operational",
+    "tpl-june18": "operational",
+    "tpl-law13": "statutes",
+    "tpl-law18": "statutes",
+    "tpl-nov19": "operational",
+    "tpl-usc16": "statutes",
+    "tpl-aug21": "operational",
+    "tpl-cfr25": "federal-rules",
+    "tpl-usc24": "statutes",
+    "tpl-ms20": "state-materials",
+    "dialysis-1881-2024": "statutes",
+    "dialysis-413230-2025": "federal-rules",
+    "dialysis-cr13865-corrected": "operational",
+    "dialysis-cr13865-march": "operational",
+    "dialysis-facility-addendum-b-2025": "federal-rules",
+    "dialysis-fr-1805f": "federal-rules",
+    "dialysis-fr-29353-error-report": "federal-rules",
+    "dialysis-iom8": "operational",
+    "dialysis-pricer-py2025": "operational",
+    "epsdt-1902a43": "statutes",
+    "epsdt-1905ar": "statutes",
+    "epsdt-441b-2025": "federal-rules",
+    "epsdt-ma-all252": "state-materials",
+    "epsdt-obra89-6403": "statutes",
+    "epsdt-oig-2007-nine-states": "operational",
+    "epsdt-sho24005": "operational",
+    "epsdt-smm5": "operational",
+    "tpl-cfr20-secondary": "federal-rules",
+    "hh-cfr484-2025": "federal-rules",
+    "hh-cr13838": "operational",
+    "hh-fr1803cn-2025": "federal-rules",
+    "hh-fr1803f-2025": "federal-rules",
+    "hh-iom102ch7": "operational",
+    "hh-iom104ch10": "operational",
+    "hh-pdgm-weights-2025": "federal-rules",
+    "hh-pricer-260-2025": "operational",
+    "hh-ssa1895-2024": "statutes",
+    "hh-wage-2025": "federal-rules",
+    "irf-412p-2024": "federal-rules",
+    "irf-cp-2673": "operational",
+    "irf-cr13699": "operational",
+    "irf-fy25-cmg": "federal-rules",
+    "irf-fy25-corrected-wages": "federal-rules",
+    "irf-fy25-correction": "federal-rules",
+    "irf-fy25-final": "federal-rules",
+    "irf-pricer-binary-fy25": "operational",
+    "irf-pricer-source-fy25": "operational",
+    "irf-psf-guide": "operational",
+    "irf-psf-oct2025": "operational",
+    "irf-ssa1886j-2024": "statutes",
+    "pacific-ca-1396an-2024": "statutes",
+    "pacific-ca-audit-p566": "state-materials",
+    "pacific-ca-cms1500": "state-materials",
+    "pacific-ca-crossover-overview": "state-materials",
+    "pacific-ca-ltc-partb": "state-materials",
+    "pacific-ca-spa24-0011": "state-materials",
+    "pacific-wa-182-502-0110": "state-materials",
+    "pacific-wa-1902n": "statutes",
+    "pacific-wa-appendix-j": "state-materials",
+    "pacific-wa-resource-guide-202611": "state-materials",
+    "pacific-wa-spa03-019": "state-materials",
+    "qmb-south-1396an": "statutes",
+    "tx-spa-13-001-crossover": "state-materials",
+    "tx-tmppm-202504-crossover": "state-materials",
+    "tx-spa-13-025-exceptions": "state-materials",
+    "fl-plan-4-19b-202504-crossover": "state-materials",
+    "fl-spa-10-015-approval": "state-materials",
+    "irf-fy25-correction-inspection": "federal-rules",
+    "tx-tmppm-202402-crossover": "state-materials",
+    "tx-bh-202402-crossover": "state-materials",
+    "tx-tmppm-202403-crossover": "state-materials",
+    "tx-bh-202403-crossover": "state-materials",
+    "tx-tmppm-changelog-2024": "state-materials",
+    "tx-tmppm-202403-introduction": "state-materials",
+    "tx-tmhp-20240221-enrollment": "state-materials",
+    "cmcs-20231214-mft-mhc": "operational",
+    "tx-tac-3541143-adoption": "state-materials",
+    "tx-spa-12-022-letter": "state-materials",
+    "tx-spa-12-022-pages": "state-materials",
+    "tx-spa-13-039-primary-fees": "state-materials",
+    "tx-compiled-plan-crossover-202610": "state-materials",
+    "tx-state-plan-custodian-202610": "state-materials",
+    "ldct-cr9246-ncd": "operational",
+    "ldct-cr9246-claims": "operational",
+    "ldct-cr12691-ncd": "operational",
+    "ldct-cr12691-claims": "operational",
+    "ldct-mm12691": "operational",
+    "hh-r298hha-outlier-history": "operational",
+    "hh-r139bp-outlier-history": "operational",
+    "hh-r233bp-outlier-history": "operational",
+    "hh-r265bp-outlier-history": "operational",
+    "irf-recon-cr7192": "operational",
+    "irf-recon-r13050": "operational",
+    "qmb-3-state-1902n-202612": "statutes",
+    "al-spa-10-002-crossover": "state-materials",
+    "al-rule-560-x-1-14": "state-materials",
+    "al-rule-560-x-7-26": "state-materials",
+    "al-spa-10-002-letter": "state-materials",
+    "al-spa-10-002-179": "state-materials",
+    "al-spa-10-002-directory": "state-materials",
+    "mn-spa-supp1-419b-2026": "state-materials",
+    "mn-statute-256b0625-2026": "state-materials",
+    "mn-mhcp-medicare-crossover": "state-materials",
+    "oh-spa-22-0020-part-b": "state-materials",
+    "oh-oac-5160-2-25-202307": "state-materials",
+    "hh-pricer-executable-260": "operational",
+    "mn-spa-20-0016-cms-directory": "state-materials",
+    "mn-spa-20-0016-cms-linked-file": "state-materials",
+    "never-r102ncd": "operational",
+    "never-r1819cp": "operational",
+    "never-cpm32-20260327": "operational",
+    "never-r189bp": "operational",
+    "ppc-fr2011": "federal-rules",
+    "ppc-44726-2025": "federal-rules",
+    "fl-spa-12-017-ppc": "state-materials",
+    "ppc-oig-a091802004": "operational",
+    "snf-ssa1888-2024": "statutes",
+    "snf-413j-2024": "federal-rules",
+    "snf-fy2025-fr": "federal-rules",
+    "snf-fy2025-cn": "federal-rules",
+    "snf-cn-inspection": "federal-rules",
+    "snf-component-rates-fy2025": "federal-rules",
+    "snf-wages-fy2025-cn": "federal-rules",
+    "snf-wages-fy2025-original": "federal-rules",
+    "snf-psf-oct2025": "operational",
+    "snf-cr4409": "operational",
+    "snf-pdpm-vpd-worksheet": "operational",
+    "snf-vbp-fy2025": "operational",
+    "snf-pricer-source-fy2025": "operational",
+    "snf-pricer-binary-fy2025": "operational",
+    "ma-qmb-1396an-2023": "statutes",
+    "ma-all-provider-bulletin-114": "state-materials",
+    "ma-acts-2023-ch54": "state-materials",
+    "ma-bulletin-387-ground-ambulance": "state-materials",
+    "ma-spa-24-0010-ground": "state-materials",
+    "ma-130-cmr-450-318": "state-materials",
+    "ma-spa-24-0042-ground": "state-materials",
+    "il-spa-15-0011-qmb": "state-materials",
+    "il-ch100-medicare-crossover": "state-materials",
+    "il-medi-crossover-field-error": "state-materials",
+    "pa-spa-97-08-cost-sharing": "state-materials",
+    "pa-code-1101-64-tpr": "state-materials",
+    "pa-mab-99-99-06-qmb": "state-materials",
+    "nj-supp1-419b-crossover": "state-materials",
+    "njac-10-54-4-1": "state-materials",
+    "nj-readoption-10-54-2026": "state-materials",
+    "hh-value-ssa1115a": "statutes",
+    "hh-value-fr1747f": "federal-rules",
+    "hh-value-pdc-apr-20250423": "operational",
+    "hh-value-historical-psf-20261209": "operational",
+    "hh-value-psf-field30": "operational",
+    "hh-value-2024-apr-guide": "operational",
+    "hh-value-psf-october2025": "operational",
+    "hh-value-faq-202612": "operational",
+    "hcaps-cfr2024": "federal-rules",
+    "hcaps-rev246": "operational",
+    "hcaps-cgs-filing": "operational",
+    "hcaps-cgs-workbook": "operational",
+    "hcaps-fy18-final": "federal-rules",
+    "hcaps-fy18-cfr": "federal-rules",
+    "hcaps-fy18-rates": "operational",
+    "hcaps-fy18-wages": "federal-rules",
+    "hcaps-rev156": "operational",
+    "hcaps-fy12-rates": "operational",
+    "lis-ssa1860d14": "statutes",
+    "lis-ira11404-and-11201": "statutes",
+    "lis-423773-2025": "federal-rules",
+    "lis-423782-2025": "federal-rules",
+    "lis-423772-2025": "federal-rules",
+    "lis-manual-ch13": "operational",
+    "lis-fr4215-2026": "federal-rules",
+    "lis-cy24-oct31": "operational",
+    "lis-cy24-nov14": "operational",
+    "lis-cy24-nov30": "operational",
+    "lis-cy25-limits": "operational",
+    "lis-cy26-limits": "operational",
+    "lis-cy27-at-2026-url": "operational",
+    "lis-cy27-limits": "operational",
+    "regional-crossover-usc-2012": "statutes",
+    "regional-crossover-usc-2014": "statutes",
+    "ar-spa-13-004-hospital": "state-materials",
+    "ar-spa-13-004-letter": "state-materials",
+    "ar-spa-14-017-hospital": "state-materials",
+    "ar-spa-14-017-directory": "state-materials",
+    "ar-spa-15-0008-crossover": "state-materials",
+    "ar-medx-2024-09-crossover": "state-materials",
+    "ar-sustainability-2024-crossover": "state-materials",
+    "md-spa-10-11-crossover": "state-materials",
+    "md-spa-10-11-approval": "state-materials",
+    "md-comar-10-09-02-07": "state-materials",
+    "mt-spa-22-0007-crossover": "state-materials",
+    "mt-physician-manual-crossover": "state-materials",
+    "mt-dialysis-manual-crossover": "state-materials",
+    "ut-spa-13-023-crossover": "state-materials",
+    "ut-419b-approved-crossover": "state-materials",
+    "ut-general-provider-manual-202609": "state-materials",
+    "va-spa-98-07-crossover": "state-materials",
+    "va-12vac30-80-170": "state-materials",
+    "va-12vac30-10-320": "state-materials",
+    "va-practitioner-part-b-crossover": "state-materials",
+    "hh-group-06025": "operational",
+    "hh-group-06125": "operational",
+    "hh-group-cr13730": "operational",
+    "hh-group-cr14067": "operational",
+    "hh-group-cr13892-original": "operational",
+    "hh-group-cr13892-rescinded": "operational",
+    "hh-history-cr11721": "operational",
+    "hh-history-cr12085": "operational",
+    "hh-history-cr12657": "operational",
+    "hh-history-se19028": "operational",
+    "hh-history-mln12085": "operational",
+    "ipf-ssa1886s": "statutes",
+    "ipf-412n-2024": "federal-rules",
+    "ipf-fy25-final": "federal-rules",
+    "ipf-fy25-cn": "federal-rules",
+    "ipf-cn-inspection": "federal-rules",
+    "ipf-cr13766": "operational",
+    "ipf-prior-age-transmittal": "operational",
+    "ipf-fy25-a": "federal-rules",
+    "ipf-fy25-b1": "operational",
+    "ipf-fy25-b2": "operational",
+    "ipf-fy25-b3": "operational",
+    "ipf-wages-20241108": "federal-rules",
+    "ipf-psf-20251001": "operational",
+    "ipf-pricer-source-fy25": "operational",
+    "ipf-pricer-binary-fy25": "operational",
+    "tn-crossover-usc-2014-html": "statutes",
+    "ok-crossover-usc-2015": "statutes",
+    "ky-907-kar-1-006": "state-materials",
+    "ky-spa-23-0019-nominal": "state-materials",
+    "ky-register-feb2004-crossover": "state-materials",
+    "nc-spa-01-22-crossover": "state-materials",
+    "nc-tpl-202206-crossover": "state-materials",
+    "ok-spa-16-13-crossover": "state-materials",
+    "ok-spa-19-0002-crossover": "state-materials",
+    "ok-spa-19-0002-directory": "state-materials",
+    "ok-march-2019-crossover-notice": "state-materials",
+    "macpac-2025-ok-physician-crossover": "operational",
+    "or-spa-91-25-crossover": "state-materials",
+    "or-410-120-1340-crossover": "state-materials",
+    "tn-1200-13-17-201311": "state-materials",
+    "tn-compiled-202208-crossover": "state-materials",
+    "tn-crossover-reprocess-2021": "state-materials",
+    "cost-hcfa1992-supp": "operational",
+    "cost-oact2026-expanded": "federal-rules",
+    "cost-cms26-final": "federal-rules",
+    "cost-mcca1988": "statutes",
+    "cost-repeal1989": "statutes",
+    "cost-trustee1989": "federal-rules",
+    "cost-oig9101590": "operational",
+    "hh-noa-cr12227": "operational",
+    "hh-noa-cr12256": "operational",
+    "hh-noa-cr13684": "operational",
+    "hh-noa-cr12461": "operational",
+    "hh-noa-cr13543": "operational",
+    "hh-noa-cr13225": "operational",
+    "hh-noa-cr11855": "operational",
+    "hh-noa-cr12199": "operational",
+    "ltch-1886m": "statutes",
+    "ltch-412o": "federal-rules",
+    "ltch-final-fy25": "federal-rules",
+    "ltch-cn-fy25": "federal-rules",
+    "ltch-cn-inspection": "federal-rules",
+    "ltch-ifc-fy25": "federal-rules",
+    "ltch-cr13734": "operational",
+    "ltch-cr9015": "operational",
+    "ltch-clinical-manual": "operational",
+    "ltch-grouper-editions": "operational",
+    "ltch-table11-fy25": "federal-rules",
+    "ltch-table5-fy25": "federal-rules",
+    "ltch-capped-index-fy25": "federal-rules",
+    "ltch-table8c-fy25": "federal-rules",
+    "ltch-psf-20251001": "operational",
+    "ltch-pricer-source-fy25": "operational",
+    "ltch-pricer-binary-fy25": "operational",
+    "hh-noa-fr1711f": "federal-rules",
+    "hh-noa-cgs-20230119": "operational",
+    "clinic-crossover-usc-2019": "statutes",
+    "clinic-crossover-usc-2008": "statutes",
+    "wy-spa-16-0013-crossovers": "state-materials",
+    "wy-fqhc-reported-interim-pricing": "state-materials",
+    "wy-fqhc-march-2020-processing": "state-materials",
+    "hi-spa-08-007-crossover": "state-materials",
+    "hi-08-007-cms-directory": "state-materials",
+    "dc-spa-95-04-crossover": "state-materials",
+    "dc-dhcf-qmb-2015-policy": "state-materials",
+    "dc-state-plan-directory-202612": "state-materials",
+    "mo-spa-10-11-outpatient-crossover": "state-materials",
+    "mo-spa-10-11-approval-letter": "state-materials",
+    "mo-hospital-manual-202608": "state-materials",
+    "la-lac-50-8303-crossover": "state-materials",
+    "la-pharmacy-200811-part-b": "state-materials",
+    "territorial-dsnp-cy27-fr": "federal-rules",
+    "territorial-msp-cms-faq-april2026": "operational",
+    "acute-1886": "statutes",
+    "acute-transfer": "federal-rules",
+    "acute-412f": "federal-rules",
+    "acute-412m": "federal-rules",
+    "acute-412i": "federal-rules",
+    "acute-fy25-final": "federal-rules",
+    "acute-fy25-cn": "federal-rules",
+    "acute-fy25-ifc": "federal-rules",
+    "acute-fy25-cr": "operational",
+    "acute-table5-fy25": "federal-rules",
+    "acute-table2-ifc-fy25": "federal-rules",
+    "acute-ccr-fy25": "operational",
+    "acute-grouper-fy25": "operational",
+    "acute-ipsf-20251205": "operational",
+    "acute-pricer-src-fy25": "operational",
+    "acute-pricer-exe-fy25": "operational",
+    "acute-low-oct": "statutes",
+    "acute-low-jan": "statutes",
+    "acute-low-apr": "statutes",
+    "acute-lv-cr13949": "operational",
+    "acute-lv-cr14045": "operational",
+    "oxygen-ssa1834": "statutes",
+    "oxygen-cfr414226": "federal-rules",
+    "oxygen-cfr41038": "federal-rules",
+    "oxygen-iom-ch20": "operational",
+    "oxygen-cr12877": "operational",
+    "oxygen-cr12607": "operational",
+    "oxygen-memo-20210927": "operational",
+    "oxygen-memo-20220708": "operational",
+    "oxygen-lcd-l33797": "operational",
+    "oxygen-article-a52514": "operational",
+    "oxygen-mln13888": "operational",
+    "oxygen-zip-state-2025": "operational",
+    "oxygen-cgs-faq": "operational",
+    "oxygen-cgs-q325": "operational",
+    "oxygen-cert-2025": "operational",
+    "oxygen-doj-lincare-2023": "operational",
+    "oxygen-fees-2025q1": "operational",
+    "oxygen-fees-2025q2": "operational",
+    "oxygen-fees-2025q3": "operational",
+    "oxygen-fees-2025q4": "operational",
+    "eap-pl108-173-mma": "statutes",
+    "eap-2005-final-rule": "federal-rules",
+    "eap-2025-423-907": "federal-rules",
+    "eap-pl116-94-fy2020-2021": "statutes",
+    "eap-usc-2024-1396u-5": "statutes",
+    "eap-usc-1396b-2024-html": "statutes",
+    "eap-fmap-fy2026": "federal-rules",
+    "eap-fmap-fy2027": "federal-rules",
+    "eap-part-d-api-2008": "federal-rules",
+    "eap-part-d-api-2009": "federal-rules",
+    "eap-part-d-api-2010": "federal-rules",
+    "eap-part-d-api-2011": "federal-rules",
+    "eap-part-d-api-2012": "federal-rules",
+    "eap-part-d-api-2013": "federal-rules",
+    "eap-part-d-api-2014": "federal-rules",
+    "eap-part-d-api-2015": "federal-rules",
+    "eap-part-d-api-2016": "federal-rules",
+    "eap-part-d-api-2017": "federal-rules",
+    "eap-part-d-api-2018": "federal-rules",
+    "eap-part-d-api-2019": "federal-rules",
+    "eap-part-d-api-2020": "federal-rules",
+    "eap-part-d-api-2021": "federal-rules",
+    "eap-part-d-api-2022": "federal-rules",
+    "eap-part-d-api-2023": "federal-rules",
+    "eap-part-d-api-2024": "federal-rules",
+    "eap-part-d-api-2025": "federal-rules",
+    "eap-part-d-api-2026": "federal-rules",
+    "eap-part-d-api-2027": "federal-rules",
+    "eap-puerto-rico-fy2022-award-report": "state-materials",
+    "eap-guam-federal-program-inventory-2027": "state-materials",
+    "eap-puerto-rico-fy2024-expenditures-report": "state-materials",
+    "eap-puerto-rico-fy2025-expenditures-report": "state-materials",
+    "eap-2026-pdsc-api-crosscheck": "operational",
+    "lis-pl119-75-sec6219": "statutes",
+    "lis-proposed-fr2026-21420": "federal-rules",
+    "lis-olrc119154-1395w114": "statutes",
+    "hi-wrap-usc-1902bb-2024": "statutes",
+    "hi-special-session-act8-wrap": "state-materials",
+    "hi-hrs-346-53-61-wrap": "state-materials",
+    "hi-hrs-346-53-62-wrap": "state-materials",
+    "hi-spa-08-007-health-center-wrap": "state-materials",
+    "hi-composite-plan-202205-health-center-wrap": "state-materials",
+    "hi-hrs-1-29-time": "state-materials",
+    "hi-memo-qi2603-nanaikapono-medical": "state-materials",
+    "wheelchair-pl119-140": "statutes",
+    "therapy-ssa1833": "statutes",
+    "therapy-bba2018": "statutes",
+    "therapy-cr10341": "operational",
+    "therapy-cr10531": "operational",
+    "therapy-bba2018-announcement": "operational",
+    "therapy-2025-cr13826": "operational",
+    "therapy-iom104ch5": "operational",
+    "therapy-iom102ch15": "operational",
+    "therapy-abn-aug2018": "operational",
+    "therapy-qmb-cr10433": "operational",
+    "therapy-mppr-2025": "operational",
+    "therapy-always-2025": "operational",
+    "therapy-pfs-b-2025": "operational",
+    "therapy-pfs-c-2025": "operational",
+    "therapy-pfs-d-2025": "operational",
+    "state-plan-qmb-usc-2023": "statutes",
+    "ct-cgs-17b-265-crossover": "state-materials",
+    "ct-pa02-7-54-dual-rates": "state-materials",
+    "ct-cmap-workshop-202603": "state-materials",
+    "ct-olr-1999-r0852": "state-materials",
+    "in-spa-04-008-icn": "state-materials",
+    "in-crossover-waiver-pre-202407": "state-materials",
+    "in-crossover-waiver-from-202407": "state-materials",
+    "in-ihcp-bt2025187-clinic-pricing": "state-materials",
+    "in-ihcp-bt2026186-qmb-edit": "state-materials",
+    "mi-spa-97-024-crossover": "state-materials",
+    "mi-mdhhs-cob-202610": "state-materials",
+    "wi-spa-91-0028-crossover": "state-materials",
+    "wi-419b-item14-crossover": "state-materials",
+    "wi-forwardhealth-topic686-202612": "state-materials",
+    "wi-forwardhealth-professional-201009-adjustment": "state-materials",
+    "therapy-ncd270-6": "operational",
+    "wi-spa-93-039-crossover": "state-materials",
+    "wi-statutes-ch49-qmb-ceilings": "state-materials",
+    "wi-2011-act32-part-a-hospital": "state-materials",
+    "wi-2011-hospital-updates-index": "state-materials",
+    "medicaid-dsh-pl116-260-203": "statutes",
+    "medicaid-dsh-usc-1923-2024": "statutes",
+    "medicaid-dsh-2017-final": "federal-rules",
+    "medicaid-dsh-2024-final": "federal-rules",
+    "medicaid-dsh-smd21006": "operational",
+    "medicaid-dsh-national-technical-spec": "operational",
+    "medicaid-dsh-cms-program-index": "operational",
+    "medicaid-dsh-cfr-447295": "federal-rules",
+    "medicaid-dsh-cfr-447299": "federal-rules",
+    "medicaid-dsh-cfr-455304": "federal-rules",
+    "medicaid-dsh-cfr-433316": "federal-rules",
+    "medicaid-dsh-tx-exception-fy2022": "state-materials",
+    "medicaid-dsh-tx-exception-fy2023": "state-materials",
+    "medicaid-dsh-tx-2022-reissued-audit": "state-materials",
+    "medicaid-dsh-tx-2022-provider-workbook": "state-materials",
+    "medicaid-dsh-tx-audit-index": "state-materials",
+    "medicaid-dsh-tx-2022-project-schedule": "state-materials",
+    "medicaid-dsh-tx-2022-march-notice": "state-materials",
+    "ambulance-ssa1834l": "statutes",
+    "ambulance-pl118-158": "statutes",
+    "ambulance-pl119-4": "statutes",
+    "ambulance-pl119-37": "statutes",
+    "ambulance-cfr414610": "federal-rules",
+    "ambulance-cfr41040": "federal-rules",
+    "ambulance-benefit-ch10": "operational",
+    "ambulance-claims-ch15": "operational",
+    "ambulance-cr13837": "operational",
+    "ambulance-afs-2025": "operational",
+    "ambulance-afs-documentation": "operational",
+    "ambulance-zip5-q1-2025": "operational",
+    "ambulance-zip5-q2-2025": "operational",
+    "ambulance-zip5-q3-may": "operational",
+    "ambulance-zip5-q3-june": "operational",
+    "ambulance-zip5-q4-2025": "operational",
+    "ambulance-zip5-year-end": "operational",
+    "ambulance-cr14037": "operational",
+    "ambulance-mln-aug7": "operational",
+    "ambulance-mln-oct15": "operational",
+    "ambulance-mln-oct21": "operational",
+    "ambulance-fcso2025": "operational",
+    "ambulance-cert-ambulance": "operational",
+    "payer-usc-2016-qmb": "statutes",
+    "payer-usc-1999-qmb": "statutes",
+    "az-ars-36-2972-qmb": "state-materials",
+    "az-ars-36-2971-qmb": "state-materials",
+    "az-ffs-ch9-202606": "state-materials",
+    "az-acom-201-202310": "state-materials",
+    "cms-mm14279-snf-2026": "operational",
+    "ne-spa-11-27-qmb": "state-materials",
+    "ne-spa-11-27-transmittal": "state-materials",
+    "ne-oig-a071103168": "operational",
+    "ne-spa-17-0007-qmb": "state-materials",
+    "ne-provider-bulletin-17-18": "state-materials",
+    "co-spa-14-042-crossover": "state-materials",
+    "co-nf-bulletin-b0000049": "state-materials",
+    "co-oig-a071303189": "operational",
+    "co-oig-a071303189-audit-end": "operational",
+    "co-asc-bulletin-2012": "state-materials",
+    "ri-spa-25-0015-crossover": "state-materials",
+    "ri-spa-21-0016-crossover": "state-materials",
+    "ri-provider-update-feb2021-crossover": "state-materials",
+    "vt-general-provider-202611": "state-materials",
+    "vt-inpatient-crossovers-20261209": "state-materials",
+    "air-ab02031": "operational",
+    "air-oig-native": "operational",
+    "air-oig-covenant": "operational",
+    "ambulance-archive-aug7": "operational",
+    "cms-dsh-national-release-directory": "operational",
+    "cms-national-dsh-exceptions-fy2022": "operational",
+    "cms-national-dsh-exceptions-fy2023": "operational",
+    "cms-national-dsh-exceptions-fy2024": "operational",
+    "cms-national-dsh-exceptions-fy2025": "operational",
+    "cms-national-dsh-exceptions-fy2026": "operational",
+    "military-pl11975-sec6103": "statutes",
+    "military-arpa9817-hcbs": "statutes",
+    "military-cms-call-20260224": "operational",
+    "medicaid-dsh-2026-pl11975-sec6106": "statutes",
+    "medicaid-dsh-1862b8f-applicable-plan": "statutes",
+    "medicaid-dsh-cms-20260224-all-state-call": "operational",
+    "ak-spa-93-016-hospital": "state-materials",
+    "de-sp-302-sharing": "state-materials",
+    "de-dmap-manual-897": "state-materials",
+    "de-spa-09-002-upl": "state-materials",
+    "de-register-16-867-upl": "state-materials",
+    "id-usc-2014-1902n": "statutes",
+    "id-spa-15-0009-coordination": "state-materials",
+    "nv-msm100-20260729-qmb": "state-materials",
+    "nv-msm4100-20260729-psych": "state-materials",
+    "nv-notice-3992-msm": "state-materials",
+    "nv-notice-3454-msm": "state-materials",
+    "nv-notice-2864-reprocess": "state-materials",
+    "nv-notice-3081-zero-primary": "state-materials",
+    "sd-spa-24-0014-qmb": "state-materials",
+    "sd-arsd-6716260701-qmb": "state-materials",
+    "sd-arsd-6716030615-drg": "state-materials",
+    "sd-arsd-67160460-snf": "state-materials",
+    "sd-inpatient-manual-202607": "state-materials",
+    "sd-cms-2026-inpatient-deductible": "operational",
+    "interstate-pl11975-sec6101": "statutes",
+    "interstate-cms-call-20260224": "operational",
+    "interstate-olrc-119154-sec6101": "statutes",
+    "ks-spa-17-012-qmb": "state-materials",
+    "ms-spa-2010-001-qmb": "state-materials",
+    "ms-sos-part200-rule23": "state-materials",
+    "nh-nonprimary-may2023": "state-materials",
+    "nh-general-billing-oct2023": "state-materials",
+    "sc-spa-11-012-crossover": "state-materials",
+    "sc-spa-11-012-processing-2011": "state-materials",
+    "sc-spa-10-007-comparator": "state-materials",
+    "sc-usc-2010-sharing": "statutes",
+    "sc-hospital-manual-202610": "state-materials",
+    "medicaid-dsh-allot-notice23": "operational",
+    "medicaid-dsh-allot-notice22": "operational",
+    "medicaid-dsh-allot-cfr297": "federal-rules",
+    "medicaid-dsh-allot-cfr294": "federal-rules",
+    "medicaid-dsh-allot-pl118158": "statutes",
+    "medicaid-dsh-allot-pl1194": "statutes",
+    "medicaid-dsh-allot-pl11937": "statutes",
+    "medicaid-dsh-allot-pl11975": "statutes",
+    "medicaid-dsh-allot-pl11975-funding-period": "statutes",
+    "ga-spa22-0009-nf-ceiling": "state-materials",
+    "ga-oct2026-nursing-crossover": "state-materials",
+    "ga-oct2026-hospital-crossover": "state-materials",
+    "me-mbm-ch1-sec107-costsharing": "state-materials",
+    "me-ca1-14-1557-failure-start": "operational",
+    "me-ca1-14-1557-failure-end": "operational",
+    "nm-nmac-8302212-duals": "state-materials",
+    "nm-nmac-8302310-tpl": "state-materials",
+    "cms-r60gi-psych-phaseout": "operational",
+    "nd-jan2026-original-crossover": "state-materials",
+    "nd-jan2026-tpl-filing": "state-materials",
+    "nd-usc2024-qmb-credit": "statutes",
+    "wv-spa9306-medicare-coverage": "state-materials",
+    "wv-chapter600-coordination": "state-materials",
+    "partd-expedited-cfr09": "federal-rules",
+    "partd-expedited-original09": "federal-rules",
+    "partd-expedited-cfr25": "federal-rules",
+    "partd-expedited-rule19": "federal-rules",
+    "partd-expedited-manual": "operational",
+    "medicaid-dsh-fmr-index": "operational",
+    "medicaid-dsh-fmr-spry2011-archive": "operational",
+    "medicaid-dsh-fmr-mn-oig-2015": "operational",
+    "medicaid-dsh-fmr-2025": "operational",
+    "medicaid-dsh-fmr-2024": "operational",
+    "medicaid-dsh-fmr-2023": "operational",
+    "medicaid-dsh-fmr-2022": "operational",
+    "medicaid-dsh-fmr-2021": "operational",
+    "medicaid-dsh-fmr-2020": "operational",
+    "medicaid-dsh-fmr-2019": "operational",
+    "medicaid-dsh-fmr-2018": "operational",
+    "medicaid-dsh-fmr-2017": "operational",
+    "medicaid-dsh-fmr-2016": "operational",
+    "medicaid-dsh-fmr-2015": "operational",
+    "medicaid-dsh-fmr-2014": "operational",
+    "medicaid-dsh-fmr-2012-2013": "operational",
+    "medicaid-dsh-fmr-2002-2011": "operational",
+    "medicaid-dsh-fmr-1997-2001": "operational",
+    "mn-dsh-1011-plan": "state-materials",
+    "mn-dsh-1023-plan": "state-materials",
+    "mn-dsh-1011-form": "state-materials",
+    "mn-dsh-1122-close": "state-materials",
+    "mn-dsh-gamc-statute": "statutes",
+    "mn-dsh-march-2010-act": "statutes",
+    "mn-dsh-may-2010-act": "statutes",
+    "mn-dsh-june-2010-state-register": "state-materials",
+    "mn-dsh-2011-session-act": "statutes",
+    "mn-dsh-2011-256b199": "statutes",
+    "mn-dsh-1122-care-plan": "state-materials",
+    "mn-dsh-1318-care-plan": "state-materials",
+    "medicaid-dsh-imd-notice": "operational",
+    "medicaid-dsh-imd-inspection": "operational",
+    "medicaid-dsh-imd-1998": "operational",
+    "medicaid-dsh-imd-1997": "statutes",
+    "wi-costshare-spa": "state-materials",
+    "wi-costshare-ops": "operational",
+    "wi-costshare-announced": "operational",
+    "wi-costshare-ifr": "federal-rules",
+    "wi-costshare-waiver": "state-materials",
+    "wi-costshare-statute": "statutes",
+    "wi-costshare-federal-ed": "federal-rules",
+    "wi-costshare-remit": "operational",
+    "wi-costshare-mahg": "operational",
+    "wi-costshare-final": "operational",
+    "wi-costshare-evaluation": "operational",
+    "wi-costshare-refund-agreement": "state-materials",
+    "hh-face-ifc-2020": "federal-rules",
+    "hh-face-final-2026": "federal-rules",
+    "hh-face-pps-2021": "federal-rules",
+    "hh-face-cfr-2025": "federal-rules",
+    "hh-face-oig-2014": "operational",
+    "irf-pai-cfr2016": "federal-rules",
+    "irf-pai-r619": "operational",
+    "irf-pai-cr7760": "operational",
+    "irf-pai-fr2017": "federal-rules",
+    "irf-pai-cr10125": "operational",
+    "irf-pai-java-historical": "operational",
+    "tx-cross-plan-201201": "state-materials",
+    "tx-cross-plan-201205": "state-materials",
+    "tx-cross-plan-201209": "state-materials",
+    "tx-cross-plan-201301": "state-materials",
+    "tx-cross-plan-201309": "state-materials",
+    "tx-cross-portable-code-plan": "state-materials",
+    "tx-cross-june25-transport-manual": "state-materials",
+    "medicare-xray-cp13-r13150": "operational",
+    "medicare-xray-novitas-jh-2024-27": "operational",
+    "medicare-xray-oig-2011": "operational",
+    "tx-cross-plan-201201-ordinary": "state-materials",
+    "tx-cross-plan-201205-ordinary": "state-materials",
+    "tx-cross-plan-201209-ordinary": "state-materials",
+    "tx-cross-plan-201301-ordinary": "state-materials",
+    "tx-cross-june25-ordinary": "state-materials",
+    "fmap-history-aspe": "federal-rules",
+    "fmap-history-fiscal": "statutes",
+    "fmap-history-49fr46957": "federal-rules",
+    "fmap-history-51fr39916": "federal-rules",
+    "fmap-history-obra": "statutes",
+    "fmap-history-hcfa1992": "operational",
+    "fmap-history-mi-correction": "federal-rules",
+    "fmap-history-fl-mitson-preliminary": "operational",
+    "fmap-history-fl-mitson-final": "operational",
+    "irf-pai-hipps-positions": "operational",
+    "fmap-annual-fy2012": "federal-rules",
+    "fmap-annual-fy2012-xml": "federal-rules",
+    "fmap-annual-fy2013": "federal-rules",
+    "fmap-annual-fy2013-xml": "federal-rules",
+    "fmap-annual-fy2014": "federal-rules",
+    "fmap-annual-fy2014-xml": "federal-rules",
+    "fmap-annual-fy2015": "federal-rules",
+    "fmap-annual-fy2015-xml": "federal-rules",
+    "fmap-annual-fy2016": "federal-rules",
+    "fmap-annual-fy2016-xml": "federal-rules",
+    "fmap-annual-fy2017": "federal-rules",
+    "fmap-annual-fy2017-xml": "federal-rules",
+    "fmap-annual-fy2018": "federal-rules",
+    "fmap-annual-fy2018-xml": "federal-rules",
+    "fmap-annual-fy2019": "federal-rules",
+    "fmap-annual-fy2019-xml": "federal-rules",
+    "fmap-annual-fy2020": "federal-rules",
+    "fmap-annual-fy2020-xml": "federal-rules",
+    "fmap-annual-fy2021": "federal-rules",
+    "fmap-annual-fy2021-xml": "federal-rules",
+    "fmap-annual-fy2022": "federal-rules",
+    "fmap-annual-fy2022-xml": "federal-rules",
+    "fmap-annual-fy2023": "federal-rules",
+    "fmap-annual-fy2023-xml": "federal-rules",
+    "fmap-annual-fy2024": "federal-rules",
+    "fmap-annual-fy2024-xml": "federal-rules",
+    "fmap-annual-fy2025": "federal-rules",
+    "fmap-annual-fy2025-xml": "federal-rules",
+    "fmap-annual-fy2026": "federal-rules",
+    "fmap-annual-fy2026-xml": "federal-rules",
+    "fmap-annual-fy2027": "federal-rules",
+    "fmap-annual-fy2027-xml": "federal-rules",
+    "fmap-annual-fy2028": "federal-rules",
+    "fmap-annual-fy2028-xml": "federal-rules",
+    "fmap-disaster-la-2012": "federal-rules",
+    "fmap-disaster-la-2012-xml": "federal-rules",
+    "fmap-disaster-az-2024-25": "federal-rules",
+    "fmap-disaster-az-2024-25-xml": "federal-rules",
+    "fmap-la-revised-fy2013": "federal-rules",
+    "fmap-aca-territories": "statutes",
+    "fmap-aca-reconciliation-territories": "statutes",
+    "fmap-la-map21": "statutes",
+    "fmap-aca-territories-access-metadata": "operational",
+    "fmap-aca-reconciliation-territories-access-metadata": "operational",
+    "fmap-la-map21-access-metadata": "operational",
+    "fmap-territories-hhs-letter-2012": "operational",
+    "premium-ssa-pre89": "operational",
+    "premium-ssa-1989": "operational",
+    "premium-ssa-post89": "operational",
+    "premium-ssa-letter": "operational",
+    "premium-cms-2023": "operational",
+    "premium-cms-2024": "operational",
+    "premium-cms-2025": "operational",
+    "premium-cms-2027": "operational",
+    "premium-trustees-1989": "operational",
+    "premium-trustees-2000": "operational",
+    "premium-oact-2001-2022": "operational",
+    "premium-fr-2027-b": "federal-rules",
+    "premium-fr-2027-a": "federal-rules",
+    "premium-fr-1994": "federal-rules",
+    "premium-1839-2024": "statutes",
+    "fmap-history-reference-correction": "statutes",
+    "fmap-history-hcfa1992-expenditures": "operational",
+    "fmap-history-hcfa-fy1989": "operational",
+    "fmap-history-hcfa-fy1989-upload": "operational",
+    "fmap-history-hcfa-fy1990": "operational",
+    "fmap-history-hcfa-fy1990-upload": "operational",
+    "fmap-history-hcfa-fy1991": "operational",
+    "fmap-history-hcfa-fy1991-upload": "operational",
+    "fmap-territories-cms-fy2011-financial-report": "operational",
+    "fmap-territories-macpac-march2012": "operational",
+    "premium-fr-1974-3933": "federal-rules",
+    "premium-trustees-1974": "operational",
+    "fmap-territories-macpac-2012-release": "operational",
+    "fmap-utah-fy2018-initial-inspection": "federal-rules",
+    "fmap-utah-fy2018-correction-inspection": "federal-rules",
+    "fmap-utah-fy2018-correction": "federal-rules"
+  },
+  "topics": {
+    "qmb_crossover": [
+      "qmb-crossover",
+      "ia-medicaid-qmb-99213",
+      "ia-md-schedule-qmb",
+      "ny-qmb-part-b-coinsurance",
+      "ny-qmb-physician-drug-correction",
+      "ca-qmb-part-b-crossover",
+      "wa-qmb-part-b-crossover",
+      "tx-qmb-inpatient-crossover",
+      "tx-qmb-part-b-crossover",
+      "fl-qmb-part-b-crossover",
+      "al-qmb-part-b-crossover",
+      "mn-qmb-part-b-crossover",
+      "oh-qmb-part-b-hospital-crossover",
+      "il-qmb-part-b-crossover",
+      "ma-qmb-part-b-crossover",
+      "ma-qmb-ground-ambulance-2024",
+      "nj-qmb-part-b-crossover",
+      "pa-qmb-part-b-crossover",
+      "ar-qmb-part-b-crossover",
+      "ar-qmb-hospital-outpatient-2013",
+      "ar-qmb-hospital-outpatient-2014",
+      "md-qmb-part-b-crossover",
+      "mt-qmb-part-b-crossover",
+      "ut-qmb-part-b-crossover",
+      "ut-qmb-anesthesia-units",
+      "va-qmb-part-b-crossover",
+      "ky-qmb-part-b-crossover",
+      "nc-qmb-part-b-crossover",
+      "ok-qmb-part-b-crossover",
+      "ok-qmb-dialysis-2016",
+      "or-qmb-part-b-crossover",
+      "tn-qmb-professional-2015",
+      "wy-fqhc-before-march-2020",
+      "wy-fqhc-processing-march-2020",
+      "hi-qmb-part-b-provider",
+      "dc-qmb-part-b-crossover",
+      "dc-qmb-part-a-coinsurance",
+      "mo-qmb-outpatient-hospital",
+      "la-qmb-pharmacy-may-2009",
+      "ct-qmb-physician-crossover",
+      "in-qmb-icn-before-july-2024",
+      "in-qmb-icn-from-july-2024",
+      "in-qmb-only-4095-correction",
+      "mi-qmb-professional-crossover",
+      "wi-qmb-part-b-crossover",
+      "wi-qmb-part-a-crossover",
+      "az-qmb-state-ffs",
+      "az-qmb-contractor",
+      "ne-qmb-june-2017",
+      "ne-qmb-july-2017",
+      "co-qmb-crossover-exceptions",
+      "co-nf-february-2000-adjustment",
+      "ri-qmb-inpatient-cost-ratio",
+      "vt-qmb-inpatient-crossover",
+      "co-oig-part-b-2011-2012",
+      "ak-qmb-hospital-exception",
+      "de-qmb-plan-crossover",
+      "de-qmb-outpatient-upl",
+      "id-qmb-december-2015",
+      "nv-qmb-fee-limits",
+      "nv-qmb-inpatient-psychiatric",
+      "sd-qmb-office",
+      "sd-qmb-snf-daily",
+      "sd-qmb-drg-reconciliation",
+      "nv-hospital-crossover-reprocessing-2864",
+      "ks-qmb-spa17-012",
+      "ms-qmb-part-a-b-sharing",
+      "nh-qmb-form-and-facility",
+      "sc-qmb-comparison-base",
+      "sc-qmb-august-2011-processing",
+      "ga-qmb-facility-ledger",
+      "me-qmb-listed-providers",
+      "nm-qmb-office-hospital",
+      "nd-qmb-professional-filing",
+      "wv-qmb-third-party-payment",
+      "me-crossover-failed-remittances-2001-2003",
+      "tx-historical-part-b-crossover",
+      "tx-portable-xray-crossover"
+    ]
+  }
+}

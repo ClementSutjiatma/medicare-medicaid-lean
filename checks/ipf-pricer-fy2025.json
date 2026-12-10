@@ -1,0 +1,461 @@
+[
+  {
+    "name": "base",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 4,
+      "prior": 0,
+      "age": 60,
+      "ccn": "01S016",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209",
+      "procedures": "none",
+      "charges-cents": 200000,
+      "admission": "2025-01-11",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 393050,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 3610944,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "transferD",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 4,
+      "prior": 0,
+      "age": 60,
+      "ccn": "01S016",
+      "drg": "885",
+      "ect": 0,
+      "source": "D",
+      "diagnoses": "F209",
+      "procedures": "none",
+      "charges-cents": 200000,
+      "admission": "2025-01-11",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 372652,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 3590546,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "urban10",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 10,
+      "prior": 0,
+      "age": 44,
+      "ccn": "01S016",
+      "drg": "881",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F329",
+      "procedures": "none",
+      "charges-cents": 200000,
+      "admission": "2025-01-05",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 879459,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 4097353,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "urban11",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 11,
+      "prior": 0,
+      "age": 45,
+      "ccn": "01S016",
+      "drg": "881",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F329",
+      "procedures": "none",
+      "charges-cents": 200000,
+      "admission": "2025-01-04",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 977068,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 4194962,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "teaching",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 6,
+      "prior": 0,
+      "age": 72,
+      "ccn": "03S002",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209,K9400,K9401,N179",
+      "procedures": "none",
+      "charges-cents": 1500000,
+      "admission": "2025-01-09",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 906384,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 89826,
+      "outlier_threshold_cents": 5284264,
+      "comorb_factor_10000": 11342
+    }
+  },
+  {
+    "name": "prior-highcost",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 6,
+      "prior": 7,
+      "age": 82,
+      "ccn": "014015",
+      "drg": "883",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F609,N179",
+      "procedures": "none",
+      "charges-cents": 45000000,
+      "admission": "2025-01-09",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 15942599,
+      "outlier_cents": 15316956,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 3844567,
+      "comorb_factor_10000": 10600
+    }
+  },
+  {
+    "name": "ect",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 8,
+      "prior": 0,
+      "age": 56,
+      "ccn": "01S016",
+      "drg": "885",
+      "ect": 2,
+      "source": "other",
+      "diagnoses": "F209",
+      "procedures": "GZB0ZZZ",
+      "charges-cents": 300000,
+      "admission": "2025-01-07",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 826674,
+      "outlier_cents": 0,
+      "ect_cents": 111714,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 4044568,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "qrp",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 4,
+      "prior": 0,
+      "age": 65,
+      "ccn": "014012",
+      "drg": "884",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209",
+      "procedures": "none",
+      "charges-cents": 200000,
+      "admission": "2025-01-11",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 467115,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 4171206,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "transition",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 3,
+      "prior": 0,
+      "age": 51,
+      "ccn": "01S089",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209",
+      "procedures": "none",
+      "charges-cents": 200000,
+      "admission": "2025-01-12",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 326849,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 3908365,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "alaska",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 3,
+      "prior": 0,
+      "age": 46,
+      "ccn": "024001",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209",
+      "procedures": "none",
+      "charges-cents": 200000,
+      "admission": "2025-01-12",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 378170,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 4818877,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "code-first",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 3,
+      "prior": 0,
+      "age": 77,
+      "ccn": "264005",
+      "drg": "470",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "G309,F0280",
+      "procedures": "none",
+      "charges-cents": 200000,
+      "admission": "2025-01-12",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 373868,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 4109290,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "oncology-no-proc",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 2,
+      "prior": 0,
+      "age": 61,
+      "ccn": "01S016",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209,C000",
+      "procedures": "none",
+      "charges-cents": 100000,
+      "admission": "2025-01-13",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 214962,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 3432856,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "oncology-apr",
+    "params": {
+      "discharge": "2025-04-01",
+      "days": 2,
+      "prior": 0,
+      "age": 61,
+      "ccn": "01S016",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209,C000",
+      "procedures": "XW033NA",
+      "charges-cents": 100000,
+      "admission": "2025-03-30",
+      "facts-record": "2025-04-01/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 309543,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 3527437,
+      "comorb_factor_10000": 14400
+    }
+  },
+  {
+    "name": "oncology-mar-pricer-only",
+    "params": {
+      "discharge": "2025-03-31",
+      "days": 2,
+      "prior": 0,
+      "age": 61,
+      "ccn": "01S016",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209,C000",
+      "procedures": "XW033NA",
+      "charges-cents": 100000,
+      "admission": "2025-03-29",
+      "facts-record": "2025-03-31/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 214962,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 3432856,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "respiratory",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 2,
+      "prior": 0,
+      "age": 61,
+      "ccn": "01S016",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209,G4733",
+      "procedures": "5A09357",
+      "charges-cents": 100000,
+      "admission": "2025-01-13",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 234306,
+      "outlier_cents": 0,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 3452200,
+      "comorb_factor_10000": 10900
+    }
+  },
+  {
+    "name": "outlier9",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 9,
+      "prior": 0,
+      "age": 61,
+      "ccn": "01S016",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209",
+      "procedures": "none",
+      "charges-cents": 50000000,
+      "admission": "2025-01-06",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 5905885,
+      "outlier_cents": 5104879,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 4018900,
+      "comorb_factor_10000": 10000
+    }
+  },
+  {
+    "name": "outlier10",
+    "params": {
+      "discharge": "2025-01-15",
+      "days": 10,
+      "prior": 0,
+      "age": 61,
+      "ccn": "01S016",
+      "drg": "885",
+      "ect": 0,
+      "source": "other",
+      "diagnoses": "F209",
+      "procedures": "none",
+      "charges-cents": 50000000,
+      "admission": "2025-01-05",
+      "facts-record": "2025-01-15/synthetic",
+      "ordinary-facts": "yes"
+    },
+    "expected": {
+      "total_cents": 5795526,
+      "outlier_cents": 4916067,
+      "ect_cents": 0,
+      "teaching_cents": 0,
+      "outlier_threshold_cents": 4097353,
+      "comorb_factor_10000": 10000
+    }
+  }
+]

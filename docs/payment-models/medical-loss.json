@@ -1,0 +1,119 @@
+{
+  "sources": [
+    {
+      "id": "us-4388-fy2023",
+      "edition": "42 CFR 438.8, October 1, 2022 edition",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "role": "federal_regulation",
+      "pinpoint": "§438.8(a)–(l), printed pp. 269–274. Reporting population, classification, adjustments, comparison, remittance and new-plan exception.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2022-title42-vol4/pdf/CFR-2022-title42-vol4-sec438-8.pdf",
+      "sha256": "1029f2abec54cc42eb190cee79940f0d5f0302a935f46a192aba94588dce7fd9",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2023-10-01",
+      "window_note": "Reviewed Medicaid contract reporting year October 1, 2022 through September 30, 2023. The exclusive review boundary limits this implementation. The issue or edition date is separate from access evidence.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed these exact bytes at the official public URL on December 9, 2026. This is a conservative latest-known public-access date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved, inspected and fingerprinted this edition during the project review."
+      }
+    },
+    {
+      "id": "cms-2017-mlr-credibility",
+      "edition": "CMCS Informational Bulletin, July 31, 2017",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "role": "federal_guidance",
+      "pinpoint": "Table 1 and instructions pp. 3–4, Examples 1–4 pp. 4–5. Factors applicable to rating periods beginning July 1, 2017 or later.",
+      "url": "https://www.medicaid.gov/sites/default/files/federal-policy-guidance/downloads/cib073117.pdf",
+      "sha256": "0880dfd8c2a22e46d5519800bdb4f68640815c9d041bcc8eaba7d1e4cae56b52",
+      "effective_from": "2017-07-01",
+      "effective_until": null,
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2023-10-01",
+      "window_note": "Reviewed Medicaid contract reporting year October 1, 2022 through September 30, 2023. The exclusive review boundary limits this implementation. The issue or edition date is separate from access evidence.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed these exact bytes at the official public URL on December 9, 2026. This is a conservative latest-known public-access date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved, inspected and fingerprinted this edition during the project review."
+      }
+    },
+    {
+      "id": "us-43874-fy2023",
+      "edition": "42 CFR 438.74, October 1, 2022 edition",
+      "issuer": "Office of the Federal Register / GovInfo",
+      "role": "federal_regulation",
+      "pinpoint": "§438.74(a)–(b), printed p. 293. Annual state reporting to CMS and repayment of the federal share of a contractually required remittance.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2022-title42-vol4/pdf/CFR-2022-title42-vol4-sec438-74.pdf",
+      "sha256": "00388253146f12fe0470148c700a432711534e191698b299acd5b2e9778135be",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2022-10-01",
+      "reviewed_until": "2023-10-01",
+      "window_note": "Reviewed Medicaid contract reporting year October 1, 2022 through September 30, 2023. The exclusive review boundary limits this implementation. The issue or edition date is separate from access evidence.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Reviewed these exact bytes at the official public URL on December 9, 2026. This is a conservative latest-known public-access date."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Retrieved, inspected and fingerprinted this edition during the project review."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-managed-care-mlr",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "Medicaid managed-care annual medical loss ratio, credibility and state remittance terms",
+      "lean": "Rules.MedicalLoss.report",
+      "requirements": [
+        {
+          "source": "us-4388-fy2023",
+          "event": "report_start"
+        },
+        {
+          "source": "cms-2017-mlr-credibility",
+          "event": "report_start"
+        },
+        {
+          "source": "us-4388-fy2023",
+          "event": "report_end"
+        },
+        {
+          "source": "us-43874-fy2023",
+          "event": "report_end"
+        }
+      ],
+      "scope": "One established MCO, PIHP, or PAHP, one state Medicaid contract and correctly classified and allocated FY 2023 report, including no separate eligible fraud-prevention expense and no separate state population reporting. The plan type and annual member months select the CMS table. State minimum and remittance terms are external documentary facts. Any shortfall formula is expressly conditional. Federal share is outside the arithmetic.",
+      "inputs": [
+        "gross_incurred_claims",
+        "provider_recoveries",
+        "drug_rebates",
+        "fraud_recoveries",
+        "fraud_reduction_expense",
+        "quality_activities",
+        "premium_revenue",
+        "eligible_taxes_fees",
+        "classification_verified",
+        "plan_type",
+        "member_months",
+        "apply_adjustment",
+        "state_minimum_bps",
+        "remittance_terms"
+      ],
+      "lean_date_arguments": [
+        "report_start",
+        "report_end"
+      ]
+    }
+  ]
+}

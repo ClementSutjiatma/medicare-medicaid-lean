@@ -1,0 +1,207 @@
+{
+  "sources": [
+    {
+      "id": "clfs-collection-1395l-h3",
+      "edition": "42 U.S.C. § 1395l, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "42 USC 1395l(h)(3)(A)–(B), provides one nominal collection fee per patient encounter, plus travel expenses for a homebound beneficiary or nonhospital inpatient. The statute refers to 42 USC 1395m–1(b)(5) for the supplement.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395l.pdf",
+      "sha256": "544c020cd855eb7067f8656d8f94ccc0e63125ef961d037e11f000ab3c5c11d9",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "The statute supplies the nominal fee and travel authority. Annual CMS instructions apply these provisions to the CY 2024–2025 service window.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    },
+    {
+      "id": "clfs-collection-414523-2024",
+      "edition": "2024 annual title 42 CFR, volume 3, §414.523",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 414.523(a)(1)–(2), covered collection prerequisites and paid-fee requirement, mileage basis, eligible miles, flat versus per-mile threshold, and proration.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol3/pdf/CFR-2024-title42-vol3-sec414-523.pdf",
+      "sha256": "0036c4b19ba3e2d9024c6f3efe8a56c274eac41ede59b56e6e7935edbe5ea288",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "Annual regulatory text compared with the contemporaneous manual for service dates in CY 2024. No single original operative date for all clauses is inferred.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact text was downloaded from the official public endpoint on December 9, 2026. Earlier public availability of these bytes was not established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and hashed the official PDF and checked the cited eligibility, rates and trip formulas on December 9, 2026."
+      }
+    },
+    {
+      "id": "clfs-collection-414523-2025",
+      "edition": "2025 annual title 42 CFR, volume 3, §414.523",
+      "issuer": "CMS / Office of the Federal Register",
+      "role": "federal regulation",
+      "pinpoint": "42 CFR 414.523(a)(1)–(2), covered collection prerequisites and paid-fee requirement, mileage basis, eligible miles, flat versus per-mile threshold, and proration.",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec414-523.pdf",
+      "sha256": "84f22985cac0bac75d543c4a37bff7e113ce77b188186a5ea67a91bebf1b47ef",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Annual regulatory text compared with the contemporaneous manual for service dates in CY 2025. No single original operative date for all clauses is inferred.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact text was downloaded from the official public endpoint on December 9, 2026. Earlier public availability of these bytes was not established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and hashed the official PDF and checked the cited eligibility, rates and trip formulas on December 9, 2026."
+      }
+    },
+    {
+      "id": "clfs-special-iom16-2024",
+      "edition": "Transmittal 12443, CR 13503, issued January 4, 2024",
+      "issuer": "CMS",
+      "role": "CMS operational manual revision",
+      "pinpoint": "IOM Pub. 100-04 ch. 16 §§60.1–60.2 and CR policy and requirements. CY 2024 collection $8.83 or $10.83; $1.13 per eligible mile or $11.30 flat, prorated.",
+      "url": "https://www.cms.gov/files/document/r12443cp.pdf",
+      "sha256": "11fe4518d708af1e51da9364f17772f5e63b639cd8dae6304961f3c457c86589",
+      "effective_from": "2024-01-01",
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2025-01-01",
+      "window_note": "CR 13503 specifies January 1, 2024 service effective date and February 7, 2024 implementation. Bounded to the CY 2024 rates. The CR directs adjustment of earlier 2024 claims paid using prior rates.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact text was downloaded from the official public endpoint on December 9, 2026. Earlier public availability of these bytes was not established here."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded and hashed the official PDF and checked the cited eligibility, rates and trip formulas on December 9, 2026."
+      }
+    },
+    {
+      "id": "clfs-collection-1395m1-b5",
+      "edition": "42 USC 1395m–1, 2024 edition",
+      "issuer": "United States Congress",
+      "role": "Federal statute, 2024 U.S. Code edition",
+      "pinpoint": "42 USC 1395m–1(b)(5), SSA §1834A(b)(5). Increases the nominal fee by $2 for a sample collected from a person in a SNF or by a laboratory on behalf of an HHA.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395m-1.pdf",
+      "sha256": "f4af0d4eed0b06d01902402dc3b745c6d9f8342df115619b2717ce2941457dec",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2024-01-01",
+      "reviewed_until": "2026-01-01",
+      "window_note": "Applied through the 2024 and 2025 annual CMS collection fees and instructions. The original operative date and repeal date were not established by this compilation.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "This exact edition was accessible at the official public endpoint during this review. No earlier public availability of these bytes was established."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "This review retrieved the identified official document, inspected the cited provision or data row, and computed the SHA-256 of the returned bytes."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "families": [
+        "Medicare"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "requirements": [
+        {
+          "event": "service",
+          "source": "clfs-collection-1395l-h3"
+        },
+        {
+          "source": "clfs-collection-1395m1-b5",
+          "event": "service"
+        }
+      ],
+      "source_series": [
+        {
+          "event": "service",
+          "name": "collection_regulation",
+          "editions": [
+            "clfs-collection-414523-2024",
+            "clfs-collection-414523-2025"
+          ]
+        },
+        {
+          "event": "service",
+          "name": "collection_annual_manual",
+          "editions": [
+            "clfs-special-iom16-2024",
+            "clfs-special-iom16-2025"
+          ]
+        }
+      ],
+      "id": "medicare-clfs-specimen-collection",
+      "title": "Part B clinical laboratory specimen collection fee per encounter, 2024–2025",
+      "lean": "Rules.LabCollection.collection",
+      "inputs": [
+        "setting",
+        "specimen",
+        "clfs_test_paid",
+        "trained_personal_draw",
+        "medically_necessary",
+        "encounter"
+      ],
+      "scope": "Ordinary assigned independent-laboratory Part B collection for an actual paid CLFS test, once per encounter including serial samples for one test. Check homebound or confined nonhospital inpatient without qualified facility staff, medically necessary personal venipuncture/catheterization, SNF/HHA enhancement. No-pickup and duplicate controls. Amount is the scheduled collection fee, separate from diagnostic test and travel."
+    },
+    {
+      "families": [
+        "Medicare"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "requirements": [
+        {
+          "event": "service",
+          "source": "clfs-collection-1395l-h3"
+        }
+      ],
+      "source_series": [
+        {
+          "event": "service",
+          "name": "collection_regulation",
+          "editions": [
+            "clfs-collection-414523-2024",
+            "clfs-collection-414523-2025"
+          ]
+        },
+        {
+          "event": "service",
+          "name": "collection_annual_manual",
+          "editions": [
+            "clfs-special-iom16-2024",
+            "clfs-special-iom16-2025"
+          ]
+        }
+      ],
+      "id": "medicare-clfs-specimen-travel",
+      "title": "Part B specimen collection travel allowance per Medicare beneficiary, 2024–2025",
+      "lean": "Rules.LabCollection.travel",
+      "inputs": [
+        "collection_fee_paid",
+        "trip",
+        "eligible_miles",
+        "paid_locations",
+        "paid_beneficiaries"
+      ],
+      "scope": "Separate trip allowance only where this qualifying beneficiary had a paid collection fee on this trip. Documented whole eligible miles excluding unrelated detours, positive eligible location and paid Medicare beneficiary counts. One location at most 20 miles, or longer/multiple-location trip. Returns exact fractional per-beneficiary cents before cash rounding, with distinct not payable and missing-evidence results."
+    }
+  ]
+}

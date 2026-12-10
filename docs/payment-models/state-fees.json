@@ -1,0 +1,157 @@
+{
+  "sources": [
+    {
+      "id": "ia-md-schedule-2025-jan",
+      "edition": "Iowa MD fee schedule January 2025, type 02, unmodified type-of-service 1 F/X pairs",
+      "issuer": "Iowa Department of Health and Human Services / State Library of Iowa",
+      "role": "state_fee_schedule",
+      "pinpoint": "Files - 01062025/C02.CSV and Files - 01212025/C02.CSV in the January 2025 ZIP. Rows selected by provider type 02, medical type of service 1, code, no modifier, effective dates, ordinary F and site-specific X factors. Record numbers and raw record fingerprints returned at runtime.",
+      "url": "https://publications.iowa.gov/52566/1/January%202025%20Fee%20Schedule.zip",
+      "sha256": "a2f1b709f2f80ff0d985f9c23ecdaf4207985dde5c59d5f99d0b30c808b45595",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2025-01-08",
+      "reviewed_until": "2025-01-22",
+      "window_note": "The reviewed January 8 through 21 interval is bounded by the archived administrative rules and extracts. Each procedure row has its own date fields, tested at lookup, and the ZIP has no single row-effective date. An all-nines end is open. Both snapshots must agree.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "The exact public file and digest were observed during the project review. Publisher labels and earlier dates on an archived item alone do not establish public availability of these bytes on those dates."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Downloaded the official file on this review date, hashed the complete file and inspected the cited material."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "ia-md-schedule-ffs",
+      "families": [
+        "Medicaid"
+      ],
+      "title": "Medicaid-primary claim for a matched Iowa physician schedule code",
+      "lean": "Rules.StateFee.primary",
+      "requirements": [
+        {
+          "source": "ia-physician-plan-5a",
+          "event": "service"
+        },
+        {
+          "source": "ia-20250108-physician-coverage",
+          "event": "service"
+        },
+        {
+          "source": "ia-20250108-physician-payment",
+          "event": "service"
+        },
+        {
+          "source": "ia-20240705-all-provider-manual",
+          "event": "service"
+        },
+        {
+          "source": "ia-office-site-factor",
+          "event": "service"
+        },
+        {
+          "source": "ia-md-schedule-2025-jan",
+          "event": "service"
+        }
+      ],
+      "scope": "One medically necessary, separately payable, unmodified professional unit by an ordinary participating MD for a Medicaid FFS member under 21 with zero spenddown and no other payer beyond the modeled payers. POS 11 private office or POS 22 on-campus outpatient hospital professional line. Both January Iowa F/X pairs must agree. Use scripts/state_fee.py for verified historical row prices; direct arithmetic takes supplied prices. State is the sole payer. Clinical/coding and special adjustment decisions are externally documented.",
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "coverage_program",
+        "age_years",
+        "place_of_service",
+        "enrolled_md",
+        "clinical_coverage",
+        "ordinary_billing",
+        "coordination_clear",
+        "charge_cents",
+        "state_fee_cents"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    },
+    {
+      "id": "ia-md-schedule-qmb",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "title": "Full-benefit QMB crossover for a matched Iowa physician schedule code",
+      "lean": "Rules.StateFee.crossover",
+      "requirements": [
+        {
+          "source": "ia-physician-plan-5a",
+          "event": "service"
+        },
+        {
+          "source": "ia-20250108-physician-coverage",
+          "event": "service"
+        },
+        {
+          "source": "ia-20250108-physician-payment",
+          "event": "service"
+        },
+        {
+          "source": "ia-20240705-all-provider-manual",
+          "event": "service"
+        },
+        {
+          "source": "ia-office-site-factor",
+          "event": "service"
+        },
+        {
+          "source": "ia-md-schedule-2025-jan",
+          "event": "service"
+        },
+        {
+          "source": "ia-qmb-plan-supplement",
+          "event": "service"
+        },
+        {
+          "source": "us-1396a-n-2024",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-2025-jan-prices",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-2025-jan-rvu",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-basis-usc-2024",
+          "event": "service"
+        },
+        {
+          "source": "mpfs-partb-410152-2024",
+          "event": "service"
+        }
+      ],
+      "scope": "One medically necessary, separately payable, unmodified professional unit by an ordinary participating MD for a Medicaid FFS member under 21 with zero spenddown and no other payer beyond the modeled payers. POS 11 private office or POS 22 on-campus outpatient hospital professional line. Both January Iowa F/X pairs must agree. Use scripts/state_fee.py for verified historical row prices; direct arithmetic takes supplied prices. Confirmed full-benefit QMB and standard assigned Original Medicare with met deductible; verified January 2025 Iowa locality 05102/00 price and RVU flags. Gross liability; fractional-cent shares require remittance review.",
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "coverage_program",
+        "age_years",
+        "place_of_service",
+        "enrolled_md",
+        "clinical_coverage",
+        "ordinary_billing",
+        "coordination_clear",
+        "charge_cents",
+        "state_fee_cents",
+        "medicare_fee_cents",
+        "medicare_status"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ]
+    }
+  ]
+}

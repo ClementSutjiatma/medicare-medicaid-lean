@@ -1,0 +1,95 @@
+{
+  "methods": [
+    {
+      "id": "medicare-partd-expedited-notice-2009",
+      "title": "Medicare Part D expedited benefit decision, written confirmation and notice contents (2009 edition)",
+      "lean": "Rules.ExpeditedDrugNotice.oralConfirmation",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "evidence_mode",
+        "record",
+        "scope",
+        "clock",
+        "receipt_minute",
+        "reviewed_through_minute",
+        "kind",
+        "statement_minute",
+        "medical_deadline_minute",
+        "decision_minute",
+        "all_recipient_notice_minute",
+        "outcome",
+        "first_enrollee_channel",
+        "first_enrollee_minute",
+        "enrollee_confirmation_mailed_minute",
+        "initial_content",
+        "confirmation_content"
+      ],
+      "requirements": [
+        {
+          "source": "partd-expedited-cfr09",
+          "event": "request",
+          "pinpoint": "42 CFR §423.572(a) initial timing, (b) confirmation mailed after first oral notice, and (c)(1)–(2) edition-specific notice contents."
+        },
+        {
+          "source": "partd-expedited-original09",
+          "event": "request"
+        }
+      ],
+      "lean_date_arguments": [
+        "request"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Section 423.572(a)–(c), 2009 edition. Independently assesses initial decision and all-recipient notification, the documented first communication to the enrollee, three-calendar-day mailing where required, and each supplied notice against applicable content elements. Incomplete evidence remains open. Limited to an approved expedited initial benefit request, direct enrollee notices and either a fixed local offset or documented civil dates. The method does not decide drug coverage, case-specific payment, representative routing or a general notice-form compliance certification."
+    },
+    {
+      "id": "medicare-partd-expedited-notice-2026",
+      "title": "Medicare Part D expedited benefit decision, written confirmation and notice contents (2026 edition)",
+      "lean": "Rules.ExpeditedDrugNotice.oralConfirmation",
+      "families": [
+        "Medicare"
+      ],
+      "inputs": [
+        "evidence_mode",
+        "record",
+        "scope",
+        "clock",
+        "receipt_minute",
+        "reviewed_through_minute",
+        "kind",
+        "statement_minute",
+        "medical_deadline_minute",
+        "decision_minute",
+        "all_recipient_notice_minute",
+        "outcome",
+        "first_enrollee_channel",
+        "first_enrollee_minute",
+        "enrollee_confirmation_mailed_minute",
+        "initial_content",
+        "confirmation_content"
+      ],
+      "requirements": [
+        {
+          "source": "partd-expedited-cfr25",
+          "event": "request",
+          "pinpoint": "42 CFR §423.572(a) initial timing, (b) confirmation mailed after first oral notice, and (c)(1)–(2) edition-specific notice contents."
+        },
+        {
+          "source": "partd-expedited-rule19",
+          "event": "request"
+        },
+        {
+          "source": "partd-expedited-manual",
+          "event": "request"
+        }
+      ],
+      "lean_date_arguments": [
+        "request"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Section 423.572(a)–(c), 2026 edition. Independently assesses initial decision and all-recipient notification, the documented first communication to the enrollee, three-calendar-day mailing where required, and each supplied notice against applicable content elements. Incomplete evidence remains open. Limited to an approved expedited initial benefit request, direct enrollee notices and either a fixed local offset or documented civil dates. The method does not decide drug coverage, case-specific payment, representative routing or a general notice-form compliance certification."
+    }
+  ],
+  "sources": []
+}

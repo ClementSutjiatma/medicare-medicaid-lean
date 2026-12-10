@@ -1,0 +1,707 @@
+{
+  "sources": [
+    {
+      "id": "clinic-crossover-usc-2019",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2019-title42/pdf/USCODE-2019-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "d916bc49bdc4c39a96a2fe1a88c5c45854f676084c232916360cb4961ee34d87",
+      "edition": "2019 U.S. Code, 42 USC §1396a(n)",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "42 USC §1396a(n)(1)–(3). State cost-sharing limitations and QMB payment-in-full rule.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-02-01",
+      "reviewed_until": "2020-03-03",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "clinic-crossover-usc-2008",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2008-title42/pdf/USCODE-2008-title42-chap7-subchapXIX-sec1396a.pdf",
+      "sha256": "90815f95133bf237b51b73b52b66189ce157d0285cb78afe25da366d84f69ab5",
+      "edition": "2008 U.S. Code, 42 USC §1396a(n)",
+      "issuer": "Congress / GovInfo",
+      "role": "federal_statute",
+      "pinpoint": "42 USC §1396a(n)(1)–(3). Cost sharing and QMB beneficiary protection.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2009-05-01",
+      "reviewed_until": "2009-06-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "wy-spa-16-0013-crossovers",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/WY/WY-16-0013.pdf",
+      "sha256": "6180b49823df38371129872eb1e5ec7749fa402acd507cd9e76ab0ffe0bdf7c6",
+      "edition": "WY 16-0013, approved supplement 1 to Attachment 4.19-B",
+      "issuer": "Wyoming Department of Health / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Approval letter p. 2, approved Part B and noncovered service paragraphs 2–3. Covered services use the Medicaid fee less Medicare payment, limited to sharing. For QMB and QMB-plus Medicare-only services the state price is 50% of the Medicare allowance. No FQHC exception appears.",
+      "effective_from": "2017-01-01",
+      "effective_until": null,
+      "reviewed_from": "2020-02-01",
+      "reviewed_until": "2020-03-03",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2016-12-02"
+    },
+    {
+      "id": "wy-fqhc-reported-interim-pricing",
+      "url": "https://wyomingmedicaid.com/portal/sites/default/files/inline-files/2020_Institutional/Medicare_Crossover_Policy_Change.pdf",
+      "sha256": "d4ef2dd29ad67c9caa30cc60fdb3fb794bba49745fb57673b3858c22fbd79581",
+      "edition": "January 30, 2020 FQHC/RHC bulletin, retrospective account",
+      "issuer": "Wyoming Medicaid, Provider Relations",
+      "role": "state_reported_operational_history",
+      "pinpoint": "PDF pp. 1 and 3. Wyoming reports that the original implementation mispriced health-center encounter claims and that the state used full sharing in the interim. The agency dates neither discovery nor first interim payment. This record supports only the last reviewed days of the interim.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-02-27",
+      "reviewed_until": "2020-03-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "bulletin_deployment": "2020-01-30",
+        "identified_after_implementation": true,
+        "first_incorrect_processing": null,
+        "first_interim_payment": null,
+        "individual_claim_identified": false,
+        "subject": "FQHC/RHC encounters"
+      }
+    },
+    {
+      "id": "wy-fqhc-march-2020-processing",
+      "url": "https://wyomingmedicaid.com/portal/sites/default/files/inline-files/2020_Institutional/Medicare_Crossover_Policy_Change.pdf",
+      "sha256": "d4ef2dd29ad67c9caa30cc60fdb3fb794bba49745fb57673b3858c22fbd79581",
+      "edition": "January 30, 2020 notice, March 1 processing change",
+      "issuer": "Wyoming Medicaid, Provider Relations",
+      "role": "state_provider_instruction",
+      "pinpoint": "PDF pp. 1–3. Part B FQHC only, per line. Corrected lesser-of applies to processing including adjustments regardless of service date. Physician-administered pharmaceuticals receive one cent on zero-priced lines. Second worked illustration states $100 allowable, $30 Medicare paid, $100 deductible, $0 coinsurance. Those amounts cannot reconcile as a single assigned line in this model.",
+      "effective_from": "2020-03-01",
+      "effective_until": null,
+      "reviewed_from": "2020-03-01",
+      "reviewed_until": "2020-03-03",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "bulletin_deployment": "2020-01-30",
+        "trigger": "processing_or_adjustment",
+        "example2": {
+          "allowed_cents": 10000,
+          "paid_cents": 3000,
+          "deductible_cents": 10000,
+          "coinsurance_cents": 0,
+          "published_medicaid_cents": 2000
+        },
+        "bulletin_calls_plan_approval": "2017-01-01",
+        "cms_plan_approval": "2016-12-02",
+        "plan_effective": "2017-01-01",
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "hi-spa-08-007-crossover",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/HI/HI-08-007.pdf",
+      "sha256": "15a9ca52317941e85d01b530262d8e4fb1072f1261b5eba1956c6266bed52f38",
+      "edition": "HI 08-007, supplement 1 to Attachment 4.19-B",
+      "issuer": "Hawaii Department of Human Services / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF final p. 13, approved supplement p. 3 and Attachment 4.19-B section 10.7. Hospital rates limited to state payment. Other services generally receive full Medicare. Separate state-limit provisions for jointly covered FQHC and qualifying off-site FQHC/RHC services. Verify eligible offsite residence and service class.",
+      "effective_from": "2008-05-14",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2010-06-25"
+    },
+    {
+      "id": "hi-08-007-cms-directory",
+      "url": "https://www.medicaid.gov/medicaid-spa/2019-12-09/29281",
+      "sha256": "1c73dff35bb61aa0b9b1af298af3a74677d2d5bb5536d3351c697226ae4cef6b",
+      "edition": "Federal HI-08-007 approval directory",
+      "issuer": "CMS",
+      "role": "federal_state_plan_index",
+      "pinpoint": "CMS describes state liability for off-site Medicaid-covered health center services furnished to QMB-plus and full-benefit dual beneficiaries.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "dc-spa-95-04-crossover",
+      "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/publication/attachments/DHCFStatePlanAttach4-19bSup1.pdf",
+      "sha256": "091bf34ec826eaf5c714438bc60194d24665a93b1d047e052db5bf3c0459aa89",
+      "edition": "DC 95-04, supplement 1 to Attachment 4.19-B",
+      "issuer": "District of Columbia Department of Health Care Finance / HCFA",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 1–3. Page 1 footer verified visually. QMB-plus Part B uses state-plan rates with Medicare payment rates for specific Medicare-only services lacking a special method. Part A coinsurance paid to APDRG and non-APDRG facilities uses three ceilings.",
+      "effective_from": "1995-04-22",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "1995-08-23"
+    },
+    {
+      "id": "dc-dhcf-qmb-2015-policy",
+      "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/publication/attachments/QMB_Policy.pdf",
+      "sha256": "383c082f837efd44c7a2fc5cb15597a2d1f28019d0583a785df80d4ef8696fa1",
+      "edition": "QMB policy and procedures, cover effective March 1, 2015",
+      "issuer": "District of Columbia Department of Health Care Finance",
+      "role": "state_provider_instruction",
+      "pinpoint": "Cover gives March 1, 2015. Page footers instead print December 1, 2014. Section 4.A.1 and the QMB-plus subsection confirm the limits, two Part A facility categories, and beneficiary protections. The reviewed dates are later than both printed dates.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "cover_effective": "2015-03-01",
+        "body_footer_effective": "2014-12-01",
+        "earliest_proven_application": null
+      }
+    },
+    {
+      "id": "dc-state-plan-directory-202612",
+      "url": "https://dhcf.dc.gov/page/medicaid-state-plan",
+      "sha256": "d9d5e01d53da06ee7e2251dfb40360ab92972226016b9852db9ce1782456f019",
+      "edition": "Current District state plan directory",
+      "issuer": "District of Columbia Department of Health Care Finance",
+      "role": "state_plan_index",
+      "pinpoint": "Public plan index links the rate supplements and other state-plan attachments.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "mo-spa-10-11-outpatient-crossover",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MO/MO-10-11-Att.pdf",
+      "sha256": "e170cc3b7b9338e83f686c230409e5be13baca0d0f012cbed5e41c70ee0459cf",
+      "edition": "MO 10-11, replacement pages for hospital crossovers",
+      "issuer": "Missouri Department of Social Services / CMS",
+      "role": "approved_state_plan",
+      "pinpoint": "Plan pp. 1, 6–7. Approved Part B outpatient hospital services. The combined payment from all sources must meet the state rate. Public hospitals operated by the state Department of Mental Health receive full allowable sharing.",
+      "effective_from": "2010-10-01",
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "approved_on": "2011-08-15"
+    },
+    {
+      "id": "mo-spa-10-11-approval-letter",
+      "url": "https://www.medicaid.gov/State-resource-center/Medicaid-State-Plan-Amendments/Downloads/MO/MO-10-11-Ltr.pdf",
+      "sha256": "f72335cdf83e240fbf40ada400162b51de4ff5756c18e55bddc13a7c1a1e015d",
+      "edition": "August 16, 2011 MO 10-11 approval notification",
+      "issuer": "CMS",
+      "role": "federal_state_plan_approval",
+      "pinpoint": "Letter distinguishes submission December 21, 2010, revisions July 22, 2011, approval August 15, 2011 and notification August 16, 2011. Effective for services from October 1, 2010.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "submitted_on": "2010-12-21",
+        "revised_on": "2011-07-22",
+        "approved_on": "2011-08-15",
+        "letter_on": "2011-08-16",
+        "effective_service_from": "2010-10-01"
+      }
+    },
+    {
+      "id": "mo-hospital-manual-202608",
+      "url": "https://dss.mo.gov/sites/mydss/files/media/file/2026/08/Hospital-Manual-Published-08-11-26.docx",
+      "sha256": "1bed10f130908d0c4d029453c067cbcc2594fcefd4fd0542d58f81ab5b8b0b9b",
+      "edition": "Hospital Manual, published August 11, 2026",
+      "issuer": "Missouri Department of Social Services, MO HealthNet Division",
+      "role": "state_provider_instruction",
+      "pinpoint": "Section 1.2, Reimbursement Limitation of Medicare Part B/Part C Outpatient Hospital Crossover Claims. Ordinary hospitals receive 75% of allowable sharing. The paragraph exempts DMH public hospitals. Separate approved plan pages supply the full reimbursement rule for DMH public hospitals.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2026-12-01",
+      "reviewed_until": "2026-12-10",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "reported_history": {
+        "manual_percent": 75,
+        "dmh_excluded": true,
+        "individual_claim_identified": false
+      }
+    },
+    {
+      "id": "la-lac-50-8303-crossover",
+      "url": "https://doa.la.gov/media/ogee2gb4/50.docx",
+      "sha256": "d303bbbc6053026c45fc8b80f3c1e0b1c83ceea3c7bef4facc6278fb42d9ce43",
+      "edition": "Louisiana Administrative Code title 50 part I, section 8303",
+      "issuer": "Louisiana Division of Administration, Office of the State Register",
+      "role": "state_regulation",
+      "pinpoint": "Section 8303.A.1–2 limits Part B to Medicaid-covered services and secondary payments to the total Medicaid allowable. Historical note records amendment LR 32:848 in May 2006. For the 2009 pharmacy reconstruction this ceiling must be verified nonbinding for the covered-drug route.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2009-05-01",
+      "reviewed_until": "2009-06-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      }
+    },
+    {
+      "id": "la-pharmacy-200811-part-b",
+      "url": "https://www.lamedicaid.com/provweb1/manuals/pharm_benefits_manual.pdf",
+      "sha256": "66e31d101a121d1379ab4162e110ff0fe215400dce1f26d7cf3b2a5938d1ce76",
+      "edition": "Chapter 37 Pharmacy Benefits Management Services, section 37.7 revised November 1, 2008",
+      "issuer": "Louisiana Medicaid Program",
+      "role": "state_provider_instruction",
+      "pinpoint": "Section 37.7.2 (manual p. 7-3) and 37.7.4, Diabetic Supplies. Original Medicare-approved pharmacy crossover; a separately billed claim for diabetic supplies already included in the Medicaid long-term-care per diem is automatically denied. The zero is limited to this separate claim. Whole facility per diem is outside the method.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2009-05-01",
+      "reviewed_until": "2009-06-01",
+      "window_note": "Review interval for this edition. The end of a selected review interval does not establish repeal.",
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Public issuer or designated state program site supplied this version by the review date. Earliest internet availability is unknown."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Project retrieved and checked the exact bytes on this day."
+      },
+      "revision_on": "2008-11-01"
+    }
+  ],
+  "methods": [
+    {
+      "id": "wy-fqhc-before-march-2020",
+      "title": "Wyoming final interim FQHC full-sharing processing days",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.ClinicCrossover.settle",
+      "requirements": [
+        {
+          "source": "clinic-crossover-usc-2019",
+          "event": "service"
+        },
+        {
+          "source": "wy-spa-16-0013-crossovers",
+          "event": "service"
+        },
+        {
+          "source": "wy-fqhc-reported-interim-pricing",
+          "event": "processing"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "state_rate",
+        "medicare_drg"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Full-benefit QMB with assigned Original Medicare as primary, state as secondary, verified enrollment, positive reconciled claim record and eligible furnishing provider. Require no other payment, sequestration discrepancy, nominal copay, supplemental payer or unrelated adjustment. The two event dates and the reviewer cutoff are independent. Review February 27–29, 2020 processing for a covered FQHC Part B line within the reviewed service period. Report the agency-described interim payment and approved comparator as distinct amounts. A statewide error report cannot prove an individual overpayment.",
+      "validation_sources": [
+        "wy-fqhc-march-2020-processing"
+      ]
+    },
+    {
+      "id": "wy-fqhc-processing-march-2020",
+      "title": "Wyoming FQHC Part B correction at processing or adjustment",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.ClinicCrossover.settle",
+      "requirements": [
+        {
+          "source": "clinic-crossover-usc-2019",
+          "event": "service"
+        },
+        {
+          "source": "wy-spa-16-0013-crossovers",
+          "event": "service"
+        },
+        {
+          "source": "wy-fqhc-march-2020-processing",
+          "event": "processing"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "state_rate",
+        "medicare_drg"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Full-benefit QMB with assigned Original Medicare as primary, state as secondary, verified enrollment, positive reconciled claim record and eligible furnishing provider. Require no other payment, sequestration discrepancy, nominal copay, supplemental payer or unrelated adjustment. The two event dates and the reviewer cutoff are independent. Review March 1–2, 2020 processing. For verified FQHC Part B lines the notice defines corrected pricing, a half-allowance for Medicare-only lines and an operational penny for qualifying drugs with positive cost sharing. Identical service may be an adjustment.",
+      "validation_sources": [
+        "wy-fqhc-reported-interim-pricing"
+      ]
+    },
+    {
+      "id": "hi-qmb-part-b-provider",
+      "title": "Hawaii hospital, independent office and FQHC crossovers",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.ClinicCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "hi-spa-08-007-crossover",
+          "event": "service"
+        },
+        {
+          "source": "hi-spa-08-007-crossover",
+          "event": "processing"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "state_rate",
+        "medicare_drg"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Full-benefit QMB with assigned Original Medicare as primary, state as secondary, verified enrollment, positive reconciled claim record and eligible furnishing provider. Require no other payment, sequestration discrepancy, nominal copay, supplemental payer or unrelated adjustment. The two event dates and the reviewer cutoff are independent. December 1–9, 2026. Require state FFS directly administered. Independent nonhospital practitioner, hospital outpatient or qualifying FQHC encounter, including a separately documented off-site home encounter in the section 10.7 class. Supply state limit per payment unit for capped services.",
+      "validation_sources": [
+        "hi-08-007-cms-directory"
+      ]
+    },
+    {
+      "id": "dc-qmb-part-b-crossover",
+      "title": "District ordinary and specific Medicare-only Part B services",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.ClinicCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "dc-spa-95-04-crossover",
+          "event": "service"
+        },
+        {
+          "source": "dc-dhcf-qmb-2015-policy",
+          "event": "processing"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "state_rate",
+        "medicare_drg"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Full-benefit QMB with assigned Original Medicare as primary, state as secondary, verified enrollment, positive reconciled claim record and eligible furnishing provider. Require no other payment, sequestration discrepancy, nominal copay, supplemental payer or unrelated adjustment. The two event dates and the reviewer cutoff are independent. December 1–9, 2026. Assigned professional line covered by both programs or confirmed specific Medicare-only service with no separate District rate. Verify the service qualifies for the fallback.",
+      "validation_sources": [
+        "dc-state-plan-directory-202612"
+      ]
+    },
+    {
+      "id": "dc-qmb-part-a-coinsurance",
+      "title": "District Part A coinsurance three-way facility comparison",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.ClinicCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "dc-spa-95-04-crossover",
+          "event": "service"
+        },
+        {
+          "source": "dc-dhcf-qmb-2015-policy",
+          "event": "processing"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "state_rate",
+        "medicare_drg"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Full-benefit QMB with assigned Original Medicare as primary, state as secondary, verified enrollment, positive reconciled claim record and eligible furnishing provider. Require no other payment, sequestration discrepancy, nominal copay, supplemental payer or unrelated adjustment. The two event dates and the reviewer cutoff are independent. December 1–9, 2026. Scoped to a separately adjudicated coinsurance-only unit. Use the verified applicable APDRG amount or, in a non-APDRG facility, exactly one covered day and corresponding Medicaid per diem. Medicare DRG must be verified for the same claim. Other claim components are outside the calculation.",
+      "validation_sources": [
+        "dc-state-plan-directory-202612"
+      ]
+    },
+    {
+      "id": "mo-qmb-outpatient-hospital",
+      "title": "MO HealthNet hospital outpatient 75% and public DMH full sharing",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.ClinicCrossover.settle",
+      "requirements": [
+        {
+          "source": "qmb-3-state-1902n-202612",
+          "event": "service"
+        },
+        {
+          "source": "mo-spa-10-11-outpatient-crossover",
+          "event": "service"
+        },
+        {
+          "source": "mo-hospital-manual-202608",
+          "event": "processing"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "state_rate",
+        "medicare_drg"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Full-benefit QMB with assigned Original Medicare as primary, state as secondary, verified enrollment, positive reconciled claim record and eligible furnishing provider. Require no other payment, sequestration discrepancy, nominal copay, supplemental payer or unrelated adjustment. The two event dates and the reviewer cutoff are independent. December 1–9, 2026. Approved outpatient hospital claims with eligible approved services. Verify credible all-source rate comparison for the same claim. The 75% route withholds a result if the state floor would exceed the combined payments. Verify facility ownership and operation separately for the DMH exception.",
+      "validation_sources": [
+        "mo-spa-10-11-approval-letter"
+      ]
+    },
+    {
+      "id": "la-qmb-pharmacy-may-2009",
+      "title": "Louisiana May 2009 pharmacy crossover and bundled diabetic supplies",
+      "families": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "lean": "Rules.ClinicCrossover.settle",
+      "requirements": [
+        {
+          "source": "clinic-crossover-usc-2008",
+          "event": "service"
+        },
+        {
+          "source": "la-lac-50-8303-crossover",
+          "event": "service"
+        },
+        {
+          "source": "la-pharmacy-200811-part-b",
+          "event": "processing"
+        }
+      ],
+      "inputs": [
+        "coverage_from",
+        "coverage_through",
+        "program",
+        "service_class",
+        "ordinary_facts",
+        "facts_record",
+        "medicare_allowed",
+        "deductible",
+        "coinsurance",
+        "medicare_for_state",
+        "medicare_cash",
+        "state_rate",
+        "medicare_drg"
+      ],
+      "lean_date_arguments": [
+        "service",
+        "processing"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Full-benefit QMB with assigned Original Medicare as primary, state as secondary, verified enrollment, positive reconciled claim record and eligible furnishing provider. Require no other payment, sequestration discrepancy, nominal copay, supplemental payer or unrelated adjustment. The two event dates and the reviewer cutoff are independent. May 2009 only. Verify timely submission, enrollment, applicable covered Part B pharmacy drug, Medicaid fee and assigned primary remittance. For the separate diabetic-supply claim verify LTC residence and actual inclusion in the Medicaid per diem. The facility payment is outside the separate claim ledger."
+    }
+  ]
+}

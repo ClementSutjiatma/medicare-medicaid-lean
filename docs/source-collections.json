@@ -251,5 +251,362 @@
       "evidence": "The project retrieved and verified the original file from its named public source on this date."
     },
     "printed_or_enactment_year": 1935
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-01",
+    "sha256": "5876a6405f7b3bcd342a2e18f68a841bdb9789a50ac06f75028459388a1392b7",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-01-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-01",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-02",
+    "sha256": "68ef502220b6485c7a5d639b672b09dab5c72207541a3054fa155cc864db15bf",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-02-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-02",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-03",
+    "sha256": "f5ccf7312460077ff3c881533f5a5d9ff7034f597e670a6d2dafcc4daa2011ee",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-03-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-03",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 151.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-04",
+    "sha256": "bd6e15125a42b72bacb66e6878f05c146047a4d29456a6bafe8ab26000ffcdbe",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-04-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-04",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-05",
+    "sha256": "74913ad312649a0d4db255da1b5d4db1b07a9fc1f30bd8f71f1a46707d492178",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-05-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-05",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-06",
+    "sha256": "4f91e3d087d00abc4fc48703100011720461b45a435e45ded29a7f5aea7d4283",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-06-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-06",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-07",
+    "sha256": "51781c19f222a10613ad1615637387f49b0cf7aeaabfaefc9586fe00b3156ee3",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-07-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-07",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-08",
+    "sha256": "adac01a3e4594b3ee125e147c3598b21fb64c33d5fc2f6480b0f80639e39de36",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-08-TMPPM_0.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-08",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-09",
+    "sha256": "b359db3cbdbd0e6d4678eba45e72bea67d55b7fa0ddc500e47e15b89a6c17170",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-09-TMPPM_0.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-09",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-10",
+    "sha256": "a021b81cbe174e284bef442e0747702cca01bd4331dc36ea589de7df20626523",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-10-TMPPM_0.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-10",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-11",
+    "sha256": "ee8416b39a5026d6d3f4de3fa6d2d1c95f14de471f8378337a0d0ffd347ee59c",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-11-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-11",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-tmppm-2023-12",
+    "sha256": "547c0a0d732097ca12ae7c9ec636e9a008f0d8057c6d51e8cc883dd5b7dc0e6c",
+    "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-12-TMPPM.pdf",
+    "role": "state provider manual",
+    "issuer": "Texas Medicaid & Healthcare Partnership",
+    "edition": "TMPPM entire archive 2023-12",
+    "pinpoint": "Full Part B/Part C cost-sharing exceptions, PDF p. 76.",
+    "public_by": {
+      "date": "2026-12-09",
+      "evidence": "Exact archived bytes publicly verified by the local observation date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-01-05",
+    "sha256": "c23fe7d2f48844602e31424b1724d04464a54d24f95fd8fce74075da2e2143cf",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1637384/m2/1/high_res_d/0105is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-01-05",
+    "pinpoint": "Weekly issue, 106 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-01-05",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-01-12",
+    "sha256": "80028be157a4c96aef2d4c351f36b1691b3301db9da1644e28785dd385988b9c",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1637385/m2/1/high_res_d/0112is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-01-12",
+    "pinpoint": "Weekly issue, 86 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-01-12",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-01-19",
+    "sha256": "f1e5e1f4f381d58fa9d1a6637dda8be0292df18bba8106951f9235f519c74f88",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1637386/m2/1/high_res_d/0119is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-01-19",
+    "pinpoint": "Weekly issue, 112 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-01-19",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-01-26",
+    "sha256": "66f388c3ade31f60f313ffda882cca45c5e7c6947e4d55bfdffe3113b291be4c",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1645760/m2/1/high_res_d/0126is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-01-26",
+    "pinpoint": "Weekly issue, 152 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-01-26",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-02-02",
+    "sha256": "82828b3863af58ed4655ac89b06d1ef51f337cd734b95290836aaeed5fc76f1d",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1645761/m2/1/high_res_d/0202is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-02-02",
+    "pinpoint": "Weekly issue, 152 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-02-02",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-02-09",
+    "sha256": "6bd8791809890371ac615b3960b7d3c0d70f9967f3e47942cc4a687da45ce47f",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1657758/m2/1/high_res_d/0209is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-02-09",
+    "pinpoint": "Weekly issue, 208 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-02-09",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-02-16",
+    "sha256": "7d5e210706e950d0d7356114e57abfbd938a414b4de732b1bb0522091993ef93",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1657764/m2/1/high_res_d/0216is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-02-16",
+    "pinpoint": "Weekly issue, 130 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-02-16",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-02-23",
+    "sha256": "c092256a6223ad45fcea5cdfe47a3bd93c415af4e25b63c68b64a95cda988af9",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1657769/m2/1/high_res_d/0223is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-02-23",
+    "pinpoint": "Weekly issue, 228 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-02-23",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
+  },
+  {
+    "id": "tx-counselor-register-2024-03-01",
+    "sha256": "70b9d0189c242687909de6a5fc8de272b39a814cc9ae119dda0dcac81675e593",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth1680812/m2/1/high_res_d/0301is.pdf",
+    "role": "official rulemaking archive",
+    "issuer": "Texas Secretary of State / UNT Libraries",
+    "edition": "Texas Register of 2024-03-01",
+    "pinpoint": "Weekly issue, 192 PDF pages, native text searched.",
+    "public_by": {
+      "date": "2024-03-01",
+      "evidence": "Printed weekly public issue date."
+    },
+    "reviewer_by": {
+      "date": "2026-12-09",
+      "evidence": "Observed and SHA-256 verified in America/New_York. Receipts retain full UTC time."
+    }
   }
 ]

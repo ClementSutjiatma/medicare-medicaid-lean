@@ -1,6 +1,6 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **223** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **244** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
 
 - Look up federal and total mental health facility DSH ceilings and compare them with signed state expenditure reports for FFY2020–23. [204 limits and the matching-rate discrepancy](payment-models/medicaid-dsh-imd.md)
 - Reconstruct Minnesota’s historical hospital pool, appropriations, quarterly allocation and MinnesotaCare dollar ordering. The March and May 2010 laws use different service windows. [Minnesota plan, enactments, and state notice](payment-models/minnesota-dsh-history.md)
@@ -72,6 +72,16 @@ The registry contains **223** Medicare and Medicaid methods. For each one, `scri
 | Medicaid fee-for-service | Iowa's January Medicaid-primary example pays $43.23 for an otherwise covered $100 child office visit. In South Carolina an October 2024 contracted short-term psychiatric hospital stay for a qualifying child yields $2,400 for three authorized days and $0 patient liability. The examples use approved state plan materials, provider rules, and dated rates. [Iowa 4.19-B](payment-models/medicaid-claim.md) · [South Carolina 4.19-A](payment-models/state-inpatient.md) |
 | Medicaid payment oversight | §447.272 checks an inpatient aggregate upper payment limit for an ownership group, given a complete classification and a supported Medicare-principles estimate. §438.4(c) checks selected capitation-range and documentation conditions. The original state tables expose regular and enhanced FMAP for FY2026–27. [Rate review](payment-models/medicaid-rates.md) · [State matching percentages](../Rules/States.lean) |
 | Section 1115 demonstration | One CalAIM reentry service in an identified California jail falls within the authorized window 90 days before the documented expected release. At 91 days it is too early. The decision checks this condition for federal participation. Additional expenditure, budget and matching evidence would be needed to calculate dollars. [CalAIM expenditure authority](payment-models/demonstration.md) |
+
+## Recently added review paths
+
+| Workflow | Decision and historical scope |
+|---|---|
+| Medicare home health | For an initial CY2025 period, the pricing workflow can require the dated certification encounter for the same claim and start of care. In-person practitioner eligibility is also modeled across the January 2026 change. [Home health certification and pricing inputs](payment-models/home-health-encounter.md) |
+| Medicare inpatient rehabilitation | An accepted IRF assessment can change the case-mix payment code used to price a FY2025 claim. An absent assessment holds the claim. Older cases apply the separate pre-October 2017 transmission penalty. [Assessment, code selection and historical penalty](payment-models/irf-assessment.md) |
+| Medicare beneficiary premiums and deductibles | Look up standard Part B premiums by month from July 1966 through December 2027, including the 1973 midyear changes and 1989 special categories. Five final Part A/B cost parameters extend through 2027. [Premiums](payment-models/part-b-premiums.md) · [Cost parameters](payment-models/historical-cost.md) |
+| Federal Medicaid financing | Look up all fifty states in FY1966–2011, with the 1976 transition quarter exposed separately. For FY2012–27 look up the ordinary and enhanced rates and published footnotes for all 56 jurisdictions, then examine separate statutory and disaster adjustments. [Historical tables and the FY1987 protection](payment-models/historical-fmap.md) · [Annual notices and disaster changes](payment-models/annual-fmap.md) |
+| State Medicaid | Replay signed Texas crossover amendments and the change in the counselor manual. Check Wisconsin emergency-department charges, eleven monthly limit tiers and the separate provider and member ledgers during the 2020 suspension. [Texas](payment-models/texas-crossover-history.md) · [Wisconsin](payment-models/wisconsin-cost-sharing.md) |
 
 ## Reproduce the crossover
 

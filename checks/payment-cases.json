@@ -9806,5 +9806,846 @@
         "state": "NJ"
       }
     }
+  },
+  "wi-medicaid-2020-copay-refund": {
+    "events": {
+      "service": "2020-07-01"
+    },
+    "examples": {
+      "provider restored after deadline; patient still owed": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "affected-wi-ffs",
+        "ledger_through": "2021-11-08",
+        "deducted_cents": "800",
+        "provider_restored_cents": "800",
+        "collected_cents": "800",
+        "member_refunded_cents": "0",
+        "deducted_by_deadline_cents": "800",
+        "restored_by_deadline_cents": "0"
+      },
+      "provider deduction without patient collection": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "affected-wi-ffs",
+        "ledger_through": "2021-11-08",
+        "deducted_cents": "800",
+        "provider_restored_cents": "800",
+        "collected_cents": "0",
+        "member_refunded_cents": "0",
+        "deducted_by_deadline_cents": "800",
+        "restored_by_deadline_cents": "0"
+      },
+      "both legs settled on time": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "affected-wi-ffs",
+        "ledger_through": "2021-11-08",
+        "deducted_cents": "800",
+        "provider_restored_cents": "800",
+        "collected_cents": "800",
+        "member_refunded_cents": "800",
+        "deducted_by_deadline_cents": "800",
+        "restored_by_deadline_cents": "800"
+      },
+      "patient payment unknown": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "affected-wi-ffs",
+        "ledger_through": "2021-11-08",
+        "deducted_cents": "800",
+        "provider_restored_cents": "800",
+        "collected_cents": "unknown",
+        "member_refunded_cents": "0",
+        "deducted_by_deadline_cents": "800",
+        "restored_by_deadline_cents": "0"
+      },
+      "claim first processed after deadline": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "affected-wi-ffs",
+        "ledger_through": "2021-11-08",
+        "deducted_cents": "800",
+        "provider_restored_cents": "800",
+        "collected_cents": "800",
+        "member_refunded_cents": "0",
+        "deducted_by_deadline_cents": "0",
+        "restored_by_deadline_cents": "0"
+      }
+    }
+  },
+  "wi-medicaid-2020-copay-limit": {
+    "events": {
+      "service": "2020-11-02"
+    },
+    "examples": {
+      "two covered parents split the lower cap": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "income/200000/218333",
+        "spouse_group": "income/200000/218333",
+        "allocated_premium_cents": "0",
+        "prior_incurred_cents": "0",
+        "limit_previously_met": "no"
+      },
+      "different groups use lower spouse tier": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "income/200000/218333",
+        "spouse_group": "income/288500/180000",
+        "allocated_premium_cents": "0",
+        "prior_incurred_cents": "0",
+        "limit_previously_met": "no"
+      },
+      "spouse exempt": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "income/200000/218333",
+        "spouse_group": "exempt",
+        "allocated_premium_cents": "0",
+        "prior_incurred_cents": "0",
+        "limit_previously_met": "no"
+      },
+      "waiver exactly 27 dollars": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "group-b/2700",
+        "spouse_group": "outside",
+        "allocated_premium_cents": "0",
+        "prior_incurred_cents": "0",
+        "limit_previously_met": "no"
+      },
+      "waiver below 27 dollars": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "group-b/2699",
+        "spouse_group": "outside",
+        "allocated_premium_cents": "0",
+        "prior_incurred_cents": "0",
+        "limit_previously_met": "no"
+      },
+      "mixed SSI and income-tested: no split": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "ssi",
+        "spouse_group": "income/200000/218333",
+        "allocated_premium_cents": "0",
+        "prior_incurred_cents": "0",
+        "limit_previously_met": "no"
+      },
+      "two SSI recipients split": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "ssi",
+        "spouse_group": "ssi",
+        "allocated_premium_cents": "0",
+        "prior_incurred_cents": "0",
+        "limit_previously_met": "no"
+      },
+      "once met stays met after adjustment": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "income/200000/218333",
+        "spouse_group": "income/200000/218333",
+        "allocated_premium_cents": "0",
+        "prior_incurred_cents": "0",
+        "limit_previously_met": "yes"
+      },
+      "one cent remains": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "income/200000/218333",
+        "spouse_group": "income/200000/218333",
+        "allocated_premium_cents": "0",
+        "prior_incurred_cents": "1299",
+        "limit_previously_met": "no"
+      },
+      "illustrative apportioned premium": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "member_group": "income/200000/218333",
+        "spouse_group": "income/200000/218333",
+        "allocated_premium_cents": "300",
+        "prior_incurred_cents": "0",
+        "limit_previously_met": "no"
+      }
+    }
+  },
+  "wi-badgercare-2020-ed-copay": {
+    "events": {
+      "service": "2020-11-02"
+    },
+    "examples": {
+      "fully qualifying facility visit": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1300",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "yes",
+        "qualified_screen_found_nonemergency": "yes",
+        "advance_amount_disclosed": "yes",
+        "alternative_name_location_accessible": "yes",
+        "timely_lower_or_required_zero_cost": "yes",
+        "referral_provided_to_coordinate": "yes",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "yes"
+      },
+      "no pre-service referral": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1300",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "yes",
+        "qualified_screen_found_nonemergency": "yes",
+        "advance_amount_disclosed": "yes",
+        "alternative_name_location_accessible": "yes",
+        "timely_lower_or_required_zero_cost": "yes",
+        "referral_provided_to_coordinate": "no",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "yes"
+      },
+      "emergency found on screening": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1300",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "yes",
+        "qualified_screen_found_nonemergency": "no",
+        "advance_amount_disclosed": "yes",
+        "alternative_name_location_accessible": "yes",
+        "timely_lower_or_required_zero_cost": "yes",
+        "referral_provided_to_coordinate": "yes",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "yes"
+      },
+      "otherwise qualifies; only one cent of room": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "yes",
+        "qualified_screen_found_nonemergency": "yes",
+        "advance_amount_disclosed": "yes",
+        "alternative_name_location_accessible": "yes",
+        "timely_lower_or_required_zero_cost": "yes",
+        "referral_provided_to_coordinate": "yes",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "yes"
+      },
+      "unverified alternative": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1300",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "yes",
+        "qualified_screen_found_nonemergency": "yes",
+        "advance_amount_disclosed": "yes",
+        "alternative_name_location_accessible": "unknown",
+        "timely_lower_or_required_zero_cost": "yes",
+        "referral_provided_to_coordinate": "yes",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "yes"
+      },
+      "absent advance amount notice": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1300",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "yes",
+        "qualified_screen_found_nonemergency": "yes",
+        "advance_amount_disclosed": "no",
+        "alternative_name_location_accessible": "yes",
+        "timely_lower_or_required_zero_cost": "yes",
+        "referral_provided_to_coordinate": "yes",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "yes"
+      },
+      "alternative not timely or appropriately priced": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1300",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "yes",
+        "qualified_screen_found_nonemergency": "yes",
+        "advance_amount_disclosed": "yes",
+        "alternative_name_location_accessible": "yes",
+        "timely_lower_or_required_zero_cost": "no",
+        "referral_provided_to_coordinate": "yes",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "yes"
+      },
+      "documented exemption": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1300",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "no",
+        "qualified_screen_found_nonemergency": "yes",
+        "advance_amount_disclosed": "yes",
+        "alternative_name_location_accessible": "yes",
+        "timely_lower_or_required_zero_cost": "yes",
+        "referral_provided_to_coordinate": "yes",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "yes"
+      },
+      "not told lower-cost option": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1300",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "yes",
+        "qualified_screen_found_nonemergency": "yes",
+        "advance_amount_disclosed": "yes",
+        "alternative_name_location_accessible": "yes",
+        "timely_lower_or_required_zero_cost": "yes",
+        "referral_provided_to_coordinate": "yes",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "no"
+      },
+      "alternative name or location withheld": {
+        "facts": "stipulated",
+        "record_by": "2026-12-09",
+        "scope": "badgercare-ffs-facility",
+        "verified_monthly_room_cents": "1300",
+        "eligible_childless_adult": "yes",
+        "no_other_exemption": "yes",
+        "qualified_screen_found_nonemergency": "yes",
+        "advance_amount_disclosed": "yes",
+        "alternative_name_location_accessible": "no",
+        "timely_lower_or_required_zero_cost": "yes",
+        "referral_provided_to_coordinate": "yes",
+        "chose_and_received_nonemergency_service": "yes",
+        "evs_allows_special_copay": "yes",
+        "told_alternative_avoids_special_charge": "yes"
+      }
+    }
+  },
+  "medicare-home-health-initial-encounter-2025": {
+    "events": {
+      "start_of_care": "2025-04-15"
+    },
+    "examples": {
+      "different outpatient physician": {
+        "scope": "living-initial-ffs-in-person",
+        "record": "2025-05-02/2025-05-03/synthetic-claim-file",
+        "encounter": "2025-04-15",
+        "certification_signed": "2025-04-18",
+        "documented_encounter": "2025-04-15",
+        "performer": "physician",
+        "relationship": "different-outpatient",
+        "state_authority": "unknown",
+        "practice_support": "unknown",
+        "primary_reason": "yes",
+        "signed_by_plan_author": "yes",
+        "prompt_certification": "yes"
+      },
+      "certifying NP with documented encounter": {
+        "scope": "living-initial-ffs-in-person",
+        "record": "2025-05-02/2025-05-03/synthetic-claim-file",
+        "encounter": "2025-04-15",
+        "certification_signed": "2025-04-18",
+        "documented_encounter": "2025-04-15",
+        "performer": "np",
+        "relationship": "certifier",
+        "state_authority": "unknown",
+        "practice_support": "unknown",
+        "primary_reason": "yes",
+        "signed_by_plan_author": "yes",
+        "prompt_certification": "yes"
+      },
+      "different outpatient PA with supervision": {
+        "scope": "living-initial-ffs-in-person",
+        "record": "2025-05-02/2025-05-03/synthetic-claim-file",
+        "encounter": "2025-04-15",
+        "certification_signed": "2025-04-18",
+        "documented_encounter": "2025-04-15",
+        "performer": "pa",
+        "relationship": "different-outpatient",
+        "state_authority": "unknown",
+        "practice_support": "yes",
+        "primary_reason": "yes",
+        "signed_by_plan_author": "yes",
+        "prompt_certification": "yes"
+      },
+      "missing encounter date in reviewed certification": {
+        "scope": "living-initial-ffs-in-person",
+        "record": "2025-05-02/2025-05-03/synthetic-claim-file",
+        "encounter": "2025-04-15",
+        "certification_signed": "2025-04-18",
+        "documented_encounter": "missing-in-reviewed-packet",
+        "performer": "np",
+        "relationship": "certifier",
+        "state_authority": "unknown",
+        "practice_support": "unknown",
+        "primary_reason": "yes",
+        "signed_by_plan_author": "yes",
+        "prompt_certification": "yes"
+      }
+    }
+  },
+  "medicare-home-health-initial-encounter-2026": {
+    "events": {
+      "start_of_care": "2026-04-15"
+    },
+    "examples": {
+      "different outpatient physician": {
+        "scope": "living-initial-ffs-in-person",
+        "record": "2026-05-02/2026-05-03/synthetic-claim-file",
+        "encounter": "2026-04-15",
+        "certification_signed": "2026-04-18",
+        "documented_encounter": "2026-04-15",
+        "performer": "physician",
+        "relationship": "different-outpatient",
+        "state_authority": "unknown",
+        "practice_support": "unknown",
+        "primary_reason": "yes",
+        "signed_by_plan_author": "yes",
+        "prompt_certification": "yes"
+      },
+      "certifying NP with documented encounter": {
+        "scope": "living-initial-ffs-in-person",
+        "record": "2026-05-02/2026-05-03/synthetic-claim-file",
+        "encounter": "2026-04-15",
+        "certification_signed": "2026-04-18",
+        "documented_encounter": "2026-04-15",
+        "performer": "np",
+        "relationship": "certifier",
+        "state_authority": "unknown",
+        "practice_support": "unknown",
+        "primary_reason": "yes",
+        "signed_by_plan_author": "yes",
+        "prompt_certification": "yes"
+      },
+      "different outpatient PA with supervision": {
+        "scope": "living-initial-ffs-in-person",
+        "record": "2026-05-02/2026-05-03/synthetic-claim-file",
+        "encounter": "2026-04-15",
+        "certification_signed": "2026-04-18",
+        "documented_encounter": "2026-04-15",
+        "performer": "pa",
+        "relationship": "different-outpatient",
+        "state_authority": "unknown",
+        "practice_support": "yes",
+        "primary_reason": "yes",
+        "signed_by_plan_author": "yes",
+        "prompt_certification": "yes"
+      },
+      "missing encounter date in reviewed certification": {
+        "scope": "living-initial-ffs-in-person",
+        "record": "2026-05-02/2026-05-03/synthetic-claim-file",
+        "encounter": "2026-04-15",
+        "certification_signed": "2026-04-18",
+        "documented_encounter": "missing-in-reviewed-packet",
+        "performer": "np",
+        "relationship": "certifier",
+        "state_authority": "unknown",
+        "practice_support": "unknown",
+        "primary_reason": "yes",
+        "signed_by_plan_author": "yes",
+        "prompt_certification": "yes"
+      }
+    }
+  },
+  "medicare-irf-pai-before-repeal": {
+    "events": {
+      "discharge": "2017-09-30"
+    },
+    "examples": {
+      "day 28 historical CMS example": {
+        "processing": "2017-10-28",
+        "scope": "part-a-primary-final",
+        "response": "accepted",
+        "submitted_hipps": "A0101",
+        "repository_hipps": "A0101",
+        "priced_hipps": "A0101",
+        "transmission": "2017-10-28",
+        "waiver": "none",
+        "components_cents": "854847/55052/0/1044773",
+        "facts_record": "2017-10-28/illustrative-claim"
+      },
+      "day 27 transmission": {
+        "processing": "2017-10-28",
+        "scope": "part-a-primary-final",
+        "response": "accepted",
+        "submitted_hipps": "A0101",
+        "repository_hipps": "A0101",
+        "priced_hipps": "A0101",
+        "transmission": "2017-10-27",
+        "waiver": "none",
+        "components_cents": "854847/55052/0/1044773",
+        "facts_record": "2017-10-28/illustrative-claim"
+      },
+      "contractor waiver": {
+        "processing": "2017-10-28",
+        "scope": "part-a-primary-final",
+        "response": "accepted",
+        "submitted_hipps": "A0101",
+        "repository_hipps": "A0101",
+        "priced_hipps": "A0101",
+        "transmission": "2017-10-28",
+        "waiver": "granted",
+        "components_cents": "854847/55052/0/1044773",
+        "facts_record": "2017-10-28/illustrative-claim"
+      },
+      "waiver undetermined": {
+        "processing": "2017-10-28",
+        "scope": "part-a-primary-final",
+        "response": "accepted",
+        "submitted_hipps": "A0101",
+        "repository_hipps": "A0101",
+        "priced_hipps": "A0101",
+        "transmission": "2017-10-28",
+        "waiver": "unknown",
+        "components_cents": "854847/55052/0/1044773",
+        "facts_record": "2017-10-28/illustrative-claim"
+      }
+    }
+  },
+  "medicare-irf-pai-after-repeal": {
+    "events": {
+      "discharge": "2025-01-15"
+    },
+    "examples": {
+      "accepted day 28": {
+        "processing": "2025-02-12",
+        "scope": "part-a-primary-final",
+        "response": "accepted",
+        "submitted_hipps": "A0101",
+        "repository_hipps": "A0101",
+        "priced_hipps": "A0101",
+        "transmission": "2025-02-12",
+        "waiver": "none",
+        "components_cents": "1192563/76801/0/477708",
+        "facts_record": "2025-02-12/illustrative-claim"
+      },
+      "no final assessment": {
+        "processing": "2025-02-12",
+        "scope": "part-a-primary-final",
+        "response": "missing",
+        "submitted_hipps": "A0101",
+        "repository_hipps": "none",
+        "priced_hipps": "A0101",
+        "transmission": "none",
+        "waiver": "none",
+        "components_cents": "1192563/76801/0/477708",
+        "facts_record": "2025-02-12/illustrative-claim"
+      },
+      "mismatched submitted code": {
+        "processing": "2025-02-12",
+        "scope": "part-a-primary-final",
+        "response": "accepted",
+        "submitted_hipps": "A0101",
+        "repository_hipps": "B0101",
+        "priced_hipps": "A0101",
+        "transmission": "2025-02-12",
+        "waiver": "none",
+        "components_cents": "1192563/76801/0/477708",
+        "facts_record": "2025-02-12/illustrative-claim"
+      },
+      "A5001 short stay": {
+        "processing": "2025-02-12",
+        "scope": "part-a-primary-final",
+        "response": "accepted",
+        "submitted_hipps": "A5001",
+        "repository_hipps": "A0101",
+        "priced_hipps": "A5001",
+        "transmission": "2025-02-12",
+        "waiver": "none",
+        "components_cents": "200000/0/0/0",
+        "facts_record": "2025-02-12/illustrative-claim"
+      }
+    }
+  },
+  "tx-historical-part-b-crossover": {
+    "events": {
+      "service_date": "2012-10-15"
+    },
+    "examples": {
+      "renal combined reduction": {
+        "verification": "verified-tx-full-benefit-qmb-assigned-ffs",
+        "evidence_record": "2026-12-09/synthetic-final-remittance",
+        "service_class": "renal-facility",
+        "state_fee_cents": "5000",
+        "medicare_allowed_cents": "10000",
+        "deductible_cents": "8000",
+        "coinsurance_cents": "400",
+        "recognized_medicare_cents": "1600",
+        "medicare_cash_cents": "1600"
+      },
+      "emergency ambulance": {
+        "verification": "verified-tx-full-benefit-qmb-assigned-ffs",
+        "evidence_record": "2026-12-09/synthetic-final-remittance",
+        "service_class": "emergency-ambulance",
+        "state_fee_cents": "5000",
+        "medicare_allowed_cents": "10000",
+        "deductible_cents": "8000",
+        "coinsurance_cents": "400",
+        "recognized_medicare_cents": "1600",
+        "medicare_cash_cents": "1600"
+      },
+      "hospital transfer": {
+        "verification": "verified-tx-full-benefit-qmb-assigned-ffs",
+        "evidence_record": "2026-12-09/synthetic-final-remittance",
+        "service_class": "hospital-transfer",
+        "state_fee_cents": "5000",
+        "medicare_allowed_cents": "10000",
+        "deductible_cents": "8000",
+        "coinsurance_cents": "400",
+        "recognized_medicare_cents": "1600",
+        "medicare_cash_cents": "1600"
+      },
+      "other ambulance capped": {
+        "verification": "verified-tx-full-benefit-qmb-assigned-ffs",
+        "evidence_record": "2026-12-09/synthetic-final-remittance",
+        "service_class": "other-qualified-ambulance",
+        "state_fee_cents": "5000",
+        "medicare_allowed_cents": "10000",
+        "deductible_cents": "8000",
+        "coinsurance_cents": "400",
+        "recognized_medicare_cents": "1600",
+        "medicare_cash_cents": "1600"
+      }
+    }
+  },
+  "tx-portable-xray-crossover": {
+    "events": {
+      "service_date": "2025-06-15"
+    },
+    "examples": {
+      "physician full": {
+        "verification": "verified-tx-full-benefit-qmb-assigned-ffs",
+        "evidence_record": "2026-12-09/synthetic-final-remittance",
+        "service_class": "physician/R0070",
+        "state_fee_cents": "8000",
+        "medicare_allowed_cents": "10000",
+        "deductible_cents": "0",
+        "coinsurance_cents": "2000",
+        "recognized_medicare_cents": "8000",
+        "medicare_cash_cents": "8000"
+      },
+      "supplier unresolved": {
+        "verification": "verified-tx-full-benefit-qmb-assigned-ffs",
+        "evidence_record": "2026-12-09/synthetic-final-remittance",
+        "service_class": "independent-supplier/R0075",
+        "state_fee_cents": "8000",
+        "medicare_allowed_cents": "10000",
+        "deductible_cents": "0",
+        "coinsurance_cents": "2000",
+        "recognized_medicare_cents": "8000",
+        "medicare_cash_cents": "8000"
+      }
+    }
+  },
+  "medicare-portable-xray-transport-allocation": {
+    "events": {
+      "service_date": "2025-06-15"
+    },
+    "examples": {
+      "two patients mixed payers": {
+        "verification": "verified-one-actual-trip",
+        "evidence_record": "2026-12-09/synthetic-census",
+        "all_patients_on_trip": "2",
+        "separately_billable_part_b_patients": "1",
+        "state": "TX",
+        "hcpcs": "R0075",
+        "modifier": "UN",
+        "actual_trip_and_radiology": "equipment-transported-radiology-served",
+        "units": "1"
+      },
+      "eight patients all Part B": {
+        "verification": "verified-one-actual-trip",
+        "evidence_record": "2026-12-09/synthetic-census",
+        "all_patients_on_trip": "8",
+        "separately_billable_part_b_patients": "8",
+        "state": "TX",
+        "hcpcs": "R0075",
+        "modifier": "US",
+        "actual_trip_and_radiology": "equipment-transported-radiology-served",
+        "units": "1"
+      }
+    }
+  },
+  "medicare-jh-portable-xray-annual-rate": {
+    "events": {
+      "service_date": "2027-01-01"
+    },
+    "examples": {
+      "Texas published future rate": {
+        "state": "TX"
+      },
+      "Arkansas published future rate": {
+        "state": "AR"
+      }
+    }
+  },
+  "medicaid-historical-fmap-aspe": {
+    "events": {
+      "expenditure": "1986-10-01"
+    },
+    "examples": {
+      "Florida unstarred base": {
+        "state": "FL"
+      },
+      "Virginia printed protection": {
+        "state": "VA"
+      },
+      "Michigan annual series": {
+        "state": "MI"
+      }
+    }
+  },
+  "medicaid-fmap-fy1987-hold-harmless": {
+    "events": {
+      "expenditure": "1986-10-01"
+    },
+    "examples": {
+      "Florida omitted starred field": {
+        "expenditure_class": "same-base-ordinary-section-1903",
+        "evidence_mode": "stipulated",
+        "record_by": "2026-12-09",
+        "eligible_cents": "100000000",
+        "state": "FL"
+      },
+      "Virginia protected state": {
+        "expenditure_class": "same-base-ordinary-section-1903",
+        "evidence_mode": "stipulated",
+        "record_by": "2026-12-09",
+        "eligible_cents": "100000000",
+        "state": "VA"
+      },
+      "Michigan annual calculation rises": {
+        "expenditure_class": "same-base-ordinary-section-1903",
+        "evidence_mode": "stipulated",
+        "record_by": "2026-12-09",
+        "eligible_cents": "100000000",
+        "state": "MI"
+      },
+      "district unchanged": {
+        "expenditure_class": "same-base-ordinary-section-1903",
+        "evidence_mode": "stipulated",
+        "record_by": "2026-12-09",
+        "eligible_cents": "100000000",
+        "state": "DC"
+      },
+      "American Samoa capped base stipulated": {
+        "expenditure_class": "same-base-ordinary-section-1903",
+        "evidence_mode": "stipulated",
+        "record_by": "2026-12-09",
+        "eligible_cents": "100000000",
+        "state": "AS"
+      }
+    }
+  },
+  "medicaid-published-annual-fmap": {
+    "events": {
+      "expenditure_date": "2025-10-01"
+    },
+    "examples": {
+      "Nebraska adjusted rate in the main table": {
+        "jurisdiction": "NE"
+      },
+      "Puerto Rico published territorial rate": {
+        "jurisdiction": "PR"
+      },
+      "Washington DC Medicaid and CHIP footnote": {
+        "jurisdiction": "DC"
+      }
+    }
+  },
+  "medicaid-published-disaster-fmap": {
+    "events": {
+      "expenditure_date": "2024-10-01"
+    },
+    "examples": {
+      "Arizona FY2025 separately published supplemental rate": {
+        "jurisdiction": "AZ"
+      },
+      "no Alabama disaster row in this source": {
+        "jurisdiction": "AL"
+      }
+    }
+  },
+  "medicaid-fmap-louisiana-fy2013-revision": {
+    "events": {
+      "expenditure_date": "2012-10-01"
+    },
+    "examples": {
+      "Louisiana rate after MAP-21 republication": {
+        "jurisdiction": "LA"
+      }
+    }
+  },
+  "medicaid-fmap-territory-fy2012-comparison": {
+    "events": {
+      "expenditure_date": "2011-10-01"
+    },
+    "examples": {
+      "Puerto Rico five-point published discrepancy": {
+        "jurisdiction": "PR"
+      },
+      "Guam five-point published discrepancy": {
+        "jurisdiction": "GU"
+      },
+      "Oregon outside territorial comparison": {
+        "jurisdiction": "OR"
+      }
+    }
+  },
+  "medicare-part-b-standard-monthly-premium": {
+    "events": {
+      "coverage_date": "2027-01-01"
+    },
+    "examples": {
+      "announced final standard": {}
+    }
+  },
+  "medicare-part-b-published-surcharge": {
+    "events": {
+      "coverage_date": "1994-06-01"
+    },
+    "examples": {
+      "printed 280 percent": {
+        "category": "standard",
+        "surcharge_percent": "280"
+      },
+      "printed ten percent": {
+        "category": "standard",
+        "surcharge_percent": "10"
+      }
+    }
+  },
+  "medicare-part-b-premium-letter-comparison": {
+    "events": {
+      "coverage_date": "1973-08-01"
+    },
+    "examples": {
+      "August freeze": {}
+    }
+  },
+  "medicare-part-b-immunosuppressive-only-base": {
+    "events": {
+      "coverage_date": "2023-01-01"
+    },
+    "examples": {
+      "opening drug-only rate": {}
+    }
   }
 }

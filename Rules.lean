@@ -87,3 +87,10 @@ import Rules.DSHExpenditure
 import Rules.MinnesotaDSH
 import Rules.ExpeditedDrugNotice
 import Rules.DSHIMD
+import Rules.WisconsinCostSharing
+import Rules.HomeHealthEncounter
+import Rules.IrfAssessment
+import Rules.HistoricalFMAP
+import Rules.TexasCrossoverHistory
+import Rules.FMAPAnnual
+import Rules.PartBPremiums

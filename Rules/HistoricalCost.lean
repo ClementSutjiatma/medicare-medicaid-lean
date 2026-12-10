@@ -72,6 +72,7 @@ def annual : Nat → Option Amounts
   | 2024 => some ⟨163200, (some 40800), (some 81600), (some 20400), 24000⟩
   | 2025 => some ⟨167600, (some 41900), (some 83800), (some 20950), 25700⟩
   | 2026 => some ⟨173600, (some 43400), (some 86800), (some 21700), 28300⟩
+  | 2027 => some ⟨177600, (some 44400), (some 88800), (some 22200), 29200⟩
   | _ => none
 
 structure SNF1989 where

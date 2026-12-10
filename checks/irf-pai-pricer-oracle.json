@@ -1,0 +1,229 @@
+{
+  "executable_sha256": "b0901eaeb85a98d488e69ad1b8e1d03b6777b96ea4af8a87ea09bccbf940d25b",
+  "endpoint": "POST /v2/price-claim",
+  "description": "Illustrative requests to the CMS IRF Pricer. The 2017 dates use synthetic provider factors; they do not reconstruct historical payments to the named provider. To regenerate a row copy the request and replace claimData.outlierSpecialPaymentIndicator with its indicator. Payment outputs are decimal dollars.",
+  "years": [
+    {
+      "request": {
+        "claimData": {
+          "providerCcn": "013025",
+          "caseMixGroup": "A0101",
+          "coveredCharges": 50000,
+          "coveredDays": 10,
+          "dischargeDate": "2017-09-30",
+          "lengthOfStay": 10,
+          "lifetimeReserveDays": 0,
+          "outlierSpecialPaymentIndicator": "0",
+          "patientStatus": "01"
+        },
+        "providerData": {
+          "providerCcn": "013025",
+          "effectiveDate": "2016-10-01",
+          "fiscalYearBeginDate": "2016-01-01",
+          "waiverIndicator": "N",
+          "federalPpsBlend": "4",
+          "cbsaActualGeographicLocation": "13820",
+          "hospitalQualityIndicator": "1",
+          "capitalIndirectMedicalEducationRatio": 0,
+          "medicaidRatio": 0.1838,
+          "supplementalSecurityIncomeRatio": 0.0332,
+          "operatingCostToChargeRatio": 0.592,
+          "ppsFacilitySpecificRate": 480,
+          "supplementalWageIndexIndicator": "0",
+          "supplementalWageIndex": 0.7916
+        }
+      },
+      "calculation_version": "2017.0",
+      "results": [
+        {
+          "indicator": "0",
+          "return_code": "01",
+          "federalPaymentAmount": 8548.47,
+          "lowIncomePayment": 550.52,
+          "teachingPayment": 0.0,
+          "outlierPayment": 10447.73,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 19546.72
+        },
+        {
+          "indicator": "1",
+          "return_code": "00",
+          "federalPaymentAmount": 8548.47,
+          "lowIncomePayment": 550.52,
+          "teachingPayment": 0.0,
+          "outlierPayment": 0.0,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 9098.99
+        },
+        {
+          "indicator": "2",
+          "return_code": "11",
+          "federalPaymentAmount": 6411.35,
+          "lowIncomePayment": 412.89,
+          "teachingPayment": 0.0,
+          "outlierPayment": 7835.8,
+          "totalPenaltyAmount": 4886.68,
+          "totalPayment": 14660.04
+        },
+        {
+          "indicator": "3",
+          "return_code": "10",
+          "federalPaymentAmount": 6411.35,
+          "lowIncomePayment": 412.89,
+          "teachingPayment": 0.0,
+          "outlierPayment": 0.0,
+          "totalPenaltyAmount": 2274.75,
+          "totalPayment": 6824.24
+        }
+      ]
+    },
+    {
+      "request": {
+        "claimData": {
+          "providerCcn": "013025",
+          "caseMixGroup": "A0101",
+          "coveredCharges": 50000,
+          "coveredDays": 10,
+          "dischargeDate": "2017-10-01",
+          "lengthOfStay": 10,
+          "lifetimeReserveDays": 0,
+          "outlierSpecialPaymentIndicator": "0",
+          "patientStatus": "01"
+        },
+        "providerData": {
+          "providerCcn": "013025",
+          "effectiveDate": "2016-10-01",
+          "fiscalYearBeginDate": "2016-01-01",
+          "waiverIndicator": "N",
+          "federalPpsBlend": "4",
+          "cbsaActualGeographicLocation": "13820",
+          "hospitalQualityIndicator": "1",
+          "capitalIndirectMedicalEducationRatio": 0,
+          "medicaidRatio": 0.1838,
+          "supplementalSecurityIncomeRatio": 0.0332,
+          "operatingCostToChargeRatio": 0.592,
+          "ppsFacilitySpecificRate": 480,
+          "supplementalWageIndexIndicator": "0",
+          "supplementalWageIndex": 0.7916
+        }
+      },
+      "calculation_version": "2018.0",
+      "results": [
+        {
+          "indicator": "0",
+          "return_code": "01",
+          "federalPaymentAmount": 8835.66,
+          "lowIncomePayment": 569.02,
+          "teachingPayment": 0.0,
+          "outlierPayment": 9749.25,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 19153.93
+        },
+        {
+          "indicator": "1",
+          "return_code": "00",
+          "federalPaymentAmount": 8835.66,
+          "lowIncomePayment": 569.02,
+          "teachingPayment": 0.0,
+          "outlierPayment": 0.0,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 9404.68
+        },
+        {
+          "indicator": "2",
+          "return_code": "11",
+          "federalPaymentAmount": 8835.66,
+          "lowIncomePayment": 569.02,
+          "teachingPayment": 0.0,
+          "outlierPayment": 9749.25,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 19153.93
+        },
+        {
+          "indicator": "3",
+          "return_code": "10",
+          "federalPaymentAmount": 8835.66,
+          "lowIncomePayment": 569.02,
+          "teachingPayment": 0.0,
+          "outlierPayment": 0.0,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 9404.68
+        }
+      ]
+    },
+    {
+      "request": {
+        "claimData": {
+          "providerCcn": "013025",
+          "caseMixGroup": "A0101",
+          "coveredCharges": 50000,
+          "coveredDays": 10,
+          "dischargeDate": "2025-01-15",
+          "lengthOfStay": 10,
+          "lifetimeReserveDays": 0,
+          "outlierSpecialPaymentIndicator": "0",
+          "patientStatus": "01"
+        },
+        "providerData": {
+          "providerCcn": "013025",
+          "effectiveDate": "2024-10-01",
+          "fiscalYearBeginDate": "2024-01-01",
+          "waiverIndicator": "N",
+          "federalPpsBlend": "4",
+          "cbsaActualGeographicLocation": "13820",
+          "hospitalQualityIndicator": "1",
+          "capitalIndirectMedicalEducationRatio": 0,
+          "medicaidRatio": 0.1838,
+          "supplementalSecurityIncomeRatio": 0.0332,
+          "operatingCostToChargeRatio": 0.592,
+          "ppsFacilitySpecificRate": 480,
+          "supplementalWageIndexIndicator": "1",
+          "supplementalWageIndex": 0.7916
+        }
+      },
+      "calculation_version": "2025.0",
+      "results": [
+        {
+          "indicator": "0",
+          "return_code": "01",
+          "federalPaymentAmount": 11925.63,
+          "lowIncomePayment": 768.01,
+          "teachingPayment": 0.0,
+          "outlierPayment": 4777.08,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 17470.72
+        },
+        {
+          "indicator": "1",
+          "return_code": "00",
+          "federalPaymentAmount": 11925.63,
+          "lowIncomePayment": 768.01,
+          "teachingPayment": 0.0,
+          "outlierPayment": 0.0,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 12693.64
+        },
+        {
+          "indicator": "2",
+          "return_code": "11",
+          "federalPaymentAmount": 11925.63,
+          "lowIncomePayment": 768.01,
+          "teachingPayment": 0.0,
+          "outlierPayment": 4777.08,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 17470.72
+        },
+        {
+          "indicator": "3",
+          "return_code": "10",
+          "federalPaymentAmount": 11925.63,
+          "lowIncomePayment": 768.01,
+          "teachingPayment": 0.0,
+          "outlierPayment": 0.0,
+          "totalPenaltyAmount": 0.0,
+          "totalPayment": 12693.64
+        }
+      ]
+    }
+  ]
+}

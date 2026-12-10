@@ -412,7 +412,7 @@
         "irf-pricer-binary-fy25",
         "irf-fy25-correction-inspection"
       ],
-      "scope": "FY 2025 Original Medicare IRF PPS, full federal rate, established eligibility, initial assessment and covered days, no payment-day penalties. Standard discharge, short qualifying transfer, short nontransfer, special death CMGs, and one same-facility interruption. Includes QRP rate, provider wage protection, rural transition, low-income and teaching components; excludes outliers, pass-throughs, edits and remittance. scripts/inpatient_rehab.py verifies a CMS CMG row, a corrected area wage and a dated historical provider record; direct arithmetic is conditional on supplied factors."
+      "scope": "FY 2025 Original Medicare IRF PPS, full federal rate, established eligibility, initial assessment and covered days, verified covered days. Standard discharge, short qualifying transfer, short nontransfer, special death CMGs, and one same-facility interruption. Includes QRP rate, provider wage protection, rural transition, low-income and teaching components; excludes outliers, pass-throughs, edits and remittance. scripts/inpatient_rehab.py verifies a CMS CMG row, a corrected area wage and a dated historical provider record; direct arithmetic is conditional on supplied factors."
     },
     {
       "id": "medicare-irf-outlier-fy2025",
@@ -488,13 +488,17 @@
         {
           "source": "irf-pricer-source-fy25",
           "event": "discharge"
+        },
+        {
+          "source": "irf-pai-fr2017",
+          "event": "discharge"
         }
       ],
       "validation_sources": [
         "irf-pricer-binary-fy25",
         "irf-fy25-correction-inspection"
       ],
-      "scope": "Same FY 2025, established Original Medicare IRF classification, all covered days, full federal ordinary facility premises as the prospective component. Applies documented allowable covered charges and approved/provider/default CCR in thousandths; special-payment indicators 0 and 1 only. For national-default the claim record verifies new IRF/no first report, above-ceiling, or unavailable accurate data with no approved alternative. Includes the case outlier before benefit cost sharing, late assessment, sequestration, other payers, and cost reporting settlement."
+      "scope": "Same FY 2025, established Original Medicare IRF classification, all covered days, full federal ordinary facility premises as the prospective component. Applies documented allowable covered charges and approved/provider/default CCR in thousandths; verified special-payment indicators 0–3. For national-default the claim record verifies new IRF/no first report, above-ceiling, or unavailable accurate data with no approved alternative. Includes the case outlier before benefit cost sharing, sequestration, other payers, and cost reporting settlement."
     },
     {
       "id": "medicare-irf-outlier-reconciliation-fy2025",
@@ -588,6 +592,10 @@
         {
           "source": "irf-recon-r13050",
           "event": "reconciliation"
+        },
+        {
+          "source": "irf-pai-fr2017",
+          "event": "discharge"
         }
       ],
       "validation_sources": [

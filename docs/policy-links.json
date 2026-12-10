@@ -360,6 +360,14 @@
       {
         "method": "me-crossover-failed-remittances-2001-2003",
         "scope": "Court-reported crossover processing failure; individual QMB eligibility is undisclosed."
+      },
+      {
+        "method": "tx-historical-part-b-crossover",
+        "scope": "Texas full-benefit QMB, assigned Original Medicare Part B, Medicaid FFS and verified matched service classification and no third payer. January 2012–December 2013. Excludes standalone consultant nephrology, other mental-health credentials, managed care and incident-to billing. Exact renal fractional cents require separate adjudication evidence."
+      },
+      {
+        "method": "tx-portable-xray-crossover",
+        "scope": "June 2025. Two exact equipment transport codes for a verified Texas full-benefit QMB and a covered, assigned, separately adjudicated Original Medicare Part B line. A physician renderer satisfies the manual and plan descriptions. For an independent supplier compare code-only and physician-only readings. No final state amount is assigned in that case."
       }
     ],
     "SSA § 1848": [
@@ -378,6 +386,14 @@
       {
         "method": "medicare-outpatient-therapy-2025",
         "scope": "Published locality fees and manual PE payment reduction for therapy services."
+      },
+      {
+        "method": "medicare-portable-xray-transport-allocation",
+        "scope": "June 2025 post-implementation. Ordinary single-unit, one-trip transport allocation using an actual reported complete all-payer patient census and Novitas JH’s state fee. The line-sum comparison uses exact rational cents. Other coverage, actual paid remittances and adjustments require separate review."
+      },
+      {
+        "method": "medicare-jh-portable-xray-annual-rate",
+        "scope": "Published annual Novitas JH per-trip transport schedule for AR, CO, LA, MS, NM, OK and TX, 2024–27. A reviewed future-year rate is available only to a reviewer with access to this edition. A schedule value is prior to patient-specific allocation, deductible, coinsurance and sequestration."
       }
     ],
     "42 CFR 410.152": [
@@ -600,6 +616,10 @@
       {
         "method": "medicaid-ffs-family-planning-fy2025",
         "scope": "Eligible family planning expenditures and beneficiary cost-sharing exemption."
+      },
+      {
+        "method": "wi-medicaid-2020-copay-limit",
+        "scope": "Paragraph (f) family aggregate, applied through 2020 Wisconsin monthly tiers."
       }
     ],
     "42 CFR 412.4": [
@@ -628,6 +648,10 @@
       {
         "method": "territorial-eap-ffp-fy2027",
         "scope": "§1903(a)(1) or (a)(7), federal share of allowable EAP expenditures."
+      },
+      {
+        "method": "medicaid-fmap-fy1987-hold-harmless",
+        "scope": "Historical §1903 ordinary federal payment comparison under P.L. 99-509 §9421, limited to FY1987."
       }
     ],
     "SSA § 1905": [
@@ -642,6 +666,22 @@
       {
         "method": "medicaid-epsdt-followup",
         "scope": "Under-21 EPSDT screening or follow-up duty, within the expressed enrollment, clinical and state schedule scope."
+      },
+      {
+        "method": "medicaid-published-annual-fmap",
+        "scope": "Section 1905(b) annual FMAP publication, state and territorial rows within the reviewed fiscal years."
+      },
+      {
+        "method": "medicaid-published-disaster-fmap",
+        "scope": "Section 1905(aa) published disaster-adjusted rates for specified states and years."
+      },
+      {
+        "method": "medicaid-fmap-louisiana-fy2013-revision",
+        "scope": "Section 1905(aa), Louisiana’s revised FY2013 disaster-recovery FMAP."
+      },
+      {
+        "method": "medicaid-fmap-territory-fy2012-comparison",
+        "scope": "Section 1905(b) regular territorial rate compared to the FY2012 notice."
       }
     ],
     "42 CFR 433.10": [
@@ -1457,6 +1497,66 @@
         "method": "medicare-partd-expedited-notice-2026",
         "scope": "Expedited initial Part D coverage decision, distinct enrollee first notice, required mailing and favorable or adverse notice contents under §423.572(a)–(c)."
       }
+    ],
+    "42 CFR 447.54": [
+      {
+        "method": "wi-badgercare-2020-ed-copay",
+        "scope": "Paragraph (d) conditions before a Wisconsin non-emergency department special copay."
+      }
+    ],
+    "SSA § 1916A": [
+      {
+        "method": "wi-badgercare-2020-ed-copay",
+        "scope": "Subsection (e)(1), Wisconsin single facility charge."
+      },
+      {
+        "method": "wi-medicaid-2020-copay-limit",
+        "scope": "Aggregate limits implemented through the WI 20-0018 state-plan method."
+      }
+    ],
+    "42 CFR 424.22": [
+      {
+        "method": "medicare-home-health-initial-encounter-2025",
+        "scope": "Initial certification and face-to-face timing, encounter provider and documentation (§424.22(a)(1)(v), (a)(2))."
+      },
+      {
+        "method": "medicare-home-health-initial-encounter-2026",
+        "scope": "Initial certification and face-to-face timing, encounter provider and documentation (§424.22(a)(1)(v), (a)(2))."
+      }
+    ],
+    "42 CFR 412.614": [
+      {
+        "method": "medicare-irf-pai-before-repeal",
+        "scope": "Historical 28-day reduction and waiver."
+      },
+      {
+        "method": "medicare-irf-pai-after-repeal",
+        "scope": "Accepted PAI and repeal of monetary penalty."
+      }
+    ],
+    "SSA § 2105": [
+      {
+        "method": "medicaid-published-annual-fmap",
+        "scope": "Section 2105(b) enhanced rate and when printed the increased CHIP percentage; period and program exceptions remain external."
+      }
+    ],
+    "SSA § 1839": [
+      {
+        "method": "medicare-part-b-standard-monthly-premium",
+        "scope": "738 civil months from July 1966 through December 2027. Ordinary published monthly premium. Separates the basic and catastrophic components in 1989. Individual IRMAA, hold-harmless, enrollment, buy-in and actual withholding require additional evidence."
+      },
+      {
+        "method": "medicare-part-b-published-surcharge",
+        "scope": "Printed numeric cells through 2026, with six delayed July starts and two single-year-only cells. Standard and three special 1989 categories. The percentage is supplied as a table index. Blank or unavailable cells remain unresolved. Individual penalty assessment, collection and adjustments are outside this lookup."
+      },
+      {
+        "method": "medicare-part-b-premium-letter-comparison",
+        "scope": "132 calendar months covered by the fixed text of SSA NL 00711.200 paragraph 10138, checked against the SMI Trustees. An issued notice, receipt and payment impact require separate evidence."
+      },
+      {
+        "method": "medicare-part-b-immunosuppressive-only-base",
+        "scope": "Calendar years 2023–27. Published standard monthly premium for an enrollee in Part B-ID, before any applicable individual adjustment. Enrollment, other insurance, dispensing and actual withholding remain unresolved."
+      }
     ]
   },
   "jurisdictions": {
@@ -1558,7 +1658,12 @@
     "mn-dsh-minnesotacare-priority": "Minnesota",
     "mn-dsh-coordinated-care-pool": "Minnesota",
     "mn-dsh-temporary-uncompensated-settlement": "Minnesota",
-    "mn-dsh-temporary-enacted-calendar": "Minnesota"
+    "mn-dsh-temporary-enacted-calendar": "Minnesota",
+    "wi-medicaid-2020-copay-refund": "Wisconsin",
+    "wi-medicaid-2020-copay-limit": "Wisconsin",
+    "wi-badgercare-2020-ed-copay": "Wisconsin",
+    "tx-historical-part-b-crossover": "Texas",
+    "tx-portable-xray-crossover": "Texas"
   },
   "source_layers": {
     "sc-24-0015-short-term-psych": "state-materials",
@@ -2303,7 +2408,115 @@
     "medicaid-dsh-imd-notice": "operational",
     "medicaid-dsh-imd-inspection": "operational",
     "medicaid-dsh-imd-1998": "operational",
-    "medicaid-dsh-imd-1997": "statutes"
+    "medicaid-dsh-imd-1997": "statutes",
+    "wi-costshare-spa": "state-materials",
+    "wi-costshare-ops": "operational",
+    "wi-costshare-announced": "operational",
+    "wi-costshare-ifr": "federal-rules",
+    "wi-costshare-waiver": "state-materials",
+    "wi-costshare-statute": "statutes",
+    "wi-costshare-federal-ed": "federal-rules",
+    "wi-costshare-remit": "operational",
+    "wi-costshare-mahg": "operational",
+    "wi-costshare-final": "operational",
+    "wi-costshare-evaluation": "operational",
+    "wi-costshare-refund-agreement": "state-materials",
+    "hh-face-ifc-2020": "federal-rules",
+    "hh-face-final-2026": "federal-rules",
+    "hh-face-pps-2021": "federal-rules",
+    "hh-face-cfr-2025": "federal-rules",
+    "hh-face-oig-2014": "operational",
+    "irf-pai-cfr2016": "federal-rules",
+    "irf-pai-r619": "operational",
+    "irf-pai-cr7760": "operational",
+    "irf-pai-fr2017": "federal-rules",
+    "irf-pai-cr10125": "operational",
+    "irf-pai-java-historical": "operational",
+    "tx-cross-plan-201201": "state-materials",
+    "tx-cross-plan-201205": "state-materials",
+    "tx-cross-plan-201209": "state-materials",
+    "tx-cross-plan-201301": "state-materials",
+    "tx-cross-plan-201309": "state-materials",
+    "tx-cross-portable-code-plan": "state-materials",
+    "tx-cross-june25-transport-manual": "state-materials",
+    "medicare-xray-cp13-r13150": "operational",
+    "medicare-xray-novitas-jh-2024-27": "operational",
+    "medicare-xray-oig-2011": "operational",
+    "tx-cross-plan-201201-ordinary": "state-materials",
+    "tx-cross-plan-201205-ordinary": "state-materials",
+    "tx-cross-plan-201209-ordinary": "state-materials",
+    "tx-cross-plan-201301-ordinary": "state-materials",
+    "tx-cross-june25-ordinary": "state-materials",
+    "fmap-history-aspe": "federal-rules",
+    "fmap-history-fiscal": "statutes",
+    "fmap-history-49fr46957": "federal-rules",
+    "fmap-history-51fr39916": "federal-rules",
+    "fmap-history-obra": "statutes",
+    "fmap-history-hcfa1992": "operational",
+    "fmap-history-mi-correction": "federal-rules",
+    "fmap-history-fl-mitson-preliminary": "operational",
+    "fmap-history-fl-mitson-final": "operational",
+    "irf-pai-hipps-positions": "operational",
+    "fmap-annual-fy2012": "federal-rules",
+    "fmap-annual-fy2012-xml": "federal-rules",
+    "fmap-annual-fy2013": "federal-rules",
+    "fmap-annual-fy2013-xml": "federal-rules",
+    "fmap-annual-fy2014": "federal-rules",
+    "fmap-annual-fy2014-xml": "federal-rules",
+    "fmap-annual-fy2015": "federal-rules",
+    "fmap-annual-fy2015-xml": "federal-rules",
+    "fmap-annual-fy2016": "federal-rules",
+    "fmap-annual-fy2016-xml": "federal-rules",
+    "fmap-annual-fy2017": "federal-rules",
+    "fmap-annual-fy2017-xml": "federal-rules",
+    "fmap-annual-fy2018": "federal-rules",
+    "fmap-annual-fy2018-xml": "federal-rules",
+    "fmap-annual-fy2019": "federal-rules",
+    "fmap-annual-fy2019-xml": "federal-rules",
+    "fmap-annual-fy2020": "federal-rules",
+    "fmap-annual-fy2020-xml": "federal-rules",
+    "fmap-annual-fy2021": "federal-rules",
+    "fmap-annual-fy2021-xml": "federal-rules",
+    "fmap-annual-fy2022": "federal-rules",
+    "fmap-annual-fy2022-xml": "federal-rules",
+    "fmap-annual-fy2023": "federal-rules",
+    "fmap-annual-fy2023-xml": "federal-rules",
+    "fmap-annual-fy2024": "federal-rules",
+    "fmap-annual-fy2024-xml": "federal-rules",
+    "fmap-annual-fy2025": "federal-rules",
+    "fmap-annual-fy2025-xml": "federal-rules",
+    "fmap-annual-fy2026": "federal-rules",
+    "fmap-annual-fy2026-xml": "federal-rules",
+    "fmap-annual-fy2027": "federal-rules",
+    "fmap-annual-fy2027-xml": "federal-rules",
+    "fmap-disaster-la-2012": "federal-rules",
+    "fmap-disaster-la-2012-xml": "federal-rules",
+    "fmap-disaster-az-2024-25": "federal-rules",
+    "fmap-disaster-az-2024-25-xml": "federal-rules",
+    "fmap-la-revised-fy2013": "federal-rules",
+    "fmap-aca-territories": "statutes",
+    "fmap-aca-reconciliation-territories": "statutes",
+    "fmap-la-map21": "statutes",
+    "fmap-aca-territories-access-metadata": "operational",
+    "fmap-aca-reconciliation-territories-access-metadata": "operational",
+    "fmap-la-map21-access-metadata": "operational",
+    "fmap-territories-hhs-letter-2012": "operational",
+    "premium-ssa-pre89": "operational",
+    "premium-ssa-1989": "operational",
+    "premium-ssa-post89": "operational",
+    "premium-ssa-letter": "operational",
+    "premium-cms-2023": "operational",
+    "premium-cms-2024": "operational",
+    "premium-cms-2025": "operational",
+    "premium-cms-2027": "operational",
+    "premium-trustees-1989": "operational",
+    "premium-trustees-2000": "operational",
+    "premium-oact-2001-2022": "operational",
+    "premium-fr-2027-b": "federal-rules",
+    "premium-fr-2027-a": "federal-rules",
+    "premium-fr-1994": "federal-rules",
+    "premium-1839-2024": "statutes",
+    "fmap-history-reference-correction": "statutes"
   },
   "topics": {
     "qmb_crossover": [
@@ -2382,7 +2595,9 @@
       "nm-qmb-office-hospital",
       "nd-qmb-professional-filing",
       "wv-qmb-third-party-payment",
-      "me-crossover-failed-remittances-2001-2003"
+      "me-crossover-failed-remittances-2001-2003",
+      "tx-historical-part-b-crossover",
+      "tx-portable-xray-crossover"
     ]
   }
 }

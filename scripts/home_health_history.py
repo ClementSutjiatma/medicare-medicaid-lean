@@ -27,11 +27,17 @@ def main():
     parser.add_argument("--audience",choices=["reviewer","public"],default="reviewer")
     parser.add_argument("--group-facts",type=Path,help="Matched diagnosis and assessment inputs for downstream classification")
     parser.add_argument("--payment-facts",type=Path,help="Final claim factors for the downstream payment wrapper")
+    parser.add_argument("--initial-certification",type=Path,help="Initial face-to-face record for the same admission and payment period")
     parser.add_argument("--cache",type=Path)
     args=parser.parse_args()
     if (args.group_facts and not args.cache) or (args.payment_facts and not args.group_facts):
         parser.error("Grouping requires --cache and payment requires --group-facts")
     d=json.loads(args.record.read_text())
+    if args.initial_certification is not None:
+        if not args.payment_facts:
+            parser.error("--initial-certification requires --payment-facts")
+        if d["admission"] != d["period_start"]:
+            parser.error("The initial certification must refer to the period starting on admission.")
     events={k:d[k] for k in ("period_start","period_end","processing")}
     claim=d["claim"]
     occurrences=d["occurrences"]
@@ -76,6 +82,8 @@ def main():
         cmd.extend(["--secondary",code])
     if args.payment_facts:
         cmd.extend(["--payment-facts",str(args.payment_facts.resolve())])
+    if args.initial_certification is not None:
+        cmd.extend(["--initial-certification",str(args.initial_certification.resolve())])
     run=subprocess.run(cmd,cwd=ROOT,text=True,stdout=subprocess.PIPE)
     if run.returncode not in {0,3}:
         raise ValueError("Invalid downstream group or payment facts")

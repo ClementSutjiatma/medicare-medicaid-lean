@@ -10,7 +10,7 @@ import subprocess
 import sys
 from zipfile import BadZipFile
 
-from payment_review import ROOT, civil_day, read_registry, select
+from payment_review import ROOT, civil_day, evaluate_claim_record, read_registry, select
 from published_fee import verified_member
 
 METHOD = "medicare-irf-pps-fy2025"
@@ -165,6 +165,7 @@ def main():
     parser.add_argument("--disposition", choices=("home","transfer","expired","unknown"), required=True)
     parser.add_argument("--ordinary-facts", choices=("yes","other","unknown"), required=True)
     parser.add_argument("--audience", choices=("reviewer","public"), default="reviewer")
+    parser.add_argument("--assessment-record", type=Path, help="Dated IRF-PAI response for this final Medicare-primary claim.")
     parser.add_argument("--covered-charges-cents", help="Run the outlier calculation using documented covered charges.")
     parser.add_argument("--ccr-basis", choices=("provider", "national-default", "approved-alternative", "unknown"))
     parser.add_argument("--approved-ccr-1000", help="Documented CMS-authorized alternative CCR in thousandths.")
@@ -190,10 +191,53 @@ def main():
         parser.error("Outlier facts require --covered-charges-cents.")
     if a.approved_ccr_1000 and a.ccr_basis != "approved-alternative":
         parser.error("--approved-ccr-1000 requires --ccr-basis approved-alternative.")
-    packet = select(methods[method], sources, events, a.as_of, a.audience)
+    pricing_method = methods[method]
+    if a.assessment_record is not None:
+        pricing_method = pricing_method | {"requirements": [*pricing_method["requirements"],
+                          {"source": "irf-pai-hipps-positions", "event": "discharge"}]}
+    packet = select(pricing_method, sources, events, a.as_of, a.audience)
     if packet["status"] != "sources_selected":
         print(json.dumps(packet, indent=2))
         return 3
+    assessment_reviews = []
+    if a.assessment_record is not None:
+        if not (re.fullmatch(r"[0-9]{2}[TR][0-9]{3}", a.ccn) or
+                (re.fullmatch(r"[0-9]{6}", a.ccn) and 3025 <= int(a.ccn[2:]) <= 3099)):
+            parser.error("The CCN is outside the reviewed IRF final-claim assessment edit.")
+        tiers = {"none":"A", "1":"B", "2":"C", "3":"D"}
+        original = tiers[a.tier] + a.cmg
+        derived = {"submitted_hipps":original, "priced_hipps":original, "components_cents":"assessment-only"}
+        claim_date, separator, claim_id = a.facts_record.partition("/")
+        if not separator or not claim_id.strip() or claim_id == "unknown" or "/" in claim_id:
+            parser.error("An assessment-linked price requires --facts-record YYYY-MM-DD/claim-id.")
+        civil_day(claim_date)
+        identity = {"claim_id":claim_id, "ccn":a.ccn, "admission":a.admission,
+                    "discharge":a.discharge, "submitted_hipps":original}
+        assessment = methods["medicare-irf-pai-after-repeal"]
+        assessment_events = {"discharge": a.discharge}
+        availability = select(assessment, sources, assessment_events, a.as_of, a.audience)
+        if availability["status"] != "sources_selected":
+            print(json.dumps(packet | {"assessment_reviews": [availability],
+                                       "calculation_status": "assessment_unresolved"}, indent=2))
+            return 3
+        record = json.loads(a.assessment_record.read_text())
+
+        def check_assessment():
+            review, decision = evaluate_claim_record(assessment, assessment_events, a.as_of, a.audience,
+                                                     record, identity, derived)
+            assessment_reviews.append(review)
+            return decision
+        decision = check_assessment()
+        if decision and decision["status"] == "reprice_selected_hipps":
+            derived["priced_hipps"] = decision["pricing_hipps"]
+            decision = check_assessment()
+        packet["assessment_reviews"] = assessment_reviews
+        if decision is None or decision["status"] != "assessment_supported":
+            print(json.dumps(packet | {"calculation_status":"assessment_unresolved"}, indent=2))
+            return 3
+        accepted = decision["pricing_hipps"]
+        a.cmg = accepted[1:]
+        a.tier = {code:tier for tier,code in tiers.items()}[accepted[0]]
     try:
         official, provenance = official_facts(a.cache, sources, a.discharge, a.ccn, a.cmg, a.tier)
     except Unresolved as exc:
@@ -219,6 +263,9 @@ def main():
     for key in methods[method]["inputs"]:
         cmd.extend(["--input", f"{key}={facts[key]}"])
     result = json.loads(subprocess.check_output(cmd, cwd=ROOT, text=True))
+    if assessment_reviews:
+        result["basis"] = packet["basis"]
+        result["assessment_reviews"] = assessment_reviews
     result["source_rows"] = provenance
     output = result["calculations"][0]["lean_output"]
     unresolved = output.startswith("Unresolved")

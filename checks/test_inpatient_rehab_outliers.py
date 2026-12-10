@@ -41,6 +41,12 @@ class OutlierPricing(unittest.TestCase):
         val = json.loads(p.stdout)["calculations"][0]["lean_output"]
         return json.loads(val) if val.startswith("{") else val
 
+    def test_legacy_flags_match_post_repeal_pricer_dollars(self):
+        ordinary = self.calculate(OUTLIER_METHOD, outlier_indicator="2")
+        suppressed = self.calculate(OUTLIER_METHOD, outlier_indicator="3")
+        self.assertEqual((ordinary["outlier_cents"],ordinary["prospective_with_outlier_cents"]), (477708,1747072))
+        self.assertEqual((suppressed["outlier_cents"],suppressed["prospective_with_outlier_cents"]), (0,1269364))
+
     def test_cms_2025_pricer_amounts(self):
         for cents, costs, extra in ((5000000,2960000,477708),(3991324,2362864,0),
                                    (3991325,2362864,0),(3991326,2362865,0),(3991327,2362866,1)):
@@ -55,7 +61,7 @@ class OutlierPricing(unittest.TestCase):
         v = self.calculate(OUTLIER_METHOD, ccr_basis="national-default", ccr_1000="unknown",
                            covered_charges_cents=10000000)
         self.assertEqual((v["outlier_cents"], v["ccr_1000"]), (1349708,405))
-        for facts in ({"ccr_1000":1501},{"ccr_1000":"unknown"},{"outlier_indicator":"3"},
+        for facts in ({"ccr_1000":1501},{"ccr_1000":"unknown"},{"outlier_indicator":"4"},
                       {"facts_record":"2026-12-10/late"},{"covered_charges_cents":1000000000}):
             with self.subTest(facts=facts):
                 self.assertTrue(self.calculate(OUTLIER_METHOD, **facts).startswith("Unresolved"))

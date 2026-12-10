@@ -1,0 +1,434 @@
+{
+  "sources": [
+    {
+      "id": "wi-costshare-spa",
+      "url": "https://www.medicaid.gov/Medicaid/spa/downloads/WI-20-0018.pdf",
+      "sha256": "70bb5496f64b31288236746e604b0ebace82f494ae6edc229ea93d689999f67c",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Wisconsin SPA 20-0018 and companion agreement, December 23, 2020",
+      "role": "approved_state_plan",
+      "pinpoint": "PDF pp. 2–4 and plan G3 pp. 3–5. July 1 SPA effective date, retroactive July 1–November 1 cost-share reimbursement and June 30, 2021 deadline for reimbursing providers. Monthly household limits, premium deductions and member notices.",
+      "effective_from": "2020-07-01",
+      "effective_until": null,
+      "reviewed_from": "2020-07-01",
+      "reviewed_until": "2021-01-01",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:43:03.426614+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      },
+      "approved_on": "2020-12-23"
+    },
+    {
+      "id": "wi-costshare-ops",
+      "url": "https://www.dhs.wisconsin.gov/dms/memos/ops/dms-ops-2020-09.pdf",
+      "sha256": "7d22b3b5ef6b02d6dccc40b7cf01af68649e29be6e0a3080a9d4f50a02c0512e",
+      "issuer": "Wisconsin Department of Health Services",
+      "edition": "DMS Operations Memo 20-09, May 22, 2020",
+      "role": "state_operations_memo",
+      "pinpoint": "Pages 3–8, 2020 monthly cap tiers, spouse proration, Group B and B+ waiver and SSI exceptions, premium allocation and once-met rule.",
+      "effective_from": "2020-07-01",
+      "effective_until": null,
+      "reviewed_from": "2020-07-01",
+      "reviewed_until": "2021-01-01",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:44:31.664598+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      }
+    },
+    {
+      "id": "wi-costshare-announced",
+      "url": "https://content.govdelivery.com/accounts/WIDHS/bulletins/2917948",
+      "sha256": "69b6041a45ff5e0c93b3222b01fabb41125fafb0e7913ce87027d0ef06a9d851",
+      "issuer": "Wisconsin Department of Health Services",
+      "edition": "June 18, 2020 ForwardHealth Community Partners broadcast",
+      "role": "state_implementation_notice",
+      "pinpoint": "Bulletin sent 3:14 PM CDT. Announced July 1 collection of the $8 childless-adult non-emergency ED copay with monthly limits.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-07-01",
+      "reviewed_until": "2020-11-02",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:43:03.579561+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2020-06-18",
+        "evidence": "The state bulletin service displays a public transmission timestamp of June 18, 2020 at 3:14 PM CDT."
+      }
+    },
+    {
+      "id": "wi-costshare-ifr",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2020-11-06/pdf/2020-24332.pdf",
+      "sha256": "7ed178c79992f6aaf8950b919a0a4ef239fc4afa05725e62a6658bd052460526",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "85 FR 71142, November 6, 2020; document 2020-24332",
+      "role": "federal_interim_final_rule",
+      "pinpoint": "Effective date on p. 71142 and temporary 42 CFR 433.400(c)(3) at pp. 71197–98. Permits covered programmatic changes subject to beneficiary protections and COVID testing/treatment rules.",
+      "effective_from": "2020-11-02",
+      "effective_until": null,
+      "reviewed_from": "2020-11-02",
+      "reviewed_until": "2021-01-01",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:43:31.672971+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2020-11-06",
+        "evidence": "November 6 printed Federal Register issue. November 2 is the regulatory effective date."
+      }
+    },
+    {
+      "id": "wi-costshare-waiver",
+      "url": "https://www.medicaid.gov/medicaid/section-1115-demonstrations/downloads/wi-badgercare-reform-cms-ext-appvl-10312018.pdf",
+      "sha256": "1d2d42ab6ab91c1f1d2781cb7598052d6bb397bc3deca5573aeed227bdfcdfb3",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Wisconsin BadgerCare Reform 1115 extension approval, October 31, 2018",
+      "role": "approved_demonstration",
+      "pinpoint": "Special terms and conditions 36(a)–(e), printed pp. 23–24. Population 2, $8 special charge, screening, nonpayment protection and Indian health exception.",
+      "effective_from": "2018-10-31",
+      "effective_until": "2024-01-01",
+      "reviewed_from": "2020-11-02",
+      "reviewed_until": "2021-01-01",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:44:31.576751+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      },
+      "approved_on": "2018-10-31"
+    },
+    {
+      "id": "wi-costshare-statute",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2018-title42/pdf/USCODE-2018-title42-chap7-subchapXIX-sec1396o-1.pdf",
+      "sha256": "a598bcfc7a844c5feff68ff6c481dba010566fc15c3357f08a18f1c11f705fa7",
+      "issuer": "U.S. Government Publishing Office",
+      "edition": "2018 United States Code, 42 USC 1396o-1",
+      "role": "federal_statute",
+      "pinpoint": "SSA §1916A(e)(1), prerequisites to state-option emergency department cost sharing for nonemergency services including accessible alternative and referral.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-11-02",
+      "reviewed_until": "2021-01-01",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:44:31.130812+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      }
+    },
+    {
+      "id": "wi-costshare-federal-ed",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2020-title42-vol4/pdf/CFR-2020-title42-vol4-sec447-54.pdf",
+      "sha256": "139156d1c8ce5e543fd0fed12bace9104f8c1f891c0071e5b961d278c8e2d930",
+      "issuer": "U.S. Government Publishing Office",
+      "edition": "October 1, 2020 CFR, 42 CFR §447.54",
+      "role": "federal_regulation",
+      "pinpoint": "Paragraphs (d)(1), (d)(2)(i)–(iv), and (e): appropriate screening, advance information, accessible timely alternative provider with lower or zero cost, and referral. Screening and stabilization remain protected.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-11-02",
+      "reviewed_until": "2021-01-01",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:43:03.500095+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      }
+    },
+    {
+      "id": "wi-costshare-remit",
+      "url": "https://www.forwardhealth.wi.gov/WIPortal/cms/public/html/RABannerPage",
+      "sha256": "114c510466a44c7914dcfd379a32dc52f53fb1661d8ae0eee1dc89232ac38878",
+      "issuer": "Wisconsin Department of Health Services",
+      "edition": "ForwardHealth remittance bulletin, week of September 27, 2021",
+      "role": "state_adjustment_report",
+      "pinpoint": "Certain FFS claims with copays deducted, service July 1–November 1. EOB 9939 and claim prefix 57. Scheduled October–December 2021 adjustments; outstanding provider liabilities can offset cash.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-07-01",
+      "reviewed_until": "2020-11-02",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:43:04.221462+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      }
+    },
+    {
+      "id": "wi-costshare-mahg",
+      "url": "https://www.forwardhealth.wi.gov/wiportal/content/provider/medicaid/hospital/MAHG_Meetings/10072021/WI_DHS_MAHG_Meeting_20211007.pdf.spage",
+      "sha256": "47d205e365b72946303302bfacc8713a4f3245908ee18cb0e5a10649b803f1e9",
+      "issuer": "Wisconsin Department of Health Services",
+      "edition": "Medicaid Hospital Advisory Group, October 7, 2021",
+      "role": "state_provider_briefing",
+      "pinpoint": "Slide 37 reiterates the extension, payment adjustments and duty to refund amounts collected from members.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-07-01",
+      "reviewed_until": "2020-11-02",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:43:04.072767+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      }
+    },
+    {
+      "id": "wi-costshare-final",
+      "url": "https://www.irp.wisc.edu/wp/wp-content/uploads/2026/11/IRP-BadgerCare-Final-Evaluation-Report-06092025-with-attachments.pdf",
+      "sha256": "8778e841fce14dc5264a39e45ab11b63fbce294c436398aa2365466c6c60c1a7",
+      "issuer": "University of Wisconsin–Madison, Institute for Research on Poverty",
+      "edition": "Final evaluation of Wisconsin BadgerCare waiver provisions for 2019–23, June 2025",
+      "role": "independent_evaluation",
+      "pinpoint": "Provision 3 ED copayment findings. Fewer than 40 potential charged visits; variation between hospitals and interview evidence. Does not trace refunds to individual members.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-11-02",
+      "reviewed_until": "2021-01-01",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:44:31.952602+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      }
+    },
+    {
+      "id": "wi-costshare-evaluation",
+      "url": "https://www.dhs.wisconsin.gov/sites/default/files/dam/document/7/badgercare-waiver-interim-evaluation-report.pdf",
+      "sha256": "e6301dfae6bd639fa06f7a80fb8b66ded0c6332a8d9a1b72c634e476b3b64633",
+      "issuer": "University of Wisconsin–Madison, Institute for Research on Poverty",
+      "edition": "Interim evaluation of Wisconsin BadgerCare waiver, 2022",
+      "role": "independent_evaluation",
+      "pinpoint": "Executive summary and Provision 3. Delayed initial start, retroactive suspension and November 2 restart.",
+      "effective_from": null,
+      "effective_until": null,
+      "reviewed_from": "2020-07-01",
+      "reviewed_until": "2021-01-01",
+      "window_note": "Service-date scope of this historical review. A cited issue date, later adjustment or reviewer observation does not establish the first day the policy applied.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:43:03.835894+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      }
+    },
+    {
+      "id": "wi-costshare-refund-agreement",
+      "url": "https://www.medicaid.gov/Medicaid/spa/downloads/WI-20-0018.pdf",
+      "sha256": "70bb5496f64b31288236746e604b0ebace82f494ae6edc229ea93d689999f67c",
+      "issuer": "Centers for Medicare & Medicaid Services",
+      "edition": "Companion to Wisconsin SPA 20-0018, reimbursement agreement",
+      "role": "federal_state_reimbursement_agreement",
+      "pinpoint": "PDF pages 3–4. State reimburses providers by June 30, 2021; providers reimburse members who paid copays for July 1 through November 1, 2020 services.",
+      "effective_from": "2020-07-01",
+      "effective_until": "2020-11-02",
+      "reviewed_from": "2020-07-01",
+      "reviewed_until": "2020-11-02",
+      "window_note": "Window is for the underlying service. The later agreement date and repayment deadline are separate.",
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "Bytes obtained at 2026-12-10T00:43:03.426614+00:00 (America/New_York 2026-12-09); SHA-256 verified."
+      },
+      "public_by": {
+        "date": "2026-12-09",
+        "evidence": "Publisher served the pinned original by the review date. No earlier public posting date for these exact contents is established here."
+      },
+      "approved_on": "2020-12-23"
+    }
+  ],
+  "methods": [
+    {
+      "id": "wi-medicaid-2020-copay-refund",
+      "title": "Wisconsin Medicaid corrected copay and two refund ledgers, July 1–November 1, 2020",
+      "lean": "Rules.WisconsinCostSharing.validRefund",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "facts",
+        "record_by",
+        "scope",
+        "ledger_through",
+        "deducted_cents",
+        "provider_restored_cents",
+        "collected_cents",
+        "member_refunded_cents",
+        "deducted_by_deadline_cents",
+        "restored_by_deadline_cents"
+      ],
+      "requirements": [
+        {
+          "source": "wi-costshare-refund-agreement",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "wi-costshare-announced",
+        "wi-costshare-remit",
+        "wi-costshare-mahg",
+        "wi-costshare-evaluation"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Only same-claim covered fee-for-service copay under the agreement. Supply cumulative original deductions, credits including offsets, actual collections and repayments through the supplied ledger date, and separately attributable entries through the federal agreement deadline. Unknown is distinct from zero. Excludes managed care, separate programs, unrelated credits and determinations of federal disallowance.",
+      "edition_history": [
+        {
+          "name": "Wisconsin special ED copay for July through November 1 services",
+          "event": "service",
+          "entries": [
+            {
+              "source": "wi-costshare-announced",
+              "applicable_from": "2020-07-01",
+              "applicable_until": "2020-11-02",
+              "value": "800",
+              "unit": "maximum US cents on an otherwise qualifying facility visit",
+              "publication_status": "public collection instruction"
+            },
+            {
+              "source": "wi-costshare-spa",
+              "applicable_from": "2020-07-01",
+              "applicable_until": "2020-11-02",
+              "value": "0",
+              "unit": "corrected US cents on the same visit",
+              "publication_status": "CMS-approved plan companion reimbursement agreement",
+              "supersedes": "wi-costshare-announced"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wi-medicaid-2020-copay-limit",
+      "title": "Wisconsin 2020 monthly Medicaid member copay limits after suspension",
+      "lean": "Rules.WisconsinCostSharing.memberLimit",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "facts",
+        "record_by",
+        "member_group",
+        "spouse_group",
+        "allocated_premium_cents",
+        "prior_incurred_cents",
+        "limit_previously_met"
+      ],
+      "requirements": [
+        {
+          "source": "wi-costshare-spa",
+          "event": "service"
+        },
+        {
+          "source": "wi-costshare-ops",
+          "event": "service"
+        },
+        {
+          "source": "wi-costshare-ifr",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "wi-costshare-announced"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Post-restart 2020 Medicaid card-service cap. Use contemporaneous assistance-group income and applicable FPL in the same cents per period, Group B/B+ waiver amount or SSI category; provide already apportioned actual premium. A person outside applicable programs is distinct from a person exempt from copays. Covers the 11 table tiers, split or individual limits and the same-month once-met rule. Does not assess whether a premium was due."
+    },
+    {
+      "id": "wi-badgercare-2020-ed-copay",
+      "title": "Wisconsin BadgerCare $8 nonemergency hospital ED facility copay after restart",
+      "lean": "Rules.WisconsinCostSharing.emergencyCopay",
+      "families": [
+        "Medicaid"
+      ],
+      "inputs": [
+        "facts",
+        "record_by",
+        "scope",
+        "verified_monthly_room_cents",
+        "eligible_childless_adult",
+        "no_other_exemption",
+        "qualified_screen_found_nonemergency",
+        "advance_amount_disclosed",
+        "alternative_name_location_accessible",
+        "timely_lower_or_required_zero_cost",
+        "told_alternative_avoids_special_charge",
+        "referral_provided_to_coordinate",
+        "chose_and_received_nonemergency_service",
+        "evs_allows_special_copay"
+      ],
+      "requirements": [
+        {
+          "source": "wi-costshare-spa",
+          "event": "service"
+        },
+        {
+          "source": "wi-costshare-waiver",
+          "event": "service"
+        },
+        {
+          "source": "wi-costshare-statute",
+          "event": "service"
+        },
+        {
+          "source": "wi-costshare-federal-ed",
+          "event": "service"
+        },
+        {
+          "source": "wi-costshare-ifr",
+          "event": "service"
+        },
+        {
+          "source": "wi-costshare-ops",
+          "event": "service"
+        }
+      ],
+      "validation_sources": [
+        "wi-costshare-final",
+        "wi-costshare-evaluation",
+        "wi-costshare-announced"
+      ],
+      "lean_date_arguments": [
+        "service"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Only the special facility charge for a BadgerCare FFS Population 2 childless adult, using dated eligibility, appropriate screening, all pre-service protections, receipt of non-emergency care and independently supported current-month room. The result is a ceiling in whole cents. No professional charge, managed-care liability, interpretation of symptoms or presumption of actual collection."
+    }
+  ]
+}

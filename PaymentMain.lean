@@ -1,3 +1,10 @@
+import Rules.PartBPremiumsCLI
+import Rules.FMAPAnnualCLI
+import Rules.TexasCrossoverHistoryCLI
+import Rules.HistoricalFMAPCLI
+import Rules.IrfAssessmentCLI
+import Rules.HomeHealthEncounterCLI
+import Rules.WisconsinCostSharingCLI
 import Rules.DSHIMDCLI
 import Rules.ExpeditedDrugNoticeCLI
 import Rules.MinnesotaDSHCLI
@@ -112,6 +119,7 @@ private def resources : String → IO FederalCare.AlternateResources
   | "pending" => pure .otherPayerOrPending
   | _ => throw <| IO.userError "Choose no-other-payer, medicaid-paid or pending."
 
+set_option maxHeartbeats 400000 in
 private def calculate (args : List String) : IO Unit := do
   if args.head?.any (fun method => method.startsWith "territorial-eap-") then
     return ← runTerritoryAllotment args
@@ -151,6 +159,14 @@ private def calculate (args : List String) : IO Unit := do
   | "medicaid-dsh-reported-net-expenditure" :: _ | "medicaid-dsh-allotment-report-screen" :: _ => runDSHExpenditure args
   | "mn-dsh-minnesotacare-priority" :: _ | "mn-dsh-coordinated-care-pool" :: _ | "mn-dsh-temporary-uncompensated-settlement" :: _ | "mn-dsh-temporary-enacted-calendar" :: _ => runMinnesotaDSH args
   | "medicare-partd-expedited-notice-2009" :: _ | "medicare-partd-expedited-notice-2026" :: _ => runExpeditedDrugNotice args
+  | "medicare-home-health-initial-encounter-2025" :: _ | "medicare-home-health-initial-encounter-2026" :: _ => runHomeHealthEncounter args
+  | "medicare-irf-pai-before-repeal" :: _ | "medicare-irf-pai-after-repeal" :: _ => runIrfAssessment args
+  | "medicaid-historical-fmap-aspe" :: _ | "medicaid-fmap-fy1987-hold-harmless" :: _ => HistoricalFMAPCLI.run args
+  | "tx-historical-part-b-crossover" :: _ | "tx-portable-xray-crossover" :: _ | "medicare-portable-xray-transport-allocation" :: _ | "medicare-jh-portable-xray-annual-rate" :: _ => runTexasCrossoverHistory args
+  | "medicaid-published-annual-fmap" :: _ | "medicaid-published-disaster-fmap" :: _ |
+    "medicaid-fmap-territory-fy2012-comparison" :: _ | "medicaid-fmap-louisiana-fy2013-revision" :: _ => runFMAPAnnual args
+  | "medicare-part-b-standard-monthly-premium" :: _ | "medicare-part-b-published-surcharge" :: _ | "medicare-part-b-premium-letter-comparison" :: _ | "medicare-part-b-immunosuppressive-only-base" :: _ => runPartBPremiums args
+  | "wi-medicaid-2020-copay-refund" :: _ | "wi-medicaid-2020-copay-limit" :: _ | "wi-badgercare-2020-ed-copay" :: _ => WisconsinCostSharingCLI.run args
   | "medicaid-dsh-imd-published-limit" :: _ | "medicaid-dsh-imd-reported-spending" :: _ => runDSHIMD args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args

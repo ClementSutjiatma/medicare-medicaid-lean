@@ -32,8 +32,9 @@ private def reviewOutlier (a : Amount) (f : Facility) (discharged cutoff : Int)
     throw <| IO.userError "Missing outlier claim inputs."
   if charges == "unknown" || indicator == "unknown" || basis == "unknown" then
     return ← reportUnknown "A dated record must establish covered charges, the CCR basis and the claim indicator."
-  if !["0", "1"].contains indicator then
-    return ← reportUnknown "Only ordinary and no-outlier claims without assessment penalties are covered."
+  if !["0", "1", "2", "3"].contains indicator then
+    return ← reportUnknown "The FY 2025 claim requires a verified special payment indicator 0–3."
+  let suppressOutlier := indicator == "1" || indicator == "3"
   let applied ← match basis with
     | "national-default" => pure (if f.rural10000 == 11490 then 485 else 405)
     | "provider" | "approved-alternative" =>
@@ -44,7 +45,7 @@ private def reviewOutlier (a : Amount) (f : Facility) (discharged cutoff : Int)
       pure ccr
     | _ => return ← reportUnknown "Verify the original provider, national-default or approved-alternative CCR basis."
   let chargesValue ← irfNat charges
-  let original := outlierPayment a f chargesValue applied (indicator == "1")
+  let original := outlierPayment a f chargesValue applied suppressOutlier
   let .ok out := original | return ← reportUnknown "Covered charges or applied CCR fall outside the CMS fields."
   match settlementDay with
   | none =>
@@ -76,7 +77,7 @@ private def reviewOutlier (a : Amount) (f : Facility) (discharged cutoff : Int)
       IO.println (Json.mkObj [("status", "reconciliation_authority_unresolved"),
         ("routine_criteria_met", toJson routine), ("principal_adjustment_cents", Json.null)]).compress
       return
-    let .ok revised := outlierPayment a f chargesValue actual (indicator == "1") |
+    let .ok revised := outlierPayment a f chargesValue actual suppressOutlier |
       return ← reportUnknown "Review the settled CCR."
     reportOutlier basis applied out [("routine_criteria_met", toJson routine), ("authorization", toJson authorization),
       ("settled_ccr_1000", toJson actual), ("revised_outlier_cents", toJson revised.outlierCents),

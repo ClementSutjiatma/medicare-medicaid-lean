@@ -215,6 +215,37 @@ def corroboration(method, sources, as_of, audience):
             "available_validation_sources": records}
 
 
+def review_claim_record(method, sources, events, cutoff, audience, path, identity, derived=None):
+    """Run a supporting Lean decision on a record linked to the same payment case."""
+    packet = select(method, sources, events, cutoff, audience)
+    if packet["status"] != "sources_selected":
+        return packet, None
+    return evaluate_claim_record(method, events, cutoff, audience, json.loads(path.read_text()), identity, derived)
+
+
+def evaluate_claim_record(method, events, cutoff, audience, record, identity, derived=None):
+    """Evaluate a single in-memory snapshot; calculate enforces the source gate for every decision."""
+    if not isinstance(record, dict) or record.keys() != set(identity) | {"inputs"}:
+        raise ValueError("Claim record must contain its matching identifiers and inputs.")
+    if any(record[key] != value for key, value in identity.items()):
+        raise ValueError("Supporting record does not match the claim identifiers or dates.")
+    derived = derived or {}
+    inputs = record["inputs"]
+    if not isinstance(inputs, dict) or set(inputs) != set(method["inputs"]) - derived.keys():
+        raise ValueError("Supply precisely the supporting method's recorded inputs.")
+    if any(not isinstance(value, str) for value in inputs.values()):
+        raise ValueError("Use explicit text values for supporting claim facts.")
+    command = [sys.executable, str(ROOT / "scripts/payment_review.py"), "calculate", method["id"],
+               "--as-of", cutoff, "--audience", audience]
+    for key, value in events.items():
+        command.extend(["--event", f"{key}={value}"])
+    for key, value in (inputs | derived).items():
+        command.extend(["--input", f"{key}={value}"])
+    packet = json.loads(subprocess.check_output(command, cwd=ROOT, text=True))
+    packet["claim_identity"] = dict(identity)
+    return packet, json.loads(packet["calculations"][0]["lean_output"])
+
+
 def legacy_inventory():
     urls = json.loads((ROOT / "docs/sources.json").read_text())
     manifest = json.loads((ROOT / "docs/manifest.json").read_text())

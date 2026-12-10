@@ -1,0 +1,552 @@
+{
+  "scope": "Native PDFs for all 12 complete 2023 manuals and the first nine 2024 Texas Register issues. The XMP document-production clocks are separate from first public access, reviewer receipt, service-effective date and claims processing. Pages with fewer than 80 native alphabetic characters were also rendered and OCR-checked; search flags do not constitute certification that no other authority exists.",
+  "manual_archive": "https://www.tmhp.com/resources/provider-manuals/tmppm/tmppm-archives",
+  "manuals": [
+    {
+      "edition": "2023-01",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-01-TMPPM.pdf",
+      "sha256": "5876a6405f7b3bcd342a2e18f68a841bdb9789a50ac06f75028459388a1392b7",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8898867
+    },
+    {
+      "edition": "2023-02",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-02-TMPPM.pdf",
+      "sha256": "68ef502220b6485c7a5d639b672b09dab5c72207541a3054fa155cc864db15bf",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8918033
+    },
+    {
+      "edition": "2023-03",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-03-TMPPM.pdf",
+      "sha256": "f5ccf7312460077ff3c881533f5a5d9ff7034f597e670a6d2dafcc4daa2011ee",
+      "pdf_page": 151,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 9706518
+    },
+    {
+      "edition": "2023-04",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-04-TMPPM.pdf",
+      "sha256": "bd6e15125a42b72bacb66e6878f05c146047a4d29456a6bafe8ab26000ffcdbe",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8887788
+    },
+    {
+      "edition": "2023-05",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-05-TMPPM.pdf",
+      "sha256": "74913ad312649a0d4db255da1b5d4db1b07a9fc1f30bd8f71f1a46707d492178",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8941769
+    },
+    {
+      "edition": "2023-06",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-06-TMPPM.pdf",
+      "sha256": "4f91e3d087d00abc4fc48703100011720461b45a435e45ded29a7f5aea7d4283",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8931777
+    },
+    {
+      "edition": "2023-07",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-07-TMPPM.pdf",
+      "sha256": "51781c19f222a10613ad1615637387f49b0cf7aeaabfaefc9586fe00b3156ee3",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8878989
+    },
+    {
+      "edition": "2023-08",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-08-TMPPM_0.pdf",
+      "sha256": "adac01a3e4594b3ee125e147c3598b21fb64c33d5fc2f6480b0f80639e39de36",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8540491
+    },
+    {
+      "edition": "2023-09",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-09-TMPPM_0.pdf",
+      "sha256": "b359db3cbdbd0e6d4678eba45e72bea67d55b7fa0ddc500e47e15b89a6c17170",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8552951
+    },
+    {
+      "edition": "2023-10",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-10-TMPPM_0.pdf",
+      "sha256": "a021b81cbe174e284bef442e0747702cca01bd4331dc36ea589de7df20626523",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8925114
+    },
+    {
+      "edition": "2023-11",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-11-TMPPM.pdf",
+      "sha256": "ee8416b39a5026d6d3f4de3fa6d2d1c95f14de471f8378337a0d0ffd347ee59c",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8876710
+    },
+    {
+      "edition": "2023-12",
+      "url": "https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/archives/2023-12-TMPPM.pdf",
+      "sha256": "547c0a0d732097ca12ae7c9ec636e9a008f0d8057c6d51e8cc883dd5b7dc0e6c",
+      "pdf_page": 76,
+      "first": true,
+      "explicit_counselors": false,
+      "physician_codes": true,
+      "size": 8870544
+    }
+  ],
+  "register_issues": [
+    {
+      "issue_date": "2024-01-05",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1637384/m2/1/high_res_d/0105is.pdf",
+      "sha256": "c23fe7d2f48844602e31424b1724d04464a54d24f95fd8fce74075da2e2143cf",
+      "pdf_pages": 106,
+      "keyword_pages": {
+        "cost_sharing": [
+          51
+        ]
+      },
+      "provider_and_crossover_same_page": [],
+      "native_text_pages_with_less_than_80_letters": [
+        1,
+        6,
+        36,
+        60,
+        64,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        77,
+        78,
+        79,
+        81,
+        82,
+        83,
+        84,
+        86,
+        89,
+        90,
+        91,
+        97,
+        98,
+        104
+      ],
+      "sparse_ocr_keyword_pages": {
+        "crossover": [],
+        "counselor_or_therapist": [],
+        "cost_sharing": [],
+        "rule": []
+      }
+    },
+    {
+      "issue_date": "2024-01-12",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1637385/m2/1/high_res_d/0112is.pdf",
+      "sha256": "80028be157a4c96aef2d4c351f36b1691b3301db9da1644e28785dd385988b9c",
+      "pdf_pages": 86,
+      "keyword_pages": {},
+      "provider_and_crossover_same_page": [],
+      "native_text_pages_with_less_than_80_letters": [
+        1,
+        10,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        78,
+        84
+      ],
+      "sparse_ocr_keyword_pages": {
+        "crossover": [],
+        "counselor_or_therapist": [],
+        "cost_sharing": [],
+        "rule": []
+      }
+    },
+    {
+      "issue_date": "2024-01-19",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1637386/m2/1/high_res_d/0119is.pdf",
+      "sha256": "f1e5e1f4f381d58fa9d1a6637dda8be0292df18bba8106951f9235f519c74f88",
+      "pdf_pages": 112,
+      "keyword_pages": {},
+      "provider_and_crossover_same_page": [],
+      "native_text_pages_with_less_than_80_letters": [
+        1,
+        6,
+        8,
+        10,
+        54,
+        96,
+        97,
+        98,
+        99,
+        100,
+        110
+      ],
+      "sparse_ocr_keyword_pages": {
+        "crossover": [],
+        "counselor_or_therapist": [],
+        "cost_sharing": [],
+        "rule": []
+      }
+    },
+    {
+      "issue_date": "2024-01-26",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1645760/m2/1/high_res_d/0126is.pdf",
+      "sha256": "66f388c3ade31f60f313ffda882cca45c5e7c6947e4d55bfdffe3113b291be4c",
+      "pdf_pages": 152,
+      "keyword_pages": {},
+      "provider_and_crossover_same_page": [],
+      "native_text_pages_with_less_than_80_letters": [
+        1,
+        6,
+        98,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        143,
+        144,
+        145,
+        150
+      ],
+      "sparse_ocr_keyword_pages": {
+        "crossover": [],
+        "counselor_or_therapist": [],
+        "cost_sharing": [],
+        "rule": []
+      }
+    },
+    {
+      "issue_date": "2024-02-02",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1645761/m2/1/high_res_d/0202is.pdf",
+      "sha256": "82828b3863af58ed4655ac89b06d1ef51f337cd734b95290836aaeed5fc76f1d",
+      "pdf_pages": 152,
+      "keyword_pages": {},
+      "provider_and_crossover_same_page": [],
+      "native_text_pages_with_less_than_80_letters": [
+        1,
+        6,
+        10,
+        122,
+        145
+      ],
+      "sparse_ocr_keyword_pages": {
+        "crossover": [],
+        "counselor_or_therapist": [],
+        "cost_sharing": [],
+        "rule": []
+      }
+    },
+    {
+      "issue_date": "2024-02-09",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1657758/m2/1/high_res_d/0209is.pdf",
+      "sha256": "6bd8791809890371ac615b3960b7d3c0d70f9967f3e47942cc4a687da45ce47f",
+      "pdf_pages": 208,
+      "keyword_pages": {
+        "cost_sharing": [
+          30,
+          31
+        ],
+        "counselor_or_therapist": [
+          95
+        ]
+      },
+      "provider_and_crossover_same_page": [],
+      "native_text_pages_with_less_than_80_letters": [
+        1,
+        6,
+        8,
+        10,
+        34,
+        40,
+        41,
+        42,
+        43,
+        54,
+        55,
+        122,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        161,
+        162,
+        163,
+        164,
+        165,
+        167,
+        168,
+        169,
+        170,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        189,
+        194,
+        195,
+        196
+      ],
+      "sparse_ocr_keyword_pages": {
+        "crossover": [],
+        "counselor_or_therapist": [],
+        "cost_sharing": [
+          129,
+          130,
+          134,
+          137
+        ],
+        "rule": []
+      }
+    },
+    {
+      "issue_date": "2024-02-16",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1657764/m2/1/high_res_d/0216is.pdf",
+      "sha256": "7d5e210706e950d0d7356114e57abfbd938a414b4de732b1bb0522091993ef93",
+      "pdf_pages": 130,
+      "keyword_pages": {
+        "counselor_or_therapist": [
+          36,
+          38,
+          39,
+          68,
+          70
+        ]
+      },
+      "provider_and_crossover_same_page": [],
+      "native_text_pages_with_less_than_80_letters": [
+        1,
+        5,
+        6,
+        8,
+        10,
+        16,
+        50,
+        81,
+        82,
+        98,
+        99,
+        105,
+        106,
+        112,
+        113,
+        114,
+        115,
+        116,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "sparse_ocr_keyword_pages": {
+        "crossover": [],
+        "counselor_or_therapist": [],
+        "cost_sharing": [],
+        "rule": []
+      }
+    },
+    {
+      "issue_date": "2024-02-23",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1657769/m2/1/high_res_d/0223is.pdf",
+      "sha256": "c092256a6223ad45fcea5cdfe47a3bd93c415af4e25b63c68b64a95cda988af9",
+      "pdf_pages": 228,
+      "keyword_pages": {},
+      "provider_and_crossover_same_page": [],
+      "native_text_pages_with_less_than_80_letters": [
+        1,
+        6,
+        8,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        214,
+        215,
+        216,
+        222,
+        223,
+        224,
+        225
+      ],
+      "sparse_ocr_keyword_pages": {
+        "crossover": [],
+        "counselor_or_therapist": [],
+        "cost_sharing": [],
+        "rule": []
+      }
+    },
+    {
+      "issue_date": "2024-03-01",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1680812/m2/1/high_res_d/0301is.pdf",
+      "sha256": "70b9d0189c242687909de6a5fc8de272b39a814cc9ae119dda0dcac81675e593",
+      "pdf_pages": 192,
+      "keyword_pages": {},
+      "provider_and_crossover_same_page": [],
+      "native_text_pages_with_less_than_80_letters": [
+        1,
+        6,
+        10,
+        92,
+        100,
+        136,
+        137,
+        138,
+        139,
+        140,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        167,
+        168,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189
+      ],
+      "sparse_ocr_keyword_pages": {
+        "crossover": [],
+        "counselor_or_therapist": [],
+        "cost_sharing": [
+          160,
+          161,
+          165
+        ],
+        "rule": []
+      }
+    }
+  ],
+  "first_service_date": null,
+  "provider_specific_approval": null,
+  "xmp_original": {
+    "tx-tmppm-202402-crossover": {
+      "ModifyDate": "2024-01-29T11:49:08Z",
+      "CreateDate": "2022-03-28T09:55:05Z"
+    },
+    "tx-tmppm-202403-crossover": {
+      "ModifyDate": "2024-02-26T10:23:30Z",
+      "CreateDate": "2022-03-28T09:55:05Z"
+    },
+    "tx-bh-202402-crossover": {
+      "ModifyDate": "2024-01-31T10:00:10-06:00",
+      "CreateDate": "2022-03-28T10:36:12Z"
+    },
+    "tx-bh-202403-crossover": {
+      "ModifyDate": "2024-02-28T11:23:10-06:00",
+      "CreateDate": "2022-03-28T10:36:12Z"
+    }
+  },
+  "xmp_modified_utc": {
+    "tx-tmppm-202402-crossover": "2024-01-29T11:49:08Z",
+    "tx-tmppm-202403-crossover": "2024-02-26T10:23:30Z",
+    "tx-bh-202402-crossover": "2024-01-31T16:00:10Z",
+    "tx-bh-202403-crossover": "2024-02-28T17:23:10Z"
+  },
+  "search_run_local_date": "2026-12-09",
+  "timezone": "America/New_York",
+  "native_text_method": "Poppler pdftotext -layout on each full issue. Dates are printed issue dates. Count all pages except the terminal empty form-feed field.",
+  "case_insensitive_page_regex": {
+    "crossover": "cross[\\s-]*over",
+    "counselor_or_therapist": "marriage\\s+and\\s+family\\s+therap|professional\\s+counse[l]+or|\\bLMFT\\b|\\bLPC\\b",
+    "cost_sharing": "co[\\s-]*insurance|deductible",
+    "rule": "354\\.1143|355\\.8091"
+  },
+  "sparse_method": "For fewer than 80 native alphabetic characters, render the original page at longest dimension 1800 px with pdftoppm -gray and run Tesseract --psm 3. Record matches from native and OCR layers separately.",
+  "manual_method": "For each archived complete book, locate R0070 and R0075 in the reimbursement chapter and inspect the contiguous exception list, including all providers between ambulance and portable transportation."
+}

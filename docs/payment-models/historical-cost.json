@@ -162,7 +162,7 @@
   "methods": [
     {
       "id": "medicare-ab-historical-cost-parameters",
-      "title": "Original Medicare historical cost-sharing parameter lookup, July 1966–2026",
+      "title": "Original Medicare historical cost-sharing parameter lookup, July 1966–2027",
       "lean": "Rules.HistoricalCost.annual",
       "families": [
         "Medicare"
@@ -174,7 +174,10 @@
         "service"
       ],
       "lean_access_cutoff_argument": true,
-      "validation_sources": [],
+      "validation_sources": [
+        "premium-fr-2027-a",
+        "premium-fr-2027-b"
+      ],
       "source_series": [
         {
           "name": "historical_rate_table",
@@ -182,7 +185,8 @@
           "editions": [
             "cost-hcfa1992-supp",
             "cost-oact2026-expanded",
-            "cost-cms26-final"
+            "cost-cms26-final",
+            "premium-cms-2027"
           ]
         }
       ]

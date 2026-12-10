@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 from zipfile import BadZipFile, ZipFile
 
-from payment_review import ROOT, read_registry, select
+from payment_review import ROOT, civil_day, read_registry, review_claim_record, select
 from home_health_factors import METHOD as VALUE, PDC, PSF, verified_rows
 
 METHOD = "medicare-home-health-pdgm-2025"
@@ -89,6 +89,7 @@ def main(argv=None):
     for key in ("period-start", "period-end", "as-of", "hipps", "fips", "eligibility", "quality",
                 "first-visit", "period-class", "span-days"):
         parser.add_argument("--" + key, required=True)
+    parser.add_argument("--initial-certification", type=Path, help="Dated face-to-face record for an initial period starting on the start-of-care date.")
     parser.add_argument("--ccn", help="Six-digit agency CCN, required for the HHVBP method.")
     for key in ("visits", "visit-lines", "claim-record", "agency-record", "prior-payments", "prior-outliers"):
         parser.add_argument("--" + key)
@@ -103,7 +104,8 @@ def main(argv=None):
         if args.visits is not None or any(getattr(args, k) is None for k in extras):
             parser.error("For outliers supply visit lines, claim and agency records and both prior totals. "
                          "Use unknown for missing evidence. Each line already represents one visit.")
-    elif args.visits is None or any(getattr(args, k) is not None for k in extras):
+    elif args.visits is None or any(getattr(args, k) is not None for k in extras
+                                   if k != "claim_record" or args.initial_certification is None):
         parser.error("For base payments supply --visits. Use the outlier method for dated visit lines.")
     if not re.fullmatch(r"[0-9A-Z]{5}", args.hipps) or not re.fullmatch(r"[0-9]{5}", args.fips):
         parser.error("Supply the assigned five-character HIPPS and five-digit end-of-period service FIPS.")
@@ -113,10 +115,24 @@ def main(argv=None):
     if packet["status"] != "sources_selected":
         print(json.dumps(packet, indent=2))
         return 3
+    supporting = {}
+    if args.initial_certification is not None:
+        claim = (args.claim_record or "").split("/")
+        if len(claim) != 2 or not claim[1].strip() or claim[1] == "unknown" or civil_day(claim[0]) > civil_day(args.as_of):
+            print(json.dumps(packet | {"calculation_status": "claim_identity_unresolved"}, indent=2))
+            return 3
+        encounter = methods["medicare-home-health-initial-encounter-2025"]
+        event = {"start_of_care": args.period_start}
+        reviewed, decision = review_claim_record(encounter, sources, event, args.as_of, args.audience,
+                                                 args.initial_certification, event | {"claim_id": claim[1]})
+        supporting["initial_certification_review"] = reviewed
+        if decision is None or decision.get("status") != "supported":
+            print(json.dumps(packet | supporting | {"calculation_status":"initial_certification_unresolved"}, indent=2))
+            return 3
     selected = {s["id"]: s for s in packet["basis"]}
     g = verified_lookup(args.cache, selected[WEIGHTS], group, args.hipps)
     w = verified_lookup(args.cache, selected[WAGES], county, args.fips)
-    provenance = {"official_group_row": g, "official_site_wage_row": w,
+    provenance = supporting | {"official_group_row": g, "official_site_wage_row": w,
                   "lookup_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
     if g["status"] != "matched" or w["status"] != "matched":
         print(json.dumps(packet | provenance | {"calculation_status": "unresolved"}, indent=2))

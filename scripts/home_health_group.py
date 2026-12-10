@@ -85,8 +85,11 @@ def main():
         parser.add_argument("--"+field,required=True)
     parser.add_argument("--secondary",action="append",default=[],help="Repeat in actual claim order")
     parser.add_argument("--audience",choices=["public","reviewer"],default="reviewer")
+    parser.add_argument("--initial-certification", type=Path, help="Pass an initial start-of-care encounter record to the payment calculation.")
     parser.add_argument("--payment-facts", type=Path, help="Optional JSON fields for the home health value-based payment wrapper")
     args = parser.parse_args()
+    if args.initial_certification is not None and args.payment_facts is None:
+        parser.error("--initial-certification requires --payment-facts.")
     events = {"period_start": args.period_start, "period_end": args.period_end}
     sources, methods = read_registry()
     packet = select(methods[METHOD], sources, events, args.as_of, args.audience)
@@ -131,6 +134,8 @@ def main():
         command = [sys.executable,str(ROOT/"scripts/home_health.py"),"--method","medicare-home-health-value-2025",
                    "--cache",str(args.cache.resolve()),"--period-start",args.period_start,"--period-end",args.period_end,
                    "--as-of",args.as_of,"--audience",args.audience,"--hipps",assignment["hipps"],"--claim-record",args.claim_record]
+        if args.initial_certification is not None:
+            command.extend(["--initial-certification", str(args.initial_certification.resolve())])
         for k,v in fields.items():
             command.extend(["--"+k.replace("_","-"),str(v)])
         run = subprocess.run(command,cwd=ROOT,text=True,stdout=subprocess.PIPE)

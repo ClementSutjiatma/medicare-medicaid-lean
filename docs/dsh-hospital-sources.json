@@ -24,7 +24,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:05+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2019",
@@ -40,7 +44,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:06+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "index_only",
+        "reason": "This ZIP contains contractor-prepared reports carrying express intended-user limitations. Exact archive and member hashes and publisher links are retained."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2018",
@@ -56,7 +64,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:06+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "index_only",
+        "reason": "This ZIP contains contractor-prepared reports carrying express intended-user limitations. Exact archive and member hashes and publisher links are retained."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2017",
@@ -72,7 +84,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:06+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "index_only",
+        "reason": "This ZIP contains contractor-prepared reports carrying express intended-user limitations. Exact archive and member hashes and publisher links are retained."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2016",
@@ -88,7 +104,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:08+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "index_only",
+        "reason": "This ZIP contains contractor-prepared reports carrying express intended-user limitations. Exact archive and member hashes and publisher links are retained."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2015",
@@ -104,7 +124,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:06+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "index_only",
+        "reason": "This ZIP contains contractor-prepared reports carrying express intended-user limitations. Exact archive and member hashes and publisher links are retained."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2014",
@@ -120,7 +144,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:07+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "index_only",
+        "reason": "This ZIP contains contractor-prepared reports carrying express intended-user limitations. Exact archive and member hashes and publisher links are retained."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2013",
@@ -136,7 +164,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:07+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "index_only",
+        "reason": "This ZIP contains contractor-prepared reports carrying express intended-user limitations. Exact archive and member hashes and publisher links are retained."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2012",
@@ -152,7 +184,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:08+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2011",
@@ -168,7 +204,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:07+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2010",
@@ -184,7 +224,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:08+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2009",
@@ -200,7 +244,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:08+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2008",
@@ -216,7 +264,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:07+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2007",
@@ -232,7 +284,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:08+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "index_only",
+        "reason": "The Nevada .xls workbook is encrypted. Its original member bytes and state label are verified, but its contents could not be reviewed."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2006",
@@ -248,7 +304,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:08+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     },
     {
       "id": "cms-dsh-hospital-spry-2005",
@@ -264,7 +324,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:08+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     },
     {
       "id": "cms-dsh-hospital-data-catalog",
@@ -280,7 +344,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:08+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     },
     {
       "id": "cms-dsh-hospital-data-csv",
@@ -296,7 +364,11 @@
       "rule_effective_until": null,
       "reviewer_acquired_at_utc": "2026-12-10T00:03:09+00:00",
       "reviewer_local_date": "2026-12-09",
-      "exact_edition_public_by": "2026-12-09"
+      "exact_edition_public_by": "2026-12-09",
+      "public_bundle": {
+        "status": "included",
+        "reason": "Reviewed CMS directory, data catalog or government-reported financial data."
+      }
     }
   ]
 }

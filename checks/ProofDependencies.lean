@@ -307,3 +307,5 @@ import Rules
 #print axioms Rules.ExpeditedDrugNotice.thirdDayIncludesItsLastMinute
 #print axioms Rules.ExpeditedDrugNotice.earlyOralHasMoreThanSeventyTwoHours
 #print axioms Rules.ExpeditedDrugNotice.favorableContentChanges
+#print axioms Rules.DSHIMD.published_limbs_bound_total
+#print axioms Rules.DSHIMD.no_1995_mental_spending_zeroes_ceiling

@@ -1,6 +1,6 @@
 # Medicare and Medicaid payment source coverage
 
-The registry has **221 executable Medicare and Medicaid methods**. A separate inventory exposes the text and structure of complete GovInfo compilations of Titles XVIII and XIX (125 and 55 section nodes) and the 2025 annual edition of 42 CFR parts 400–456 (3,669 section nodes). The original index described below draws on different editions. Counts of indexed sections, directory listings, fee rows and runnable decisions describe different units. [Current workflows](MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal text and edition comparison](FEDERAL-CORPUS.md) [U.S. Code amendment history and original public laws](STATUTORY-HISTORY.md)
+The registry has **223 executable Medicare and Medicaid methods**. A separate inventory exposes the text and structure of complete GovInfo compilations of Titles XVIII and XIX (125 and 55 section nodes) and the 2025 annual edition of 42 CFR parts 400–456 (3,669 section nodes). The original index described below draws on different editions. Counts of indexed sections, directory listings, fee rows and runnable decisions describe different units. [Current workflows](MEDICARE-MEDICAID-WORKFLOWS.md) · [Federal text and edition comparison](FEDERAL-CORPUS.md) [U.S. Code amendment history and original public laws](STATUTORY-HISTORY.md)
 
 | Source layer | Implemented scope | Remaining work |
 |---|---|---|

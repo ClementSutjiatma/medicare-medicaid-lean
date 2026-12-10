@@ -95,13 +95,16 @@ class ExactCases(unittest.TestCase):
         source=next(s for s in json.loads((fc.ROOT/"docs/source-collections.json").read_text())
                     if s["id"]=="govinfo-ssa-19")
         self.assertEqual(dict(fc.node_links([source],"2026-12-08")),{})
-        self.assertEqual(len(fc.node_links([source],"2026-12-09")[source["id"]]),2)
+        visible=fc.node_links([source],"2026-12-09")[source["id"]]
+        self.assertEqual(sum(any(r["method"]=="ia-medicaid-qmb-99213" for r in links)
+                             for links in visible.values()),2)
 
     @unittest.skipUnless(os.environ.get("PAYMENT_EVIDENCE_DIR"),"Requires verified GovInfo XML")
     def test_sibling_and_ancestor_links_remain_independent(self):
         args=[sys.executable,str(fc.ROOT/"scripts/federal_corpus.py"),"--cache",os.environ["PAYMENT_EVIDENCE_DIR"],
               "--source","govinfo-ssa-19","--as-of","2026-12-09","--section","SSA § 1902","--node-status","scoped-case-linked"]
         result=[json.loads(line) for line in subprocess.check_output(args,text=True).splitlines()]
+        result = [r for r in result if any(link["method"] == "ia-medicaid-qmb-99213" for link in r["exact_node_links"])]
         self.assertEqual({r["label"] for r in result},{"(n)(2)","(n)(3)(B)"})
         self.assertTrue(all(r["section"]=="SSA § 1902" and r["event_applicability"]=="unassessed" for r in result))
         for r in result:

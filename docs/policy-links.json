@@ -1430,6 +1430,14 @@
       {
         "method": "mn-dsh-temporary-enacted-calendar",
         "scope": "Historical Minnesota additional disproportionate population adjustment and statewide pool limitations."
+      },
+      {
+        "method": "medicaid-dsh-imd-published-limit",
+        "scope": "Retrieve the two printed CMS ceilings in whole dollars for the 50 states and DC, FY2020–23. The post-FY2002 33% cap, 1995 base, full assumed enhanced FMAP and edition status remain visible. No hospital-specific or quarterly FFP adjudication."
+      },
+      {
+        "method": "medicaid-dsh-imd-reported-spending",
+        "scope": "Compare signed annual regular Title XIX Mental Health Facility DSH spending with the total and federal ceilings, including zeroes. Ledger attribution to original allotment years, quarter FMAP eligibility, and state audit records are needed for a charge or disallowance."
       }
     ],
     "42 CFR 423.572": [
@@ -2291,7 +2299,11 @@
     "mn-dsh-2011-session-act": "statutes",
     "mn-dsh-2011-256b199": "statutes",
     "mn-dsh-1122-care-plan": "state-materials",
-    "mn-dsh-1318-care-plan": "state-materials"
+    "mn-dsh-1318-care-plan": "state-materials",
+    "medicaid-dsh-imd-notice": "operational",
+    "medicaid-dsh-imd-inspection": "operational",
+    "medicaid-dsh-imd-1998": "operational",
+    "medicaid-dsh-imd-1997": "statutes"
   },
   "topics": {
     "qmb_crossover": [

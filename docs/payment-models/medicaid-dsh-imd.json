@@ -1,0 +1,173 @@
+{
+  "sources": [
+    {
+      "id": "medicaid-dsh-imd-notice",
+      "issuer": "CMS / Federal Register",
+      "edition": "88 FR 23049 final publication, addenda 5–8",
+      "role": "federal_operational_guidance",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-04-14/pdf/2023-07927.pdf",
+      "sha256": "4f2c32d5846a01a9d7fc1e1b97c18dc76cfe3c1f5b03e9639f9fb99559d4f58b",
+      "pinpoint": "23049–52 and 23068–83. FY2020 and 2021 final, FY2022 and 2023 preliminary. J is the total-computable annual limit and K the federal-share limit under the assumed full FMAP enhancement.",
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2023-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The fiscal-year table edition covers this funding period. Publication, inspection filing, and actual reviewer acquisition are separate dates.",
+      "public_by": {
+        "date": "2023-04-14",
+        "evidence": "Date of Federal Register publication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil date when the project possessed and verified these bytes. The receipt records the UTC instant, which can fall on December 10."
+      },
+      "published_on": "2023-04-14"
+    },
+    {
+      "id": "medicaid-dsh-imd-inspection",
+      "issuer": "CMS / Office of the Federal Register",
+      "edition": "2023-07927 public inspection filing, April 13, 2023",
+      "role": "federal_operational_guidance",
+      "url": "https://public-inspection.federalregister.gov/2023-07927.pdf",
+      "sha256": "9eecaef0a12ae3dac2bc50e664b17473207c34e8984098bd7f66cceaa57c9a47",
+      "pinpoint": "Filed for public inspection on April 13 at 8:45 am. Pages 33–48, addenda 5–8, identify a state and both limits. FY2023 key Column K mentions FY2021, whereas the header, G values and computations use FY2023.",
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2023-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The fiscal-year table edition covers this funding period. Publication, inspection filing, and actual reviewer acquisition are separate dates.",
+      "public_by": {
+        "date": "2023-04-13",
+        "evidence": "The filing statement records the public inspection date and time."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil date when the project possessed and verified these bytes. The receipt records the UTC instant, which can fall on December 10."
+      },
+      "published_on": "2023-04-14"
+    },
+    {
+      "id": "medicaid-dsh-imd-1998",
+      "issuer": "Health Care Financing Administration / Federal Register",
+      "edition": "63 FR 54142, initial implementation of BBA section 4721(b)",
+      "role": "federal_operational_guidance",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1998-10-08/html/98-26930.htm",
+      "sha256": "bea8ce1a9bb776048707ef878cb5c0f4abd8bb039906de50cd9e90cfb39976d1",
+      "pinpoint": "54142–43. HCFA acknowledged the possible literal reading, explained its current-fiscal-year-allotment construction and identified the FY1995 report snapshot.",
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2023-10-01",
+      "effective_from": null,
+      "effective_until": null,
+      "window_note": "The fiscal-year table edition covers this funding period. Publication, inspection filing, and actual reviewer acquisition are separate dates.",
+      "public_by": {
+        "date": "1998-10-08",
+        "evidence": "Date of Federal Register publication."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil date when the project possessed and verified these bytes. The receipt records the UTC instant, which can fall on December 10."
+      },
+      "published_on": "1998-10-08"
+    },
+    {
+      "id": "medicaid-dsh-imd-1997",
+      "issuer": "United States Congress / GovInfo",
+      "edition": "Public Law 105-33, Balanced Budget Act of 1997",
+      "role": "federal_statute",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ33/pdf/PLAW-105publ33.pdf",
+      "sha256": "2e2e81d4fe8cfcbdcfd70254aae3dcb4ed819fcb0135a2e5f70e016cb181a1ef",
+      "pinpoint": "Section 4721(b), 111 Stat. 513–14, added SSA §1923(h), applicable beginning FY1998. The clause references the 1995 allotment and the 1995 mental health payments.",
+      "reviewed_from": "2019-10-01",
+      "reviewed_until": "2023-10-01",
+      "effective_from": "1997-10-01",
+      "effective_until": null,
+      "window_note": "The fiscal-year table edition covers this funding period. Publication, inspection filing, and actual reviewer acquisition are separate dates.",
+      "public_by": {
+        "date": "1997-08-05",
+        "evidence": "Printed enactment of this public law."
+      },
+      "reviewer_by": {
+        "date": "2026-12-09",
+        "evidence": "America/New_York civil date when the project possessed and verified these bytes. The receipt records the UTC instant, which can fall on December 10."
+      },
+      "enacted_on": "1997-08-05"
+    }
+  ],
+  "methods": [
+    {
+      "id": "medicaid-dsh-imd-published-limit",
+      "title": "Published state IMD and mental health facility DSH limits",
+      "lean": "Rules.DSHIMD.published",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "medicaid-dsh-imd-notice",
+          "event": "funding_date"
+        },
+        {
+          "source": "medicaid-dsh-imd-inspection",
+          "event": "funding_date"
+        }
+      ],
+      "source_series": [],
+      "validation_sources": [
+        "medicaid-dsh-imd-1998",
+        "medicaid-dsh-imd-1997",
+        "medicaid-dsh-usc-1923-2024"
+      ],
+      "inputs": [
+        "state"
+      ],
+      "lean_date_arguments": [
+        "funding_date"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Retrieve the two printed CMS ceilings in whole dollars for the 50 states and DC, FY2020–23. The post-FY2002 33% cap, 1995 base, full assumed enhanced FMAP and edition status remain visible. No hospital-specific or quarterly FFP adjudication."
+    },
+    {
+      "id": "medicaid-dsh-imd-reported-spending",
+      "title": "Compare state-reported mental health DSH with its same-year published limits",
+      "lean": "Rules.DSHIMD.compare",
+      "families": [
+        "Medicaid"
+      ],
+      "requirements": [
+        {
+          "source": "medicaid-dsh-imd-notice",
+          "event": "reporting_period"
+        },
+        {
+          "source": "medicaid-dsh-imd-inspection",
+          "event": "reporting_period"
+        }
+      ],
+      "source_series": [
+        {
+          "event": "reporting_period",
+          "editions": [
+            "medicaid-dsh-fmr-2020",
+            "medicaid-dsh-fmr-2021",
+            "medicaid-dsh-fmr-2022",
+            "medicaid-dsh-fmr-2023"
+          ]
+        }
+      ],
+      "validation_sources": [
+        "medicaid-dsh-imd-1998",
+        "medicaid-dsh-imd-1997",
+        "medicaid-dsh-usc-1923-2024",
+        "medicaid-dsh-fmr-index"
+      ],
+      "inputs": [
+        "state"
+      ],
+      "lean_date_arguments": [
+        "reporting_period"
+      ],
+      "lean_access_cutoff_argument": true,
+      "scope": "Compare signed annual regular Title XIX Mental Health Facility DSH spending with the total and federal ceilings, including zeroes. Ledger attribution to original allotment years, quarter FMAP eligibility, and state audit records are needed for a charge or disallowance."
+    }
+  ]
+}

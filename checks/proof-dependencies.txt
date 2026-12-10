@@ -306,3 +306,5 @@
 'Rules.ExpeditedDrugNotice.thirdDayIncludesItsLastMinute' does not depend on any axioms
 'Rules.ExpeditedDrugNotice.earlyOralHasMoreThanSeventyTwoHours' does not depend on any axioms
 'Rules.ExpeditedDrugNotice.favorableContentChanges' does not depend on any axioms
+'Rules.DSHIMD.published_limbs_bound_total' depends on axioms: [propext]
+'Rules.DSHIMD.no_1995_mental_spending_zeroes_ceiling' depends on axioms: [propext]

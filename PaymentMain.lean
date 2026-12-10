@@ -1,3 +1,4 @@
+import Rules.DSHIMDCLI
 import Rules.ExpeditedDrugNoticeCLI
 import Rules.MinnesotaDSHCLI
 import Rules.DSHExpenditureCLI
@@ -150,6 +151,7 @@ private def calculate (args : List String) : IO Unit := do
   | "medicaid-dsh-reported-net-expenditure" :: _ | "medicaid-dsh-allotment-report-screen" :: _ => runDSHExpenditure args
   | "mn-dsh-minnesotacare-priority" :: _ | "mn-dsh-coordinated-care-pool" :: _ | "mn-dsh-temporary-uncompensated-settlement" :: _ | "mn-dsh-temporary-enacted-calendar" :: _ => runMinnesotaDSH args
   | "medicare-partd-expedited-notice-2009" :: _ | "medicare-partd-expedited-notice-2026" :: _ => runExpeditedDrugNotice args
+  | "medicaid-dsh-imd-published-limit" :: _ | "medicaid-dsh-imd-reported-spending" :: _ => runDSHIMD args
   | "medicare-partd-lis-financial-tests" :: _ | "medicare-partd-lis-copayment" :: _ | "medicare-partd-lis-2027-table-comparison" :: _ => runPartDLowIncome args
   | "medicare-snf-pdpm-fy2025" :: _ => runSnfPDPM args
   | "il-qmb-part-b-crossover" :: _ | "ma-qmb-part-b-crossover" :: _ | "ma-qmb-ground-ambulance-2024" :: _ | "nj-qmb-part-b-crossover" :: _ | "pa-qmb-part-b-crossover" :: _ => runEasternCrossover args

@@ -12,7 +12,7 @@ CMS links 15 annual archives for Medicaid disproportionate share hospital (DSH) 
 | 2015–2018 | 50 each | Massachusetts |
 | 2019 | 49 | Massachusetts, Montana |
 
-Presence establishes that CMS packaged a workbook bearing the state’s name. Determining whether a state owed or submitted a report, paid a hospital, or received federal matching funds requires evidence for the corresponding payment and reporting periods. For example, a separate federal audit addresses Minnesota collections, but its period and measures differ from the missing SPRY 2011 hospital file. [State and member inventory](dsh-hospital-index.json) · [Minnesota expenditure and audit comparison](payment-models/medicaid-dsh-fmr.md)
+Presence establishes that CMS packaged a workbook bearing the state’s name. Determining whether a state owed or submitted a report, paid a hospital, or received federal matching funds requires evidence for the corresponding payment and reporting periods. For example, a separate federal audit addresses Minnesota collections, but its period and measures differ from the missing SPRY 2011 hospital file. [State and member inventory](dsh-hospital-index.json) · [OIG report on Minnesota collections](https://oig.hhs.gov/documents/audit/7653/A-05-14-00018-Complete%20Report.pdf)
 
 ## Differences between CMS editions
 
@@ -28,9 +28,12 @@ SPRY is CMS’s reporting label. Its exact starting and ending dates can depend 
 
 ## Reproduce
 
+The standalone public evidence bundle contains 10 exact originals, including the 2005, 2006 and 2008–2012 annual ZIPs. The 2007 ZIP contains an encrypted Nevada workbook. The 2013–2019 ZIPs contain contractor reports with explicit intended-user limitations. The manifest indexes these eight complete releases with their official URLs and hashes. Where an edition is missing locally, the optional fetcher retrieves it directly from CMS and accepts the bytes only if the recorded length and hash match.
+
 The Python standard-library verifier takes a directory containing the original files named by the source manifest, or by their bare SHA-256. It checks all 18 source hashes, the directory’s annual link set and the catalog’s CSV descriptor. It then reads every non-directory ZIP member, verifies its CRC, hashes the original bytes, inspects the nested archive, and checks the California comparison against cached worksheet values. It preserves missing numeric cells separately from explicit zero.
 
 ```sh
+python3 scripts/fetch_dsh_hospital_sources.py /path/to/sources
 python3 scripts/dsh_hospital_index.py /path/to/sources --check \
   --public-as-of 2026-12-09 --reviewer-as-of 2026-12-09
 python3 -m unittest discover -s checks -p test_dsh_hospital_index.py

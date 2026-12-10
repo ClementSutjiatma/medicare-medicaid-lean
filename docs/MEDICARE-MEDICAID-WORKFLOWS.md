@@ -1,7 +1,8 @@
 # Medicare and Medicaid policy workflows
 
-The registry contains **221** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
+The registry contains **223** Medicare and Medicaid methods. For each one, `scripts/payment_review.py list` gives the event dates, required inputs, sources and runnable examples. Table counts below describe records in identified editions. Each decision has its own service, jurisdiction and population limits.
 
+- Look up federal and total mental health facility DSH ceilings and compare them with signed state expenditure reports for FFY2020–23. [204 limits and the matching-rate discrepancy](payment-models/medicaid-dsh-imd.md)
 - Reconstruct Minnesota’s historical hospital pool, appropriations, quarterly allocation and MinnesotaCare dollar ordering. The March and May 2010 laws use different service windows. [Minnesota plan, enactments, and state notice](payment-models/minnesota-dsh-history.md)
 - Reconstruct Medicare Part D expedited initial determinations and independent-review forwarding in two editions. A late fully favorable decision receives separate regulatory and operational outputs. [Notice and forwarding clocks](payment-models/part-d-expedited.md) · [Written confirmation and required content](payment-models/part-d-expedited-notice.md)
 - Review Georgia, Maine, New Mexico, North Dakota and West Virginia crossover rules, including the court-documented Maine remittance failure. [State authorities and observed history](payment-models/crossover-ledgers.md)
@@ -110,4 +111,4 @@ The original section index contains 3,931 federal records for this scope. A sepa
 
 The inventory marks a section partially modeled when it has an identified provision-level implementation. It also contains 16,808 SPA and 711 waiver directory records, some with no attached text. A fee-table row can supply a price once coverage and billing conditions are known. A state directory record can identify a document for acquisition. Neither establishes that an entire policy has been formalized. The four-layer audit gives the remaining work by authority. [Source coverage](PAYMENT-SOURCE-COVERAGE.md) · [Machine-readable links](policy-links.json)
 
-The hospital-report census covers every state and D.C. in the 15 published FY2005–19 state-plan-rate-year ZIPs. Each entry identifies actual file presence, revision labels and how to replay the source at a historical cutoff. [Hospital report coverage by state and year](DSH-HOSPITAL-REPORTS.md)
+The hospital-report census covers every state and D.C. in the 15 published state-plan-rate-year ZIPs for 2005–19. Each entry identifies actual file presence, revision labels and how to replay the source at a historical cutoff. [Hospital report coverage by state and year](DSH-HOSPITAL-REPORTS.md)

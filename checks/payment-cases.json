@@ -9774,5 +9774,37 @@
         "confirmation_content": "unknown"
       }
     }
+  },
+  "medicaid-dsh-imd-published-limit": {
+    "events": {
+      "funding_date": "2020-01-15"
+    },
+    "examples": {
+      "historical ceiling AL": {
+        "state": "AL"
+      },
+      "33 percent FL": {
+        "state": "FL"
+      },
+      "zero historical base TN": {
+        "state": "TN"
+      }
+    }
+  },
+  "medicaid-dsh-imd-reported-spending": {
+    "events": {
+      "reporting_period": "2023-06-30"
+    },
+    "examples": {
+      "different report and allotment NC": {
+        "state": "NC"
+      },
+      "federal only OH": {
+        "state": "OH"
+      },
+      "no federal difference NJ": {
+        "state": "NJ"
+      }
+    }
   }
 }
